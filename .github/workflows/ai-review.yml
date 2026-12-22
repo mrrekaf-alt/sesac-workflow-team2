@@ -1,0 +1,32 @@
+# PR 을 열거나 PR 브랜치에 push 할 때마다 바뀐 .py 파일과 prompts 폴더의 .md 파일을 GPT-6 Luna(Timely Router)에 보내고, 받은 리뷰를 그 PR 에 댓글로 답니다.
+# 이 파일과 .github/scripts/ai_review.py 는 고치지 않습니다.
+name: AI 코드 리뷰
+
+on: pull_request  # PR 을 열 때, PR 브랜치에 push 할 때, 닫은 PR 을 다시 열 때 실행합니다
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: 저장소 받기
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}  # PR 브랜치의 마지막 commit 을 받습니다
+          fetch-depth: 0  # base 브랜치와 비교하려고 기록을 모두 받습니다
+          persist-credentials: false
+
+      - name: GPT-6 Luna에 리뷰 요청
+        run: python3 .github/scripts/ai_review.py
+        env:
+          TIMELY_API_KEY: ${{ secrets.TIMELY_API_KEY }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+
+      - name: PR에 댓글 달기
+        run: gh api "repos/${{ github.repository }}/issues/${{ github.event.pull_request.number }}/comments" -F body=@review.md
+        env:
+          GH_TOKEN: ${{ github.token }}

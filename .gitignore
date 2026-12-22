@@ -1,0 +1,21 @@
+# 이 폴더 전용 파이썬 환경(uv sync 가 만듦)
+.venv/
+
+# 파이썬이 저절로 만드는 파일
+__pycache__/
+
+# Mac 이 저절로 만드는 파일
+.DS_Store
+
+# API 키와 DB 접속 주소를 적는 파일(GitHub 에 올리지 않음)
+.env
+
+# Playwright MCP 가 저장소 맨 위에 만드는 폴더
+.playwright-mcp/
+
+# 대화를 저장하는 체크포인터 파일(SqliteSaver 를 쓸 때 생김)
+checkpoint.db
+
+# 실행 결과처럼 저장소에 올리지 않는 파일을 두는 폴더
+outputs/
+data/local/

@@ -1,0 +1,22 @@
+[project]
+name = "sesac-workflow"
+version = "0.1.0"
+description = "숙명여대 SeSAC AI 과정 미니 프로젝트 2 문서 기반 워크플로"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "python-dotenv>=1.0",
+    "langchain-upstage>=0.7.7",
+    "pydantic>=2.11",
+    # 8~10일차: RAG(PDF, Supabase pgvector)
+    "langchain-postgres>=0.0.19",
+    "pypdf>=5.0",
+    # 11일차: LangGraph 그래프와 체크포인터
+    "langgraph>=1.2",
+    "langgraph-checkpoint-sqlite>=3.1",
+    # 10~11일차: 에이전트(create_agent)와 Jev 분류(쓰는 팀만)
+    "langchain>=1.5,<1.6",
+    "langchain-typesafe>=0.1.0",
+    # 화면과 배포
+    "streamlit>=1.67",
+]
