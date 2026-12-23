@@ -83,6 +83,10 @@ def match_notices(age: int, region: str, interest: str, employment: str = "",
         if employment in {"재직", "재직자", "취업자"} and "미취업" in work and not any(
                 term in work for term in ("단기근로", "단기 근로", "재직자")):
             continue
+        # 기관의 소재지나 미해석 지역 코드만으로 신청자의 거주 자격을 확정할 수 없다.
+        local_scope_unknown = not area and not row["district"] and (
+            bool(row.get("region_code")) or row["source_api"] in {"youth_policy", "bokji_local"}
+        )
         reasons = ["관심 분야 일치: " + ", ".join(matched)]
         if low is not None or high is not None:
             reasons.append(f"만 {age}세가 문서에서 추출한 연령 조건에 해당")
@@ -90,6 +94,8 @@ def match_notices(age: int, region: str, interest: str, employment: str = "",
             reasons.append("거주 자치구 일치")
         extra = list(dict.fromkeys(row[k] for k in ("target_condition", "selection_criteria",
                               "employment_condition", "income_condition", "housing_condition") if row[k]))
+        if local_scope_unknown:
+            extra.insert(0, f"거주 요건 확인 필요: {region.strip()} 거주자의 신청 가능 여부를 공식 공고에서 확인하세요.")
         if low is None and high is None:
             extra.append("연령 조건 원문 확인")
         if row["district"] and not district:
@@ -98,7 +104,7 @@ def match_notices(age: int, region: str, interest: str, employment: str = "",
             extra.append(f"학력({education})의 세부 요건은 원문 확인")
         if status != "접수 중":
             extra.append("예산·현재 접수 여부는 담당 기관 확인")
-        score = (sum(t in title for t in matched), len(matched),
+        score = (not local_scope_unknown, sum(t in title for t in matched), len(matched),
                  status in {"접수 중", "상시 접수 안내"}, len(reasons))
         ranked.append((score, row["duplicate_group_id"] or row["id"], {
             "id": row["id"], "title": row["title"], "source_api": row["source_api"],
