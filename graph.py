@@ -293,6 +293,7 @@ def build_graph() -> Any:
                     "deadline_at": deadline.get("deadline_at"),
                     "tool": "check_deadline",
                 })
+            policies.append(_policy_from_record(record, candidates.get(record_id), deadline))
         if not policy_rows:
             return {"records": [], "evidence": [], "policies": [], "status": "empty",
                     "answer": "공개된 정책 자료에서 관련 사업을 찾지 못했어요. 정책명이나 관심 분야를 바꿔 다시 찾아 주세요.",
