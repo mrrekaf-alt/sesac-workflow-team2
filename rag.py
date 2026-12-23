@@ -1,7 +1,9 @@
 """정책 문단을 Upstage 임베딩과 PostgreSQL 벡터 검색으로 다룬다."""
 
 import argparse
+import asyncio
 import os
+import sys
 from functools import lru_cache
 from typing import Any
 from uuid import NAMESPACE_URL, uuid5
@@ -12,6 +14,10 @@ from langchain_postgres import PGEngine, PGVectorStore
 from langchain_upstage import UpstageEmbeddings
 
 from db import database_url, fetch_notices
+
+if sys.platform == "win32":
+    # psycopg 비동기 연결은 Windows 기본 Proactor 루프에서 실행되지 않는다.
+    asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 
 TABLE_NAME = "policy_paragraphs"
 SCHEMA_NAME = "youth_support"

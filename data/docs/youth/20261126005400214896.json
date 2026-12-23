@@ -1,0 +1,56 @@
+{
+  "id": "youth_policy:20261126005400214896",
+  "source_api": "youth_policy",
+  "source_id": "20261126005400214896",
+  "duplicate_group_id": null,
+  "title": "2026년 화순군 청년·신혼부부 만원임대주택 지원사업",
+  "provider_name": "전남광주통합특별시",
+  "region": null,
+  "district": null,
+  "region_code": "12760",
+  "target_age_min": 18,
+  "target_age_max": 50,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "사회 첫발을 내딛는 무주택 청년과 신혼부부의 주거 안정과 정주여건 향상을 위해, 화순읍 부영아파트를 월 임대료 1만원에 공급합니다.",
+  "support_content": "• 화순읍 부영아파트를 월 임대료 1만원에 공급(공급면적 68㎡(20평)형, 신혼부부 우선순위 대상자 24평형 10호)\n• 지원기간: 기본 2년, 2회 연장 가능(최장 6년)\n※ 자격요건 유지 시 연장\n• 입주 전 1년분 임대료 12만원과 예치금 88만원\n(합계 100만원) 납부, 예치금은 퇴거 시 점검 후 환불\n• 관리비 및 사용료(전기·난방·수도 등)는 입주자 본인 부담",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "정부24 온라인 신청 및 서류 보완 → 자격 검증(주택 소유·제외대상 여부 확인) → 추첨대상자 발표(화순군청 누리집)\n→ 입주자 선정 추첨(동호수 동시 지정) → 전대차 계약 체결 및 임대료·예치금 납부\n→ 입주(부영아파트 영업소에서 입주증 수령 후 관리사무소 열쇠 교부, 입주 즉시 전입신고)",
+  "required_documents": "(공통) 입주신청서, 개인정보 수집·이용 및 제3자 제공 동의서, 주민등록등본, 건강보험 자격득실확인서, 지방세 미과세증명서(전국단위·재산세(주택)), 본인신용정보조회서\n(근로·소득 증빙) 재직증명서 또는 사업자등록증, 고용·임금 확인서(청년Ⅰ), 건강보험료 납부확인서(청년Ⅱ), 사업소득 원천징수영수증(사업소득자) 등\n(신혼부부) 가족관계증명서, 임신진단서(우선순위 해당자) 등\n※ 유형별 세부 서류는 모집공고문 참조",
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261126005400214896",
+  "last_updated": "2026-11-26 15:38:00",
+  "collected_at": "2026-12-23T14:27:59.691571+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261126005400214896\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"003\", \"bscPlanFcsAsmtNo\": \"008\", \"bscPlanAsmtNo\": \"029\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026년 화순군 청년·신혼부부 만원임대주택 지원사업\", \"plcyKywdNm\": \"주거지원\", \"plcyExplnCn\": \"사회 첫발을 내딛는 무주택 청년과 신혼부부의 주거 안정과 정주여건 향상을 위해, 화순읍 부영아파트를 월 임대료 1만원에 공급합니다.\", \"lclsfNm\": \"주거\", \"mclsfNm\": \"주택 및 거주지\", \"plcySprtCn\": \"• 화순읍 부영아파트를 월 임대료 1만원에 공급(공급면적 68㎡(20평)형, 신혼부부 우선순위 대상자 24평형 10호)\\n• 지원기간: 기본 2년, 2회 연장 가능(최장 6년)\\n※ 자격요건 유지 시 연장\\n• 입주 전 1년분 임대료 12만원과 예치금 88만원\\n(합계 100만원) 납부, 예치금은 퇴거 시 점검 후 환불\\n• 관리비 및 사용료(전기·난방·수도 등)는 입주자 본인 부담\", \"sprvsnInstCd\": \"6130000\", \"sprvsnInstCdNm\": \"전남광주통합특별시\", \"sprvsnInstPicNm\": \"청년정책담당자\", \"operInstCd\": \"6130000\", \"operInstCdNm\": \"전남광주통합특별시\", \"operInstPicNm\": \"청년정책담당자\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057003\", \"bizPrdSeCd\": \"0056002\", \"bizPrdBgngYmd\": \"        \", \"bizPrdEndYmd\": \"        \", \"bizPrdEtcCn\": \"연중\", \"plcyAplyMthdCn\": \"정부24 온라인 신청 및 서류 보완 → 자격 검증(주택 소유·제외대상 여부 확인) → 추첨대상자 발표(화순군청 누리집)\\n→ 입주자 선정 추첨(동호수 동시 지정) → 전대차 계약 체결 및 임대료·예치금 납부\\n→ 입주(부영아파트 영업소에서 입주증 수령 후 관리사무소 열쇠 교부, 입주 즉시 전입신고)\", \"srngMthdCn\": \"제출서류 검증 후 추첨대상자를 화순군청 누리집에 발표하고, 추첨으로 입주자와 동호수를 결정하여 개별 통보\\n※ 입주자 선정 추첨: 1차 2026-03-21, 2차 2026-04-25 (완료)\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"(공통) 입주신청서, 개인정보 수집·이용 및 제3자 제공 동의서, 주민등록등본, 건강보험 자격득실확인서, 지방세 미과세증명서(전국단위·재산세(주택)), 본인신용정보조회서\\n(근로·소득 증빙) 재직증명서 또는 사업자등록증, 고용·임금 확인서(청년Ⅰ), 건강보험료 납부확인서(청년Ⅱ), 사업소득 원천징수영수증(사업소득자) 등\\n(신혼부부) 가족관계증명서, 임신진단서(우선순위 해당자) 등\\n※ 유형별 세부 서류는 모집공고문 참조\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://www.hwasun.go.kr/youth/contents.do?M=040200000000&S=\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"18\", \"sprtTrgtMaxAge\": \"50\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"38\", \"rgtrInstCd\": \"6130000\", \"rgtrInstCdNm\": \"전남광주통합특별시\", \"rgtrUpInstCd\": \"6130000\", \"rgtrUpInstCdNm\": \"전남광주통합특별시\", \"rgtrHghrkInstCd\": \"6130000\", \"rgtrHghrkInstCdNm\": \"전남광주통합특별시\", \"zipCd\": \"12760\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2026-11-26 11:11:53\", \"lastMdfcnDt\": \"2026-11-26 15:38:00\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "사회 첫발을 내딛는 무주택 청년과 신혼부부의 주거 안정과 정주여건 향상을 위해, 화순읍 부영아파트를 월 임대료 1만원에 공급합니다.",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261126005400214896"
+    },
+    {
+      "section": "지원 내용",
+      "text": "• 화순읍 부영아파트를 월 임대료 1만원에 공급(공급면적 68㎡(20평)형, 신혼부부 우선순위 대상자 24평형 10호)\n• 지원기간: 기본 2년, 2회 연장 가능(최장 6년)\n※ 자격요건 유지 시 연장\n• 입주 전 1년분 임대료 12만원과 예치금 88만원\n(합계 100만원) 납부, 예치금은 퇴거 시 점검 후 환불\n• 관리비 및 사용료(전기·난방·수도 등)는 입주자 본인 부담",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261126005400214896"
+    },
+    {
+      "section": "신청 방법",
+      "text": "정부24 온라인 신청 및 서류 보완 → 자격 검증(주택 소유·제외대상 여부 확인) → 추첨대상자 발표(화순군청 누리집)\n→ 입주자 선정 추첨(동호수 동시 지정) → 전대차 계약 체결 및 임대료·예치금 납부\n→ 입주(부영아파트 영업소에서 입주증 수령 후 관리사무소 열쇠 교부, 입주 즉시 전입신고)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261126005400214896"
+    },
+    {
+      "section": "제출 서류",
+      "text": "(공통) 입주신청서, 개인정보 수집·이용 및 제3자 제공 동의서, 주민등록등본, 건강보험 자격득실확인서, 지방세 미과세증명서(전국단위·재산세(주택)), 본인신용정보조회서\n(근로·소득 증빙) 재직증명서 또는 사업자등록증, 고용·임금 확인서(청년Ⅰ), 건강보험료 납부확인서(청년Ⅱ), 사업소득 원천징수영수증(사업소득자) 등\n(신혼부부) 가족관계증명서, 임신진단서(우선순위 해당자) 등\n※ 유형별 세부 서류는 모집공고문 참조",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261126005400214896"
+    }
+  ],
+  "lookup": []
+}
