@@ -1,0 +1,102 @@
+{
+  "policy_id": "137100000239",
+  "title": "청년 문화예술패스",
+  "collected_at": "2026-12-23T10:04:28.147798+09:00",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147893&bnefType=all&svcId=137100000239",
+  "application_period": "2026.02.25.~2026.06.30.",
+  "end_date": "2026-06-30",
+  "deadline_at": null,
+  "evidence": [],
+  "lookup": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년에게 공연·전시·영화 관람비를 지원하여 청년의 문화향유 기회 제공",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147893&bnefType=all&svcId=137100000239"
+    },
+    {
+      "section": "지원 대상",
+      "text": "19세~20세 청년('26년 기준 2006~2007년 출생자)\n* 2025년 포인트 사용자 신청 불가",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147893&bnefType=all&svcId=137100000239"
+    },
+    {
+      "section": "선정 기준",
+      "text": "19세~20세 청년('26년 기준 2006~2007년 출생자)\n* 2025년 포인트 사용자 신청 불가, 지역별 예산 소진 시 해당 지역 발급 마감",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147893&bnefType=all&svcId=137100000239"
+    },
+    {
+      "section": "지원 내용",
+      "text": "ㅇ 청년의 공연·전시·영화 관람비 지원\n- 공연(연극, 뮤지컬, 클래식, 오페라, 발레, 무용, 국악, 음악 콘서트, 페스티벌 등), 전시, 영화",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147893&bnefType=all&svcId=137100000239"
+    },
+    {
+      "section": "신청 기간",
+      "text": "2026.02.25.~2026.06.30.",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147893&bnefType=all&svcId=137100000239"
+    },
+    {
+      "section": "신청 방법",
+      "text": "청년문화예술패스 누리집 회원가입 후 온라인 신청\n※ 신청순 발급(지역별 예산 소진 시 해당 지역 발급 마감)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147893&bnefType=all&svcId=137100000239"
+    },
+    {
+      "section": "제출 서류",
+      "text": "신분증",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147893&bnefType=all&svcId=137100000239"
+    },
+    {
+      "section": "담당 기관",
+      "text": "문화체육관광부",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147893&bnefType=all&svcId=137100000239"
+    }
+  ],
+  "api_record": {
+    "list": {
+      "등록일시": "20250708102210",
+      "부서명": "문화정책과",
+      "사용자구분": "개인",
+      "상세조회URL": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147893&bnefType=all&svcId=137100000239",
+      "서비스ID": "137100000239",
+      "서비스명": "청년 문화예술패스",
+      "서비스목적요약": "ㅇ 청년의 공연·전시·영화 관람비 지원",
+      "서비스분야": "문화·환경",
+      "선정기준": "19세~20세 청년('26년 기준 2006~2007년 출생자) \r\n * 2025년 포인트 사용자 신청 불가, 지역별 예산 소진 시 해당 지역 발급 마감",
+      "소관기관명": "문화체육관광부",
+      "소관기관유형": "중앙행정기관",
+      "소관기관코드": "1371000",
+      "수정일시": "20260727210707",
+      "신청기한": "2026.02.25.~2026.06.30.",
+      "신청기한유형": null,
+      "신청방법": "기타 온라인신청",
+      "전화문의": "청년문화예술패스 고객센터/1577-1968",
+      "접수기관": null,
+      "조회수": 26387,
+      "지원내용": "ㅇ 청년의 공연·전시·영화 관람비 지원\r\n   -  공연(연극, 뮤지컬, 클래식, 오페라, 발레, 무용, 국악, 음악 콘서트, 페스티벌 등), 전시, 영화",
+      "지원대상": "19세~20세 청년('26년 기준 2006~2007년 출생자) \r\n * 2025년 포인트 사용자 신청 불가",
+      "지원유형": "이용권"
+    },
+    "detail": {
+      "공무원확인구비서류": "해당없음",
+      "구비서류": "신분증",
+      "문의처": "청년문화예술패스 고객센터/1577-1968",
+      "법령": "청년기본법(제23조)||문화예술진흥법(제15조의4)",
+      "본인확인필요구비서류": "해당없음",
+      "서비스ID": "137100000239",
+      "서비스명": "청년 문화예술패스",
+      "서비스목적": "청년에게 공연·전시·영화 관람비를 지원하여 청년의 문화향유 기회 제공",
+      "선정기준": "19세~20세 청년('26년 기준 2006~2007년 출생자) \r\n * 2025년 포인트 사용자 신청 불가, 지역별 예산 소진 시 해당 지역 발급 마감",
+      "소관기관명": "문화체육관광부",
+      "수정일시": "2026-07-27",
+      "신청기한": "2026.02.25.~2026.06.30.",
+      "신청기한유형": null,
+      "신청방법": "청년문화예술패스 누리집 회원가입 후 온라인 신청  \r\n ※ 신청순 발급(지역별 예산 소진 시 해당 지역 발급 마감)",
+      "온라인신청사이트URL": "https://youthculturepass.or.kr",
+      "자치법규": null,
+      "접수기관명": null,
+      "지원내용": "ㅇ 청년의 공연·전시·영화 관람비 지원\r\n   -  공연(연극, 뮤지컬, 클래식, 오페라, 발레, 무용, 국악, 음악 콘서트, 페스티벌 등), 전시, 영화",
+      "지원대상": "19세~20세 청년('26년 기준 2006~2007년 출생자) \r\n * 2025년 포인트 사용자 신청 불가",
+      "지원유형": "이용권",
+      "행정규칙": null
+    }
+  }
+}

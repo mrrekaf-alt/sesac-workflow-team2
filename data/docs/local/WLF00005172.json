@@ -1,0 +1,114 @@
+{
+  "policy_id": "WLF00005172",
+  "title": "청년 취업 자격취득 활동 지원사업",
+  "collected_at": "2026-12-23T10:16:56.223456+09:00",
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005172&wlfareInfoReldBztpCd=02",
+  "application_period": null,
+  "end_date": null,
+  "deadline_at": null,
+  "evidence": [],
+  "lookup": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년 취업 자격취득 활동비 지원을 통해 경제적 부담 완화 및 구직활동 촉진",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005172&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "동대문구 거주 미취업청년(19-39세) 중 2025.11.이후 자격증, 어학시험에 응시한 자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005172&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "아래 6가지 모두 충족1. 19세~39세 이하 동대문구 거주 미취업청년(대학생 포함)2. 지원금 신청일 기준 주민등록상 주소지가 동대문구인 자3. 고용보험 미가입한 미취업자 4. 2025.11.이후 실시 국가기술(전문)자격시험, 국가공인자격시험, 어학시험(토익 등), 한국사능력검정 시험 등 응시자(※시험 접수 후 미응시자 제외)5. 2025년 해당 사업에 선정되지 않은 자(2년에 1번 지원/2025년 선정자는 제외)6. 10만원 이상 증빙가능한 자(최소증빙금액 : 10만원)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005172&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "모바일 동대문구사랑상품권(서울페이플러스 app 사용) 지급",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005172&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "자격증 시험 응시 후 동대문구 홈페이지(구정소식,고시/공고) 게시글 참고하여 신청서 및 필수 제출 서류 이메일(ddm2030@ddm.go.kr) 제출",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005172&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 동대문구 미래환경국 청년정책고용과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005172&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005172&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "api_record": {
+    "list": {
+      "aplyMtdNm": "E-mail",
+      "bizChrDeptNm": "서울특별시 동대문구 미래환경국 청년정책고용과",
+      "ctpvNm": "서울특별시",
+      "inqNum": "6668",
+      "intrsThemaNmArray": "일자리",
+      "lastModYmd": "20260711",
+      "lifeNmArray": "청년",
+      "servDgst": "청년 취업 자격취득 활동비 지원을 통해 경제적 부담 완화 및 구직활동 촉진",
+      "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005172&wlfareInfoReldBztpCd=02",
+      "servId": "WLF00005172",
+      "servNm": "청년 취업 자격취득 활동 지원사업",
+      "sggNm": "동대문구",
+      "sprtCycNm": "년",
+      "srvPvsnNm": "기타"
+    },
+    "detail": {
+      "resultCode": "0",
+      "resultMessage": "SUCCESS",
+      "servId": "WLF00005172",
+      "servNm": "청년 취업 자격취득 활동 지원사업",
+      "enfcBgngYmd": "20220418",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "서울특별시 동대문구 미래환경국 청년정책고용과",
+      "ctpvNm": "서울특별시",
+      "sggNm": "동대문구",
+      "servDgst": "청년 취업 자격취득 활동비 지원을 통해 경제적 부담 완화 및 구직활동 촉진",
+      "lifeNmArray": "청년",
+      "intrsThemaNmArray": "일자리",
+      "sprtCycNm": "년",
+      "srvPvsnNm": "기타",
+      "aplyMtdNm": "E-mail",
+      "sprtTrgtCn": "동대문구 거주 미취업청년(19-39세) 중 2025.11.이후 자격증, 어학시험에 응시한 자",
+      "slctCritCn": "아래 6가지 모두 충족1. 19세~39세 이하 동대문구 거주 미취업청년(대학생 포함)2. 지원금 신청일 기준 주민등록상 주소지가 동대문구인 자3. 고용보험 미가입한 미취업자 4. 2025.11.이후 실시 국가기술(전문)자격시험, 국가공인자격시험, 어학시험(토익 등), 한국사능력검정 시험 등 응시자(※시험 접수 후 미응시자 제외)5. 2025년 해당 사업에 선정되지 않은 자(2년에 1번 지원/2025년 선정자는 제외)6. 10만원 이상 증빙가능한 자(최소증빙금액 : 10만원)",
+      "alwServCn": "모바일 동대문구사랑상품권(서울페이플러스 app 사용) 지급",
+      "aplyMtdCn": "자격증 시험 응시 후 동대문구 홈페이지(구정소식,고시/공고) 게시글 참고하여 신청서 및 필수 제출 서류 이메일(ddm2030@ddm.go.kr) 제출",
+      "inqNum": "6668",
+      "lastModYmd": "20260711",
+      "inqplCtadrList": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "02-2127-4975",
+          "wlfareInfoReldNm": "동대문구 청년정책고용과"
+        }
+      ],
+      "baslawList": [
+        {
+          "wlfareInfoDtlCd": "030",
+          "wlfareInfoReldNm": "청년기본법 제3조(정의) 및 제4조(국가와 지방자치단체의 책무)"
+        }
+      ],
+      "basfrmList": [
+        {
+          "wlfareInfoDtlCd": "040",
+          "wlfareInfoReldCn": "https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260710UUWBM1100130200645775&atcflSn=1",
+          "wlfareInfoReldNm": "청년기본법(법률)(제21065호)(20251001).hwp"
+        },
+        {
+          "wlfareInfoDtlCd": "040",
+          "wlfareInfoReldCn": "https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20230602UUWBM1650340037658561&atcflSn=1",
+          "wlfareInfoReldNm": "신청서 및 개인정보동의서.hwp"
+        }
+      ]
+    }
+  }
+}

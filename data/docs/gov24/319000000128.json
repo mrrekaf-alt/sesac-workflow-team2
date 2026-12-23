@@ -1,0 +1,92 @@
+{
+  "policy_id": "319000000128",
+  "title": "동작 청년내일근속지원",
+  "collected_at": "2026-12-23T10:16:54.331268+09:00",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006600&bnefType=all&svcId=319000000128",
+  "application_period": "상시신청",
+  "end_date": null,
+  "deadline_at": null,
+  "evidence": [],
+  "lookup": [],
+  "paragraphs": [
+    {
+      "section": "지원 대상",
+      "text": "○ 동작구 소재 1인이상 중소기업에 정규직으로 취업한 동작구 거주 39세이하 청년",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006600&bnefType=all&svcId=319000000128"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 동작구 중소기업에 동작구 거주 청년이 정규직으로 채용되었을 때, 청년에게 2년간 최대 200만원(근속장려금) 지급",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006600&bnefType=all&svcId=319000000128"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006600&bnefType=all&svcId=319000000128"
+    },
+    {
+      "section": "신청 방법",
+      "text": "○ 전자메일 신청\n- 전자메일 : wjddmsdl35@dongjak.go.kr\n※ 신청서식 : 동작구청 홈페이지-우리동작-새소식-고시공고 -'근속지원'으로 검색",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006600&bnefType=all&svcId=319000000128"
+    },
+    {
+      "section": "제출 서류",
+      "text": "1. 동작 청년내일근속지원 참여 신청서\n2. 졸업(예정)확인서 등 학력사항 입증서류\n3. 근로계약서 사본\n4. 재직증명서\n5. 기업 사업자등록증 사본\n6. 기업 중소이겁(소상공인)확인서\n7. 기업 고용보험 사업장 가입자 명부 각 1부",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006600&bnefType=all&svcId=319000000128"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 동작구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006600&bnefType=all&svcId=319000000128"
+    }
+  ],
+  "api_record": {
+    "list": {
+      "등록일시": "20210923123456",
+      "부서명": "지역경제과",
+      "사용자구분": "개인",
+      "상세조회URL": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006600&bnefType=all&svcId=319000000128",
+      "서비스ID": "319000000128",
+      "서비스명": "동작 청년내일근속지원",
+      "서비스목적요약": "중소기업에 취업한 청년을 대상으로 근속장려금 지급",
+      "서비스분야": "고용·창업",
+      "선정기준": null,
+      "소관기관명": "서울특별시 동작구",
+      "소관기관유형": "시군구",
+      "소관기관코드": "3190000",
+      "수정일시": "20261116181349",
+      "신청기한": "상시신청",
+      "신청기한유형": null,
+      "신청방법": "정부24온라인신청||직접입력",
+      "전화문의": "청년청소년과/02-820-9306",
+      "접수기관": null,
+      "조회수": 9542,
+      "지원내용": "○ 동작구 중소기업에 동작구 거주 청년이 정규직으로 채용되었을 때, 청년에게 2년간 최대 200만원(근속장려금) 지급",
+      "지원대상": "○ 동작구 소재 1인이상 중소기업에 정규직으로 취업한 동작구 거주 39세이하 청년",
+      "지원유형": "현금"
+    },
+    "detail": {
+      "공무원확인구비서류": "해당없음",
+      "구비서류": "1. 동작 청년내일근속지원 참여 신청서\r\n2. 졸업(예정)확인서 등 학력사항 입증서류\r\n3. 근로계약서 사본\r\n4. 재직증명서\r\n5. 기업 사업자등록증 사본\r\n6. 기업 중소이겁(소상공인)확인서\r\n7. 기업 고용보험 사업장 가입자 명부 각 1부",
+      "문의처": "청년청소년과/02-820-9306",
+      "법령": "청년고용촉진 특별법",
+      "본인확인필요구비서류": "해당없음",
+      "서비스ID": "319000000128",
+      "서비스명": "동작 청년내일근속지원",
+      "서비스목적": null,
+      "선정기준": null,
+      "소관기관명": "서울특별시 동작구",
+      "수정일시": "2026-11-16",
+      "신청기한": "상시신청",
+      "신청기한유형": null,
+      "신청방법": "○ 전자메일 신청\r\n - 전자메일 : wjddmsdl35@dongjak.go.kr\r\n\r\n※ 신청서식 : 동작구청 홈페이지-우리동작-새소식-고시공고 -'근속지원'으로 검색",
+      "온라인신청사이트URL": null,
+      "자치법규": null,
+      "접수기관명": null,
+      "지원내용": "○ 동작구 중소기업에 동작구 거주 청년이 정규직으로 채용되었을 때, 청년에게 2년간 최대 200만원(근속장려금) 지급",
+      "지원대상": "○ 동작구 소재 1인이상 중소기업에 정규직으로 취업한 동작구 거주 39세이하 청년",
+      "지원유형": "현금",
+      "행정규칙": null
+    }
+  }
+}

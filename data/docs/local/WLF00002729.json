@@ -1,0 +1,109 @@
+{
+  "policy_id": "WLF00002729",
+  "title": "으뜸관악 청년통장",
+  "collected_at": "2026-12-23T10:04:29.514982+09:00",
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002729&wlfareInfoReldBztpCd=02",
+  "application_period": null,
+  "end_date": null,
+  "deadline_at": null,
+  "evidence": [],
+  "lookup": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년의 경제적 자립 능력 함양, 근로의욕 고취",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002729&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "❍ 모집인원: 총 100명 ❍ 신청기간: 2026. 6. 8.(월)~6. 19.(금) 18:00 ※ 신청기간 외 접수 불가❍ 신청방법: 온라인 접수(PC에서만 신청 가능, 모바일 및 방문 신청 안됨)- 서울시 복지재단 자산형성지원사업 홈페이지: http://account.welfare.seoul.kr❍‘26. 5. 26. 기준 다음 ①∼⑤에 모두 해당하는 경우 신청 가능① 관악구 거주자 ※주민등록번호 부여자만 신청 가능(재외국인 및 재외국민 신청 불가) ※공고일부터 약정일까지 관악구에 주민등록이 계속 유지되어야 함② 18세~34세 청년 ※출생년월일이 1991. 1. 1.~2008. 12. 31.인 자 ※제대군인의 경우 복무기간만큼 신청 가능 연령 상향(최대 연령 39세까지)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002729&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "③ 공고일 기준 최근 1년간 3개월 이상 근로하였거나 공고일 기준 현재 3개월 이상 근로 중인 자 ※근로 종류, 근로시간, 근로일수 무관하며, 공고문에 안내된 증빙서류에 한하여 월 단위 인정 ※근로이력 확인은 서울시 희망두배 청년통장 제출서류로 갈음④ 본인 근로소득 세전 월평균 255만 원 이하 ※기준기간: 2025. 6. 1. ~ 2026. 5. 31. ⑤ 부·모(기혼시 배우자) 소득 연 1억(세전 월평균 834만 원) 미만이고 재산 9억 미만 ※세대분리 여부 무관 미혼자는 부·모 합산, 기혼자는 배우자를 적용",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002729&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "❍ 2년 또는 3년간 본인적립금 15만원 대비 근로장려금 지급❍ 참가자 의무사항(매칭지원금 수령 조건)- 약정기간 내 관악구 거주(주민등록 유지, 관악구 외 지역으로 전출 시 중도해지)- 약정기간의 50% 이상 월 1회 저축 실시- 약정기간의 50% 이상 근로 유지(근로기간에 따라 매칭지원금 차등 지급)- 약정기간 내 1시간 이상 금융교육 이수",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002729&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "신청시 공고문 참조하여 서울시 희망두배 청년통장과 동시 신청",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002729&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 관악구 청년문화국 청년정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002729&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002729&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "api_record": {
+    "list": {
+      "aplyMtdNm": "인터넷",
+      "bizChrDeptNm": "서울특별시 관악구 청년문화국 청년정책과",
+      "ctpvNm": "서울특별시",
+      "inqNum": "7353",
+      "intrsThemaNmArray": "서민금융",
+      "lastModYmd": "20260716",
+      "lifeNmArray": "청년",
+      "servDgst": "청년의 경제적 자립 능력 함양, 근로의욕 고취",
+      "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002729&wlfareInfoReldBztpCd=02",
+      "servId": "WLF00002729",
+      "servNm": "으뜸관악 청년통장",
+      "sggNm": "관악구",
+      "sprtCycNm": "월",
+      "srvPvsnNm": "현금지급"
+    },
+    "detail": {
+      "resultCode": "0",
+      "resultMessage": "SUCCESS",
+      "servId": "WLF00002729",
+      "servNm": "으뜸관악 청년통장",
+      "enfcBgngYmd": "20191001",
+      "enfcEndYmd": "20301231",
+      "bizChrDeptNm": "서울특별시 관악구 청년문화국 청년정책과",
+      "ctpvNm": "서울특별시",
+      "sggNm": "관악구",
+      "servDgst": "청년의 경제적 자립 능력 함양, 근로의욕 고취",
+      "lifeNmArray": "청년",
+      "intrsThemaNmArray": "서민금융",
+      "sprtCycNm": "월",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "인터넷",
+      "sprtTrgtCn": "<2026년 으뜸관악 청년통장 신청자격>❍ 모집인원: 총 100명 ❍ 신청기간: 2026. 6. 8.(월)~6. 19.(금) 18:00 ※ 신청기간 외 접수 불가❍ 신청방법: 온라인 접수(PC에서만 신청 가능, 모바일 및 방문 신청 안됨)- 서울시 복지재단 자산형성지원사업 홈페이지: http://account.welfare.seoul.kr❍‘26. 5. 26. 기준 다음 ①∼⑤에 모두 해당하는 경우 신청 가능① 관악구 거주자  ※주민등록번호 부여자만 신청 가능(재외국인 및 재외국민 신청 불가)   ※공고일부터 약정일까지 관악구에 주민등록이 계속 유지되어야 함② 18세~34세 청년 ※출생년월일이 1991. 1. 1.~2008. 12. 31.인 자    ※제대군인의 경우 복무기간만큼 신청 가능 연령 상향(최대 연령 39세까지)",
+      "slctCritCn": "③ 공고일 기준 최근 1년간 3개월 이상 근로하였거나 공고일 기준 현재 3개월 이상 근로 중인 자  ※근로 종류, 근로시간, 근로일수 무관하며, 공고문에 안내된 증빙서류에 한하여 월 단위 인정  ※근로이력 확인은 서울시 희망두배 청년통장 제출서류로 갈음④ 본인 근로소득 세전 월평균 255만 원 이하 ※기준기간: 2025. 6. 1. ~ 2026. 5. 31. ⑤ 부·모(기혼시 배우자) 소득 연 1억(세전 월평균 834만 원) 미만이고 재산 9억 미만  ※세대분리 여부 무관 미혼자는 부·모 합산, 기혼자는 배우자를 적용",
+      "alwServCn": "❍ 2년 또는 3년간 본인적립금 15만원 대비 근로장려금 지급❍ 참가자 의무사항(매칭지원금 수령 조건)- 약정기간 내 관악구 거주(주민등록 유지, 관악구 외 지역으로 전출 시 중도해지)- 약정기간의 50% 이상 월 1회 저축 실시- 약정기간의 50% 이상 근로 유지(근로기간에 따라 매칭지원금 차등 지급)- 약정기간 내 1시간 이상 금융교육 이수",
+      "aplyMtdCn": "신청시 공고문 참조하여 서울시 희망두배 청년통장과 동시 신청",
+      "inqNum": "7353",
+      "lastModYmd": "20260716",
+      "inqplCtadrList": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "02-879-5931",
+          "wlfareInfoReldNm": "관악구 청년정책과"
+        }
+      ],
+      "baslawList": [
+        {
+          "wlfareInfoDtlCd": "030",
+          "wlfareInfoReldNm": "서울특별시 관악구 청년 지원 기본 조례 제13조"
+        }
+      ],
+      "basfrmList": [
+        {
+          "wlfareInfoDtlCd": "040",
+          "wlfareInfoReldCn": "https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20250704UUWBM1427110144888003&atcflSn=1",
+          "wlfareInfoReldNm": "2025.「으뜸관악 청년통장」모집 및 선발 계획.hwpx"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "policy_id": "119200000174",
+  "title": "청년어촌정착지원",
+  "collected_at": "2026-12-23T10:04:28.133598+09:00",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697576&bnefType=all&svcId=119200000174",
+  "application_period": "40세 미만 어업경영 3년 이하까지 신청",
+  "end_date": null,
+  "deadline_at": null,
+  "evidence": [],
+  "lookup": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "창업 초기 청년어업인의 안정적인 어촌 정착을 지원하여 어촌 이탈을 방지하고 우수한 청년인력의 어촌 유치로 어촌 활성화 도모",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697576&bnefType=all&svcId=119200000174"
+    },
+    {
+      "section": "지원 대상",
+      "text": "○ 연령 : 사업 시행연도 기준 18세 이상 ~ 40세 미만\n○ 거주지 : 어업경영기반 해당 시군구에 실제 거주(주민등록 포함)\n○ 어업경영 경력 : 40세 미만 수산업 경영 3년 이하의 수산업 경영인(예정자 포함)\n○ 병역 : 병역필 또는 병역면제자",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697576&bnefType=all&svcId=119200000174"
+    },
+    {
+      "section": "선정 기준",
+      "text": "○ 40세 미만 어업경영 3년 이하의 수산업 경영인(예정자 포함) 중 시·도지사(시장·군수·구청장)가 자격·요건 및 사업계획서 등을 평가하여 대상자로 선정한 자",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697576&bnefType=all&svcId=119200000174"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 만 40세 미만 어업경영 3년 이하의 수산업 경영인(예정자 포함)에게 월 최대 110만원 지원\n- 1년차 : 110만원\n- 2년차 : 100만원\n- 3년차 : 90만원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697576&bnefType=all&svcId=119200000174"
+    },
+    {
+      "section": "신청 기간",
+      "text": "40세 미만 어업경영 3년 이하까지 신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697576&bnefType=all&svcId=119200000174"
+    },
+    {
+      "section": "신청 방법",
+      "text": "시군구청에 방문하여 신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697576&bnefType=all&svcId=119200000174"
+    },
+    {
+      "section": "제출 서류",
+      "text": "청년어촌정착지원 사업신청서, 사업계획서, 개인정보 동의서, 수산업 관련 서류, 가족관계증명서, 수산업 관련 교육 이수증 등",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697576&bnefType=all&svcId=119200000174"
+    },
+    {
+      "section": "담당 기관",
+      "text": "해양수산부",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697576&bnefType=all&svcId=119200000174"
+    }
+  ],
+  "api_record": {
+    "list": {
+      "등록일시": "20201217142613",
+      "부서명": "어촌어항과",
+      "사용자구분": "개인",
+      "상세조회URL": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697576&bnefType=all&svcId=119200000174",
+      "서비스ID": "119200000174",
+      "서비스명": "청년어촌정착지원",
+      "서비스목적요약": "만 40세 미만 어업경영 3년 이하의 수산업 경영인(예정자 포함)에게 어촌정착자금 지원",
+      "서비스분야": "농림축산어업",
+      "선정기준": "○ 40세 미만 어업경영 3년 이하의 수산업 경영인(예정자 포함) 중 시·도지사(시장·군수·구청장)가 자격·요건 및 사업계획서 등을 평가하여 대상자로 선정한 자",
+      "소관기관명": "해양수산부",
+      "소관기관유형": "중앙행정기관",
+      "소관기관코드": "1192000",
+      "수정일시": "20261030162249",
+      "신청기한": "40세 미만 어업경영 3년 이하까지 신청",
+      "신청기한유형": null,
+      "신청방법": "방문신청",
+      "전화문의": "귀어귀촌종합센터/1899-9597||해양수산부 어촌어항과/051-773-5662",
+      "접수기관": "시·군·구청",
+      "조회수": 4890,
+      "지원내용": "○ 만 40세 미만 어업경영 3년 이하의 수산업 경영인(예정자 포함)에게 월 최대 110만원 지원 \r\n - 1년차 : 110만원\r\n - 2년차 : 100만원\r\n - 3년차 : 90만원",
+      "지원대상": "○ 연령 : 사업 시행연도 기준 18세 이상 ~ 40세 미만\r\n\r\n○ 거주지 : 어업경영기반 해당 시군구에 실제 거주(주민등록 포함)\r\n\r\n○ 어업경영 경력 : 40세 미만 수산업 경영 3년 이하의 수산업 경영인(예정자 포함)\r\n\r\n○ 병역 : 병역필 또는 병역면제자",
+      "지원유형": "현금"
+    },
+    "detail": {
+      "공무원확인구비서류": "해당없음",
+      "구비서류": "청년어촌정착지원 사업신청서, 사업계획서, 개인정보 동의서, 수산업 관련 서류, 가족관계증명서, 수산업 관련 교육 이수증 등",
+      "문의처": "귀어귀촌종합센터/1899-9597||해양수산부 어촌어항과/051-773-5662",
+      "법령": "후계농어업인 및 청년농어업인 육성ㆍ지원에 관한 법률(제8조)||수산업ㆍ어촌 발전 기본법(제15조의0, 제0항)||귀농어ㆍ귀촌 활성화 및 지원에 관한 법률(제7조의0, 제0항)",
+      "본인확인필요구비서류": "해당없음",
+      "서비스ID": "119200000174",
+      "서비스명": "청년어촌정착지원",
+      "서비스목적": "창업 초기 청년어업인의 안정적인 어촌 정착을 지원하여 어촌 이탈을 방지하고 우수한 청년인력의 어촌 유치로 어촌 활성화 도모",
+      "선정기준": "○ 40세 미만 어업경영 3년 이하의 수산업 경영인(예정자 포함) 중 시·도지사(시장·군수·구청장)가 자격·요건 및 사업계획서 등을 평가하여 대상자로 선정한 자",
+      "소관기관명": "해양수산부",
+      "수정일시": "2026-10-30",
+      "신청기한": "40세 미만 어업경영 3년 이하까지 신청",
+      "신청기한유형": null,
+      "신청방법": "시군구청에 방문하여 신청",
+      "온라인신청사이트URL": null,
+      "자치법규": null,
+      "접수기관명": "시·군·구청",
+      "지원내용": "○ 만 40세 미만 어업경영 3년 이하의 수산업 경영인(예정자 포함)에게 월 최대 110만원 지원 \r\n - 1년차 : 110만원\r\n - 2년차 : 100만원\r\n - 3년차 : 90만원",
+      "지원대상": "○ 연령 : 사업 시행연도 기준 18세 이상 ~ 40세 미만\r\n\r\n○ 거주지 : 어업경영기반 해당 시군구에 실제 거주(주민등록 포함)\r\n\r\n○ 어업경영 경력 : 40세 미만 수산업 경영 3년 이하의 수산업 경영인(예정자 포함)\r\n\r\n○ 병역 : 병역필 또는 병역면제자",
+      "지원유형": "현금",
+      "행정규칙": null
+    }
+  }
+}

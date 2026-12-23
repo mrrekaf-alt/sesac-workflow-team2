@@ -1,0 +1,102 @@
+{
+  "policy_id": "WLF00006130",
+  "title": "영등포구 청년 오운완 프로젝트",
+  "collected_at": "2026-12-23T10:04:29.521905+09:00",
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006130&wlfareInfoReldBztpCd=02",
+  "application_period": null,
+  "end_date": null,
+  "deadline_at": null,
+  "evidence": [],
+  "lookup": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년들의 시간적, 경제적 부담을 덜어 건강한 사회구성원으로서 자립할 수 있는 지원이 필요합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006130&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "- 신청일 기준 19~39세 청년- 신청일 기준 6개월 이상 영등포구에 거주한 자- 신청일 기준 본인소득이 중위소득 150%이하인 자- 관내 민간 신고체육시설에서 체력단련을 위해 강좌를 등록한 자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006130&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "본인 소득이 중위소득 150% 이하인자를 선정할 수 있습니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006130&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "1인당 연 최대 10만원을 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006130&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "영등포구청 홈페이지를 통해 온라인 신청 가능합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006130&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 영등포구 미래도시국 청년정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006130&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006130&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "api_record": {
+    "list": {
+      "aplyMtdNm": "인터넷",
+      "bizChrDeptNm": "서울특별시 영등포구 미래도시국 청년정책과",
+      "ctpvNm": "서울특별시",
+      "inqNum": "4506",
+      "intrsThemaNmArray": "서민금융",
+      "lastModYmd": "20261223",
+      "lifeNmArray": "청년",
+      "servDgst": "청년들의 시간적, 경제적 부담을 덜어 건강한 사회구성원으로서 자립할 수 있는 지원이 필요합니다.",
+      "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006130&wlfareInfoReldBztpCd=02",
+      "servId": "WLF00006130",
+      "servNm": "영등포구 청년 오운완 프로젝트",
+      "sggNm": "영등포구",
+      "sprtCycNm": "년",
+      "srvPvsnNm": "현금지급"
+    },
+    "detail": {
+      "resultCode": "0",
+      "resultMessage": "SUCCESS",
+      "servId": "WLF00006130",
+      "servNm": "영등포구 청년 오운완 프로젝트",
+      "enfcBgngYmd": "20260301",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "서울특별시 영등포구 미래도시국 청년정책과",
+      "ctpvNm": "서울특별시",
+      "sggNm": "영등포구",
+      "servDgst": "청년들의 시간적, 경제적 부담을 덜어 건강한 사회구성원으로서 자립할 수 있는 지원이 필요합니다.",
+      "lifeNmArray": "청년",
+      "intrsThemaNmArray": "서민금융",
+      "sprtCycNm": "년",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "인터넷",
+      "sprtTrgtCn": "- 신청일 기준 19~39세 청년- 신청일 기준 6개월 이상 영등포구에 거주한 자- 신청일 기준 본인소득이 중위소득 150%이하인 자- 관내 민간 신고체육시설에서 체력단련을 위해 강좌를 등록한 자",
+      "slctCritCn": "본인 소득이 중위소득 150% 이하인자를 선정할 수 있습니다.",
+      "alwServCn": "1인당 연 최대 10만원을 지원합니다.",
+      "aplyMtdCn": "영등포구청 홈페이지를 통해 온라인 신청 가능합니다.",
+      "inqNum": "4506",
+      "lastModYmd": "20261223",
+      "inqplCtadrList": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "02-3457-7217",
+          "wlfareInfoReldNm": "영등포구청 청년정책과"
+        }
+      ],
+      "baslawList": [
+        {
+          "wlfareInfoDtlCd": "030",
+          "wlfareInfoReldNm": "서울특별시 영등포구 청년 기본 조례 제6조, 제21조"
+        }
+      ]
+    }
+  }
+}

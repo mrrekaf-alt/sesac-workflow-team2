@@ -1,0 +1,102 @@
+{
+  "policy_id": "149200005023",
+  "title": "청년 국가기술자격시험 응시료 지원",
+  "collected_at": "2026-12-23T10:16:53.668182+09:00",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116314&bnefType=all&svcId=149200005023",
+  "application_period": "상시신청",
+  "end_date": null,
+  "deadline_at": null,
+  "evidence": [],
+  "lookup": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년의 직업능력 개발과 취업을 위한 국가기술자격 취득의 경제적 부담 완화",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116314&bnefType=all&svcId=149200005023"
+    },
+    {
+      "section": "지원 대상",
+      "text": "만 34세이하 청년\n한국산업인력공단이 시행하는 국가기술자격 시험('26년 기준 491 종목)의 응시료의 50%를 선 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116314&bnefType=all&svcId=149200005023"
+    },
+    {
+      "section": "선정 기준",
+      "text": "만 34세이하 청년\n한국산업인력공단이 시행하는 국가기술자격 시험('26년 기준 491 종목)의 응시료의 50%를 선 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116314&bnefType=all&svcId=149200005023"
+    },
+    {
+      "section": "지원 내용",
+      "text": "만34세 이하 청년을 대상으로 한국산업인력공단이 시행하는 국가기술자격 시험('26년 기준 491 종목)에 응시하는 경우 응시료의 50%를 선 지원(종목 선택 후 감면된 금액으로 결제)\n- 1인당 총 3회 지원, 지원금 소진 시까지",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116314&bnefType=all&svcId=149200005023"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116314&bnefType=all&svcId=149200005023"
+    },
+    {
+      "section": "신청 방법",
+      "text": "한국산업인력공단의 큐넷 홈페이지를 통한 국가기술자격 접수 시 신청(온라인 신청)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116314&bnefType=all&svcId=149200005023"
+    },
+    {
+      "section": "제출 서류",
+      "text": "해당없음",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116314&bnefType=all&svcId=149200005023"
+    },
+    {
+      "section": "담당 기관",
+      "text": "고용노동부",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116314&bnefType=all&svcId=149200005023"
+    }
+  ],
+  "api_record": {
+    "list": {
+      "등록일시": "20240131102841",
+      "부서명": "직업능력평가과",
+      "사용자구분": "개인",
+      "상세조회URL": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116314&bnefType=all&svcId=149200005023",
+      "서비스ID": "149200005023",
+      "서비스명": "청년 국가기술자격시험 응시료 지원",
+      "서비스목적요약": "만34세 이하 청년 대상 한국산업인력공단이 시행하는 국가기술자격시험 응시료 50%지원",
+      "서비스분야": "고용·창업",
+      "선정기준": "만 34세이하 청년\r\n한국산업인력공단이 시행하는 국가기술자격 시험('26년 기준 491 종목)의 응시료의 50%를 선 지원",
+      "소관기관명": "고용노동부",
+      "소관기관유형": "중앙행정기관",
+      "소관기관코드": "1492000",
+      "수정일시": "20261029131209",
+      "신청기한": "상시신청",
+      "신청기한유형": null,
+      "신청방법": "기타 온라인신청",
+      "전화문의": "박만수/044-202-7290||변호우/052-714-8806",
+      "접수기관": null,
+      "조회수": 2307,
+      "지원내용": "만34세 이하 청년을 대상으로 한국산업인력공단이 시행하는 국가기술자격 시험('26년 기준 491 종목)에 응시하는 경우 응시료의 50%를 선 지원(종목 선택 후 감면된 금액으로 결제)\r\n  -  1인당 총 3회 지원, 지원금 소진 시까지",
+      "지원대상": "만 34세이하 청년\r\n한국산업인력공단이 시행하는 국가기술자격 시험('26년 기준 491 종목)의 응시료의 50%를 선 지원",
+      "지원유형": "현금(감면)"
+    },
+    "detail": {
+      "공무원확인구비서류": "해당없음",
+      "구비서류": "해당없음",
+      "문의처": "박만수/044-202-7290||변호우/052-714-8806",
+      "법령": "국가기술자격법",
+      "본인확인필요구비서류": "해당없음",
+      "서비스ID": "149200005023",
+      "서비스명": "청년 국가기술자격시험 응시료 지원",
+      "서비스목적": "청년의 직업능력 개발과 취업을 위한 국가기술자격 취득의 경제적 부담 완화",
+      "선정기준": "만 34세이하 청년\r\n한국산업인력공단이 시행하는 국가기술자격 시험('26년 기준 491 종목)의 응시료의 50%를 선 지원",
+      "소관기관명": "고용노동부",
+      "수정일시": "2026-10-29",
+      "신청기한": "상시신청",
+      "신청기한유형": null,
+      "신청방법": "한국산업인력공단의 큐넷 홈페이지를 통한 국가기술자격 접수 시 신청(온라인 신청)",
+      "온라인신청사이트URL": "http://www.q-net.or.kr",
+      "자치법규": null,
+      "접수기관명": null,
+      "지원내용": "만34세 이하 청년을 대상으로 한국산업인력공단이 시행하는 국가기술자격 시험('26년 기준 491 종목)에 응시하는 경우 응시료의 50%를 선 지원(종목 선택 후 감면된 금액으로 결제)\r\n  -  1인당 총 3회 지원, 지원금 소진 시까지",
+      "지원대상": "만 34세이하 청년\r\n한국산업인력공단이 시행하는 국가기술자격 시험('26년 기준 491 종목)의 응시료의 50%를 선 지원",
+      "지원유형": "현금(감면)",
+      "행정규칙": null
+    }
+  }
+}
