@@ -1,7 +1,16 @@
-# 시연에 필요한 코드와 잠금 파일만 Docker 빌드에 전달한다.
+# 실행 코드와 Activity 원본만 전달하고 로컬 키·로그·의존성은 제외한다.
 **
 !Dockerfile
-!bot.py
-!schema.py
+!*.py
 !pyproject.toml
 !uv.lock
+!prompts/
+!prompts/*.md
+!activity/
+!activity/package.json
+!activity/package-lock.json
+!activity/index.html
+!activity/src/
+!activity/src/**
+!activity/public/
+!activity/public/**

@@ -48,3 +48,15 @@ uv run python bot.py --backend graph --activity --launcher-channel 채널_ID --p
 Discord Developer Portal의 URL Mapping이 가리키는 주소에서 8765 포트의 Activity 서버를 HTTPS로 접근할 수 있어야 합니다. 서버가 시작된 뒤 Discord 채널에 게시된 버튼을 눌러 Activity를 엽니다. 중단은 `Ctrl+C`입니다.
 
 `--backend graph` 대신 `--backend mock`을 쓰면 임시 정책으로 화면 흐름을 확인합니다. 실제 공개 서버에서 쓰려면 URL Mapping이 계속 접근 가능한 HTTPS 호스트를 가리키도록 별도 배포가 필요합니다.
+
+## Railway 배포
+
+Docker 빌드는 Activity 화면을 먼저 만들고 실제 그래프·프롬프트·봇 코드를 함께 포함합니다. 기본 실행은 `railway_start.py`이며 시연 데이터로 대체하지 않습니다. Railway의 `PORT` 환경변수를 우선 사용하고 `/healthz`는 Discord Gateway 연결까지 완료된 경우에만 200을 반환합니다.
+
+서비스의 빌더는 Dockerfile, 복제본은 1개로 설정합니다. HTTP 상태 점검 경로는 `/healthz`, 제한 시간은 180초, 실패 재시작은 최대 5회로 설정합니다. 이 값은 Railway 서비스 설정에 저장하며, 폐기 예정인 `railway.toml` 형식에 의존하지 않습니다.
+
+Railway 서비스에는 `DISCORD_BOT_TOKEN`, `DISCORD_GUILD_ID`, `DISCORD_LAUNCHER_CHANNEL_ID`, `ACTIVITY_CLIENT_ID`, `ACTIVITY_CLIENT_SECRET`, `SUPABASE_DB_URL`, `UPSTAGE_API_KEY`를 설정합니다. 토큰과 비밀키는 서비스 환경변수에만 저장하고 빌드 파일이나 Git에 포함하지 않습니다. 공개 도메인을 생성한 뒤 Developer Portal의 Activity URL Mapping을 해당 도메인으로 바꿉니다.
+
+`POLICY_REFRESH_ENABLED=1`이면 서버 시작 시 당일 누락된 갱신을 보충하고, 이후 매일 한국 시간 03시에 API 재수집부터 벡터 DB 갱신까지 실행합니다. 갱신 실패는 봇을 종료하지 않고 30분 후 재시도합니다. 이 기능에는 기존 수집 API의 인증 환경변수도 필요합니다. DB의 일일 성공 검사와 임대가 로컬 예약 작업과의 중복 갱신을 방지합니다.
+
+같은 Discord 봇을 PC와 Railway에서 동시에 실행하면 버튼 요청을 중복 처리할 수 있으므로 배포 전환 시 PC의 봇 프로세스를 종료합니다. 무료 제공 범위·계정 인증·네트워크 제한은 Railway 계정의 실제 상태를 확인해야 합니다.

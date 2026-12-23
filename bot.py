@@ -13,8 +13,10 @@ DISCORD_GUILD_ID를 설정하면 해당 테스트 서버에만 명령을 등록�
 import argparse
 import asyncio
 import hashlib
+import logging
 import os
 import re
+import sys
 import tempfile
 from contextlib import contextmanager
 from collections.abc import Iterator
@@ -967,6 +969,8 @@ def main() -> None:
             if args.activity:
                 from activity_server import run_activity_bot
 
+                if not logging.getLogger().handlers:
+                    discord.utils.setup_logging(stream=sys.stdout)
                 asyncio.run(run_activity_bot(client, token, backend, setup=args.activity_setup))
             else:
                 client.run(token)

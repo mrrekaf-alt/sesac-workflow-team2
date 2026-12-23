@@ -16,7 +16,8 @@ ACTIVITY_DIR = Path(__file__).resolve().parent / "activity" / "dist"
 DISCORD_API = "https://discord.com/api/v10"
 
 
-def create_activity_app(backend: Backend, client_id: str, client_secret: str) -> web.Application:
+def create_activity_app(backend: Backend, client_id: str, client_secret: str,
+                        bot: YouthBot | None = None) -> web.Application:
     """OAuth 코드 교환, 사용자 확인, 기존 그래프 호출 경로를 구성한다."""
     app = web.Application(client_max_size=16 * 1024)
     app["backend"] = backend
@@ -39,6 +40,15 @@ def create_activity_app(backend: Backend, client_id: str, client_secret: str) ->
             raise web.HTTPServiceUnavailable(text="Activity 화면을 먼저 빌드해 주세요.")
         html = path.read_text(encoding="utf-8").replace("__ACTIVITY_CLIENT_ID__", client_id)
         return web.Response(text=html, content_type="text/html", headers={"Cache-Control": "no-store"})
+
+    async def health(_: web.Request) -> web.Response:
+        """Discord 연결 여부만 공개해 인증 정보 없이 배포 상태를 점검한다."""
+        ready = bot is not None and bot.is_ready()
+        return web.json_response({"status": "ok" if ready else "starting",
+                                  "discord_connected": ready,
+                                  "backend": "mock" if bot is not None and bot.demo else "graph"},
+                                 status=200 if ready else 503,
+                                 headers={"Cache-Control": "no-store"})
 
     async def assets(request: web.Request) -> web.Response:
         """빌드된 정적 파일만 제공한다."""
@@ -113,6 +123,7 @@ def create_activity_app(backend: Backend, client_id: str, client_secret: str) ->
     app.on_startup.append(startup)
     app.on_cleanup.append(cleanup)
     app.router.add_get("/", index)
+    app.router.add_get("/healthz", health)
     app.router.add_get("/youthbot.png", bot_icon)
     app.router.add_get("/assets/{name}", assets)
     app.router.add_post("/api/token", token)
@@ -169,8 +180,8 @@ async def run_activity_bot(bot: YouthBot, token: str, backend: Backend, *, setup
     if not client_secret:
         raise RuntimeError("Activity OAuth 비밀키를 입력해 주세요.")
     host = os.getenv("ACTIVITY_HOST", "127.0.0.1").strip()
-    port = int(os.getenv("ACTIVITY_PORT", "8765"))
-    runner = web.AppRunner(create_activity_app(backend, client_id, client_secret))
+    port = int(os.getenv("PORT") or os.getenv("ACTIVITY_PORT", "8765"))
+    runner = web.AppRunner(create_activity_app(backend, client_id, client_secret, bot))
     await runner.setup()
     site = web.TCPSite(runner, host, port)
     await site.start()
