@@ -73,6 +73,72 @@ class PolicyGraphTests(unittest.IsolatedAsyncioTestCase):
         self.search.assert_not_called()
         self.model.ainvoke.assert_not_awaited()
 
+    def prepare_document_record(self, documents: str | None) -> None:
+        """실제 장애처럼 서류 문단만 벡터 검색의 상위 여섯 개에서 누락시킨다."""
+        record = self.records[1]
+        record["required_documents"] = documents
+        record["paragraphs"] = [
+            {"section": "신청 방법", "text": "큐넷 홈페이지에서 접수 시 신청", "url": record["source_url"]},
+            *[{"section": "지원 내용", "text": "국가기술자격시험 응시료 지원", "url": record["source_url"]}
+              for _ in range(5)],
+            {"section": "제출 서류", "text": documents, "url": record["source_url"]},
+        ]
+        self.records[0]["paragraphs"] = [
+            {"section": "제출 서류", "text": "다른 정책의 주민등록등본", "url": self.records[0]["source_url"]},
+        ]
+        self.search.side_effect = None
+        self.search.return_value = [
+            {**paragraph, "record_id": record["id"], "title": record["title"],
+             "paragraph_number": number}
+            for number, paragraph in enumerate(record["paragraphs"][:6], 1)
+        ]
+
+    async def test_explicit_no_documents_outside_top_six(self) -> None:
+        """검색에서 빠진 해당없음 문단도 같은 정책의 정상 근거로 답한다."""
+        self.prepare_document_record("해당없음")
+        result = await graph.graph.ainvoke(dict(
+            action="question", question="이 정책 신청에 필요한 구비서류는 무엇인가요?",
+            policy_id="gov24_benefit:2"))
+        self.assertEqual(result["status"], "success")
+        self.assertIn("제출 서류 [문단 7]  해당없음", result["answer"])
+        self.assertEqual([p["policy_id"] for p in result["policies"]], ["gov24_benefit:2"])
+        prompt = self.model.ainvoke.await_args.args[0]
+        self.assertIn("제출 서류 [문단 7]\n해당없음", prompt)
+        self.assertNotIn("다른 정책의 주민등록등본", prompt)
+
+    async def test_application_and_documents_together(self) -> None:
+        """신청 절차와 서류를 함께 물어도 두 항목의 원문 근거를 유지한다."""
+        self.prepare_document_record("해당없음")
+        result = await graph.graph.ainvoke(dict(
+            action="detail", question="구비서류와 신청 절차를 알려 주세요.", policy_id="gov24_benefit:2"))
+        self.assertEqual(result["status"], "success")
+        self.assertIn("제출 서류 [문단 7]  해당없음", result["answer"])
+        self.assertIn("신청 방법 [문단 1]  큐넷 홈페이지에서 접수 시 신청", result["answer"])
+
+    async def test_missing_documents_are_not_declared_none(self) -> None:
+        """서류 문단이 비어 있으면 해당없음이라는 근거를 새로 만들지 않는다."""
+        self.model.ainvoke.return_value = AIMessage(content="0")
+        for documents in (None, "", "   "):
+            with self.subTest(documents=documents):
+                self.prepare_document_record(documents)
+                result = await graph.graph.ainvoke(dict(
+                    action="question", question="구비서류는 무엇인가요?", policy_id="gov24_benefit:2"))
+                self.assertEqual(result["status"], "out_of_scope")
+                self.assertEqual(result["policies"], [])
+                self.assertNotIn("제출 서류 [문단 7]", self.model.ainvoke.await_args.args[0])
+
+    async def test_documents_do_not_bypass_profile(self) -> None:
+        """서류 근거가 있어도 입력 조건과 충돌하는 지역 질문은 차단한다."""
+        self.prepare_document_record("해당없음")
+        result = await graph.graph.ainvoke(dict(
+            action="question", question="경기도 청년 지원금의 구비서류는 무엇인가요?",
+            policy_id="gov24_benefit:2", user_profile=dict(
+                age=26, region="서울 마포구", employment="미취업", interest="전체")))
+        self.assertEqual((result["status"], result["answer"], result["policies"]),
+                         ("out_of_scope", "해당없음", []))
+        self.fetch.assert_not_called()
+        self.search.assert_not_called()
+
     async def test_no_document_evidence(self) -> None:
         """다른 정책의 문단과 마감 도구만으로 신청 방법을 생성하지 않는다."""
         self.search.side_effect = None
@@ -99,7 +165,7 @@ class PolicyGraphTests(unittest.IsolatedAsyncioTestCase):
             result = await graph.graph.ainvoke(dict(
                 action="question", question=text, user_profile=profile, policy_id="gov24_benefit:1"))
             self.assertEqual((result["status"], result["answer"], result["policies"]),
-                             ("out_of_scope", "조건에 벗어나 답변 불가", []), text)
+                             ("out_of_scope", "해당없음", []), text)
         self.fetch.assert_not_called()
         self.model.ainvoke.assert_not_awaited()
 
@@ -108,7 +174,7 @@ class PolicyGraphTests(unittest.IsolatedAsyncioTestCase):
         self.records[0].update(region_code="12330")
         profile = dict(age=23, region="서울 노원구", employment="재직", interest="전체")
         result = await graph.graph.ainvoke(dict(action="question", question="첫 정책 자세히", user_profile=profile))
-        self.assertEqual(result["answer"], "조건에 벗어나 답변 불가")
+        self.assertEqual(result["answer"], "해당없음")
         self.search.assert_not_called()
 
     async def test_verified_extract(self) -> None:
@@ -118,7 +184,7 @@ class PolicyGraphTests(unittest.IsolatedAsyncioTestCase):
         self.assertIn("[문단 1]", result["answer"])
         self.model.ainvoke.return_value = AIMessage(content="근거와 다른 100만원 지원")
         result = await graph.graph.ainvoke(dict(action="question", question="신청 방법", policy_id="gov24_benefit:2"))
-        self.assertEqual(result["answer"], "조건에 벗어나 답변 불가")
+        self.assertEqual(result["answer"], "해당없음")
         self.assertFalse(result["policies"])
 
     async def test_profile_in_recommendation(self) -> None:
@@ -134,7 +200,7 @@ class PolicyGraphTests(unittest.IsolatedAsyncioTestCase):
         """추천이라는 단어만으로 일반 질문을 정책 추천으로 처리하지 않는다."""
         self.classifier.ainvoke.return_value = graph.IntentResult(intent="out_of_scope")
         result = await graph.graph.ainvoke(dict(action="question", question="저녁 메뉴 추천해줘"))
-        self.assertEqual(result["answer"], "조건에 벗어나 답변 불가")
+        self.assertEqual(result["answer"], "해당없음")
         self.fetch.assert_not_called()
 
 
