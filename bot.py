@@ -4,7 +4,7 @@ uv run bot.py --demo         토큰과 인터넷 없이 추천과 상세 카드 
 uv run bot.py                시연용 데이터로 Discord 실행
 uv run bot.py --dm-preview   명령 등록 없이 소유자의 1:1 대화만 로컬에서 실행
 uv run bot.py --dm-preview --launcher-channel 채널ID --post-launcher   지정 채널에 대화 버튼을 한 번 게시
-uv run bot.py --backend graph    팀의 graph.py가 graph.ainvoke를 제공할 때 사용
+uv run bot.py --backend graph    팀 그래프를 연결하고 이미 게시한 1:1 버튼도 처리
 
 DISCORD_BOT_TOKEN은 서버 환경변수 또는 로컬 .env에서만 읽는다.
 DISCORD_GUILD_ID를 설정하면 해당 테스트 서버에만 명령을 등록한다.
@@ -491,8 +491,10 @@ class ChannelLauncher(ui.View):
     @ui.button(label="1:1 대화 시작", emoji="🤖", style=discord.ButtonStyle.primary, custom_id="youth:open-dm:v1")
     async def start(self, interaction: discord.Interaction, button: ui.Button) -> None:
         """대화 시작 시에는 언제나 조건 입력부터 진행한다."""
-        if (not interaction.guild_id or interaction.guild_id != self.bot.guild_id
-                or interaction.channel_id != self.bot.launcher_channel or interaction.user.bot):
+        if (not interaction.guild_id or interaction.user.bot
+                or (self.bot.guild_id is not None and interaction.guild_id != self.bot.guild_id)
+                or (self.bot.launcher_channel is not None and interaction.channel_id != self.bot.launcher_channel)
+                or (self.bot.dm_preview and self.bot.launcher_channel is None)):
             await interaction.response.send_message("지정된 서버 채널에서 이용해 주세요.", ephemeral=True)
             return
         await self.bot.private_profile(interaction)
@@ -549,10 +551,11 @@ class YouthBot(discord.Client):
             if guild:
                 self.tree.copy_global_to(guild=guild)
             await self.tree.sync(guild=guild)
-        if self.launcher_channel:
+        # Discord는 이전 메시지의 버튼을 보존하지만 처리기는 프로세스마다 다시 등록해야 한다.
+        if not self.dm_preview or self.launcher_channel is not None:
             self.add_view(ChannelLauncher(self))
-            if self.post_launcher:
-                await self.publish_launcher()
+        if self.post_launcher:
+            await self.publish_launcher()
         self.cleanup.start()
 
     async def publish_launcher(self) -> None:
@@ -752,7 +755,7 @@ def main() -> None:
     parser.add_argument("--demo", action="store_true", help="토큰 없이 시연 카드 확인")
     parser.add_argument("--dm-preview", action="store_true", help="앱 소유자의 DM만 처리하고 서버 명령은 그대로 유지")
     parser.add_argument("--welcome", action="store_true", help="미리보기 시작 시 소유자에게 대화 메뉴 한 번 전송")
-    parser.add_argument("--launcher-channel", type=int, help="1:1 대화 버튼을 사용할 서버 채널 ID")
+    parser.add_argument("--launcher-channel", type=int, help="기존 1:1 버튼을 특정 채널에서만 처리할 때 지정")
     parser.add_argument("--post-launcher", action="store_true", help="지정 채널에 대화 버튼을 게시")
     parser.add_argument("--backend", choices=("mock", "graph"), default="mock", help="백엔드 선택")
     args = parser.parse_args()
@@ -771,16 +774,20 @@ def main() -> None:
     guild = os.getenv("DISCORD_GUILD_ID", "").strip()
     if guild and (not guild.isdecimal() or len(guild) > 20 or int(guild) <= 0):
         parser.error("DISCORD_GUILD_ID에는 테스트 서버의 숫자 ID를 입력해 주세요.")
-    if args.post_launcher and not args.launcher_channel:
-        parser.error("게시할 채널을 --launcher-channel로 지정해 주세요.")
-    if args.launcher_channel is not None and (args.launcher_channel <= 0 or not guild):
-        parser.error("서버와 대화 버튼을 사용할 채널 ID를 확인해 주세요.")
+    if args.post_launcher and (not args.launcher_channel or not guild):
+        parser.error("버튼을 게시하려면 DISCORD_GUILD_ID와 --launcher-channel을 지정해 주세요.")
+    if args.launcher_channel is not None and args.launcher_channel <= 0:
+        parser.error("--launcher-channel에 채널의 숫자 ID를 입력해 주세요.")
     backend: Backend = DemoBackend()
     if args.backend == "graph":
         try:
             from graph import graph
-        except ImportError:
-            parser.error("graph.py의 graph 객체와 의존성을 확인해 주세요.")
+        except ModuleNotFoundError as error:
+            if error.name == "graph":
+                parser.error("현재 브랜치에 graph.py가 없습니다. 팀 그래프가 포함된 브랜치인지 확인해 주세요.")
+            parser.error(f"그래프 모듈 {error.name}을 찾지 못했습니다. uv sync --locked로 설치 상태를 확인해 주세요.")
+        except ImportError as error:
+            parser.error(f"그래프 모듈 {error.name or 'graph'}을 불러올 수 없습니다. 모듈의 버전과 정의를 확인해 주세요.")
         if not callable(getattr(graph, "ainvoke", None)):
             parser.error("graph.ainvoke가 필요합니다.")
         backend = graph

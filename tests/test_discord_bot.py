@@ -225,6 +225,33 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
         await modal.on_submit(submitted)
         return submitted
 
+    async def test_existing_launcher_after_restart(self) -> None:
+        """기본 실행에서 예전 메시지의 버튼을 다시 게시하지 않고 정보 입력창을 연다."""
+        self.bot.backend = Mock(ainvoke=AsyncMock())
+        with patch.object(self.bot.tree, "sync", new_callable=AsyncMock), \
+                patch.object(self.bot, "publish_launcher", new_callable=AsyncMock) as post:
+            await self.bot.setup_hook()
+            post.assert_not_awaited()
+        buttons = [item for view in self.bot.persistent_views for item in view.children
+                   if item.custom_id == "youth:open-dm:v1"]
+        self.assertEqual(len(buttons), 1)
+        event = interaction()
+        event.user.bot = False
+        event.channel_id = 123
+        await buttons[0].callback(event)
+        event.response.send_modal.assert_awaited_once()
+        self.assertEqual(len(event.response.send_modal.await_args.args[0].children), 4)
+        self.bot.backend.ainvoke.assert_not_awaited()
+        for guild, channel in [(None, 123), (98, 123), (99, 456)]:
+            self.bot.guild_id = 99
+            self.bot.launcher_channel = 123
+            blocked = interaction(guild=guild)
+            blocked.channel_id = channel
+            blocked.user.bot = False
+            await buttons[0].callback(blocked)
+            blocked.response.send_modal.assert_not_awaited()
+            self.assertTrue(blocked.response.send_message.await_args.kwargs["ephemeral"])
+
     async def test_commands(self) -> None:
         """다섯 가지 명령과 비공개 시작 안내를 확인한다."""
         self.assertEqual({cmd.name for cmd in self.bot.tree.get_commands()}, {"시작", "정보입력", "추천", "질문", "초기화"})
