@@ -4,11 +4,14 @@ import argparse
 import asyncio
 import os
 import sys
+from dataclasses import dataclass
 from functools import lru_cache
+from math import isfinite
 from typing import Any
 from uuid import NAMESPACE_URL, uuid5
 
 import psycopg
+from psycopg.types.json import Json
 from langchain_core.documents import Document
 from langchain_postgres import PGEngine, PGVectorStore
 from langchain_upstage import UpstageEmbeddings
@@ -68,42 +71,110 @@ def paragraph_documents(notices: list[dict[str, Any]]) -> list[Document]:
                     "paragraph_number": number,
                     "url": paragraph.get("url") or notice["source_url"],
                     "collected_at": notice.get("collected_at") or "",
+                    "embedding_model": EMBEDDING_MODEL,
                 },
             ))
     return documents
 
 
-def index_notices() -> int:
-    """공고 DB의 문단을 벡터 테이블에 추가하고 색인 수를 반환한다."""
-    notices = fetch_notices()
+@dataclass
+class IndexPlan:
+    """쓰기 전에 검증한 문단과 새 임베딩을 한 트랜잭션에 전달한다."""
+
+    record_ids: list[str]
+    documents: list[Document]
+    embeddings: dict[str, list[float]]
+
+
+def document_id(document: Document) -> str:
+    """기존 색인과 같은 정책 ID·문단 번호로 안정적인 식별자를 만든다."""
+    return str(uuid5(NAMESPACE_URL,
+                     f"{document.metadata['record_id']}:{document.metadata['paragraph_number']}"))
+
+
+def prepare_index(connection: psycopg.Connection, notices: list[dict[str, Any]]) -> IndexPlan:
+    """기존 문단과 달라진 내용만 임베딩하고 DB를 바꾸기 전에 전부 검증한다."""
+    record_ids = [notice["id"] for notice in notices]
     documents = paragraph_documents(notices)
-    if not documents:
-        return 0
-    engine = PGEngine.from_connection_string(url=_engine_url())
-    dimension = len(get_embeddings().embed_query("청년 정책 지원 내용"))
-    with psycopg.connect(database_url(), connect_timeout=12) as connection:
-        exists = connection.execute(
-            "SELECT to_regclass(%s)", (f"{SCHEMA_NAME}.{TABLE_NAME}",)
-        ).fetchone()[0]
+    if not record_ids or not documents:
+        raise ValueError("정책이나 문단이 비어 있어 색인을 중단합니다.")
+    exists = connection.execute(
+        "SELECT to_regclass(%s)", (f"{SCHEMA_NAME}.{TABLE_NAME}",)
+    ).fetchone()[0]
     if not exists:
+        engine = PGEngine.from_connection_string(url=_engine_url())
         engine.init_vectorstore_table(
-            table_name=TABLE_NAME,
-            vector_size=dimension,
-            schema_name=SCHEMA_NAME,
+            table_name=TABLE_NAME, schema_name=SCHEMA_NAME,
+            vector_size=len(get_embeddings().embed_query("청년 정책 지원 내용")),
         )
-    store = PGVectorStore.create_sync(
-        engine=engine,
-        table_name=TABLE_NAME,
-        schema_name=SCHEMA_NAME,
-        embedding_service=get_embeddings(),
+    previous = {
+        str(identifier): (content, metadata or {}, has_vector)
+        for identifier, content, metadata, has_vector in connection.execute(
+            f"SELECT langchain_id, content, langchain_metadata, embedding IS NOT NULL "
+            f"FROM {SCHEMA_NAME}.{TABLE_NAME} "
+            "WHERE langchain_metadata->>'record_id' = ANY(%s::text[])", (record_ids,)
+        )
+    }
+    changed = [document for document in documents if (
+        document_id(document) not in previous
+        or previous[document_id(document)][0] != document.page_content
+        or not previous[document_id(document)][2]
+        or previous[document_id(document)][1].get("embedding_model", EMBEDDING_MODEL) != EMBEDDING_MODEL
+    )]
+    embeddings: dict[str, list[float]] = {}
+    for start in range(0, len(changed), 32):
+        batch = changed[start:start + 32]
+        vectors = get_embeddings().embed_documents([document.page_content for document in batch])
+        if len(vectors) != len(batch) or any(
+            not vector or not all(isfinite(value) for value in vector) for vector in vectors
+        ):
+            raise ValueError("임베딩 응답의 개수나 벡터 값을 확인하세요.")
+        embeddings.update((document_id(document), vector) for document, vector in zip(batch, vectors))
+    return IndexPlan(record_ids, documents, embeddings)
+
+
+def write_index(connection: psycopg.Connection, plan: IndexPlan) -> int:
+    """문단 교체와 사라진 문단 정리를 호출자의 트랜잭션 안에서 처리한다."""
+    table = f"{SCHEMA_NAME}.{TABLE_NAME}"
+    with connection.cursor() as cursor:
+        updates = [(Json(document.metadata), document_id(document)) for document in plan.documents
+                   if document_id(document) not in plan.embeddings]
+        if updates:
+            cursor.executemany(f"UPDATE {table} SET langchain_metadata = %s WHERE langchain_id = %s::uuid", updates)
+        inserts = [(document_id(document), document.page_content,
+                    str([float(value) for value in plan.embeddings[document_id(document)]]),
+                    Json(document.metadata)) for document in plan.documents if document_id(document) in plan.embeddings]
+        if inserts:
+            cursor.executemany(
+                f"INSERT INTO {table} (langchain_id, content, embedding, langchain_metadata) "
+                "VALUES (%s::uuid, %s, %s::vector, %s) ON CONFLICT (langchain_id) DO UPDATE SET "
+                "content = EXCLUDED.content, embedding = EXCLUDED.embedding, "
+                "langchain_metadata = EXCLUDED.langchain_metadata", inserts,
+            )
+    identifiers = [document_id(document) for document in plan.documents]
+    connection.execute(
+        f"DELETE FROM {table} WHERE langchain_metadata->>'record_id' = ANY(%s::text[]) "
+        "AND NOT (langchain_id = ANY(%s::uuid[]))", (plan.record_ids, identifiers),
     )
-    document_ids = [
-        str(uuid5(NAMESPACE_URL, f"{doc.metadata['record_id']}:{doc.metadata['paragraph_number']}"))
-        for doc in documents
-    ]
-    store.add_documents(documents, ids=document_ids)
+    count = connection.execute(
+        f"SELECT count(*) FROM {table} WHERE langchain_metadata->>'record_id' = ANY(%s::text[])",
+        (plan.record_ids,),
+    ).fetchone()[0]
+    if count != len(plan.documents):
+        raise ValueError("벡터 문단 수가 맞지 않아 갱신을 취소합니다.")
+    return count
+
+
+def index_notices() -> int:
+    """달라진 문단과 메타데이터를 원자적으로 색인하고 사라진 문단을 정리한다."""
+    notices = fetch_notices()
+    with psycopg.connect(database_url(), autocommit=True, connect_timeout=12,
+                         prepare_threshold=None) as connection:
+        plan = prepare_index(connection, notices)
+        with connection.transaction():
+            count = write_index(connection, plan)
     get_vector_store.cache_clear()
-    return len(documents)
+    return count
 
 
 def search_paragraphs(query: str, record_id: str | None = None, limit: int = 6) -> list[dict[str, Any]]:
