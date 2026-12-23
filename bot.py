@@ -2,6 +2,8 @@
 
 uv run bot.py --demo         토큰과 인터넷 없이 추천과 상세 카드 확인
 uv run bot.py                시연용 데이터로 Discord 실행
+uv run bot.py --dm-preview   명령 등록 없이 소유자의 1:1 대화만 로컬에서 실행
+uv run bot.py --dm-preview --launcher-channel 채널ID --post-launcher   지정 채널에 대화 버튼을 한 번 게시
 uv run bot.py --backend graph    팀의 graph.py가 graph.ainvoke를 제공할 때 사용
 
 DISCORD_BOT_TOKEN은 서버 환경변수 또는 로컬 .env에서만 읽는다.
@@ -13,6 +15,7 @@ import asyncio
 import os
 import time
 from dataclasses import dataclass, field
+from functools import partial
 from pathlib import Path
 from typing import Protocol, get_args
 from uuid import uuid4
@@ -34,7 +37,7 @@ from schema import (
 
 SESSION_TTL = 30 * 60
 REQUEST_TIMEOUT = 30
-SESSION_EXPIRED = "세션이 만료되었거나 결과가 바뀌었어요. /추천 또는 /질문을 다시 사용해 주세요."
+SESSION_EXPIRED = "세션이 만료되었거나 결과가 바뀌었어요. 다시 질문하거나 추천을 받아 주세요."
 OUT_OF_SCOPE = (
     "공개 자료에서 답을 찾지 못했어요. 지원금 선정 여부는 신청한 기관에서, "
     "청약 당첨 여부는 청약홈에서 확인해 주세요."
@@ -100,7 +103,7 @@ class DemoBackend:
         if req.action == "recommend":
             profile = req.user_profile
             if not profile:
-                return {"status": "need_input", "answer": "/정보입력으로 조건을 먼저 알려 주세요."}
+                return {"status": "need_input", "answer": "맞춤 추천을 받으려면 조건을 먼저 알려 주세요."}
             choices = [p for p in self.policies if self.matches(profile, p)]
             if not choices:
                 return {"status": "empty", "answer": "해당 조건의 시연 자료가 없어요. 실제 자격은 공식 공고에서 확인해 주세요."}
@@ -114,12 +117,16 @@ class DemoBackend:
             return {"status": "out_of_scope", "answer": OUT_OF_SCOPE}
 
         keywords = {
-            "demo-job": ("취업", "면접", "구직"),
-            "demo-home": ("주거", "월세"),
-            "demo-welfare": ("복지", "생활비"),
+            "demo-job": ("취업", "면접", "구직", "취준", "일자리", "응시료"),
+            "demo-home": ("주거", "월세", "임차료"),
+            "demo-welfare": ("복지", "생활비", "생활용품"),
         }
-        policy = next((p for p in self.policies if any(k in text for k in keywords[p.policy_id])), None)
-        related = any(k in text for k in ("신청", "기간", "서류", "대상", "자격", "기한", "마감", "혜택"))
+        topic = text.replace("미취업", "")
+        policy = next((p for p in self.policies if any(k in topic for k in keywords[p.policy_id])), None)
+        related = any(k in text for k in (
+            "신청", "기간", "서류", "대상", "자격", "기한", "마감", "혜택", "언제", "어디", "어떻게",
+            "준비물", "필요해", "조건", "누가", "증빙",
+        ))
         if req.action == "detail" or (not policy and related):
             policy = next((p for p in self.policies if p.policy_id == req.policy_id), None)
         if not policy:
@@ -189,9 +196,9 @@ async def get_answer(backend: Backend, request: BotRequest) -> BotResponse:
         return BotResponse(status="error", answer="정책 정보를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.")
 
 
-def session_key(interaction: discord.Interaction) -> SessionKey:
-    """다른 서버의 프로필이나 대화가 섞이지 않도록 구분한다."""
-    return interaction.guild_id, interaction.user.id
+def session_key(interaction: discord.Interaction, *, private_chat: bool = False) -> SessionKey:
+    """채널에서 시작한 1:1 대화는 본인의 DM과 같은 조건을 사용한다."""
+    return (None if private_chat else interaction.guild_id), interaction.user.id
 
 
 def clip(text: str, limit: int) -> str:
@@ -251,14 +258,15 @@ class ModalSelect(ui.Select):
         return data
 
 
-class ProfileModal(ui.Modal, title="나의 지원 조건"):
+class ProfileModal(ui.Modal, title="맞춤 지원 정보 입력"):
     """개인 조건을 공개 채팅에 남기지 않고 입력받는다."""
 
-    def __init__(self, bot: "YouthBot", revision: str) -> None:
+    def __init__(self, bot: "YouthBot", revision: str, *, private_chat: bool = False) -> None:
         """연령·지역 입력란과 두 가지 선택 메뉴를 만든다."""
         super().__init__(timeout=300)
         self.bot = bot
         self.revision = revision
+        self.private_chat = private_chat
         self.age = ui.TextInput(placeholder="예) 26", max_length=3)
         self.region = ui.TextInput(placeholder="예) 서울 마포구", max_length=32)
         self.employment = ModalSelect(
@@ -274,7 +282,7 @@ class ProfileModal(ui.Modal, title="나의 지원 조건"):
 
     async def on_submit(self, interaction: discord.Interaction) -> None:
         """입력을 검증한 뒤 추천을 바로 요청한다."""
-        key = session_key(interaction)
+        key = session_key(interaction, private_chat=self.private_chat)
         session = self.bot.sessions.find(key)
         if not session or session.revision != self.revision:
             await interaction.response.send_message(SESSION_EXPIRED, ephemeral=True)
@@ -288,54 +296,230 @@ class ProfileModal(ui.Modal, title="나의 지원 조건"):
             )
         except (ValueError, IndexError):
             await interaction.response.send_message(
-                "만 나이는 숫자로, 지역은 ‘서울 마포구’처럼 입력해 주세요. /정보입력으로 다시 시도할 수 있어요.",
+                "만 나이는 숫자로, 지역은 ‘서울 마포구’처럼 입력해 주세요. 조건 입력 창을 다시 열어 주세요.",
                 ephemeral=True,
             )
             return
         session.profile = profile
         session.selected = None
         session.results.clear()
-        await self.bot.ask(interaction, "recommend", "내 조건에 맞는 정책을 추천해 주세요.")
+        await self.bot.ask(interaction, "recommend", "내 조건에 맞는 정책을 추천해 주세요.",
+                           private_chat=self.private_chat)
 
 
-class ResultView(ui.View):
-    """정책 정보는 세션에만 두고 메뉴에는 순번만 넣는다."""
+class PolicySelect(ui.Select):
+    """서버 비공개 응답과 DM에 각각 독립적인 정책 선택 메뉴를 만든다."""
 
-    def __init__(self, bot: "YouthBot", session: Session) -> None:
+    def __init__(self, bot: "YouthBot", session: Session, *, private_chat: bool = False) -> None:
         """이 추천을 만든 세션에서만 사용할 수 있는 메뉴를 만든다."""
-        super().__init__(timeout=900)
         self.bot = bot
         self.revision = session.revision
-        self.menu = ui.Select(
+        self.private_chat = private_chat
+        super().__init__(
+            row=0,
             placeholder="정책을 선택하면 상세 내용을 보여 드려요",
             options=[discord.SelectOption(label=clip(p.title, 100), value=str(i))
                      for i, p in enumerate(session.results)],
         )
-        self.menu.callback = self.choose
-        self.add_item(self.menu)
 
-    async def choose(self, interaction: discord.Interaction) -> None:
+    async def callback(self, interaction: discord.Interaction) -> None:
         """이전 결과나 다른 사용자의 선택을 거절하고 해당 정책을 조회한다."""
-        session = self.bot.sessions.find(session_key(interaction))
+        session = self.bot.sessions.find(session_key(interaction, private_chat=self.private_chat))
         if not session or session.revision != self.revision:
             await interaction.response.send_message(SESSION_EXPIRED, ephemeral=True)
             return
-        if not self.menu.values or self.menu.values[0] not in {str(i) for i in range(len(session.results))}:
+        if not self.values or self.values[0] not in {str(i) for i in range(len(session.results))}:
             await interaction.response.send_message(SESSION_EXPIRED, ephemeral=True)
             return
-        policy = session.results[int(self.menu.values[0])]
-        await self.bot.ask(interaction, "detail", "지원 조건과 신청 방법을 알려 주세요.", policy)
+        policy = session.results[int(self.values[0])]
+        await self.bot.ask(interaction, "detail", "지원 조건과 신청 방법을 알려 주세요.", policy,
+                           private_chat=self.private_chat)
+
+
+class ResultView(ui.View):
+    """추천 결과에 정책 선택 메뉴를 붙인다."""
+
+    def __init__(self, bot: "YouthBot", session: Session) -> None:
+        """이 추천의 선택 메뉴를 만든다."""
+        super().__init__(timeout=900)
+        self.menu = PolicySelect(bot, session)
+        self.add_item(self.menu)
+
+
+def welcome_card(demo: bool) -> discord.Embed:
+    """다이렉트 메시지에서 바로 질문하거나 분야를 고르는 방법을 보여 준다."""
+    card = discord.Embed(
+        title="어떤 청년 지원을 찾고 계세요?",
+        description=(
+            "아래에 **“월세 지원 신청하려면 뭐가 필요해?”** 처럼 편하게 물어보세요.\n"
+            "관심 분야를 누르거나 **맞춤 추천**에서 내 조건을 입력해도 돼요."
+        ),
+        colour=0x5865F2,
+    )
+    note = "시연용 가상 정책  ·  " if demo else ""
+    card.set_footer(text=note + "입력 조건은 30분간 사용하지 않으면 지워져요. DM에는 개인정보를 적지 마세요.")
+    return card
+
+
+def demo_detail(policy: Policy, question: str) -> discord.Embed:
+    """시연용 대화에서는 질문에 해당하는 항목을 먼저 보여 준다."""
+    sections = [
+        (("서류", "증빙", "준비물", "필요해", "필요한", "준비해야"), "필요한 서류", policy.documents),
+        (("언제", "기한", "마감", "기간"), "신청 기간", policy.deadline),
+        (("어떻게", "어디", "방법", "절차"), "신청 방법", policy.application),
+        (("자격", "대상", "조건", "누가", "가능"), "지원 대상", policy.eligibility),
+    ]
+    lines = [f"**{label}**  {value}" for words, label, value in sections if any(w in question for w in words)]
+    if not lines:
+        lines = [f"**지원 내용**  {policy.benefit}", f"**지원 대상**  {policy.eligibility}",
+                 f"**신청 방법**  {policy.application}"]
+    card = discord.Embed(title=policy.title, description="\n".join(lines), colour=0x08776D)
+    card.add_field(name="추가로 확인할 조건", value=policy.additional_check, inline=False)
+    card.set_footer(text=f"시연용 가상 정책  ·  {policy.policy_id}  ·  상세 조회 → 답변")
+    return card
+
+
+class DirectMenu(ui.View):
+    """대화가 다시 연결된 뒤에도 기존 안내의 버튼을 사용할 수 있게 한다."""
+
+    def __init__(self, bot: "YouthBot") -> None:
+        """분야별 질문과 조건 입력을 명령어 없이 실행하는 버튼을 만든다."""
+        super().__init__(timeout=None)
+        self.bot = bot
+        for name, label, emoji in (("job", "취업", "💼"), ("home", "주거", "🏠"), ("living", "생활비", "🌱")):
+            button = ui.Button(label=label, emoji=emoji, custom_id=f"youth:dm:{name}", row=0)
+            button.callback = partial(self.topic, label=label)
+            self.add_item(button)
+
+    async def interaction_check(self, interaction: discord.Interaction) -> bool:
+        """서버나 미리보기 대상자가 아닌 계정의 요청을 차단한다."""
+        return interaction.guild_id is None and self.bot.allows_dm(interaction.user.id)
+
+    async def topic(self, interaction: discord.Interaction, *, label: str) -> None:
+        """관심 분야를 고르면 같은 대화에서 바로 지원 내용을 안내한다."""
+        await self.bot.ask(interaction, "question", f"{label} 지원을 알려 주세요.")
+
+    @ui.button(label="맞춤 추천", emoji="✨", style=discord.ButtonStyle.primary, custom_id="youth:dm:profile", row=1)
+    async def customize(self, interaction: discord.Interaction, button: ui.Button) -> None:
+        """저장된 조건을 수정하거나 새 조건을 입력하는 창을 연다."""
+        await self.bot.profile(interaction)
+
+    @ui.button(label="조건 초기화", custom_id="youth:dm:reset", row=1)
+    async def clear(self, interaction: discord.Interaction, button: ui.Button) -> None:
+        """이 대화의 조건과 정책 선택만 초기화한다."""
+        await self.bot.reset(interaction)
+
+
+def launcher_card(demo: bool) -> discord.Embed:
+    """채널에는 대화 시작 방법과 시연 여부만 공개한다."""
+    card = discord.Embed(
+        title="청년 맞춤 지원 챗봇",
+        description=(
+            "**나에게 맞는 지원을 찾아보세요.**\n"
+            "만 나이, 거주 지역, 취업 상태, 관심 분야를 입력하면 "
+            "최대 3개의 지원 정책을 추천해 드려요.\n\n"
+            "추천은 나에게만 보이고 DM에서도 확인할 수 있어요.\n"
+            "입력한 조건은 30분 동안 이용하지 않으면 지워져요."
+        ),
+        colour=0x5865F2,
+    )
+    if demo:
+        card.set_footer(text="미리보기  ·  가상 정책으로 체험할 수 있어요.")
+    return card
+
+
+class PrivateQuestion(ui.Modal, title="청년 지원 챗봇과 1:1 대화"):
+    """서버 버튼을 누른 자리에서 첫 질문을 바로 입력받는다."""
+
+    def __init__(self, bot: "YouthBot") -> None:
+        """비공개 질문 한 개를 입력받는다."""
+        super().__init__(timeout=300)
+        self.bot = bot
+        self.question = ui.TextInput(
+            placeholder="예) 월세 지원 신청에 필요한 서류는?", style=discord.TextStyle.paragraph, max_length=500,
+        )
+        self.add_item(ui.Label(
+            text="어떤 지원이 궁금하세요?",
+            description="답변은 나에게만 보이고 개인 DM으로도 와요. 개인정보는 적지 마세요.",
+            component=self.question,
+        ))
+
+    async def on_submit(self, interaction: discord.Interaction) -> None:
+        """서버에서 질문한 본인에게만 응답한다."""
+        text = self.question.value.strip()
+        if not text:
+            await interaction.response.send_message("질문을 입력해 주세요.", ephemeral=True, view=PrivateMenu(self.bot))
+            return
+        await self.bot.ask(interaction, "question", text, private_chat=True)
+
+
+class PrivateMenu(ui.View):
+    """화면을 전환하지 않고 같은 대화에 질문을 이어간다."""
+
+    def __init__(self, bot: "YouthBot", results: Session | None = None) -> None:
+        """추천 목록과 후속 질문, 조건 수정 및 초기화를 제공한다."""
+        super().__init__(timeout=900)
+        self.bot = bot
+        if results:
+            self.add_item(PolicySelect(bot, results, private_chat=True))
+
+    @ui.button(label="이어서 질문하기", emoji="💬", style=discord.ButtonStyle.primary, row=1)
+    async def question(self, interaction: discord.Interaction, button: ui.Button) -> None:
+        """질문을 입력할 전용 창을 연다."""
+        await interaction.response.send_modal(PrivateQuestion(self.bot))
+
+    @ui.button(label="정보 수정", row=1)
+    async def edit_profile(self, interaction: discord.Interaction, button: ui.Button) -> None:
+        """1:1 대화에서 새 조건으로 다시 추천받는다."""
+        await self.bot.private_profile(interaction)
+
+    @ui.button(label="초기화", row=1)
+    async def clear(self, interaction: discord.Interaction, button: ui.Button) -> None:
+        """DM과 공유하는 추천 조건과 선택 내역을 지운다."""
+        self.bot.sessions.reset((None, interaction.user.id))
+        await interaction.response.send_message("맞춤 조건과 정책 선택을 지웠어요. DM 기록은 남아 있어요.", ephemeral=True)
+
+
+class ChannelLauncher(ui.View):
+    """서버 구성원이 자신의 DM으로만 대화를 시작할 수 있는 고정 버튼이다."""
+
+    def __init__(self, bot: "YouthBot") -> None:
+        """다시 실행한 뒤에도 기존 채널 버튼을 사용할 수 있게 한다."""
+        super().__init__(timeout=None)
+        self.bot = bot
+
+    @ui.button(label="1:1 대화 시작", emoji="🤖", style=discord.ButtonStyle.primary, custom_id="youth:open-dm:v1")
+    async def start(self, interaction: discord.Interaction, button: ui.Button) -> None:
+        """대화 시작 시에는 언제나 조건 입력부터 진행한다."""
+        if (not interaction.guild_id or interaction.guild_id != self.bot.guild_id
+                or interaction.channel_id != self.bot.launcher_channel or interaction.user.bot):
+            await interaction.response.send_message("지정된 서버 채널에서 이용해 주세요.", ephemeral=True)
+            return
+        await self.bot.private_profile(interaction)
 
 
 class YouthBot(discord.Client):
-    """메시지 본문을 읽지 않고 슬래시 명령과 비공개 응답만 사용한다."""
+    """서버에서는 명령만 처리하고 1:1 채팅에서는 일반 질문도 받는다."""
 
-    def __init__(self, backend: Backend, guild_id: int | None = None) -> None:
-        """백엔드와 명령을 연결한다."""
-        super().__init__(intents=discord.Intents.none(), allowed_mentions=discord.AllowedMentions.none())
+    def __init__(
+        self, backend: Backend, guild_id: int | None = None, *, dm_preview: bool = False, welcome: bool = False,
+        launcher_channel: int | None = None, post_launcher: bool = False,
+    ) -> None:
+        """미리보기에서는 실행 중인 서버 봇과 명령 처리가 겹치지 않게 한다."""
+        intents = discord.Intents.none()
+        intents.dm_messages = True
+        super().__init__(intents=intents, allowed_mentions=discord.AllowedMentions.none(), max_messages=None)
         self.backend = backend
         self.guild_id = guild_id
         self.sessions = Sessions()
+        self.dm_preview = dm_preview
+        self.welcome = welcome
+        self.preview_owner: int | None = None
+        self.launcher_channel = launcher_channel
+        self.post_launcher = post_launcher
+        self.opened_dms: set[int] = set()
+        if dm_preview:
+            return
         self.tree = app_commands.CommandTree(self)
         self.tree.command(name="시작", description="사용 방법과 정보 보관 시간을 확인해요")(self.help_command)
         self.tree.command(name="정보입력", description="나의 조건을 입력하거나 수정하고 추천받아요")(self.profile)
@@ -349,12 +533,74 @@ class YouthBot(discord.Client):
         return isinstance(self.backend, DemoBackend)
 
     async def setup_hook(self) -> None:
-        """지정된 테스트 서버 또는 전체에 이 봇의 명령을 등록한다."""
-        guild = discord.Object(id=self.guild_id) if self.guild_id else None
-        if guild:
-            self.tree.copy_global_to(guild=guild)
-        await self.tree.sync(guild=guild)
+        """미리보기는 개인 소유 앱에서만 허용하며 서버 명령을 변경하지 않는다."""
+        self.add_view(DirectMenu(self))
+        if self.dm_preview:
+            app = self.application
+            if not app or app.team or not app.owner:
+                raise RuntimeError("개인 소유 앱에서만 1:1 미리보기를 사용할 수 있어요.")
+            self.preview_owner = app.owner.id
+            if self.welcome:
+                room = await app.owner.create_dm()
+                await room.send(embed=welcome_card(self.demo), view=DirectMenu(self), silent=True)
+                print(f"Discord DM https://discord.com/channels/@me/{room.id}", flush=True)
+        else:
+            guild = discord.Object(id=self.guild_id) if self.guild_id else None
+            if guild:
+                self.tree.copy_global_to(guild=guild)
+            await self.tree.sync(guild=guild)
+        if self.launcher_channel:
+            self.add_view(ChannelLauncher(self))
+            if self.post_launcher:
+                await self.publish_launcher()
         self.cleanup.start()
+
+    async def publish_launcher(self) -> None:
+        """명시한 서버와 채널에서만 게시하고 최근에 만든 버튼은 재사용한다."""
+        channel = await self.fetch_channel(self.launcher_channel)
+        if not isinstance(channel, discord.TextChannel) or channel.guild.id != self.guild_id:
+            raise RuntimeError("지정한 서버의 텍스트 채널을 확인해 주세요.")
+        view = ChannelLauncher(self)
+        async for message in channel.history(limit=50):
+            if message.author.id == self.user.id and any(
+                getattr(item, "custom_id", None) == view.start.custom_id
+                for row in message.components for item in getattr(row, "children", [])
+            ):
+                await message.edit(embed=launcher_card(self.demo), view=view)
+                print(f"기존 대화 버튼 갱신 {message.jump_url}", flush=True)
+                return
+        message = await channel.send(embed=launcher_card(self.demo), view=view, silent=True)
+        print(f"대화 버튼 {message.jump_url}", flush=True)
+
+    def allows_dm(self, user_id: int) -> bool:
+        """미리보기에서는 소유자와 직접 채널 버튼을 누른 사용자만 대화한다."""
+        return not self.dm_preview or user_id == self.preview_owner or user_id in self.opened_dms
+
+    async def on_message(self, message: discord.Message) -> None:
+        """명령어 없이 보낸 1:1 질문, 맞춤 추천, 초기화를 처리한다."""
+        if (message.guild is not None or not isinstance(message.channel, discord.DMChannel)
+                or message.author.bot or not self.allows_dm(message.author.id)):
+            return
+        text = message.content.strip()
+        if not text or len(text) > 500:
+            await message.channel.send("궁금한 내용을 글로 500자 이내로 보내 주세요.")
+            return
+        key = (None, message.author.id)
+        intent = "".join(text.split()).strip(".!?~")
+        if intent in {"초기화", "초기화해줘", "조건초기화", "내정보삭제"}:
+            self.sessions.reset(key)
+            await message.channel.send("조건과 정책 선택을 지웠어요. Discord의 대화 기록은 그대로 남아요.")
+        elif intent in {"안녕", "안녕하세요", "시작", "처음으로", "도움말", "메뉴", "지원금", "청년지원금"}:
+            await message.channel.send(embed=welcome_card(self.demo), view=DirectMenu(self))
+        elif "추천" in intent or intent in {"맞춤지원", "내조건", "조건변경", "정보입력"}:
+            session = self.sessions.find(key)
+            if "추천" in intent and session and session.profile:
+                await self.ask(message, "recommend", text)
+            else:
+                await message.channel.send("**맞춤 추천**을 눌러 나이, 지역, 취업 상태와 관심 분야를 알려 주세요.",
+                                           view=DirectMenu(self))
+        else:
+            await self.ask(message, "question", text)
 
     @tasks.loop(minutes=1)
     async def cleanup(self) -> None:
@@ -365,6 +611,7 @@ class YouthBot(discord.Client):
         """봇을 종료할 때 세션과 정리 작업을 해제한다."""
         self.cleanup.cancel()
         self.sessions.items.clear()
+        self.opened_dms.clear()
         await super().close()
 
     async def help_command(self, interaction: discord.Interaction) -> None:
@@ -390,6 +637,11 @@ class YouthBot(discord.Client):
         session = self.sessions.touch(session_key(interaction))
         await interaction.response.send_modal(ProfileModal(self, session.revision))
 
+    async def private_profile(self, interaction: discord.Interaction) -> None:
+        """서버의 시작 버튼에서 개인 DM용 조건 입력 창을 바로 연다."""
+        session = self.sessions.touch(session_key(interaction, private_chat=True))
+        await interaction.response.send_modal(ProfileModal(self, session.revision, private_chat=True))
+
     async def recommend(self, interaction: discord.Interaction) -> None:
         """저장된 조건이 없으면 먼저 입력 창을 연다."""
         session = self.sessions.find(session_key(interaction))
@@ -413,11 +665,27 @@ class YouthBot(discord.Client):
         await interaction.response.send_message("입력한 조건과 정책 선택을 삭제했어요.", ephemeral=True)
 
 
-    async def ask(
-        self, interaction: discord.Interaction, action: Action, question: str, policy: Policy | None = None
+    async def send_private_answer(
+        self, event: discord.Interaction, card: discord.Embed, view: ui.View | None, session: Session,
     ) -> None:
-        """먼저 비공개로 접수한 뒤 최신 요청에 대해서만 결과를 보낸다."""
-        key = session_key(interaction)
+        """제출한 사용자에게만 같은 답을 보여 주고 DM 수신이 막혀도 대화를 유지한다."""
+        private_menu = PrivateMenu(self, session if isinstance(view, ResultView) else None)
+        try:
+            room = await event.user.create_dm()
+            await room.send(embed=card, view=view or DirectMenu(self))
+        except discord.HTTPException:
+            note = "DM을 보낼 수 없어요. 이곳에서 비공개로 계속 질문할 수 있어요."
+        else:
+            self.opened_dms.add(event.user.id)
+            note = "개인 DM에서도 대화를 이어갈 수 있어요."
+        await event.edit_original_response(content=note, embed=card, view=private_menu)
+
+    async def ask(
+        self, event: discord.Interaction | discord.Message, action: Action, question: str, policy: Policy | None = None,
+        *, private_chat: bool = False,
+    ) -> None:
+        """일반 메시지와 버튼이 같은 정책을 기억하고 최신 결과에만 답하게 한다."""
+        key = (None, event.author.id) if isinstance(event, discord.Message) else session_key(event, private_chat=private_chat)
         session = self.sessions.touch(key)
         session.request_no += 1
         request_no = session.request_no
@@ -431,10 +699,12 @@ class YouthBot(discord.Client):
             policy_id=context.policy_id if context else None,
             source=context.source if context else None,
         )
-        await interaction.response.defer(ephemeral=True, thinking=True)
+        if isinstance(event, discord.Interaction):
+            await event.response.defer(ephemeral=event.guild_id is not None, thinking=True)
         response = await get_answer(self.backend, request)
         if self.sessions.find(key) is not session or request_no != session.request_no:
-            await interaction.edit_original_response(content=SESSION_EXPIRED)
+            if isinstance(event, discord.Interaction):
+                await event.edit_original_response(content=SESSION_EXPIRED)
             return
         view = None
         detail = action != "recommend" and len(response.policies) == 1
@@ -445,8 +715,18 @@ class YouthBot(discord.Client):
                 session.results = response.policies
                 session.revision = uuid4().hex
                 view = ResultView(self, session)
-        card = render(response, demo=self.demo, detail=detail)
-        await interaction.edit_original_response(embed=card, view=view)
+        if key[0] is None and self.demo and detail and response.status == "success":
+            card = demo_detail(response.policies[0], question)
+        else:
+            card = render(response, demo=self.demo, detail=detail)
+        if key[0] is None and response.status in {"need_input", "out_of_scope", "empty"}:
+            view = DirectMenu(self)
+        if isinstance(event, discord.Message):
+            await event.channel.send(embed=card, view=view)
+        elif private_chat:
+            await self.send_private_answer(event, card, view, session)
+        else:
+            await event.edit_original_response(embed=card, view=view)
 
 
 async def demo() -> None:
@@ -470,8 +750,14 @@ def main() -> None:
     """시연만 실행하거나 설정된 팀 백엔드로 Discord에 접속한다."""
     parser = argparse.ArgumentParser(description="청년 맞춤 지원정보 Discord 봇")
     parser.add_argument("--demo", action="store_true", help="토큰 없이 시연 카드 확인")
+    parser.add_argument("--dm-preview", action="store_true", help="앱 소유자의 DM만 처리하고 서버 명령은 그대로 유지")
+    parser.add_argument("--welcome", action="store_true", help="미리보기 시작 시 소유자에게 대화 메뉴 한 번 전송")
+    parser.add_argument("--launcher-channel", type=int, help="1:1 대화 버튼을 사용할 서버 채널 ID")
+    parser.add_argument("--post-launcher", action="store_true", help="지정 채널에 대화 버튼을 게시")
     parser.add_argument("--backend", choices=("mock", "graph"), default="mock", help="백엔드 선택")
     args = parser.parse_args()
+    if args.welcome and not args.dm_preview:
+        parser.error("--welcome은 --dm-preview와 함께 사용해 주세요.")
     if args.demo:
         asyncio.run(demo())
         return
@@ -485,6 +771,10 @@ def main() -> None:
     guild = os.getenv("DISCORD_GUILD_ID", "").strip()
     if guild and (not guild.isdecimal() or len(guild) > 20 or int(guild) <= 0):
         parser.error("DISCORD_GUILD_ID에는 테스트 서버의 숫자 ID를 입력해 주세요.")
+    if args.post_launcher and not args.launcher_channel:
+        parser.error("게시할 채널을 --launcher-channel로 지정해 주세요.")
+    if args.launcher_channel is not None and (args.launcher_channel <= 0 or not guild):
+        parser.error("서버와 대화 버튼을 사용할 채널 ID를 확인해 주세요.")
     backend: Backend = DemoBackend()
     if args.backend == "graph":
         try:
@@ -494,7 +784,10 @@ def main() -> None:
         if not callable(getattr(graph, "ainvoke", None)):
             parser.error("graph.ainvoke가 필요합니다.")
         backend = graph
-    client = YouthBot(backend, int(guild) if guild else None)
+    client = YouthBot(
+        backend, int(guild) if guild else None, dm_preview=args.dm_preview, welcome=args.welcome,
+        launcher_channel=args.launcher_channel, post_launcher=args.post_launcher,
+    )
     client.run(token)
 
 

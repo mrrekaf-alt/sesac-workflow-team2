@@ -2,16 +2,16 @@
 
 import asyncio
 import unittest
-from unittest.mock import AsyncMock, Mock
+from unittest.mock import AsyncMock, Mock, PropertyMock, patch
 
 import discord
 from pydantic import ValidationError
 
-from bot import SESSION_TTL, DemoBackend, YouthBot, get_answer, render
+from bot import SESSION_TTL, ChannelLauncher, DemoBackend, YouthBot, get_answer, render
 from schema import BotRequest, BotResponse, Policy, UserProfile
 
 
-def interaction(user: int = 11, guild: int = 99) -> Mock:
+def interaction(user: int = 11, guild: int | None = 99) -> Mock:
     """Discord 네트워크 요청 부분만 대역으로 바꾼다."""
     event = Mock(spec=discord.Interaction)
     event.user = Mock(id=user)
@@ -19,6 +19,184 @@ def interaction(user: int = 11, guild: int = 99) -> Mock:
     event.response = AsyncMock()
     event.edit_original_response = AsyncMock()
     return event
+
+
+def direct_message(text: str, user: int = 11) -> Mock:
+    """1:1 메시지와 응답 대상을 Discord 연결 없이 구성한다."""
+    message = Mock(spec=discord.Message, guild=None, content=text)
+    message.author = Mock(id=user, bot=False)
+    message.channel = Mock(spec=discord.DMChannel)
+    message.channel.send = AsyncMock()
+    return message
+
+
+class DirectTests(unittest.IsolatedAsyncioTestCase):
+    """실제 미리보기 진입점에서 DM과 공개 명령의 분리를 확인한다."""
+
+    async def asyncSetUp(self) -> None:
+        """개인 소유 앱의 초기화와 첫 안내 전송을 재현한다."""
+        self.bot = YouthBot(DemoBackend(), dm_preview=True, welcome=True)
+        self.addAsyncCleanup(self.bot.close)
+        self.room = Mock(id=42, send=AsyncMock())
+        owner = Mock(id=11, create_dm=AsyncMock(return_value=self.room))
+        app = Mock(team=None, owner=owner)
+        with patch.object(YouthBot, "application", new_callable=PropertyMock, return_value=app), patch("builtins.print"):
+            await self.bot.setup_hook()
+
+    async def test_personal_preview(self) -> None:
+        """서버, 다른 사용자, 봇, 단체 DM의 메시지에는 답하거나 조건을 저장하지 않는다."""
+        self.assertTrue(self.bot.intents.dm_messages)
+        self.assertFalse(self.bot.intents.guild_messages)
+        self.assertFalse(self.bot.intents.message_content)
+        self.assertFalse(hasattr(self.bot, "tree"))
+        server, robot, group = [direct_message("월세") for _ in range(3)]
+        server.guild = Mock()
+        robot.author.bot = True
+        group.channel = Mock(spec=discord.GroupChannel, send=AsyncMock())
+        for message in [server, robot, group, direct_message("월세", user=12)]:
+            await self.bot.on_message(message)
+            message.channel.send.assert_not_awaited()
+        self.assertEqual(self.bot.sessions.items, {})
+
+    def launcher_event(self, user: int) -> Mock:
+        """해당 사용자만의 DM을 가진 채널 버튼 클릭을 만든다."""
+        self.bot.guild_id = 99
+        self.bot.launcher_channel = 123
+        event = interaction(user=user)
+        event.user.bot = False
+        event.channel_id = 123
+        room = Mock(send=AsyncMock())
+        event.user.create_dm = AsyncMock(return_value=room)
+        return event
+
+    async def submit_modal(self, event: Mock, values: tuple[str, ...]) -> Mock:
+        """입력창의 실제 항목 순서와 형식에 맞춰 제출한다."""
+        event.response.send_modal.assert_awaited_once()
+        event.response.defer.assert_not_awaited()
+        event.user.create_dm.assert_not_awaited()
+        event.edit_original_response.assert_not_awaited()
+        modal = event.response.send_modal.await_args.args[0]
+        components = modal.to_dict()["components"]
+        for label, value in zip(components, values, strict=True):
+            component = label["component"]
+            if component["type"] == 4:
+                component["value"] = value
+            else:
+                component["values"] = [value]
+        submitted = interaction(user=event.user.id)
+        submitted.user = event.user
+        modal._refresh(submitted, components, {})
+        await modal.on_submit(submitted)
+        submitted.response.defer.assert_awaited_once_with(ephemeral=True, thinking=True)
+        return submitted
+
+    async def test_channel_entry(self) -> None:
+        """채널에서 정보를 먼저 입력한 뒤 받은 추천과 상세 선택이 DM으로 이어진다."""
+        view = ChannelLauncher(self.bot)
+        self.assertTrue(view.is_persistent())
+        for user, interest, policy in [(21, "주거", "demo-home"), (22, "취업", "demo-job")]:
+            event = self.launcher_event(user)
+            self.assertFalse(self.bot.allows_dm(user))
+            await view.start.callback(event)
+            modal = event.response.send_modal.await_args.args[0]
+            self.assertEqual([label.text for label in modal.children],
+                             ["만 나이", "거주 지역 · 상세 주소 제외", "취업 상태", "관심 분야"])
+            submitted = await self.submit_modal(event, ("26", "서울 마포구", "미취업", interest))
+            result = submitted.edit_original_response.await_args.kwargs
+            self.assertNotIn("https://", result["content"])
+            send = event.user.create_dm.return_value.send
+            send.assert_awaited_once()
+            self.assertIs(send.await_args.kwargs["embed"], result["embed"])
+            self.assertIn(policy, result["embed"].fields[0].value)
+            self.assertEqual(len(result["embed"].fields), 1)
+            menu = next(c for c in result["view"].children if isinstance(c, discord.ui.Select))
+            self.assertIsNot(menu, send.await_args.kwargs["view"].menu)
+            pick = self.launcher_event(user)
+            menu._refresh_state(pick, {"values": ["0"]})
+            await menu.callback(pick)
+            pick.response.defer.assert_awaited_once_with(ephemeral=True, thinking=True)
+            self.assertIn(policy, pick.edit_original_response.await_args.kwargs["embed"].footer.text)
+            self.assertTrue(self.bot.allows_dm(user))
+            self.assertIsNone(self.bot.sessions.find((99, user)))
+            msg = direct_message("필요한 서류는?", user)
+            await self.bot.on_message(msg)
+            msg.channel.send.assert_awaited_once()
+            self.assertIn(policy, msg.channel.send.await_args.kwargs["embed"].footer.text)
+            self.assertEqual(self.bot.sessions.find((None, user)).selected.policy_id, policy)
+        self.assertEqual(self.bot.sessions.find((None, 21)).selected.policy_id, "demo-home")
+
+    async def test_launcher_scope_and_dm_block(self) -> None:
+        """다른 채널의 요청을 거절하고 DM 차단 시에는 비공개 질문을 제공한다."""
+        view = ChannelLauncher(self.bot)
+        other = self.launcher_event(23)
+        other.channel_id = 321
+        await view.start.callback(other)
+        other.user.create_dm.assert_not_awaited()
+        self.assertTrue(other.response.send_message.await_args.kwargs["ephemeral"])
+        blocked = self.launcher_event(24)
+        blocked.user.create_dm.side_effect = discord.Forbidden(Mock(status=403, reason="차단"), "전송 불가")
+        await view.start.callback(blocked)
+        submitted = await self.submit_modal(blocked, ("26", "서울 마포구", "미취업", "전체"))
+        self.assertFalse(self.bot.allows_dm(24))
+        result = submitted.edit_original_response.await_args.kwargs
+        self.assertIn("DM을 보낼 수 없어요", result["content"])
+        self.assertEqual(len(result["embed"].fields), 3)
+        self.assertTrue(any(isinstance(c, discord.ui.Select) for c in result["view"].children))
+        question = self.launcher_event(24)
+        await result["view"].question.callback(question)
+        follow = await self.submit_modal(question, ("월세 신청 방법은?",))
+        self.assertIn("주민센터", follow.edit_original_response.await_args.kwargs["embed"].description)
+        edit = self.launcher_event(24)
+        await result["view"].edit_profile.callback(edit)
+        await self.submit_modal(edit, ("25", "부산 중구", "재직", "복지"))
+        self.assertEqual(self.bot.sessions.find((None, 24)).profile.region, "부산 중구")
+        await result["view"].clear.callback(self.launcher_event(24))
+        self.assertIsNone(self.bot.sessions.find((None, 24)))
+
+    async def test_buttons_to_text(self) -> None:
+        """분야 버튼에서 이어지는 일반 메시지에는 마지막 정책의 서류를 보여 준다."""
+        self.room.send.assert_awaited_once()
+        view = self.room.send.await_args.kwargs["view"]
+        self.assertTrue(view.is_persistent())
+        self.assertFalse(await view.interaction_check(interaction()))
+        self.assertFalse(await view.interaction_check(interaction(user=12, guild=None)))
+        event = interaction(guild=None)
+        self.assertTrue(await view.interaction_check(event))
+        items = {item.label: item for item in view.children}
+        await items["주거"].callback(event)
+        self.assertIn("주거비", event.edit_original_response.await_args.kwargs["embed"].title)
+        message = direct_message("필요한 서류는?")
+        await self.bot.on_message(message)
+        card = message.channel.send.await_args.kwargs["embed"]
+        self.assertIn("임대차계약서", card.description)
+        self.assertIn("시연용", card.footer.text)
+        profile = interaction(guild=None)
+        await items["맞춤 추천"].callback(profile)
+        profile.response.send_modal.assert_awaited_once()
+        await items["조건 초기화"].callback(interaction(guild=None))
+        self.assertIsNone(self.bot.sessions.find((None, 11)))
+
+    async def test_direct_conversation(self) -> None:
+        """명령어 없이 대화를 시작하고 질문, 기한 확인, 세션 초기화까지 진행한다."""
+        guild_session = self.bot.sessions.touch((99, 11))
+        for text in ["안녕하세요!", "나에게 맞는 정책 추천해 줘"]:
+            start = direct_message(text)
+            await self.bot.on_message(start)
+            self.assertTrue(start.channel.send.await_args.kwargs["view"].is_persistent())
+        job = direct_message("면접 교통비도 지원돼?")
+        await self.bot.on_message(job)
+        self.assertIn("구직", job.channel.send.await_args.kwargs["embed"].title)
+        followup = direct_message("언제까지야?")
+        await self.bot.on_message(followup)
+        self.assertIn("상시 접수", followup.channel.send.await_args.kwargs["embed"].description)
+        await self.bot.on_message(direct_message("초기화"))
+        self.assertIsNone(self.bot.sessions.find((None, 11)))
+        self.assertIs(self.bot.sessions.find((99, 11)), guild_session)
+        for text in ["", "가" * 501]:
+            invalid = direct_message(text)
+            await self.bot.on_message(invalid)
+            self.assertIn("500자", invalid.channel.send.await_args.args[0])
+        self.assertIsNone(self.bot.sessions.find((None, 11)))
 
 
 class BotTests(unittest.IsolatedAsyncioTestCase):
@@ -118,7 +296,7 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
         """다른 사람, 다른 서버, 초기화 이전 결과는 재사용할 수 없다."""
         view = (await self.submit()).edit_original_response.await_args.kwargs["view"]
         for event in (interaction(user=12), interaction(guild=98)):
-            await view.choose(event)
+            await view.menu.callback(event)
             self.assertTrue(event.response.send_message.await_args.kwargs["ephemeral"])
         other = self.bot.sessions.touch((99, 12))
         await self.bot.reset(interaction())
@@ -126,7 +304,7 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
         self.assertIs(self.bot.sessions.find((99, 12)), other)
         await self.submit()
         stale = interaction()
-        await view.choose(stale)
+        await view.menu.callback(stale)
         stale.edit_original_response.assert_not_awaited()
         stale.response.send_message.assert_awaited_once()
         other.updated -= SESSION_TTL
