@@ -1,0 +1,102 @@
+{
+  "policy_id": "142100000037",
+  "title": "청년상인 육성 지원",
+  "collected_at": "2026-12-23T10:16:55.083924+09:00",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147833&bnefType=all&svcId=142100000037",
+  "application_period": "세부사업별 상이",
+  "end_date": null,
+  "deadline_at": null,
+  "evidence": [],
+  "lookup": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년몰 기반 개별 청년상인 역량을 강화하여 시장을 견인하는 앵커점포로 육성하고 전통시장 활력 제고",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147833&bnefType=all&svcId=142100000037"
+    },
+    {
+      "section": "지원 대상",
+      "text": "청년몰에 입점중인 만39세 이하 청년상인",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147833&bnefType=all&svcId=142100000037"
+    },
+    {
+      "section": "선정 기준",
+      "text": "청년몰에 입점중인 만39세 이하 청년상인",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147833&bnefType=all&svcId=142100000037"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 청년상인의 생애주기(창업-성장-도약) 단계별 맞춤 지원\n- (창업) 기초 역량 강화를 위한 밀착 컨설팅\n- (성장) 실전 매출 증대를 위한 운영 역량 고도화\n- (도약) 앵커점포 및 차세대 리더 육성 등 기업가형 도약 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147833&bnefType=all&svcId=142100000037"
+    },
+    {
+      "section": "신청 기간",
+      "text": "세부사업별 상이",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147833&bnefType=all&svcId=142100000037"
+    },
+    {
+      "section": "신청 방법",
+      "text": "온라인접수",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147833&bnefType=all&svcId=142100000037"
+    },
+    {
+      "section": "제출 서류",
+      "text": "사업별 공고문 참고",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147833&bnefType=all&svcId=142100000037"
+    },
+    {
+      "section": "담당 기관",
+      "text": "중소벤처기업부",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147833&bnefType=all&svcId=142100000037"
+    }
+  ],
+  "api_record": {
+    "list": {
+      "등록일시": "20250701130915",
+      "부서명": "전통시장과",
+      "사용자구분": "소상공인",
+      "상세조회URL": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147833&bnefType=all&svcId=142100000037",
+      "서비스ID": "142100000037",
+      "서비스명": "청년상인 육성 지원",
+      "서비스목적요약": "교육, 판로 확대, 컨설팅 등 지원 ",
+      "서비스분야": "고용·창업",
+      "선정기준": "청년몰에 입점중인 만39세 이하 청년상인",
+      "소관기관명": "중소벤처기업부",
+      "소관기관유형": "중앙행정기관",
+      "소관기관코드": "1421000",
+      "수정일시": "20261113160421",
+      "신청기한": "세부사업별 상이",
+      "신청기한유형": null,
+      "신청방법": "기타 온라인신청",
+      "전화문의": "중소벤처기업부/044-204-7893",
+      "접수기관": null,
+      "조회수": 1440,
+      "지원내용": "○ 청년상인의 생애주기(창업-성장-도약) 단계별 맞춤 지원\r\n  - (창업) 기초 역량 강화를 위한 밀착 컨설팅\r\n  - (성장) 실전 매출 증대를 위한 운영 역량 고도화\r\n  - (도약) 앵커점포 및 차세대 리더 육성 등 기업가형 도약 지원",
+      "지원대상": "청년몰에 입점중인 만39세 이하 청년상인",
+      "지원유형": "기타(교육)"
+    },
+    "detail": {
+      "공무원확인구비서류": "사업별 공고문 참고",
+      "구비서류": "사업별 공고문 참고",
+      "문의처": "중소벤처기업부/044-204-7893",
+      "법령": "전통시장 및 상점가 육성을 위한 특별법 시행규칙(제16조)",
+      "본인확인필요구비서류": "사업별 공고문 참고",
+      "서비스ID": "142100000037",
+      "서비스명": "청년상인 육성 지원",
+      "서비스목적": "청년몰 기반 개별 청년상인 역량을 강화하여 시장을 견인하는 앵커점포로 육성하고 전통시장 활력 제고",
+      "선정기준": "청년몰에 입점중인 만39세 이하 청년상인",
+      "소관기관명": "중소벤처기업부",
+      "수정일시": "2026-11-13",
+      "신청기한": "세부사업별 상이",
+      "신청기한유형": null,
+      "신청방법": "온라인접수",
+      "온라인신청사이트URL": "https://tmdf.or.kr/index.php",
+      "자치법규": null,
+      "접수기관명": null,
+      "지원내용": "○ 청년상인의 생애주기(창업-성장-도약) 단계별 맞춤 지원\r\n  - (창업) 기초 역량 강화를 위한 밀착 컨설팅\r\n  - (성장) 실전 매출 증대를 위한 운영 역량 고도화\r\n  - (도약) 앵커점포 및 차세대 리더 육성 등 기업가형 도약 지원",
+      "지원대상": "청년몰에 입점중인 만39세 이하 청년상인",
+      "지원유형": "기타(교육)",
+      "행정규칙": null
+    }
+  }
+}
