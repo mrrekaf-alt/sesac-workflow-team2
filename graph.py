@@ -1,6 +1,7 @@
 """사용자 질문을 분류하고 정책 근거를 확인해 BotResponse를 만든다."""
 
 import logging
+import os
 from functools import lru_cache
 from typing import Any, Literal, TypedDict
 
@@ -42,7 +43,7 @@ class GraphState(TypedDict, total=False):
 @lru_cache(maxsize=1)
 def _chat_model() -> ChatUpstage:
     """Upstage 채팅 모델을 처음 호출할 때 생성한다."""
-    return ChatUpstage()
+    return ChatUpstage(model=os.getenv("UPSTAGE_CHAT_MODEL") or "solar-mini-4-5")
 
 
 INTENT_LABELS = {
@@ -87,7 +88,7 @@ def _record_id(request: BotRequest) -> str | None:
 
 
 def _policy_from_record(record: dict[str, Any], candidate: dict[str, Any] | None = None,
-                        deadline: dict[str, Any] | None = None) -> Policy:
+                        deadline: dict[str, Any] | None = None) -> dict[str, Any]:
     """공통 레코드와 도구 결과를 화면 응답 정책 형식으로 바꾼다."""
     candidate = candidate or {}
     deadline = deadline or {}
@@ -119,6 +120,8 @@ def build_graph() -> Any:
         request = BotRequest.model_validate(state["request"])
         if request.action == "recommend":
             intent = "recommend"
+        elif request.action == "detail":
+            intent = "application"
         else:
             result = await _chat_model().with_structured_output(IntentResult).ainvoke(
                 load_prompt("intent", question=request.question)
@@ -137,7 +140,8 @@ def build_graph() -> Any:
             }
         return {"status": "continue", **_mark(state, "입력 보완")}
 
-    async def compare_conditions(state: GraphState) -> dict[str, Any]:
+    # LangGraph가 동기 노드를 별도 스레드에서 실행하게 해 Discord의 이벤트 루프를 비워 둔다.
+    def compare_conditions(state: GraphState) -> dict[str, Any]:
         """추천 요청의 사용자 조건을 팀 필터 도구로 비교한다."""
         request = BotRequest.model_validate(state["request"])
         if state["intent"] != "recommend" or request.user_profile is None:
@@ -154,81 +158,83 @@ def build_graph() -> Any:
         )
         return {"candidates": candidates, **_mark(state, "조건 비교", "match_notices")}
 
-    async def retrieve_evidence(state: GraphState) -> dict[str, Any]:
+    def retrieve_evidence(state: GraphState) -> dict[str, Any]:
         """후보 정책이나 질문과 가까운 정책 문단 및 마감 근거를 찾는다."""
         request = BotRequest.model_validate(state["request"])
-        ids = [item["id"] for item in state.get("candidates", [])]
-        requested_id = _record_id(request)
-        records = fetch_notices()
-        title_matches: list[dict[str, Any]] = []
-        if requested_id:
-            title_matches = [row for row in records if row["id"] == requested_id]
-        elif request.action in {"detail", "question"}:
-            title_matches = [row for row in records if row["title"].casefold() in request.question.casefold()]
-            ids = [row["id"] for row in title_matches[:3]]
+        if state["intent"] == "out_of_scope":
+            return {"records": [], "evidence": [], "policies": [], **_mark(state, "근거 검색")}
+        candidates = {item["id"]: item for item in state.get("candidates", [])}
+        ids = list(candidates)
         if state["intent"] == "recommend" and not ids:
             return {
                 "records": [], "evidence": [], "policies": [], "status": "empty",
                 "answer": "입력한 조건과 일치하는 공개 정책을 찾지 못했어요. 관심 분야를 바꾸거나 공식 출처에서 확인해 주세요.",
                 **_mark(state, "근거 검색", "match_notices"),
             }
-        if not ids and state["intent"] != "out_of_scope":
-            matches = search_paragraphs(request.question, limit=6)
-            ids = list(dict.fromkeys(item["record_id"] for item in matches))[:3]
+        records = {row["id"]: row for row in fetch_notices()}
+        if state["intent"] != "recommend":
+            requested_id = _record_id(request)
+            ids = [row["id"] for row in records.values()
+                   if row["title"].casefold() in request.question.casefold()][:3]
+            if requested_id and (not ids or request.action == "detail"):
+                # 이전 선택이 사라졌더라도 다른 정책의 서류나 기한을 대신 안내하지 않는다.
+                ids = [requested_id] if requested_id in records else []
+            elif not ids:
+                matches = search_paragraphs(request.question, limit=6)
+                ids = list(dict.fromkeys(item["record_id"] for item in matches if item["record_id"] in records))[:3]
         evidence: list[dict[str, Any]] = []
-        policy_rows = [row for row in records if row["id"] in ids]
-        for record_id in ids:
-            candidate = next((item for item in state.get("candidates", []) if item["id"] == record_id), None)
+        policy_rows = [records[record_id] for record_id in ids if record_id in records]
+        policies = []
+        for record in policy_rows:
+            record_id = record["id"]
             deadline = check_deadline(record_id)
-            evidence.extend(search_paragraphs(request.question, record_id=record_id, limit=6))
-            policy_rows_for_id = [row for row in policy_rows if row["id"] == record_id]
-            if policy_rows_for_id:
-                evidence.extend({
+            paragraphs = search_paragraphs(request.question, record_id=record_id, limit=6)
+            evidence.extend(item for item in paragraphs if item["record_id"] == record_id)
+            policies.append(_policy_from_record(record, candidates.get(record_id), deadline))
+            if deadline.get("id") == record_id and deadline.get("status") != "공고 없음":
+                evidence.append({
                     "text": f"신청 기간 상태: {deadline.get('status', '일정 확인 필요')}; "
                             f"원문 기간: {deadline.get('application_period_raw') or '미확인'}; "
                             f"마감 시각: {deadline.get('deadline_at') or '미확인'}",
                     "record_id": record_id,
-                    "title": policy_rows_for_id[0]["title"],
-                    "source_id": policy_rows_for_id[0]["source_id"],
-                    "source_api": policy_rows_for_id[0]["source_api"],
+                    "title": record["title"],
+                    "source_id": record["source_id"],
+                    "source_api": record["source_api"],
                     "section": "신청 기간 도구 결과",
                     "paragraph_number": None,
-                    "url": deadline.get("source_url") or policy_rows_for_id[0]["source_url"],
+                    "url": deadline.get("source_url") or record["source_url"],
                     "status": deadline.get("status", "일정 확인 필요"),
                     "application_period_raw": deadline.get("application_period_raw"),
                     "deadline_at": deadline.get("deadline_at"),
                     "tool": "check_deadline",
                 })
-        if not ids and state["intent"] != "out_of_scope":
+        if not policy_rows:
             return {"records": [], "evidence": [], "policies": [], "status": "empty",
                     "answer": "공개된 정책 자료에서 관련 사업을 찾지 못했어요. 정책명이나 관심 분야를 바꿔 다시 찾아 주세요.",
                     **_mark(state, "근거 검색", "PGVectorStore")}
-        if not evidence and state["intent"] != "out_of_scope":
+        if not evidence:
             return {"records": policy_rows, "evidence": [], "policies": [], "status": "empty",
                     "answer": "정책 자료는 찾았지만 질문에 답할 근거 문단을 찾지 못했어요. 공식 출처에서 내용을 확인해 주세요.",
                     **_mark(state, "근거 검색", "PGVectorStore")}
-        policies = []
-        for record in policy_rows:
-            candidate = next((item for item in state.get("candidates", []) if item["id"] == record["id"]), None)
-            deadline = next((item for item in evidence if item.get("record_id") == record["id"] and
-                             item.get("tool") == "check_deadline"), None)
-            policies.append(_policy_from_record(record, candidate, deadline))
         return {"records": policy_rows, "evidence": evidence, "policies": policies,
                 **_mark(state, "근거 검색", ["PGVectorStore", "check_deadline"])}
 
     async def verify_evidence(state: GraphState) -> dict[str, Any]:
         """질문과 같은 정책 ID의 원문 근거가 있는지 확인한다."""
-        request = BotRequest.model_validate(state["request"])
         good_evidence = [item for item in state.get("evidence", []) if item.get("text") and item.get("url")]
         if state["intent"] == "out_of_scope":
             return {"status": "out_of_scope", "answer": "공개된 정책 안내에서는 개인별 선정 결과를 확인할 수 없어요. 지원금 선정 여부는 신청한 기관에서, 청약 당첨 여부는 청약홈에서 확인해 주세요.",
                     "evidence": [], **_mark(state, "근거 검증")}
         candidate_ids = {row["id"] for row in state.get("records", [])}
         valid = [item for item in good_evidence if item.get("record_id") in candidate_ids]
-        if not valid:
+        backed_ids = {item["record_id"] for item in valid
+                      if not item.get("tool") or state["intent"] == "deadline"}
+        if not backed_ids:
             return {"status": "empty", "answer": "요청하신 내용은 공개된 정책 문서에서 찾지 못했어요. 해당 사업의 공식 출처에서 확인해 주세요.",
-                    "evidence": [], **_mark(state, "근거 검증")}
-        return {"status": "continue", "evidence": valid, **_mark(state, "근거 검증")}
+                    "evidence": [], "policies": [], **_mark(state, "근거 검증")}
+        return {"status": "continue", "evidence": [item for item in valid if item["record_id"] in backed_ids],
+                "policies": [p for p in state["policies"] if p["policy_id"] in backed_ids],
+                **_mark(state, "근거 검증")}
 
     async def answer(state: GraphState) -> dict[str, Any]:
         """검증된 문단만 모델에 전달해 출처가 있는 답변을 만든다."""
@@ -241,9 +247,12 @@ def build_graph() -> Any:
                 f"/ 구분: {item.get('section')} {citation}\n내용: {item.get('text')}\n공식 링크: {item.get('url')}"
             )
         response = await _chat_model().ainvoke(load_prompt(
-            "answer", question=request.question, evidence="\n\n".join(evidence_lines)
+            "answer", intent=INTENT_LABELS[state["intent"]], question=request.question,
+            evidence="\n\n".join(evidence_lines),
         ))
-        text = response.content if isinstance(response.content, str) else str(response.content)
+        text = response.text.strip()
+        if not text:
+            raise ValueError("정책 답변 본문이 비어 있습니다.")
         return {"status": "success", "answer": text, **_mark(state, "답변·안내")}
 
     def after_input(state: GraphState) -> str:
