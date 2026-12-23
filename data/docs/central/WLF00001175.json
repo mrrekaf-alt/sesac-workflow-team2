@@ -1,13 +1,35 @@
 {
-  "policy_id": "WLF00001175",
+  "id": "bokji_central:WLF00001175",
+  "source_api": "bokji_central",
+  "source_id": "WLF00001175",
+  "duplicate_group_id": null,
   "title": "자립준비청년 자립수당 지급",
-  "collected_at": "2026-12-23T10:16:59.899062+09:00",
+  "provider_name": "보건복지부 청년정책팀",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "아동복지시설*, 가정위탁 보호종료 5년 이내 자립준비청년(보호종료아동)을 지원합니다.* 「아동복지법」 제52조 아동양육시설, 아동일시보호시설, 아동보호치료시설, 공동생활가정",
+  "selection_criteria": "아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로서 다음 사항 중 어느 하나에 해당하여야 합니다.\n* 아동복지시설 : 「아동복지법」제52조 아동양육시설, 아동일시보호시설, 아동보호치료시설, 공동생활가정* 과거 2년 계산 시 보호종료일, 보호시작일 속한 '월' 기준으로 산정함\n만 18세 이후 만기 또는 연장 보호종료된 자(단, '18년 8월 이후 보호종료자에 한함)\n만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 떄로부터 5년 이내인 자(단 아동복지법 시행('24.2.9.)이후 만 18세가 된 자부터 적용\n다만, 특별한 사유로 아동복지심의위원회에서 심의, 의결한 경우",
+  "condition_codes_json": "{\"lifeArray\": \"청소년, 청년\", \"intrsThemaArray\": \"생활지원\"}",
+  "description": "자립준비청년(보호종료아동)에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지향상을 통해 안정적 사회정착 및 성공적 자립을 지원합니다.",
+  "support_content": "자립수당 결정 대상자 명의 계좌로 매월 50만원을 지급합니다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 읍면동 행정복지센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\n담당 시/군/구청 또는 시군구에서 조사 및 심사\n담당 시/군/구청 또는 시군구에서 보장 결정\n담당 시/군/구청 또는 시군구에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 대상자 주민등록 상 주소지 시도에서 서비스 제공 이후 대상자의 상황 관리\n담당 시/군/구청 또는 대상자 주민등록 상 주소지 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
   "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001175&wlfareInfoReldBztpCd=01",
-  "application_period": null,
-  "end_date": null,
+  "last_updated": null,
+  "collected_at": "2026-12-23T10:16:59.899062+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"634044\", \"intrsThemaArray\": \"생활지원\", \"jurMnofNm\": \"보건복지부\", \"jurOrgNm\": \"청년정책팀\", \"lifeArray\": \"청소년,청년\", \"onapPsbltYn\": \"Y\", \"rprsCtadr\": \"129\", \"servDgst\": \"자립준비청년(보호종료아동)에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지향상을 통해 안정적 사회정착 및 성공적 자립을 지원합니다.\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001175&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00001175\", \"servNm\": \"자립준비청년 자립수당 지급\", \"sprtCycNm\": \"월\", \"srvPvsnNm\": \"현금지급\", \"svcfrstRegTs\": \"20210903\"}, \"detail\": {\"servId\": \"WLF00001175\", \"servNm\": \"자립준비청년 자립수당 지급\", \"jurMnofNm\": \"보건복지부 청년정책팀\", \"tgtrDtlCn\": \"아동복지시설*, 가정위탁 보호종료 5년 이내 자립준비청년(보호종료아동)을 지원합니다.* 「아동복지법」 제52조 아동양육시설, 아동일시보호시설, 아동보호치료시설, 공동생활가정\", \"slctCritCn\": \"아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로서 다음 사항 중 어느 하나에 해당하여야 합니다.\\r* 아동복지시설 : 「아동복지법」제52조 아동양육시설, 아동일시보호시설, 아동보호치료시설, 공동생활가정* 과거 2년 계산 시 보호종료일, 보호시작일 속한 '월' 기준으로 산정함\\r만 18세 이후 만기 또는 연장 보호종료된 자(단, '18년 8월 이후 보호종료자에 한함)\\r만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 떄로부터 5년 이내인 자(단 아동복지법 시행('24.2.9.)이후 만 18세가 된 자부터 적용\\r다만, 특별한 사유로 아동복지심의위원회에서 심의, 의결한 경우\", \"alwServCn\": \"자립수당 결정 대상자 명의 계좌로 매월 50만원을 지급합니다.\", \"crtrYr\": \"2026\", \"rprsCtadr\": \"129\", \"wlfareInfoOutlCn\": \"자립준비청년(보호종료아동)에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지향상을 통해 안정적 사회정착 및 성공적 자립을 지원합니다.\", \"sprtCycNm\": \"월\", \"srvPvsnNm\": \"현금지급\", \"lifeArray\": \"청소년, 청년\", \"intrsThemaArray\": \"생활지원\", \"applmetList\": [{\"servSeCode\": \"070\", \"servSeDetailLink\": \"거주지 읍/면/동 주민센터, 읍면동 행정복지센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\", \"servSeDetailNm\": \"신청기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 시군구에서 조사 및 심사\", \"servSeDetailNm\": \"조사기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 시군구에서 보장 결정\", \"servSeDetailNm\": \"결정기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 시군구에서 대상자에게 서비스 제공\", \"servSeDetailNm\": \"지급기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 대상자 주민등록 상 주소지 시도에서 서비스 제공 이후 대상자의 상황 관리\", \"servSeDetailNm\": \"사후관리기관목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 대상자 주민등록 상 주소지 시군구에서 서비스 제공 이후 대상자의 상황 관리\", \"servSeDetailNm\": \"사후관리기관목록\"}], \"inqplCtadrList\": [{\"servSeCode\": \"010\", \"servSeDetailLink\": \"129\", \"servSeDetailNm\": \"보건복지상담센터\"}], \"inqplHmpgReldList\": [{\"servSeCode\": \"020\", \"servSeDetailLink\": \"http://www.129.go.kr\", \"servSeDetailNm\": \"보건복지상담센터\"}], \"baslawList\": [{\"servSeCode\": \"030\", \"servSeDetailNm\": \"아동복지법\"}], \"resultCode\": \"0\", \"resultMessage\": \"SUCCESS\"}}",
   "deadline_at": null,
   "evidence": [],
-  "lookup": [],
   "paragraphs": [
     {
       "section": "사업 설명",
@@ -40,91 +62,5 @@
       "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001175&wlfareInfoReldBztpCd=01"
     }
   ],
-  "api_record": {
-    "list": {
-      "inqNum": "634044",
-      "intrsThemaArray": "생활지원",
-      "jurMnofNm": "보건복지부",
-      "jurOrgNm": "청년정책팀",
-      "lifeArray": "청소년,청년",
-      "onapPsbltYn": "Y",
-      "rprsCtadr": "129",
-      "servDgst": "자립준비청년(보호종료아동)에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지향상을 통해 안정적 사회정착 및 성공적 자립을 지원합니다.",
-      "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001175&wlfareInfoReldBztpCd=01",
-      "servId": "WLF00001175",
-      "servNm": "자립준비청년 자립수당 지급",
-      "sprtCycNm": "월",
-      "srvPvsnNm": "현금지급",
-      "svcfrstRegTs": "20210903"
-    },
-    "detail": {
-      "servId": "WLF00001175",
-      "servNm": "자립준비청년 자립수당 지급",
-      "jurMnofNm": "보건복지부 청년정책팀",
-      "tgtrDtlCn": "아동복지시설*, 가정위탁 보호종료 5년 이내 자립준비청년(보호종료아동)을 지원합니다.* 「아동복지법」 제52조 아동양육시설, 아동일시보호시설, 아동보호치료시설, 공동생활가정",
-      "slctCritCn": "아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로서 다음 사항 중 어느 하나에 해당하여야 합니다.\r* 아동복지시설 : 「아동복지법」제52조 아동양육시설, 아동일시보호시설, 아동보호치료시설, 공동생활가정* 과거 2년 계산 시 보호종료일, 보호시작일 속한 '월' 기준으로 산정함\r만 18세 이후 만기 또는 연장 보호종료된 자(단, '18년 8월 이후 보호종료자에 한함)\r만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 떄로부터 5년 이내인 자(단 아동복지법 시행('24.2.9.)이후 만 18세가 된 자부터 적용\r다만, 특별한 사유로 아동복지심의위원회에서 심의, 의결한 경우",
-      "alwServCn": "자립수당 결정 대상자 명의 계좌로 매월 50만원을 지급합니다.",
-      "crtrYr": "2026",
-      "rprsCtadr": "129",
-      "wlfareInfoOutlCn": "자립준비청년(보호종료아동)에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지향상을 통해 안정적 사회정착 및 성공적 자립을 지원합니다.",
-      "sprtCycNm": "월",
-      "srvPvsnNm": "현금지급",
-      "lifeArray": "청소년, 청년",
-      "intrsThemaArray": "생활지원",
-      "applmetList": [
-        {
-          "servSeCode": "070",
-          "servSeDetailLink": "거주지 읍/면/동 주민센터, 읍면동 행정복지센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’",
-          "servSeDetailNm": "신청기관연락처목록"
-        },
-        {
-          "servSeCode": "070",
-          "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 조사 및 심사",
-          "servSeDetailNm": "조사기관연락처목록"
-        },
-        {
-          "servSeCode": "070",
-          "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 보장 결정",
-          "servSeDetailNm": "결정기관연락처목록"
-        },
-        {
-          "servSeCode": "070",
-          "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 대상자에게 서비스 제공",
-          "servSeDetailNm": "지급기관연락처목록"
-        },
-        {
-          "servSeCode": "070",
-          "servSeDetailLink": "담당 시/군/구청 또는 대상자 주민등록 상 주소지 시도에서 서비스 제공 이후 대상자의 상황 관리",
-          "servSeDetailNm": "사후관리기관목록"
-        },
-        {
-          "servSeCode": "070",
-          "servSeDetailLink": "담당 시/군/구청 또는 대상자 주민등록 상 주소지 시군구에서 서비스 제공 이후 대상자의 상황 관리",
-          "servSeDetailNm": "사후관리기관목록"
-        }
-      ],
-      "inqplCtadrList": [
-        {
-          "servSeCode": "010",
-          "servSeDetailLink": "129",
-          "servSeDetailNm": "보건복지상담센터"
-        }
-      ],
-      "inqplHmpgReldList": [
-        {
-          "servSeCode": "020",
-          "servSeDetailLink": "http://www.129.go.kr",
-          "servSeDetailNm": "보건복지상담센터"
-        }
-      ],
-      "baslawList": [
-        {
-          "servSeCode": "030",
-          "servSeDetailNm": "아동복지법"
-        }
-      ],
-      "resultCode": "0",
-      "resultMessage": "SUCCESS"
-    }
-  }
+  "lookup": []
 }
