@@ -5,6 +5,8 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, field_validator
 
+OUT_OF_SCOPE = "조건에 벗어나 답변 불가"
+
 Employment = Literal["미취업", "재직", "자영업", "기타", "미입력"]
 Interest = Literal["지원금", "취업", "주거", "복지", "전체"]
 Action = Literal["recommend", "question", "detail"]

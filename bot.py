@@ -12,7 +12,11 @@ DISCORD_GUILD_ID를 설정하면 해당 테스트 서버에만 명령을 등록�
 
 import argparse
 import asyncio
+import hashlib
 import os
+import tempfile
+from contextlib import contextmanager
+from collections.abc import Iterator
 import time
 from dataclasses import dataclass, field
 from functools import partial
@@ -26,6 +30,7 @@ from discord.ext import tasks
 from dotenv import load_dotenv
 
 from schema import (
+    OUT_OF_SCOPE,
     Action,
     BotRequest,
     BotResponse,
@@ -38,10 +43,6 @@ from schema import (
 SESSION_TTL = 30 * 60
 REQUEST_TIMEOUT = 30
 SESSION_EXPIRED = "세션이 만료되었거나 결과가 바뀌었어요. 다시 질문하거나 추천을 받아 주세요."
-OUT_OF_SCOPE = (
-    "공개 자료에서 답을 찾지 못했어요. 지원금 선정 여부는 신청한 기관에서, "
-    "청약 당첨 여부는 청약홈에서 확인해 주세요."
-)
 SessionKey = tuple[int | None, int]
 
 
@@ -595,7 +596,9 @@ class YouthBot(discord.Client):
             await message.channel.send("조건과 정책 선택을 지웠어요. Discord의 대화 기록은 그대로 남아요.")
         elif intent in {"안녕", "안녕하세요", "시작", "처음으로", "도움말", "메뉴", "지원금", "청년지원금"}:
             await message.channel.send(embed=welcome_card(self.demo), view=DirectMenu(self))
-        elif "추천" in intent or intent in {"맞춤지원", "내조건", "조건변경", "정보입력"}:
+        elif intent in {"추천", "맞춤추천", "정책추천", "맞춤지원", "내조건", "조건변경", "정보입력"} or (
+            self.demo and "추천" in intent
+        ):
             session = self.sessions.find(key)
             if "추천" in intent and session and session.profile:
                 await self.ask(message, "recommend", text)
@@ -709,12 +712,26 @@ class YouthBot(discord.Client):
             if isinstance(event, discord.Interaction):
                 await event.edit_original_response(content=SESSION_EXPIRED)
             return
+        if response.status == "out_of_scope":
+            if isinstance(event, discord.Message):
+                await event.channel.send(OUT_OF_SCOPE)
+            else:
+                await event.edit_original_response(content=OUT_OF_SCOPE)
+                if private_chat:
+                    try:
+                        room = await event.user.create_dm()
+                        await room.send(OUT_OF_SCOPE)
+                    except discord.HTTPException:
+                        pass  # 서버의 비공개 응답은 이미 보냈다.
+            return
         view = None
-        detail = action != "recommend" and len(response.policies) == 1
+        recommendation = action == "recommend" or "match_notices" in response.used_tools
+        detail = not recommendation and len(response.policies) == 1
         if response.status == "success" and response.policies:
             if detail:
                 session.selected = policy or response.policies[0]
             else:
+                session.selected = None
                 session.results = response.policies
                 session.revision = uuid4().hex
                 view = ResultView(self, session)
@@ -722,7 +739,7 @@ class YouthBot(discord.Client):
             card = demo_detail(response.policies[0], question)
         else:
             card = render(response, demo=self.demo, detail=detail)
-        if key[0] is None and response.status in {"need_input", "out_of_scope", "empty"}:
+        if key[0] is None and response.status in {"need_input", "empty"}:
             view = DirectMenu(self)
         if isinstance(event, discord.Message):
             await event.channel.send(embed=card, view=view)
@@ -747,6 +764,26 @@ async def demo() -> None:
         for item in card.fields:
             print(item.name, item.value, sep="\n")
         print(card.footer.text, "\n")
+
+
+@contextmanager
+def bot_instance(token: str) -> Iterator[None]:
+    """같은 로컬 계정의 동일 봇은 미리보기와 일반 모드를 합쳐 한 번만 연결한다."""
+    identity = hashlib.sha256(token.split(".")[0].encode()).hexdigest()[:24]
+    path = Path(tempfile.gettempdir()) / f"sesac-discord-{identity}.lock"
+    # 파일 존재가 아닌 OS 잠금을 사용하므로 비정상 종료 후에도 다시 실행할 수 있다.
+    with path.open("a+b") as handle:
+        try:
+            if os.name == "nt":
+                import msvcrt
+                handle.seek(0)
+                msvcrt.locking(handle.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError as error:
+            raise RuntimeError("이미 같은 봇이 실행 중이거나 잠금을 얻을 수 없습니다. 기존 봇을 먼저 종료하세요.") from error
+        yield
 
 
 def main() -> None:
@@ -795,7 +832,11 @@ def main() -> None:
         backend, int(guild) if guild else None, dm_preview=args.dm_preview, welcome=args.welcome,
         launcher_channel=args.launcher_channel, post_launcher=args.post_launcher,
     )
-    client.run(token)
+    try:
+        with bot_instance(token):
+            client.run(token)
+    except RuntimeError as error:
+        parser.error(str(error))
 
 
 if __name__ == "__main__":
