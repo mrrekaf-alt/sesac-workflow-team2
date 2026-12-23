@@ -1,10 +1,33 @@
 {
-  "policy_id": "20261018005400213994",
+  "id": "youth_policy:20261018005400213994",
+  "source_api": "youth_policy",
+  "source_id": "20261018005400213994",
+  "duplicate_group_id": null,
   "title": "2026 청년수당 지원",
-  "collected_at": "2026-12-23T09:55:23.977436+09:00",
+  "provider_name": "서울특별시 미래청년기획관 청년정책담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "중위소득 150% 이하  ※ 단, 기초생활수급자 및 차상위계층 제외",
+  "housing_condition": null,
+  "target_condition": "동일 기간 정부 및 지자체 유사 사업 중복참여 금지",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013003\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043003\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "경제적 지원 및 성장 지원",
+  "support_content": "미취업 청년이 진로 탐색 및 목표 달성에 집중할 수 있도록 경제적 지원과 성장 지원을 통해 사회안전망 제공(매월 50만원×최대 6개월간 지급  ※ 생애 1회 지원)",
+  "application_period_raw": "20260527 ~ 20260529",
+  "application_start": "2026-05-27",
+  "application_end": "2026-05-29",
+  "application_method": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/youthConts.do?key=2310100061&sc_pbancSeCd=012&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200011&sc_qnaCtgryCd=004&sc_faqCtgryCd=005",
   "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213994",
-  "application_period": "20260527 ~ 20260529",
-  "end_date": "2026-05-29",
+  "last_updated": "2026-10-20 09:58:41",
+  "collected_at": "2026-12-23T09:55:23.977436+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261018005400213994\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"001\", \"bscPlanAsmtNo\": \"001\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 청년수당 지원\", \"plcyKywdNm\": null, \"plcyExplnCn\": \"경제적 지원 및 성장 지원\", \"lclsfNm\": null, \"mclsfNm\": null, \"plcySprtCn\": \"미취업 청년이 진로 탐색 및 목표 달성에 집중할 수 있도록 경제적 지원과 성장 지원을 통해 사회안전망 제공(매월 50만원×최대 6개월간 지급  ※ 생애 1회 지원)\", \"sprvsnInstCd\": \"6114550\", \"sprvsnInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114550\", \"operInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"청년몽땅정보통(youth.seoul.go.kr) 온라인 신청\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/youthConts.do?key=2310100061&sc_pbancSeCd=012&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200011&sc_qnaCtgryCd=004&sc_faqCtgryCd=005\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"2000\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"34\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043003\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"중위소득 150% 이하  ※ 단, 기초생활수급자 및 차상위계층 제외\", \"addAplyQlfcCndCn\": \"동일 기간 정부 및 지자체 유사 사업 중복참여 금지\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"56\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013003\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260527 ~ 20260529\", \"frstRegDt\": \"2026-10-18 19:14:18\", \"lastMdfcnDt\": \"2026-10-20 09:58:41\", \"sbizCd\": \"0014010\"}",
   "deadline_at": "2026-05-29T16:00:00+09:00",
   "evidence": [
     {
@@ -23,28 +46,6 @@
       "url": "https://youth.seoul.go.kr/atch/fileDown.do?cnncSn=2605220004&cnncTy=bbs&ordr=1",
       "page": 1,
       "parent_url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2605220004"
-    }
-  ],
-  "lookup": [
-    {
-      "url": "https://youth.seoul.go.kr",
-      "status": "근거 미확인"
-    },
-    {
-      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%88%98%EB%8B%B9&pageIndex=1",
-      "status": "근거 미확인"
-    },
-    {
-      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2605220004",
-      "status": "근거 미확인"
-    },
-    {
-      "url": "https://youth.seoul.go.kr/atch/fileDown.do?cnncSn=2605220004&cnncTy=bbs&ordr=1",
-      "status": "첨부 확인"
-    },
-    {
-      "url": "https://youth.seoul.go.kr/youthConts.do?key=2310100061&sc_pbancSeCd=012&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200011&sc_qnaCtgryCd=004&sc_faqCtgryCd=005",
-      "status": "근거 미확인"
     }
   ],
   "paragraphs": [
@@ -74,66 +75,26 @@
       "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213994"
     }
   ],
-  "api_record": {
-    "plcyNo": "20261018005400213994",
-    "bscPlanCycl": "2",
-    "bscPlanPlcyWayNo": "001",
-    "bscPlanFcsAsmtNo": "001",
-    "bscPlanAsmtNo": "001",
-    "pvsnInstGroupCd": "0054002",
-    "plcyPvsnMthdCd": "0042006",
-    "plcyAprvSttsCd": "0044002",
-    "plcyNm": "2026 청년수당 지원",
-    "plcyKywdNm": null,
-    "plcyExplnCn": "경제적 지원 및 성장 지원",
-    "lclsfNm": null,
-    "mclsfNm": null,
-    "plcySprtCn": "미취업 청년이 진로 탐색 및 목표 달성에 집중할 수 있도록 경제적 지원과 성장 지원을 통해 사회안전망 제공(매월 50만원×최대 6개월간 지급  ※ 생애 1회 지원)",
-    "sprvsnInstCd": "6114550",
-    "sprvsnInstCdNm": "서울특별시 미래청년기획관 청년정책담당관",
-    "sprvsnInstPicNm": "",
-    "operInstCd": "6114550",
-    "operInstCdNm": "서울특별시 미래청년기획관 청년정책담당관",
-    "operInstPicNm": "",
-    "sprtSclLmtYn": "N",
-    "aplyPrdSeCd": "0057001",
-    "bizPrdSeCd": "0056001",
-    "bizPrdBgngYmd": "20260101",
-    "bizPrdEndYmd": "20261231",
-    "bizPrdEtcCn": "",
-    "plcyAplyMthdCn": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
-    "srngMthdCn": "",
-    "aplyUrlAddr": "https://youth.seoul.go.kr/youthConts.do?key=2310100061&sc_pbancSeCd=012&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200011&sc_qnaCtgryCd=004&sc_faqCtgryCd=005",
-    "sbmsnDcmntCn": "",
-    "etcMttrCn": "",
-    "refUrlAddr1": "https://youth.seoul.go.kr",
-    "refUrlAddr2": "",
-    "sprtSclCnt": "2000",
-    "sprtArvlSeqYn": "N",
-    "sprtTrgtMinAge": "19",
-    "sprtTrgtMaxAge": "34",
-    "sprtTrgtAgeLmtYn": "N",
-    "mrgSttsCd": "0055003",
-    "earnCndSeCd": "0043003",
-    "earnMinAmt": "0",
-    "earnMaxAmt": "0",
-    "earnEtcCn": "중위소득 150% 이하  ※ 단, 기초생활수급자 및 차상위계층 제외",
-    "addAplyQlfcCndCn": "동일 기간 정부 및 지자체 유사 사업 중복참여 금지",
-    "ptcpPrpTrgtCn": "",
-    "inqCnt": "56",
-    "rgtrInstCd": "6110000",
-    "rgtrInstCdNm": "서울특별시",
-    "rgtrUpInstCd": "0000000",
-    "rgtrUpInstCdNm": "서울특별시",
-    "rgtrHghrkInstCd": "6110000",
-    "rgtrHghrkInstCdNm": "서울특별시",
-    "zipCd": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
-    "plcyMajorCd": "0011009",
-    "jobCd": "0013003",
-    "schoolCd": "0049010",
-    "aplyYmd": "20260527 ~ 20260529",
-    "frstRegDt": "2026-10-18 19:14:18",
-    "lastMdfcnDt": "2026-10-20 09:58:41",
-    "sbizCd": "0014010"
-  }
+  "lookup": [
+    {
+      "url": "https://youth.seoul.go.kr",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%88%98%EB%8B%B9&pageIndex=1",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2605220004",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/atch/fileDown.do?cnncSn=2605220004&cnncTy=bbs&ordr=1",
+      "status": "첨부 확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/youthConts.do?key=2310100061&sc_pbancSeCd=012&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200011&sc_qnaCtgryCd=004&sc_faqCtgryCd=005",
+      "status": "근거 미확인"
+    }
+  ]
 }

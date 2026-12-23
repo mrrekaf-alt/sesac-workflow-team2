@@ -305,12 +305,13 @@ def xml_record(node: ElementTree.Element) -> dict:
 def welfare_rows(key: str, args: argparse.Namespace) -> list[tuple[dict, dict]]:
     """복지로 목록을 고정 10건씩 읽고 요청 범위의 상세를 결합한다."""
     path, suffix = SERVICES[args.source]
-    def fetch(operation: str, params: dict) -> ElementTree.Element:
+    def fetch(operation: str, params: dict) -> tuple[ElementTree.Element, bytes]:
         """서비스 결과 코드를 확인한 XML만 반환한다."""
-        root = ElementTree.fromstring(request_data(WELFARE + path + operation + suffix, key, params))
+        raw = request_data(WELFARE + path + operation + suffix, key, params)
+        root = ElementTree.fromstring(raw)
         if root.findtext("resultCode") not in ("0", "00", "000", "0000"):
             raise ValueError("복지로 응답 오류")
-        return root
+        return root, raw
 
     offset = (args.page - 1) * args.size
     summaries = []
@@ -325,7 +326,7 @@ def welfare_rows(key: str, args: argparse.Namespace) -> list[tuple[dict, dict]]:
                 params["ctpvNm"] = "서울특별시"
             if args.keyword:
                 params["searchWrd"] = args.keyword
-            root = fetch("list", params)
+            root, _ = fetch("list", params)
             items = root.findall("servList")
             summaries.extend(xml_record(item) for pos, item in enumerate(items, index * 10)
                              if offset <= pos < offset + args.size)
@@ -333,7 +334,9 @@ def welfare_rows(key: str, args: argparse.Namespace) -> list[tuple[dict, dict]]:
                 break
     result = []
     for row in summaries:
-        detail = xml_record(fetch("detailed", {"servId": row["servId"], "callTp": "D"}))
+        node, raw = fetch("detailed", {"servId": row["servId"], "callTp": "D"})
+        detail = xml_record(node)
+        detail["_raw_xml"] = raw.decode("utf-8-sig")
         if detail.get("servId") != row["servId"]:
             raise ValueError("복지로 목록·상세 ID 불일치")
         result.append((row, detail))
@@ -391,9 +394,85 @@ def public_record(source: str, summary: dict, detail: dict) -> dict:
     return record
 
 
+SOURCE_NAMES = {"youth": "youth_policy", "gov24": "gov24_benefit",
+                "local": "bokji_local", "central": "bokji_central"}
+
+
+def team_record(source: str, record: dict) -> dict:
+    """수집 결과를 팀 공통 구조로 변환하고 마감 근거와 검색 문단을 보존한다."""
+    payload = record["api_record"]
+    row = payload if source == "youth" else {
+        **payload["list"], **{k: v for k, v in payload["detail"].items() if v}}
+    sections = {p["section"]: p["text"] for p in record["paragraphs"]}
+    source_api = SOURCE_NAMES[source]
+    source_id = str(record["policy_id"])
+    target = sections.get("지원 대상") or row.get("addAplyQlfcCndCn") or None
+    selection = sections.get("선정 기준")
+    conditions = "\n".join(filter(None, [target, selection]))
+
+    def excerpts(pattern: str) -> str | None:
+        """조건 키워드를 포함한 원문 행을 그대로 반환한다."""
+        return "\n".join(line for line in conditions.splitlines() if re.search(pattern, line)) or None
+
+    age_min = age_max = None
+    if source == "youth" and row.get("sprtTrgtAgeLmtYn") == "Y":
+        bounds = [row.get("sprtTrgtMinAge"), row.get("sprtTrgtMaxAge")]
+        age_min, age_max = [int(v) if str(v).isdigit() else None for v in bounds]
+    elif target:
+        # 대상 첫 줄에 하나의 명시적인 범위가 있는 경우만 숫자로 옮긴다.
+        age = re.match(r"^[○ㅇ•\s]*(?:연령\s*:\s*)?(?:만\s*)?(\d{1,2})\s*세?\s*(?:이상\s*)?[~∼～]\s*(?:만\s*)?(\d{1,2})\s*세", target)
+        if age:
+            age_min, age_max = map(int, age.groups())
+        else:
+            upper = re.match(r"^[○ㅇ•\s]*만\s*(\d{1,2})\s*세\s*이하", target)
+            age_max = int(upper[1]) if upper else None
+
+    period = record.get("application_period")
+    start_date = None
+    end_date = record.get("end_date")
+    if end_date and period:
+        match = re.match(r"\s*(20\d{2})[./-]?(\d{1,2})[./-]?(\d{1,2})", period)
+        if match:
+            start_date = date(*map(int, match.groups())).isoformat()
+    codes = {k: row[k] for k in ("jobCd", "schoolCd", "earnCndSeCd", "mrgSttsCd", "plcyMajorCd",
+             "sbizCd", "sprtTrgtAgeLmtYn", "lifeArray", "trgterIndvdlArray", "intrsThemaArray")
+             if row.get(k)}
+    region = row.get("ctpvNm") or None
+    district = row.get("sggNm") or None
+    if source == "gov24" and (area := re.fullmatch(r"(서울특별시)(?: ([가-힣]+구))?", row.get("소관기관명", ""))):
+        region, district = area.groups()
+    region_code = row.get("zipCd") or None
+    if region_code and all(re.fullmatch(r"11\d{3}", c.strip()) for c in region_code.split(",") if c.strip()):
+        region = "서울특별시"
+    application_url = row.get("aplyUrlAddr") or row.get("온라인신청사이트URL")
+    return {
+        "id": f"{source_api}:{source_id}", "source_api": source_api, "source_id": source_id,
+        "duplicate_group_id": None, "title": record["title"],
+        "provider_name": row.get("sprvsnInstCdNm") or sections.get("담당 기관"),
+        "region": region, "district": district, "region_code": region_code,
+        "target_age_min": age_min, "target_age_max": age_max,
+        "employment_condition": excerpts("취업|재직|근로|사업자등록|구직"),
+        "income_condition": row.get("earnEtcCn") or excerpts("소득|건강보험료"),
+        "housing_condition": excerpts("무주택|임차|월세|전세|거주 형태"),
+        "target_condition": target, "selection_criteria": selection,
+        "condition_codes_json": json.dumps(codes, ensure_ascii=False) if codes else None,
+        "description": sections.get("사업 설명") or row.get("서비스목적요약") or None,
+        "support_content": sections.get("지원 내용"), "application_period_raw": period,
+        "application_start": start_date, "application_end": end_date,
+        "application_method": sections.get("신청 방법"), "required_documents": sections.get("제출 서류"),
+        "application_url": application_url or None, "source_url": record["source_url"],
+        "last_updated": row.get("lastMdfcnDt") or row.get("수정일시") or row.get("lastModYmd") or None,
+        "collected_at": record["collected_at"],
+        "raw_payload": row.get("_raw_xml") or json.dumps(payload, ensure_ascii=False),
+        "deadline_at": record["deadline_at"], "evidence": record["evidence"],
+        "paragraphs": record["paragraphs"], "lookup": record["lookup"],
+    }
+
+
 def save_record(source: str, record: dict) -> None:
     """출처별 폴더에서 같은 서비스 ID의 문서를 원자적으로 교체한다."""
-    identifier = record["policy_id"]
+    record = team_record(source, record)
+    identifier = record["source_id"]
     if not re.fullmatch(r"[a-zA-Z0-9_-]+", identifier):
         raise ValueError("잘못된 서비스 ID")
     folder = ROOT / "data/docs" / source
