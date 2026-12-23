@@ -130,8 +130,8 @@ flowchart TD
 
 | GitHub 사용자 이름 | 맡은 기능 | 브랜치 이름 | 만드는 파일 |
 | --- | --- | --- | --- |
-| lyw24lyw | API 4종 수집·정제, DB, 조건·기한 도구 | `feat/data` | `ingest.py`, `db.py`, `tools.py` |
-| Minx-0x793 | 임베딩, RAG 검색·검증, 답변 생성, 그래프 | `feat/rag` | `rag.py`, `graph.py`, `prompts.py` |
+| Minx-0x793 | API 4종 수집·정제, DB, 조건·기한 도구 | `feat/data` | `ingest.py`, `db.py`, `tools.py` |
+| lyw24lyw | 임베딩, RAG 검색·검증, 답변 생성, 그래프 | `feat/rag` | `rag.py`, `graph.py`, `prompts.py` |
 | mrrekaf-alt | Discord 입력·응답, 세션, 백엔드 연동·배포 | `feat/discord` | `bot.py`, `schema.py`, `Dockerfile` |
 
 **공동 일정** — 구조·형식·API 합의 30분 → 역할별 병렬 개발 2~3시간 → 데이터 수집부터 Discord 응답까지 통합 1시간 → 실제 질문 테스트·오류 수정·발표 준비 1~2시간.
