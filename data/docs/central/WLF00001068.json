@@ -1,13 +1,35 @@
 {
-  "policy_id": "WLF00001068",
+  "id": "bokji_central:WLF00001068",
+  "source_api": "bokji_central",
+  "source_id": "WLF00001068",
+  "duplicate_group_id": null,
   "title": "한부모가족 아동양육비 지원",
-  "collected_at": "2026-12-23T10:04:30.794777+09:00",
+  "provider_name": "성평등가족부 가족지원과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "자립촉진수당 : 취업, 학업 등 자립활동에 참여하는 청소년한부모",
+  "income_condition": "아동양육비 : 지원대상자로 결정된 저소득 한부모가구의 18세 미만의 아동* 단, 고등학교 이하 재학(고3 12월까지) 중인 경우 22세 미만 자녀\n생활보조금 : 한부모가족 복지시설에 입소한 저소득 한부모가족(조손가족 포함)\n아동양육비 : 지원대상자로 결정된 저소득 청소년한부모의 자녀\n'한부모가족'의 소득인정액 기준은 다음과 같습니다\n복지급여 : 기준 중위소득 65% 이하 한부모 및 조손가족\n한부모가족증명서 발급 : 기준 중위소득 65% 이하 한부모 및 조손가족 (비급여)\n(참고) 청소년한부모'의 소득인정액 기준은 다음과 같습니다.\n복지급여 : 기준중위소득 65% 이하 청소년한부모\n한부모가족증명서 발급(비급여) : 기준중위소득 72% 이하",
+  "housing_condition": null,
+  "target_condition": "'한부모가족'의 서비스별 지원대상은 다음과 같습니다.\n아동양육비 : 지원대상자로 결정된 저소득 한부모가구의 18세 미만의 아동* 단, 고등학교 이하 재학(고3 12월까지) 중인 경우 22세 미만 자녀\n추가아동양육비 : ① 조손가족 및 35세 이상 미혼 한부모가족의 5세 이하 자녀 ② 25~34세 이하 청년 한부모가족의 18세 미만 자녀\n학용품비 : 한부모가족(조손가족 포함)의 초등학생, 중학생 및 고등학생 자녀\n생활보조금 : 한부모가족 복지시설에 입소한 저소득 한부모가족(조손가족 포함)\n(참고) '청소년한부모'의 서비스별 지원대상은 다음과 같습니다.\n아동양육비 : 지원대상자로 결정된 저소득 청소년한부모의 자녀\n자립촉진수당 : 취업, 학업 등 자립활동에 참여하는 청소년한부모\n검정고시 등 학습지원 : 검정고시를 준비하거나 중·고등학교에 재학중인 청소년한부모",
+  "selection_criteria": "'한부모가족'의 소득인정액 기준은 다음과 같습니다\n복지급여 : 기준 중위소득 65% 이하 한부모 및 조손가족\n한부모가족증명서 발급 : 기준 중위소득 65% 이하 한부모 및 조손가족 (비급여)\n(참고) 청소년한부모'의 소득인정액 기준은 다음과 같습니다.\n복지급여 : 기준중위소득 65% 이하 청소년한부모\n한부모가족증명서 발급(비급여) : 기준중위소득 72% 이하",
+  "condition_codes_json": "{\"trgterIndvdlArray\": \"한부모·조손\", \"intrsThemaArray\": \"생활지원, 보육, 교육\"}",
+  "description": "저소득 한부모가족 및 조손가족이 가족의 기능을 유지하고 안정된 생활을 할 수 있도록 아동 양육비를 지원합니다.",
+  "support_content": "'한부모가족'의 아동양육비 등 지원내용은 다음과 같습니다.\n(아동양육비) 저소득 한부모가족의 18세 미만 자녀 1인당 월 23만원 지급합니다. * 단, 고등학교 이하 재학(고3 12월까지) 중인 경우 22세 미만 자녀\n(추가아동양육비)\n- 조손가족 및 35세 이상 미혼 한부모가족의 5세 이하 아동 1인당 월 10만원 - 25세 이상 34세 이하 청년 한부모가족의 18세 미만 아동 1인당 월 10만원\n(학용품비) 한부모가족(조손가족 포함)의 초등학생, 중학생 및 고등학생 자녀 1인당 연 10만원의 학용품비 지원합니다.\n(생활보조금) 한부모가족 복지시설에 입소한 저소득 한부모가족(조손가족 포함)에 대해 가구당 월 10만원 지원합니다.\n(참고) '청소년한부모 자립지원'의 지원내용은 다음과 같습니다.\n(아동양육비) 저소득 청소년한부모 자녀 1인당 월 37만원 지원 * 0~1세 자녀는 1인당 월 40만원 지원\n(자립촉진수당) 취업, 학업 등 자립활동에 참여하는 청소년한부모 대상 가구당 월 10만원씩 지원\n(검정고시 등 학습지원) 검정고시 학습비(학원비,교재비), 학용품비 등 지원",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 읍면동 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\n담당 시/군/구청 또는 시군구에서 조사 및 심사\n담당 시/군/구청 또는 시군구에서 보장 결정\n이의가 있을 경우, 담당 시/군/구청 또는 시군구에 이의 신청 접수\n담당 시/군/구청 또는 시군구에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
   "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001068&wlfareInfoReldBztpCd=01",
-  "application_period": null,
-  "end_date": null,
+  "last_updated": null,
+  "collected_at": "2026-12-23T10:04:30.794777+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"1000983\", \"intrsThemaArray\": \"생활지원,보육,교육\", \"jurMnofNm\": \"성평등가족부\", \"jurOrgNm\": \"가족지원과\", \"onapPsbltYn\": \"Y\", \"rprsCtadr\": \"1577-4206\", \"servDgst\": \"저소득 한부모가족 및 조손가족이 가족의 기능을 유지하고 안정된 생활을 할 수 있도록 아동 양육비를 지원합니다.\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001068&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00001068\", \"servNm\": \"한부모가족 아동양육비 지원\", \"sprtCycNm\": \"월\", \"srvPvsnNm\": \"현금지급\", \"svcfrstRegTs\": \"20210903\", \"trgterIndvdlArray\": \"한부모·조손\"}, \"detail\": {\"servId\": \"WLF00001068\", \"servNm\": \"한부모가족 아동양육비 지원\", \"jurMnofNm\": \"성평등가족부 가족지원과\", \"tgtrDtlCn\": \"'한부모가족'의 서비스별 지원대상은 다음과 같습니다.\\r아동양육비 : 지원대상자로 결정된 저소득 한부모가구의 18세 미만의 아동* 단, 고등학교 이하 재학(고3 12월까지) 중인 경우 22세 미만 자녀\\r추가아동양육비 : &#9312; 조손가족 및 35세 이상 미혼 한부모가족의 5세 이하 자녀 &#9313; 25~34세 이하 청년 한부모가족의 18세 미만 자녀\\r학용품비 : 한부모가족(조손가족 포함)의 초등학생, 중학생 및 고등학생 자녀\\r생활보조금 : 한부모가족 복지시설에 입소한 저소득 한부모가족(조손가족 포함)\\r(참고) '청소년한부모'의 서비스별 지원대상은 다음과 같습니다.\\r아동양육비 : 지원대상자로 결정된 저소득 청소년한부모의 자녀\\r자립촉진수당 : 취업, 학업 등 자립활동에 참여하는 청소년한부모\\r검정고시 등 학습지원 : 검정고시를 준비하거나 중·고등학교에 재학중인 청소년한부모\", \"slctCritCn\": \"'한부모가족'의 소득인정액 기준은 다음과 같습니다\\r복지급여 : 기준 중위소득 65% 이하 한부모 및 조손가족\\r한부모가족증명서 발급 : 기준 중위소득 65% 이하 한부모 및 조손가족 (비급여)\\r(참고) 청소년한부모'의 소득인정액 기준은 다음과 같습니다.\\r복지급여 : 기준중위소득 65% 이하 청소년한부모\\r한부모가족증명서 발급(비급여) : 기준중위소득 72% 이하\", \"alwServCn\": \"'한부모가족'의 아동양육비 등 지원내용은 다음과 같습니다.\\r(아동양육비) 저소득 한부모가족의 18세 미만 자녀 1인당 월 23만원 지급합니다. * 단, 고등학교 이하 재학(고3 12월까지) 중인 경우 22세 미만 자녀\\r(추가아동양육비)\\r - 조손가족 및 35세 이상 미혼 한부모가족의 5세 이하 아동 1인당 월 10만원 - 25세 이상 34세 이하 청년 한부모가족의 18세 미만 아동 1인당 월 10만원\\r(학용품비) 한부모가족(조손가족 포함)의 초등학생, 중학생 및 고등학생 자녀 1인당 연 10만원의 학용품비 지원합니다.\\r(생활보조금) 한부모가족 복지시설에 입소한 저소득 한부모가족(조손가족 포함)에 대해 가구당 월 10만원 지원합니다.\\r(참고) '청소년한부모 자립지원'의 지원내용은 다음과 같습니다. \\r(아동양육비) 저소득 청소년한부모 자녀 1인당 월 37만원 지원 * 0~1세 자녀는 1인당 월 40만원 지원\\r(자립촉진수당) 취업, 학업 등 자립활동에 참여하는 청소년한부모 대상 가구당 월 10만원씩 지원\\r(검정고시 등 학습지원) 검정고시 학습비(학원비,교재비), 학용품비 등 지원\", \"crtrYr\": \"2026\", \"rprsCtadr\": \"1577-4206\", \"wlfareInfoOutlCn\": \"저소득 한부모가족 및 조손가족이 가족의 기능을 유지하고 안정된 생활을 할 수 있도록 아동 양육비를 지원합니다.\", \"sprtCycNm\": \"월\", \"srvPvsnNm\": \"현금지급\", \"trgterIndvdlArray\": \"한부모·조손\", \"intrsThemaArray\": \"생활지원, 보육, 교육\", \"applmetList\": [{\"servSeCode\": \"070\", \"servSeDetailLink\": \"거주지 읍/면/동 주민센터, 읍면동 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\", \"servSeDetailNm\": \"신청기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 시군구에서 조사 및 심사\", \"servSeDetailNm\": \"조사기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 시군구에서 보장 결정\", \"servSeDetailNm\": \"결정기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"이의가 있을 경우, 담당 시/군/구청 또는 시군구에 이의 신청 접수\", \"servSeDetailNm\": \"이의신청접수기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 시군구에서 대상자에게 서비스 제공\", \"servSeDetailNm\": \"지급기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 시군구에서 서비스 제공 이후 대상자의 상황 관리\", \"servSeDetailNm\": \"사후관리기관목록\"}], \"inqplCtadrList\": [{\"servSeCode\": \"010\", \"servSeDetailLink\": \"1577-4206\", \"servSeDetailNm\": \"가족상담전화\"}, {\"servSeCode\": \"010\", \"servSeDetailLink\": \"02-2100-6000\", \"servSeDetailNm\": \"성평등가족부\"}], \"inqplHmpgReldList\": [{\"servSeCode\": \"020\", \"servSeDetailLink\": \"http://www.mogef.go.kr\", \"servSeDetailNm\": \"성평등가족부\"}], \"basfrmList\": [{\"servSeCode\": \"040\", \"servSeDetailLink\": \"https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230206UUWBM1104080019961534&atcflSn=1\", \"servSeDetailNm\": \"[별지 1의3] 금융정보 등(금융ㆍ신용ㆍ보험정보) 제공 동의서.hwpx\"}, {\"servSeCode\": \"040\", \"servSeDetailLink\": \"https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=1035GOWF16GOWF161035&atcflSn=1\", \"servSeDetailNm\": \"[별지 1의2] 소득·재산 신고서(신규¸ 변경)(사회보장급여 관련 공통서식에 관한 고시).hwp\"}, {\"servSeCode\": \"040\", \"servSeDetailLink\": \"https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230104UUWBM1008450015644756&atcflSn=1\", \"servSeDetailNm\": \"사회보장급여 신청(변경)서.hwpx\"}, {\"servSeCode\": \"040\", \"servSeDetailLink\": \"https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260326UUWBM1105100182286160&atcflSn=1\", \"servSeDetailNm\": \"2026년 한부모가족지원사업 안내 지침.pdf\"}, {\"servSeCode\": \"040\", \"servSeDetailLink\": \"https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230206UUWBM1105510019961941&atcflSn=1\", \"servSeDetailNm\": \"(서식) 청소년 한부모 자립지원 제공 신청서.hwp\"}], \"baslawList\": [{\"servSeCode\": \"030\", \"servSeDetailNm\": \"한부모가족지원법 시행령\"}, {\"servSeCode\": \"030\", \"servSeDetailNm\": \"한부모가족지원법\"}], \"resultCode\": \"0\", \"resultMessage\": \"SUCCESS\"}}",
   "deadline_at": null,
   "evidence": [],
-  "lookup": [],
   "paragraphs": [
     {
       "section": "사업 설명",
@@ -40,127 +62,5 @@
       "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001068&wlfareInfoReldBztpCd=01"
     }
   ],
-  "api_record": {
-    "list": {
-      "inqNum": "1000983",
-      "intrsThemaArray": "생활지원,보육,교육",
-      "jurMnofNm": "성평등가족부",
-      "jurOrgNm": "가족지원과",
-      "onapPsbltYn": "Y",
-      "rprsCtadr": "1577-4206",
-      "servDgst": "저소득 한부모가족 및 조손가족이 가족의 기능을 유지하고 안정된 생활을 할 수 있도록 아동 양육비를 지원합니다.",
-      "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001068&wlfareInfoReldBztpCd=01",
-      "servId": "WLF00001068",
-      "servNm": "한부모가족 아동양육비 지원",
-      "sprtCycNm": "월",
-      "srvPvsnNm": "현금지급",
-      "svcfrstRegTs": "20210903",
-      "trgterIndvdlArray": "한부모·조손"
-    },
-    "detail": {
-      "servId": "WLF00001068",
-      "servNm": "한부모가족 아동양육비 지원",
-      "jurMnofNm": "성평등가족부 가족지원과",
-      "tgtrDtlCn": "'한부모가족'의 서비스별 지원대상은 다음과 같습니다.\r아동양육비 : 지원대상자로 결정된 저소득 한부모가구의 18세 미만의 아동* 단, 고등학교 이하 재학(고3 12월까지) 중인 경우 22세 미만 자녀\r추가아동양육비 : &#9312; 조손가족 및 35세 이상 미혼 한부모가족의 5세 이하 자녀 &#9313; 25~34세 이하 청년 한부모가족의 18세 미만 자녀\r학용품비 : 한부모가족(조손가족 포함)의 초등학생, 중학생 및 고등학생 자녀\r생활보조금 : 한부모가족 복지시설에 입소한 저소득 한부모가족(조손가족 포함)\r(참고) '청소년한부모'의 서비스별 지원대상은 다음과 같습니다.\r아동양육비 : 지원대상자로 결정된 저소득 청소년한부모의 자녀\r자립촉진수당 : 취업, 학업 등 자립활동에 참여하는 청소년한부모\r검정고시 등 학습지원 : 검정고시를 준비하거나 중·고등학교에 재학중인 청소년한부모",
-      "slctCritCn": "'한부모가족'의 소득인정액 기준은 다음과 같습니다\r복지급여 : 기준 중위소득 65% 이하 한부모 및 조손가족\r한부모가족증명서 발급 : 기준 중위소득 65% 이하 한부모 및 조손가족 (비급여)\r(참고) 청소년한부모'의 소득인정액 기준은 다음과 같습니다.\r복지급여 : 기준중위소득 65% 이하 청소년한부모\r한부모가족증명서 발급(비급여) : 기준중위소득 72% 이하",
-      "alwServCn": "'한부모가족'의 아동양육비 등 지원내용은 다음과 같습니다.\r(아동양육비) 저소득 한부모가족의 18세 미만 자녀 1인당 월 23만원 지급합니다. * 단, 고등학교 이하 재학(고3 12월까지) 중인 경우 22세 미만 자녀\r(추가아동양육비)\r - 조손가족 및 35세 이상 미혼 한부모가족의 5세 이하 아동 1인당 월 10만원 - 25세 이상 34세 이하 청년 한부모가족의 18세 미만 아동 1인당 월 10만원\r(학용품비) 한부모가족(조손가족 포함)의 초등학생, 중학생 및 고등학생 자녀 1인당 연 10만원의 학용품비 지원합니다.\r(생활보조금) 한부모가족 복지시설에 입소한 저소득 한부모가족(조손가족 포함)에 대해 가구당 월 10만원 지원합니다.\r(참고) '청소년한부모 자립지원'의 지원내용은 다음과 같습니다. \r(아동양육비) 저소득 청소년한부모 자녀 1인당 월 37만원 지원 * 0~1세 자녀는 1인당 월 40만원 지원\r(자립촉진수당) 취업, 학업 등 자립활동에 참여하는 청소년한부모 대상 가구당 월 10만원씩 지원\r(검정고시 등 학습지원) 검정고시 학습비(학원비,교재비), 학용품비 등 지원",
-      "crtrYr": "2026",
-      "rprsCtadr": "1577-4206",
-      "wlfareInfoOutlCn": "저소득 한부모가족 및 조손가족이 가족의 기능을 유지하고 안정된 생활을 할 수 있도록 아동 양육비를 지원합니다.",
-      "sprtCycNm": "월",
-      "srvPvsnNm": "현금지급",
-      "trgterIndvdlArray": "한부모·조손",
-      "intrsThemaArray": "생활지원, 보육, 교육",
-      "applmetList": [
-        {
-          "servSeCode": "070",
-          "servSeDetailLink": "거주지 읍/면/동 주민센터, 읍면동 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’",
-          "servSeDetailNm": "신청기관연락처목록"
-        },
-        {
-          "servSeCode": "070",
-          "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 조사 및 심사",
-          "servSeDetailNm": "조사기관연락처목록"
-        },
-        {
-          "servSeCode": "070",
-          "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 보장 결정",
-          "servSeDetailNm": "결정기관연락처목록"
-        },
-        {
-          "servSeCode": "070",
-          "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 시군구에 이의 신청 접수",
-          "servSeDetailNm": "이의신청접수기관연락처목록"
-        },
-        {
-          "servSeCode": "070",
-          "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 대상자에게 서비스 제공",
-          "servSeDetailNm": "지급기관연락처목록"
-        },
-        {
-          "servSeCode": "070",
-          "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 서비스 제공 이후 대상자의 상황 관리",
-          "servSeDetailNm": "사후관리기관목록"
-        }
-      ],
-      "inqplCtadrList": [
-        {
-          "servSeCode": "010",
-          "servSeDetailLink": "1577-4206",
-          "servSeDetailNm": "가족상담전화"
-        },
-        {
-          "servSeCode": "010",
-          "servSeDetailLink": "02-2100-6000",
-          "servSeDetailNm": "성평등가족부"
-        }
-      ],
-      "inqplHmpgReldList": [
-        {
-          "servSeCode": "020",
-          "servSeDetailLink": "http://www.mogef.go.kr",
-          "servSeDetailNm": "성평등가족부"
-        }
-      ],
-      "basfrmList": [
-        {
-          "servSeCode": "040",
-          "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230206UUWBM1104080019961534&atcflSn=1",
-          "servSeDetailNm": "[별지 1의3] 금융정보 등(금융ㆍ신용ㆍ보험정보) 제공 동의서.hwpx"
-        },
-        {
-          "servSeCode": "040",
-          "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=1035GOWF16GOWF161035&atcflSn=1",
-          "servSeDetailNm": "[별지 1의2] 소득·재산 신고서(신규¸ 변경)(사회보장급여 관련 공통서식에 관한 고시).hwp"
-        },
-        {
-          "servSeCode": "040",
-          "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230104UUWBM1008450015644756&atcflSn=1",
-          "servSeDetailNm": "사회보장급여 신청(변경)서.hwpx"
-        },
-        {
-          "servSeCode": "040",
-          "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260326UUWBM1105100182286160&atcflSn=1",
-          "servSeDetailNm": "2026년 한부모가족지원사업 안내 지침.pdf"
-        },
-        {
-          "servSeCode": "040",
-          "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230206UUWBM1105510019961941&atcflSn=1",
-          "servSeDetailNm": "(서식) 청소년 한부모 자립지원 제공 신청서.hwp"
-        }
-      ],
-      "baslawList": [
-        {
-          "servSeCode": "030",
-          "servSeDetailNm": "한부모가족지원법 시행령"
-        },
-        {
-          "servSeCode": "030",
-          "servSeDetailNm": "한부모가족지원법"
-        }
-      ],
-      "resultCode": "0",
-      "resultMessage": "SUCCESS"
-    }
-  }
+  "lookup": []
 }

@@ -1,30 +1,39 @@
 {
-  "policy_id": "20260618005400213241",
+  "id": "youth_policy:20260618005400213241",
+  "source_api": "youth_policy",
+  "source_id": "20260618005400213241",
+  "duplicate_group_id": null,
   "title": "2026 청년 부동산 중개보수 및 이사비 지원사업",
-  "collected_at": "2026-12-23T09:57:06.247069+09:00",
+  "provider_name": "서울특별시 주택실 주택정책관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": null,
+  "income_condition": "중위소득 150% 이하",
+  "housing_condition": "거래금액 2억원 이하 무주택 임차가구",
+  "target_condition": "거래금액 2억원 이하 무주택 임차가구",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043003\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "최대 40만원 실비 지원(중개보수, 이사비)   ※ 생애 1회",
+  "support_content": "주거비 부담이 높은 서울 청년의 주거 안전망 강화 추진",
+  "application_period_raw": "20260818 ~ 20260831",
+  "application_start": "2026-08-18",
+  "application_end": "2026-08-31",
+  "application_method": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/youthConts.do?key=2310100044&sc_pbancSeCd=015&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200013&sc_qnaCtgryCd=002&sc_faqCtgryCd=003",
   "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260618005400213241",
-  "application_period": "20260818 ~ 20260831",
-  "end_date": "2026-08-31",
+  "last_updated": "2026-10-22 09:50:13",
+  "collected_at": "2026-12-23T09:57:06.247069+09:00",
+  "raw_payload": "{\"plcyNo\": \"20260618005400213241\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"003\", \"bscPlanFcsAsmtNo\": \"009\", \"bscPlanAsmtNo\": \"031\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 청년 부동산 중개보수 및 이사비 지원사업\", \"plcyKywdNm\": null, \"plcyExplnCn\": \"최대 40만원 실비 지원(중개보수, 이사비)   ※ 생애 1회\", \"lclsfNm\": null, \"mclsfNm\": null, \"plcySprtCn\": \"주거비 부담이 높은 서울 청년의 주거 안전망 강화 추진\", \"sprvsnInstCd\": \"6114630\", \"sprvsnInstCdNm\": \"서울특별시 주택실 주택정책관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114630\", \"operInstCdNm\": \"서울특별시 주택실 주택정책관\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"청년몽땅정보통(youth.seoul.go.kr) 온라인 신청\", \"srngMthdCn\": \"청년몽땅정보통 마이페이지 및 공지사항 안내, 문자 발송\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/youthConts.do?key=2310100044&sc_pbancSeCd=015&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200013&sc_qnaCtgryCd=002&sc_faqCtgryCd=003\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"8000\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043003\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"중위소득 150% 이하\", \"addAplyQlfcCndCn\": \"거래금액 2억원 이하 무주택 임차가구\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"7314\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260818 ~ 20260831\", \"frstRegDt\": \"2026-06-18 16:40:01\", \"lastMdfcnDt\": \"2026-10-22 09:50:13\", \"sbizCd\": \"0014010\"}",
   "deadline_at": "2026-08-31T18:00:00+09:00",
   "evidence": [
     {
       "deadline_at": "2026-08-31T18:00:00+09:00",
       "quote": "신청기간 2026. 8. 18.(화) 10:00 ~ 2026. 8. 31.(월) 18:00",
       "url": "https://youth.seoul.go.kr/youthConts.do?key=2310100044&sc_pbancSeCd=015&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200013&sc_qnaCtgryCd=002&sc_faqCtgryCd=003"
-    }
-  ],
-  "lookup": [
-    {
-      "url": "https://youth.seoul.go.kr",
-      "status": "근거 미확인"
-    },
-    {
-      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%A4%91%EA%B0%9C%EB%B3%B4%EC%88%98&pageIndex=1",
-      "status": "근거 미확인"
-    },
-    {
-      "url": "https://youth.seoul.go.kr/youthConts.do?key=2310100044&sc_pbancSeCd=015&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200013&sc_qnaCtgryCd=002&sc_faqCtgryCd=003",
-      "status": "본문 시각 확인"
     }
   ],
   "paragraphs": [
@@ -54,66 +63,18 @@
       "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260618005400213241"
     }
   ],
-  "api_record": {
-    "plcyNo": "20260618005400213241",
-    "bscPlanCycl": "2",
-    "bscPlanPlcyWayNo": "003",
-    "bscPlanFcsAsmtNo": "009",
-    "bscPlanAsmtNo": "031",
-    "pvsnInstGroupCd": "0054002",
-    "plcyPvsnMthdCd": "0042006",
-    "plcyAprvSttsCd": "0044002",
-    "plcyNm": "2026 청년 부동산 중개보수 및 이사비 지원사업",
-    "plcyKywdNm": null,
-    "plcyExplnCn": "최대 40만원 실비 지원(중개보수, 이사비)   ※ 생애 1회",
-    "lclsfNm": null,
-    "mclsfNm": null,
-    "plcySprtCn": "주거비 부담이 높은 서울 청년의 주거 안전망 강화 추진",
-    "sprvsnInstCd": "6114630",
-    "sprvsnInstCdNm": "서울특별시 주택실 주택정책관",
-    "sprvsnInstPicNm": "",
-    "operInstCd": "6114630",
-    "operInstCdNm": "서울특별시 주택실 주택정책관",
-    "operInstPicNm": "",
-    "sprtSclLmtYn": "Y",
-    "aplyPrdSeCd": "0057001",
-    "bizPrdSeCd": "0056001",
-    "bizPrdBgngYmd": "20260101",
-    "bizPrdEndYmd": "20261231",
-    "bizPrdEtcCn": "",
-    "plcyAplyMthdCn": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
-    "srngMthdCn": "청년몽땅정보통 마이페이지 및 공지사항 안내, 문자 발송",
-    "aplyUrlAddr": "https://youth.seoul.go.kr/youthConts.do?key=2310100044&sc_pbancSeCd=015&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200013&sc_qnaCtgryCd=002&sc_faqCtgryCd=003",
-    "sbmsnDcmntCn": "",
-    "etcMttrCn": "",
-    "refUrlAddr1": "https://youth.seoul.go.kr",
-    "refUrlAddr2": "",
-    "sprtSclCnt": "8000",
-    "sprtArvlSeqYn": "N",
-    "sprtTrgtMinAge": "19",
-    "sprtTrgtMaxAge": "39",
-    "sprtTrgtAgeLmtYn": "Y",
-    "mrgSttsCd": "0055003",
-    "earnCndSeCd": "0043003",
-    "earnMinAmt": "0",
-    "earnMaxAmt": "0",
-    "earnEtcCn": "중위소득 150% 이하",
-    "addAplyQlfcCndCn": "거래금액 2억원 이하 무주택 임차가구",
-    "ptcpPrpTrgtCn": "",
-    "inqCnt": "7314",
-    "rgtrInstCd": "1100000",
-    "rgtrInstCdNm": "서울특별시",
-    "rgtrUpInstCd": "",
-    "rgtrUpInstCdNm": "",
-    "rgtrHghrkInstCd": "",
-    "rgtrHghrkInstCdNm": "",
-    "zipCd": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
-    "plcyMajorCd": "0011009",
-    "jobCd": "0013010",
-    "schoolCd": "0049010",
-    "aplyYmd": "20260818 ~ 20260831",
-    "frstRegDt": "2026-06-18 16:40:01",
-    "lastMdfcnDt": "2026-10-22 09:50:13",
-    "sbizCd": "0014010"
-  }
+  "lookup": [
+    {
+      "url": "https://youth.seoul.go.kr",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%A4%91%EA%B0%9C%EB%B3%B4%EC%88%98&pageIndex=1",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/youthConts.do?key=2310100044&sc_pbancSeCd=015&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200013&sc_qnaCtgryCd=002&sc_faqCtgryCd=003",
+      "status": "본문 시각 확인"
+    }
+  ]
 }

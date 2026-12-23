@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20261126005400214897",
+  "source_api": "youth_policy",
+  "source_id": "20261126005400214897",
+  "duplicate_group_id": null,
+  "title": "2026년 청년성장프로젝트 지원사업(청년 일자리스테이션 광산)",
+  "provider_name": "전남광주통합특별시",
+  "region": null,
+  "district": null,
+  "region_code": "12330",
+  "target_age_min": 15,
+  "target_age_max": 40,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "미취업청년 등에게 청년 친화적 인프라와 맞춤형 프로그램(문화예술기반)을 지원합니다.",
+  "support_content": "- 청년카페와 1:1 심층 상담실 제공\n- 음악·미술·스포츠·댄스·연극 활동 동아리\n- 심리·정서 성장 프로그램\n- 진로·취업 특강 프로그램",
+  "application_period_raw": "20260701 ~ 20261231",
+  "application_start": "2026-07-01",
+  "application_end": "2026-12-31",
+  "application_method": "온라인 신청  → 초기상담  → 프로그램 참여",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261126005400214897",
+  "last_updated": "2026-11-26 15:36:53",
+  "collected_at": "2026-12-23T14:27:59.619777+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261126005400214897\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"002\", \"bscPlanAsmtNo\": \"005\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026년 청년성장프로젝트 지원사업(청년 일자리스테이션 광산)\", \"plcyKywdNm\": \"인턴\", \"plcyExplnCn\": \"미취업청년 등에게 청년 친화적 인프라와 맞춤형 프로그램(문화예술기반)을 지원합니다.\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"취업\", \"plcySprtCn\": \"- 청년카페와 1:1 심층 상담실 제공\\n- 음악·미술·스포츠·댄스·연극 활동 동아리\\n- 심리·정서 성장 프로그램\\n- 진로·취업 특강 프로그램\", \"sprvsnInstCd\": \"6130000\", \"sprvsnInstCdNm\": \"전남광주통합특별시\", \"sprvsnInstPicNm\": \"청년정책담당자\", \"operInstCd\": \"6130000\", \"operInstCdNm\": \"전남광주통합특별시\", \"operInstPicNm\": \"청년정책담당자\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056002\", \"bizPrdBgngYmd\": \"        \", \"bizPrdEndYmd\": \"        \", \"bizPrdEtcCn\": \"연중\", \"plcyAplyMthdCn\": \"온라인 신청  → 초기상담  → 프로그램 참여\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://www.gwangsan.go.kr/boardView.do?pageId=www3&boardId=NEWS_NEW&seq=4666429\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"15\", \"sprtTrgtMaxAge\": \"40\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"1044\", \"rgtrInstCd\": \"6130000\", \"rgtrInstCdNm\": \"전남광주통합특별시\", \"rgtrUpInstCd\": \"6130000\", \"rgtrUpInstCdNm\": \"전남광주통합특별시\", \"rgtrHghrkInstCd\": \"6130000\", \"rgtrHghrkInstCdNm\": \"전남광주통합특별시\", \"zipCd\": \"12330\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260701 ~ 20261231\", \"frstRegDt\": \"2026-11-26 11:12:19\", \"lastMdfcnDt\": \"2026-11-26 15:36:53\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "미취업청년 등에게 청년 친화적 인프라와 맞춤형 프로그램(문화예술기반)을 지원합니다.",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261126005400214897"
+    },
+    {
+      "section": "지원 내용",
+      "text": "- 청년카페와 1:1 심층 상담실 제공\n- 음악·미술·스포츠·댄스·연극 활동 동아리\n- 심리·정서 성장 프로그램\n- 진로·취업 특강 프로그램",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261126005400214897"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260701 ~ 20261231",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261126005400214897"
+    },
+    {
+      "section": "신청 방법",
+      "text": "온라인 신청  → 초기상담  → 프로그램 참여",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261126005400214897"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://www.gwangsan.go.kr/boardView.do?pageId=www3&boardId=NEWS_NEW&seq=4666429",
+      "status": "HTTPError"
+    }
+  ]
+}
