@@ -7,7 +7,7 @@ from unittest.mock import AsyncMock, Mock, PropertyMock, patch
 import discord
 from pydantic import ValidationError
 
-from bot import SESSION_TTL, ChannelLauncher, DemoBackend, YouthBot, get_answer, render
+from bot import bot_instance, SESSION_TTL, ChannelLauncher, DemoBackend, YouthBot, get_answer, render
 from schema import BotRequest, BotResponse, Policy, UserProfile
 
 
@@ -312,12 +312,30 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
         for user, (question, expected) in enumerate([
             ("주거비 신청 방법", "지원 정책 상세"),
             ("신청 방법은?", "추가 정보"),
-            ("제가 이번 지원금에 선정됐나요?", "공개 자료"),
-            ("제 청약 당첨 결과는?", "공개 자료"),
         ], start=1):
             event = interaction(user=user)
             await self.bot.question(event, question)
             self.assertIn(expected, event.edit_original_response.await_args.kwargs["embed"].title)
+
+    async def test_scope_message(self) -> None:
+        """범위 밖 응답은 카드와 추가 설명 없이 문자 그대로 보낸다."""
+        for question in ("제가 이번 지원금에 선정됐나요?", "제 청약 당첨 결과는?"):
+            event = interaction()
+            await self.bot.question(event, question)
+            event.edit_original_response.assert_awaited_once_with(content="조건에 벗어나 답변 불가")
+            message = direct_message(question)
+            await self.bot.on_message(message)
+            message.channel.send.assert_awaited_once_with("조건에 벗어나 답변 불가")
+
+    def test_instance_guard(self) -> None:
+        """같은 봇은 중복 실행되지 않고 종료 후 다시 실행할 수 있다."""
+        with bot_instance("unit-test.preview"):
+            with self.assertRaises(RuntimeError), bot_instance("unit-test.normal"):
+                self.fail("중복 실행")
+            with bot_instance("other-test.normal"):
+                pass
+        with bot_instance("unit-test.normal"):
+            pass
 
     async def test_isolation_expiry_and_reset(self) -> None:
         """다른 사람, 다른 서버, 초기화 이전 결과는 재사용할 수 없다."""

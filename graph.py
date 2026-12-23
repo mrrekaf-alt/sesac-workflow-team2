@@ -2,6 +2,7 @@
 
 import logging
 import os
+import re
 from functools import lru_cache
 from typing import Any, Literal, TypedDict
 
@@ -12,8 +13,11 @@ from pydantic import BaseModel, Field
 from db import fetch_notices
 from prompts import load_prompt
 from rag import search_paragraphs
-from schema import BotRequest, BotResponse, Policy
-from tools import check_deadline, match_notices
+from schema import OUT_OF_SCOPE, BotRequest, BotResponse, Policy, UserProfile
+from tools import (
+    ALIASES, PROVINCES, check_deadline, interest_matches, match_notices,
+    policy_key, profile_matches, province,
+)
 
 LOGGER = logging.getLogger(__name__)
 
@@ -23,6 +27,7 @@ class IntentResult(BaseModel):
 
     intent: Literal["recommend", "eligibility", "application", "deadline", "out_of_scope"]
     reason: str = Field(default="")
+    subject: str = Field(default="")
 
 
 class GraphState(TypedDict, total=False):
@@ -30,6 +35,7 @@ class GraphState(TypedDict, total=False):
 
     request: dict[str, Any]
     intent: str
+    subject: str
     records: list[dict[str, Any]]
     candidates: list[dict[str, Any]]
     evidence: list[dict[str, Any]]
@@ -113,25 +119,92 @@ def _policy_from_record(record: dict[str, Any], candidate: dict[str, Any] | None
     ).model_dump(mode="json")
 
 
+def _compact(text: str) -> str:
+    """정책명 사이의 공백과 문장 부호 차이를 무시한다."""
+    return re.sub(r"[\W_]", "", text.casefold())
+
+
+def _conflicts(question: str, profile: UserProfile | None) -> bool:
+    """질문에 새로 명시한 조건이 저장한 조건과 충돌하는지 확인한다."""
+    if not profile:
+        return False
+    home, *districts = profile.region.split()
+    words = re.findall(r"[가-힣]+", question)
+    for word in words:
+        place = re.sub(r"(에서|에는|에|의|도요|지역|거주자|사는)$", "", word)
+        if place in ALIASES or province(place) in PROVINCES.values():
+            if province(place) != province(home):
+                return True
+        if (place.endswith(("구", "군")) and len(place) >= 2 and place not in districts
+                and not place.endswith(("가구", "누구", "친구", "요구", "창구", "인구", "문구"))):
+            if re.search(rf"{place}\s*(?:거주|지역|청년|지원|정책|에서|사는|에\s*살)", question):
+                return True
+    if any(int(age) != profile.age for age in re.findall(r"(?<!\d)(\d{1,3})\s*(?:세|살)(?!\s*(?:이하|이상|미만|초과))", question)):
+        return True
+    work = {"미취업": r"재직자|직장인|자영업", "재직": r"미취업|무직|실업자|자영업",
+            "자영업": r"미취업|무직|실업자|직장인"}
+    if profile.employment in work and re.search(work[profile.employment], question):
+        return True
+    topic = {"주거": r"취업\s*지원|구직|자격시험|인턴|창업", "취업": r"월세|주거|임차|전세|주택|청약|창업",
+             "복지": r"구직|인턴|취업\s*지원|창업|청약"}
+    return profile.interest in topic and bool(re.search(topic[profile.interest], question))
+
+
+def _refuse(state: GraphState, node: str) -> dict[str, Any]:
+    """범위 밖 질문에는 카드나 근거가 섞이지 않게 한다."""
+    return {"status": "out_of_scope", "answer": OUT_OF_SCOPE, "policies": [], "evidence": [],
+            **_mark(state, node)}
+
+
+def _matches_profile(row: dict, profile: UserProfile | None) -> bool:
+    """선택이나 직접 검색으로 추천 필터를 우회하지 않도록 한다."""
+    if not profile:
+        return True
+    interest = "지원" if profile.interest == "지원금" else profile.interest
+    return (profile_matches(row, profile.age, profile.region, profile.employment)
+            and bool(interest_matches(row, interest)))
+
+
+def _profile_text(profile: UserProfile | None) -> str:
+    """사용자가 입력한 조건만 표시한다."""
+    if profile is None:
+        return "미입력"
+    return f"만 {profile.age}세 · {profile.region} · {profile.employment} · {profile.interest}"
+
+
 def build_graph() -> Any:
     """설계 문서의 분류·보완·조건·검색·검증·답변 흐름을 컴파일한다."""
     async def classify(state: GraphState) -> dict[str, Any]:
         """질문을 다섯 가지 정책 안내 유형으로 분류한다."""
         request = BotRequest.model_validate(state["request"])
-        if request.action == "recommend":
-            intent = "recommend"
+        subject = ""
+        text = _compact(request.question)
+        if _conflicts(request.question, request.user_profile) or re.search(
+            r"당첨결과|당첨됐|선정됐|선정결과|선정여부|합격여부|날씨|맛집|로또|주식추천|영화추천", text
+        ):
+            intent = "out_of_scope"
         elif request.action == "detail":
             intent = "application"
+        elif request.action == "recommend" and text in {
+            "내조건에맞는정책을추천해주세요", "지원정책추천", "추천", "맞춤추천", "정책추천",
+        }:
+            intent = "recommend"
         else:
             result = await _chat_model().with_structured_output(IntentResult).ainvoke(
-                load_prompt("intent", question=request.question)
+                load_prompt("intent", question=request.question,
+                            selected="있음" if request.policy_id else "없음")
             )
             intent = result.intent
-        return {"intent": intent, **_mark(state, "질문 분류")}
+            subject = _compact(result.subject) if result.subject else ""
+            if subject not in text:
+                subject = ""
+        return {"intent": intent, "subject": subject, **_mark(state, "질문 분류")}
 
     async def complete_input(state: GraphState) -> dict[str, Any]:
         """추천에 필요한 사용자 조건이 없으면 필요한 값만 요청한다."""
         request = BotRequest.model_validate(state["request"])
+        if state["intent"] == "out_of_scope":
+            return _refuse(state, "입력 보완")
         if state["intent"] == "recommend" and request.user_profile is None:
             return {
                 "status": "need_input",
@@ -148,47 +221,61 @@ def build_graph() -> Any:
             return {"candidates": [], **_mark(state, "조건 비교")}
         profile = request.user_profile
         interest = {
-            "지원금": "지원", "복지": "복지", "전체": "청년",
+            "지원금": "지원",
         }.get(profile.interest, profile.interest)
         candidates = match_notices(
             age=profile.age,
             region=profile.region,
             interest=interest,
             employment=profile.employment if profile.employment != "미입력" else "",
+            strict_region=True,
         )
         return {"candidates": candidates, **_mark(state, "조건 비교", "match_notices")}
 
     def retrieve_evidence(state: GraphState) -> dict[str, Any]:
         """후보 정책이나 질문과 가까운 정책 문단 및 마감 근거를 찾는다."""
         request = BotRequest.model_validate(state["request"])
-        if state["intent"] == "out_of_scope":
-            return {"records": [], "evidence": [], "policies": [], **_mark(state, "근거 검색")}
         candidates = {item["id"]: item for item in state.get("candidates", [])}
         ids = list(candidates)
         if state["intent"] == "recommend" and not ids:
-            return {
-                "records": [], "evidence": [], "policies": [], "status": "empty",
-                "answer": "입력한 조건과 일치하는 공개 정책을 찾지 못했어요. 관심 분야를 바꾸거나 공식 출처에서 확인해 주세요.",
-                **_mark(state, "근거 검색", "match_notices"),
-            }
+            return _refuse(state, "근거 검색")
         records = {row["id"]: row for row in fetch_notices()}
+        subject = state.get("subject", "")
         if state["intent"] != "recommend":
             requested_id = _record_id(request)
-            ids = [row["id"] for row in records.values()
-                   if row["title"].casefold() in request.question.casefold()][:3]
-            if requested_id and (not ids or request.action == "detail"):
-                # 이전 선택이 사라졌더라도 다른 정책의 서류나 기한을 대신 안내하지 않는다.
+            text = _compact(request.question)
+            ids = [key for key, row in records.items() if _compact(row["title"]) in text]
+            if request.action == "detail" or (requested_id and not ids and not subject):
                 ids = [requested_id] if requested_id in records else []
+            elif not ids and subject:
+                ids = [key for key, row in records.items() if subject in _compact(row["title"])]
             elif not ids:
                 matches = search_paragraphs(request.question, limit=6)
-                ids = list(dict.fromkeys(item["record_id"] for item in matches if item["record_id"] in records))[:3]
+                ids = list(dict.fromkeys(item["record_id"] for item in matches if item["record_id"] in records))
+                # 벡터 검색은 무관한 질문에도 가까운 문단을 돌려주므로 제목 단서가 필요하다.
+                ids = [key for key in ids if any(
+                    word in text for word in re.findall(r"[가-힣A-Za-z]{2,}", records[key]["title"])
+                    if word not in {"지원", "지급", "사업", "안내", "청년", "지원사업"}
+                )]
+        unique = {}
+        for key in ids:
+            row = records.get(key)
+            if not row or not _matches_profile(row, request.user_profile):
+                continue
+            if subject and subject not in _compact(row["title"]):
+                continue
+            unique.setdefault(policy_key(row), key)
+        if not unique and (ids or subject or state["intent"] == "recommend" or not _record_id(request)):
+            return _refuse(state, "근거 검색")
+        ids = list(unique.values())[:3]
         evidence: list[dict[str, Any]] = []
         policy_rows = [records[record_id] for record_id in ids if record_id in records]
         policies = []
         for record in policy_rows:
             record_id = record["id"]
             deadline = check_deadline(record_id)
-            paragraphs = search_paragraphs(request.question, record_id=record_id, limit=6)
+            limit = max(6, len(record.get("paragraphs") or []))
+            paragraphs = search_paragraphs(request.question, record_id=record_id, limit=limit)
             evidence.extend(item for item in paragraphs if item["record_id"] == record_id)
             policies.append(_policy_from_record(record, candidates.get(record_id), deadline))
             if deadline.get("id") == record_id and deadline.get("status") != "공고 없음":
@@ -222,9 +309,6 @@ def build_graph() -> Any:
     async def verify_evidence(state: GraphState) -> dict[str, Any]:
         """질문과 같은 정책 ID의 원문 근거가 있는지 확인한다."""
         good_evidence = [item for item in state.get("evidence", []) if item.get("text") and item.get("url")]
-        if state["intent"] == "out_of_scope":
-            return {"status": "out_of_scope", "answer": "공개된 정책 안내에서는 개인별 선정 결과를 확인할 수 없어요. 지원금 선정 여부는 신청한 기관에서, 청약 당첨 여부는 청약홈에서 확인해 주세요.",
-                    "evidence": [], **_mark(state, "근거 검증")}
         candidate_ids = {row["id"] for row in state.get("records", [])}
         valid = [item for item in good_evidence if item.get("record_id") in candidate_ids]
         backed_ids = {item["record_id"] for item in valid
@@ -239,29 +323,69 @@ def build_graph() -> Any:
     async def answer(state: GraphState) -> dict[str, Any]:
         """검증된 문단만 모델에 전달해 출처가 있는 답변을 만든다."""
         request = BotRequest.model_validate(state["request"])
-        evidence_lines = []
-        for item in state["evidence"]:
-            citation = "[도구]" if item.get("tool") else f"[문단 {item.get('paragraph_number')}]"
-            evidence_lines.append(
-                f"정책: {item.get('title')} / 출처 ID: {item.get('source_api')}:{item.get('source_id')} "
-                f"/ 구분: {item.get('section')} {citation}\n내용: {item.get('text')}\n공식 링크: {item.get('url')}"
-            )
+        evidence = state["evidence"]
+        lines = []
+        for index, item in enumerate(evidence, 1):
+            citation = "[도구]" if item.get("tool") else f"[문단 {item['paragraph_number']}]"
+            lines.append(f"{index}. {item['title']} / {item['section']} {citation}\n{item['text']}")
         response = await _chat_model().ainvoke(load_prompt(
-            "answer", intent=INTENT_LABELS[state["intent"]], question=request.question,
-            evidence="\n\n".join(evidence_lines),
+            "answer", intent=INTENT_LABELS[state["intent"]], profile=_profile_text(request.user_profile),
+            evidence="\n\n".join(lines), question=request.question,
         ))
-        text = response.text.strip()
-        if not text:
-            raise ValueError("정책 답변 본문이 비어 있습니다.")
-        return {"status": "success", "answer": text, **_mark(state, "답변·안내")}
+        # 모델은 근거를 고르기만 한다. 출력할 문장은 검증된 공고에서 직접 꺼낸다.
+        selection = response.text.strip()
+        if request.action == "question" and state["intent"] != "recommend" and (
+            selection == "0" or not re.fullmatch(r"\d+(?:\s*,\s*\d+)*", selection)
+        ):
+            return _refuse(state, "답변·안내")
+        chosen = []
+        if re.fullmatch(r"\d+(?:\s*,\s*\d+)*", selection):
+            for number in dict.fromkeys(int(x) for x in selection.split(",") if len(x.strip()) <= 5):
+                if 1 <= number <= len(evidence):
+                    chosen.append(evidence[number - 1])
+        result = []
+        if state["intent"] == "recommend":
+            result.append(f"**{_profile_text(request.user_profile)}** 조건으로 찾은 후보입니다. "
+                          "소득 등 추가 요건은 아래 카드에서 확인해 주세요. [도구]")
+        for policy in state["policies"]:
+            key = policy["policy_id"]
+            available = [e for e in evidence if e["record_id"] == key]
+            picked = [e for e in chosen if e["record_id"] == key]
+            if state["intent"] == "recommend":
+                picked = [e for e in picked + available if e["section"] in {"지원 내용", "사업 설명"}][:1]
+            elif state["intent"] == "deadline":
+                picked = [e for e in available if e.get("tool")] + [e for e in picked if not e.get("tool")]
+            elif state["intent"] == "application":
+                required = []
+                if re.search("서류|준비물|증빙|통장사본", request.question):
+                    required.append("제출 서류")
+                if re.search("신청 방법|어디|어떻게|절차", request.question):
+                    required.append("신청 방법")
+                front = [e for e in available if e["section"] in required]
+                picked = front + [e for e in picked if e not in front]
+            if not picked:
+                picked = [e for e in available if not e.get("tool")][:1]
+            snippets = []
+            for item in picked[:4]:
+                if item.get("tool"):
+                    snippets.append(f"신청 기간 [도구]  {policy['deadline']}")
+                else:
+                    body = item["text"].strip()
+                    limit = 155 if len(state["policies"]) > 1 else 245
+                    if len(body) > limit:
+                        body = body[:limit].rstrip() + "…"
+                    snippets.append(f"{item['section']} [문단 {item['paragraph_number']}]  {body}")
+            if snippets:
+                result.append(f"**{policy['title']}**\n" + "\n".join(snippets))
+        return {"status": "success", "answer": "\n\n".join(result), **_mark(state, "답변·안내")}
 
     def after_input(state: GraphState) -> str:
         """입력 보완 결과에 따라 그래프를 끝내거나 조건 비교로 보낸다."""
-        return "stop" if state.get("status") == "need_input" else "continue"
+        return "stop" if state.get("status") in {"need_input", "out_of_scope"} else "continue"
 
     def after_retrieval(state: GraphState) -> str:
         """검색 결과가 있으면 검증하고 없으면 안내로 종료한다."""
-        return "stop" if state.get("status") == "empty" else "continue"
+        return "stop" if state.get("status") in {"empty", "out_of_scope"} else "continue"
 
     def after_verification(state: GraphState) -> str:
         """문서 밖 또는 근거 부족 상태는 모델 호출 없이 응답한다."""

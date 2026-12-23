@@ -1,11 +1,13 @@
 """외부 API를 호출하지 않고 정책 그래프의 근거 연결과 분기를 검증한다."""
 
 import unittest
+from datetime import datetime
 from unittest.mock import AsyncMock, Mock, patch
 
 from langchain_core.messages import AIMessage
 
 import graph
+import tools
 
 
 class PolicyGraphTests(unittest.IsolatedAsyncioTestCase):
@@ -19,7 +21,7 @@ class PolicyGraphTests(unittest.IsolatedAsyncioTestCase):
             for number, title in enumerate(["첫 정책", "둘째 정책"], start=1)
         ]
         self.model = Mock()
-        self.model.ainvoke = AsyncMock(return_value=AIMessage(content="근거가 있는 답변 [문단 1]"))
+        self.model.ainvoke = AsyncMock(return_value=AIMessage(content="1"))
         self.classifier = self.model.with_structured_output.return_value
         self.classifier.ainvoke = AsyncMock(return_value=graph.IntentResult(intent="application"))
         self.enterContext(patch.object(graph, "_chat_model", return_value=self.model))
@@ -88,3 +90,109 @@ class PolicyGraphTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(answer["status"], "out_of_scope")
         self.fetch.assert_not_called()
         self.model.ainvoke.assert_not_awaited()
+
+    async def test_block_incompatible_request(self) -> None:
+        """유효한 이전 선택이 있어도 새 질문의 연령·지역·취업·분야 불일치를 차단한다."""
+        profile = dict(age=23, region="서울 노원구", employment="재직", interest="취업")
+        for text in ("부산에서 취업 정책 추천", "만 42세 취업 정책", "미취업 지원금 추천",
+                     "청년주택드림 청약통장 신청 방법", "강남구 거주자만 받는 지원"):
+            result = await graph.graph.ainvoke(dict(
+                action="question", question=text, user_profile=profile, policy_id="gov24_benefit:1"))
+            self.assertEqual((result["status"], result["answer"], result["policies"]),
+                             ("out_of_scope", "조건에 벗어나 답변 불가", []), text)
+        self.fetch.assert_not_called()
+        self.model.ainvoke.assert_not_awaited()
+
+    async def test_direct_title_guard(self) -> None:
+        """제목을 직접 입력해도 지역 제한을 건너뛸 수 없다."""
+        self.records[0].update(region_code="12330")
+        profile = dict(age=23, region="서울 노원구", employment="재직", interest="전체")
+        result = await graph.graph.ainvoke(dict(action="question", question="첫 정책 자세히", user_profile=profile))
+        self.assertEqual(result["answer"], "조건에 벗어나 답변 불가")
+        self.search.assert_not_called()
+
+    async def test_verified_extract(self) -> None:
+        """대답에는 모델이 선택한 근거 원문만 쓴다."""
+        result = await graph.graph.ainvoke(dict(action="question", question="신청 방법", policy_id="gov24_benefit:2"))
+        self.assertIn("둘째 정책의 신청 안내", result["answer"])
+        self.assertIn("[문단 1]", result["answer"])
+        self.model.ainvoke.return_value = AIMessage(content="근거와 다른 100만원 지원")
+        result = await graph.graph.ainvoke(dict(action="question", question="신청 방법", policy_id="gov24_benefit:2"))
+        self.assertEqual(result["answer"], "조건에 벗어나 답변 불가")
+        self.assertFalse(result["policies"])
+
+    async def test_profile_in_recommendation(self) -> None:
+        """생성 문구가 입력 조건을 덮어쓰지 않는다."""
+        self.model.ainvoke.return_value = AIMessage(content="입력 조건이 없습니다.")
+        result = await graph.graph.ainvoke(dict(
+            action="recommend", question="추천",
+            user_profile=dict(age=23, region="서울 노원구", employment="재직", interest="전체")))
+        self.assertIn("만 23세 · 서울 노원구 · 재직 · 전체", result["answer"])
+        self.assertNotIn("조건이 없습니다", result["answer"])
+
+    async def test_unrelated_recommendation(self) -> None:
+        """추천이라는 단어만으로 일반 질문을 정책 추천으로 처리하지 않는다."""
+        self.classifier.ainvoke.return_value = graph.IntentResult(intent="out_of_scope")
+        result = await graph.graph.ainvoke(dict(action="question", question="저녁 메뉴 추천해줘"))
+        self.assertEqual(result["answer"], "조건에 벗어나 답변 불가")
+        self.fetch.assert_not_called()
+
+
+class MatchingTests(unittest.TestCase):
+    """수집한 공고의 표기 차이와 불완전한 필드를 재현한다."""
+
+    def test_same_policy_different_agency_labels(self) -> None:
+        """중복 식별자가 없어도 자립수당은 한 번만 추천하고 정착금은 남긴다."""
+        base = dict(source_url="https://example.org", region=None, district=None, source_id="1",
+                    target_condition=None, selection_criteria=None, employment_condition=None,
+                    income_condition=None, housing_condition=None, application_start=None,
+                    application_end=None, deadline_at=None, application_period_raw="상시")
+        rows = [
+            dict(base, id="a", source_api="gov24_benefit", title="자립준비청년(보호종료아동) 자립수당 지급",
+                 provider_name="보건복지부"),
+            dict(base, id="b", source_api="bokji_central", title="자립준비청년 자립수당 지급",
+                 provider_name="보건복지부 청년정책팀"),
+            dict(base, id="c", source_api="bokji_central", title="자립준비청년 자립정착금 지원",
+                 provider_name="보건복지부 청년정책팀"),
+        ]
+        with patch.object(tools, "fetch_notices", return_value=rows):
+            matches = tools.match_notices(23, "서울 노원구", "복지", "재직")
+        self.assertEqual(len(matches), 2)
+        self.assertEqual(sum("자립수당" in r["title"] for r in matches), 1)
+        self.assertTrue(any("자립정착금" in r["title"] for r in matches))
+
+    def test_location_and_employment(self) -> None:
+        """지역 미기재 공고, 동명 자치구와 설명에만 있는 취업 조건을 분리한다."""
+        row = dict(region_code="12330", description="미취업청년 등에게 상담을 지원합니다.")
+        self.assertFalse(tools.profile_matches(row, 23, "서울 노원구", "미취업"))
+        self.assertFalse(tools.profile_matches(row, 23, "광주 광산구", "재직"))
+        self.assertTrue(tools.profile_matches(row, 23, "광주광역시 광산구", "미취업"))
+        self.assertFalse(tools.region_matches(dict(region="서울특별시", district="중구"), "부산 중구"))
+        self.assertFalse(tools.region_matches(dict(provider_name="부산광역시 중구"), "서울 중구"))
+        self.assertFalse(tools.profile_matches(dict(target_condition="구직단념청년"), 23, "서울 노원구", "재직"))
+
+    def test_discord_region_filter(self) -> None:
+        """공용 도구의 추가 확인 대상 중 다른 지역 사업은 Discord 추천에서 제외한다."""
+        from db import read_notices
+
+        rows = {row["id"]: row for row in read_notices()}
+        local = rows["youth_policy:20261126005400214897"]
+        national = rows["gov24_benefit:149200005023"]
+        with patch.object(tools, "fetch_notices", return_value=[local, national]), patch.object(
+            tools, "deadline_status", return_value="접수 중"
+        ):
+            for region in ("서울 영등포구", "경기도 수원시"):
+                result = tools.match_notices(27, region, "취업", "미취업", strict_region=True)
+                self.assertEqual([item["id"] for item in result], [national["id"]])
+
+    def test_different_interest(self) -> None:
+        """아동양육비 부가 내용의 취업 단어는 취업 지원으로 간주하지 않는다."""
+        row = dict(title="한부모가족 아동양육비 지원", support_content="추가 지원 대상은 취업 준비 청년")
+        self.assertFalse(tools.interest_matches(row, "취업"))
+        self.assertTrue(tools.interest_matches(row, "복지"))
+
+    def test_deadline_in_description(self) -> None:
+        """대상 설명의 명시적인 신청 마감일이 지나면 추천에서 제외한다."""
+        row = dict(target_condition="※ '26년 신규수혜자 신청접수 기간: 3.30(월) 09:00 ~ 5.29(금) 16:00까지",
+                   application_start=None, application_end=None, deadline_at=None, application_period_raw=None)
+        self.assertEqual(tools.deadline_status(row, datetime(2026, 6, 1, tzinfo=tools.KST)), "마감")
