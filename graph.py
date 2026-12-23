@@ -42,7 +42,7 @@ class GraphState(TypedDict, total=False):
 @lru_cache(maxsize=1)
 def _chat_model() -> ChatUpstage:
     """Upstage 채팅 모델을 처음 호출할 때 생성한다."""
-    return ChatUpstage()
+    return ChatUpstage(model="solar-mini-4-5")
 
 
 INTENT_LABELS = {
@@ -183,7 +183,7 @@ def build_graph() -> Any:
             evidence.extend(search_paragraphs(request.question, record_id=record_id, limit=6))
             policy_rows_for_id = [row for row in policy_rows if row["id"] == record_id]
             if policy_rows_for_id:
-                evidence.extend({
+                evidence.append({
                     "text": f"신청 기간 상태: {deadline.get('status', '일정 확인 필요')}; "
                             f"원문 기간: {deadline.get('application_period_raw') or '미확인'}; "
                             f"마감 시각: {deadline.get('deadline_at') or '미확인'}",
