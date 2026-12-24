@@ -5,7 +5,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, field_validator
 
-OUT_OF_SCOPE = "조건에 벗어나 답변 불가"
+OUT_OF_SCOPE = "해당없음"
 
 Employment = Literal["미취업", "재직", "자영업", "기타", "미입력"]
 Interest = Literal["지원금", "취업", "주거", "복지", "전체"]
@@ -60,6 +60,14 @@ class Policy(BaseModel):
     source_url: HttpUrl | None = None
 
 
+class FollowupQuestion(BaseModel):
+    """답할 근거가 있는 정책과 연결한 후속 질문이다."""
+
+    question: str = Field(min_length=1, max_length=500)
+    policy_id: str = Field(min_length=1, max_length=100)
+    source: str = Field(default="", max_length=80)
+
+
 class BotResponse(BaseModel):
     """정책 추천과 근거 부족, 입력 보완, 장애를 구분한다."""
 
@@ -68,3 +76,4 @@ class BotResponse(BaseModel):
     policies: list[Policy] = Field(default_factory=list, max_length=3)
     visited_nodes: list[str] = Field(default_factory=list)
     used_tools: list[str] = Field(default_factory=list)
+    followups: list[FollowupQuestion] = Field(default_factory=list, max_length=3)

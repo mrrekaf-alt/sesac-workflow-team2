@@ -19,3 +19,7 @@ checkpoint.db
 # 실행 결과처럼 저장소에 올리지 않는 파일을 두는 폴더
 outputs/
 data/local/
+
+# Discord Activity 프런트엔드 의존성과 빌드 결과
+activity/node_modules/
+activity/dist/

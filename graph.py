@@ -172,6 +172,16 @@ def _profile_text(profile: UserProfile | None) -> str:
     return f"만 {profile.age}세 · {profile.region} · {profile.employment} · {profile.interest}"
 
 
+def _application_sections(question: str) -> set[str]:
+    """질문에서 명시한 신청 항목의 원문 문단 이름을 고른다."""
+    sections = set()
+    if re.search("서류|준비물|증빙|통장사본", question):
+        sections.add("제출 서류")
+    if re.search(r"신청\s*방법|어디|어떻게|절차", question):
+        sections.add("신청 방법")
+    return sections
+
+
 def build_graph() -> Any:
     """설계 문서의 분류·보완·조건·검색·검증·답변 흐름을 컴파일한다."""
     async def classify(state: GraphState) -> dict[str, Any]:
@@ -274,7 +284,22 @@ def build_graph() -> Any:
         for record in policy_rows:
             record_id = record["id"]
             deadline = check_deadline(record_id)
-            evidence.extend(search_paragraphs(request.question, record_id=record_id, limit=6))
+            matches = search_paragraphs(request.question, record_id=record_id, limit=6)
+            required = _application_sections(request.question) if state["intent"] == "application" else set()
+            # '해당없음'처럼 짧은 원문도 요청한 항목이면 검색 순위와 무관하게 근거에 포함한다.
+            direct = [
+                {"record_id": record_id, "title": record["title"],
+                 "source_id": record["source_id"], "source_api": record["source_api"],
+                 "section": paragraph["section"], "paragraph_number": number,
+                 "text": paragraph["text"], "url": paragraph.get("url") or record["source_url"]}
+                for number, paragraph in enumerate(record.get("paragraphs") or [], 1)
+                if paragraph.get("section") in required
+                and isinstance(paragraph.get("text"), str) and paragraph["text"].strip()
+            ]
+            direct_keys = {(item["record_id"], item["paragraph_number"], item["section"]) for item in direct}
+            evidence.extend(direct)
+            evidence.extend(item for item in matches if (
+                item.get("record_id"), item.get("paragraph_number"), item.get("section")) not in direct_keys)
             policy_rows_for_id = [row for row in policy_rows if row["id"] == record_id]
             if policy_rows_for_id:
                 evidence.append({
@@ -355,11 +380,7 @@ def build_graph() -> Any:
             elif state["intent"] == "deadline":
                 picked = [e for e in available if e.get("tool")] + [e for e in picked if not e.get("tool")]
             elif state["intent"] == "application":
-                required = []
-                if re.search("서류|준비물|증빙|통장사본", request.question):
-                    required.append("제출 서류")
-                if re.search("신청 방법|어디|어떻게|절차", request.question):
-                    required.append("신청 방법")
+                required = _application_sections(request.question)
                 front = [e for e in available if e["section"] in required]
                 picked = front + [e for e in picked if e not in front]
             if not picked:

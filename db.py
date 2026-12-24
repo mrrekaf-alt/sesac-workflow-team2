@@ -82,26 +82,31 @@ def fetch_notices(notice_id: str | None = None) -> list[dict]:
         raise RuntimeError("공고 DB 조회 실패") from None
 
 
-def load_notices(dsn: str, notices: list[dict]) -> int:
-    """한 트랜잭션에서 공고를 삽입·갱신하고 입력한 ID 전체를 다시 조회한다."""
+def write_notices(connection: psycopg.Connection, notices: list[dict]) -> int:
+    """호출자의 트랜잭션에 공고를 적재해 벡터 색인과 함께 확정할 수 있게 한다."""
     columns = ", ".join(TYPES)
     definition = ", ".join(f"{name} {kind}" for name, kind in TYPES.items())
     updates = ", ".join(f"{name} = EXCLUDED.{name}" for name in TYPES if name != "id")
     ids = [row["id"] for row in notices]
-    dsn = dsn.replace("postgresql+psycopg://", "postgresql://", 1).replace(
-        "postgresql+asyncpg://", "postgresql://", 1)
-    with psycopg.connect(dsn, connect_timeout=12, prepare_threshold=None) as conn:
-        conn.execute("CREATE SCHEMA IF NOT EXISTS youth_support")
-        conn.execute(f"CREATE TABLE IF NOT EXISTS {TABLE} ({definition}, PRIMARY KEY (id), UNIQUE (source_api, source_id))")
-        conn.execute(f"""INSERT INTO {TABLE} AS saved ({columns})
+    connection.execute("CREATE SCHEMA IF NOT EXISTS youth_support")
+    connection.execute(f"CREATE TABLE IF NOT EXISTS {TABLE} ({definition}, PRIMARY KEY (id), UNIQUE (source_api, source_id))")
+    connection.execute(f"""INSERT INTO {TABLE} AS saved ({columns})
             SELECT {columns} FROM jsonb_populate_recordset(NULL::{TABLE}, %s)
             ON CONFLICT (id) DO UPDATE SET {updates}
             WHERE saved.collected_at <= EXCLUDED.collected_at AND saved IS DISTINCT FROM EXCLUDED""",
                      (Jsonb(notices),))
-        found = conn.execute(f"SELECT count(*) FROM {TABLE} WHERE id = ANY(%s::text[])", (ids,)).fetchone()[0]
-        if found != len(ids):
-            raise ValueError("저장 후 조회 건수가 입력과 달라 적재를 취소했습니다.")
+    found = connection.execute(f"SELECT count(*) FROM {TABLE} WHERE id = ANY(%s::text[])", (ids,)).fetchone()[0]
+    if found != len(ids):
+        raise ValueError("저장 후 조회 건수가 입력과 달라 적재를 취소했습니다.")
     return found
+
+
+def load_notices(dsn: str, notices: list[dict]) -> int:
+    """한 트랜잭션에서 공고를 삽입·갱신하고 입력한 ID 전체를 다시 조회한다."""
+    dsn = dsn.replace("postgresql+psycopg://", "postgresql://", 1).replace(
+        "postgresql+asyncpg://", "postgresql://", 1)
+    with psycopg.connect(dsn, connect_timeout=12, prepare_threshold=None) as connection:
+        return write_notices(connection, notices)
 
 
 def main() -> None:

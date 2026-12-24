@@ -108,7 +108,8 @@ class DirectTests(unittest.IsolatedAsyncioTestCase):
             send.assert_awaited_once()
             self.assertIs(send.await_args.kwargs["embed"], result["embed"])
             self.assertIn(policy, result["embed"].fields[0].value)
-            self.assertEqual(len(result["embed"].fields), 1)
+            self.assertEqual(len(result["embed"].fields), 2)
+            self.assertIn("질문", result["embed"].fields[-1].name)
             menu = next(c for c in result["view"].children if isinstance(c, discord.ui.Select))
             self.assertIsNot(menu, send.await_args.kwargs["view"].menu)
             pick = self.launcher_event(user)
@@ -140,7 +141,8 @@ class DirectTests(unittest.IsolatedAsyncioTestCase):
         self.assertFalse(self.bot.allows_dm(24))
         result = submitted.edit_original_response.await_args.kwargs
         self.assertIn("DM을 보낼 수 없어요", result["content"])
-        self.assertEqual(len(result["embed"].fields), 3)
+        self.assertEqual(len(result["embed"].fields), 4)
+        self.assertIn("질문", result["embed"].fields[-1].name)
         self.assertTrue(any(isinstance(c, discord.ui.Select) for c in result["view"].children))
         question = self.launcher_event(24)
         await result["view"].question.callback(question)
@@ -264,7 +266,8 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
         event = await self.submit()
         event.response.defer.assert_awaited_once_with(ephemeral=True, thinking=True)
         result = event.edit_original_response.await_args.kwargs
-        self.assertEqual(len(result["embed"].fields), 3)
+        self.assertEqual(len(result["embed"].fields), 4)
+        self.assertIn("질문", result["embed"].fields[-1].name)
         self.assertIn("시연용", result["embed"].title)
         menu = result["view"].menu
         pick = interaction()
@@ -322,10 +325,10 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
         for question in ("제가 이번 지원금에 선정됐나요?", "제 청약 당첨 결과는?"):
             event = interaction()
             await self.bot.question(event, question)
-            event.edit_original_response.assert_awaited_once_with(content="조건에 벗어나 답변 불가")
+            event.edit_original_response.assert_awaited_once_with(content="해당없음")
             message = direct_message(question)
             await self.bot.on_message(message)
-            message.channel.send.assert_awaited_once_with("조건에 벗어나 답변 불가")
+            message.channel.send.assert_awaited_once_with("해당없음")
 
     def test_instance_guard(self) -> None:
         """같은 봇은 중복 실행되지 않고 종료 후 다시 실행할 수 있다."""
