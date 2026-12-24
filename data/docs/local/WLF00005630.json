@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00005630",
+  "source_api": "bokji_local",
+  "source_id": "WLF00005630",
+  "duplicate_group_id": null,
+  "title": "모든 임산부 임신축하금 지원",
+  "provider_name": "서울특별시 서대문구 보건소 지역건강과",
+  "region": "서울특별시",
+  "district": "서대문구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "소득기준 없음",
+  "housing_condition": null,
+  "target_condition": "출산예정일 기준 1년 전부터 신청일 현재까지 계속하여 구에 주민등록 두고 실제 거주하고 있는 임산부(출산 전 신청)",
+  "selection_criteria": "소득기준 없음",
+  "condition_codes_json": null,
+  "description": "임신한 대상자에게 임신축하금을 지급함으로써 출산장려 분위기 조성하여 출산율 향상에 기여",
+  "support_content": "단태아 30만원, 쌍태아 60만원, 삼태아 이상 90만원",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "온라인 또는 방문신청-온라인 신청 : 정부24(www.gov.kr) '임신축하금' 검색 신청-방문신청 : 관할 동주민센터 및 보건소-서류 : 신분증(외국인의 경우 외국인등록사실증명서), 신청서, 임신확인서(병의원 발급), 본인 통장사본, 개인정보 수집 이용,제공 동의서",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005630&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260820",
+  "collected_at": "2026-12-24T10:37:24.710748+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00005630</servId><servNm>모든 임산부 임신축하금 지원</servNm><enfcBgngYmd>20230901</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 서대문구 보건소 지역건강과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>서대문구</sggNm><servDgst>임신한 대상자에게 임신축하금을 지급함으로써 출산장려 분위기 조성하여 출산율 향상에 기여</servDgst><lifeNmArray>청년, 중장년</lifeNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>방문, 인터넷</aplyMtdNm><sprtTrgtCn>출산예정일 기준 1년 전부터 신청일 현재까지 계속하여 구에 주민등록 두고 실제 거주하고 있는 임산부(출산 전 신청)</sprtTrgtCn><slctCritCn>소득기준 없음</slctCritCn><alwServCn>단태아 30만원, 쌍태아 60만원, 삼태아 이상 90만원</alwServCn><aplyMtdCn>온라인 또는 방문신청-온라인 신청 : 정부24(www.gov.kr) '임신축하금' 검색 신청-방문신청 : 관할 동주민센터 및 보건소-서류 : 신분증(외국인의 경우 외국인등록사실증명서), 신청서, 임신확인서(병의원 발급), 본인 통장사본, 개인정보 수집 이용,제공 동의서</aplyMtdCn><inqNum>12339</inqNum><lastModYmd>20260820</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-330-1824</wlfareInfoReldCn><wlfareInfoReldNm>서대문구보건소</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 서대문구 공공산후조리원 설치ㆍ운영 및 임산부 지원 조례</wlfareInfoReldNm></baslawList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "임신한 대상자에게 임신축하금을 지급함으로써 출산장려 분위기 조성하여 출산율 향상에 기여",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005630&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "출산예정일 기준 1년 전부터 신청일 현재까지 계속하여 구에 주민등록 두고 실제 거주하고 있는 임산부(출산 전 신청)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005630&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "소득기준 없음",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005630&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "단태아 30만원, 쌍태아 60만원, 삼태아 이상 90만원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005630&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "온라인 또는 방문신청-온라인 신청 : 정부24(www.gov.kr) '임신축하금' 검색 신청-방문신청 : 관할 동주민센터 및 보건소-서류 : 신분증(외국인의 경우 외국인등록사실증명서), 신청서, 임신확인서(병의원 발급), 본인 통장사본, 개인정보 수집 이용,제공 동의서",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005630&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 서대문구 보건소 지역건강과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005630&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005630&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

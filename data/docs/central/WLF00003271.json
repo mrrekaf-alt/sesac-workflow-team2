@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00003271",
+  "source_api": "bokji_central",
+  "source_id": "WLF00003271",
+  "duplicate_group_id": null,
+  "title": "내집마련 디딤돌 대출",
+  "provider_name": "국토교통부 주택기금과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "부부합산 연소득 6천만원 이하(생애최초 주택구입자, 2자녀이상 가구는 연소득 7천만원, 신혼가구는 연소득 8.5천만원 이하, 출산가구는 연소득 1.3억원(맞벌이 2억원)이하), 순자산가액 5.11억원 이하 무주택 세대주를 대상으로 합니다.",
+  "housing_condition": "부부합산 연소득 6천만원 이하(생애최초 주택구입자, 2자녀이상 가구는 연소득 7천만원, 신혼가구는 연소득 8.5천만원 이하, 출산가구는 연소득 1.3억원(맞벌이 2억원)이하), 순자산가액 5.11억원 이하 무주택 세대주를 대상으로 합니다.",
+  "target_condition": "부부합산 연소득 6천만원 이하(생애최초 주택구입자, 2자녀이상 가구는 연소득 7천만원, 신혼가구는 연소득 8.5천만원 이하, 출산가구는 연소득 1.3억원(맞벌이 2억원)이하), 순자산가액 5.11억원 이하 무주택 세대주를 대상으로 합니다.",
+  "selection_criteria": "선정기준은 지원대상의 내용을 참고해주시기 바랍니다.",
+  "condition_codes_json": "{\"lifeArray\": \"청년, 중장년, 노년\", \"trgterIndvdlArray\": \"다자녀\", \"intrsThemaArray\": \"주거, 서민금융\"}",
+  "description": "무주택 세대주가 주택구입 자금을 빌릴 수 있도록 지원하여 주거 안정을 돕습니다.",
+  "support_content": "대출한도는 다음과 같습니다.\n최고 2억원 이내(LTV, DTI 적용 / 생애최초 주택구입자일 경우 2.4억원 이내 / 신혼가구, 2자녀 이상 가구일 경우 3.2억원 이내 / 출산가구 4억원 이내)\nLTV 등은 정부부처 정책에 따라 달라질 수 있어 주택도시기금(nhuf.molit.go.kr) 홈페이지 통해 최신 적용기준 확인\n대출금리는 다음과 같습니다.\n기간 및 소득별로 연 2.85~4.15% (생애최초 주택구입 신혼부부 2.55~3.85%, 출산가구 1.8~4.5%)\n금리는 정부부처 정책에 따라 달라질 수 있어 주택도시기금(nhuf.molit.go.kr) 홈페이지 통해 최신 적용기준 확인\n우대금리는 다음과 같습니다. (중복적용 불가)\n한부모가구, 장애인가구, 다문화가구 등에 우대금리를 제공 (최대 5년간 적용하며, 최대 0.5%p 제공 원칙)\n※ 상세내용은 주택도시기금(nhuf.molit.go.kr)에서 안내※ 우대금리 적용 후 최저 금리는 일반 1.5%(신혼/신생아 1.2%)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 ‘서비스 신청’\n담당 시/군/구청 또는 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 조사 및 심사\n담당 시/군/구청 또는 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 보장 결정\n담당 시/군/구청 또는 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003271&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:23.534079+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00003271</servId><servNm>내집마련 디딤돌 대출</servNm><jurMnofNm>국토교통부 주택기금과</jurMnofNm><tgtrDtlCn>부부합산 연소득 6천만원 이하(생애최초 주택구입자, 2자녀이상 가구는 연소득 7천만원, 신혼가구는 연소득 8.5천만원 이하, 출산가구는 연소득 1.3억원(맞벌이 2억원)이하), 순자산가액 5.11억원 이하 무주택 세대주를 대상으로 합니다.&#13;</tgtrDtlCn><slctCritCn>선정기준은 지원대상의 내용을 참고해주시기 바랍니다.&#13;</slctCritCn><alwServCn>대출한도는 다음과 같습니다.&#13;최고 2억원 이내(LTV, DTI 적용 / 생애최초 주택구입자일 경우 2.4억원 이내 / 신혼가구, 2자녀 이상 가구일 경우 3.2억원 이내 / 출산가구 4억원 이내)&#13;LTV 등은 정부부처 정책에 따라 달라질 수 있어 주택도시기금(nhuf.molit.go.kr) 홈페이지 통해 최신 적용기준 확인&#13;대출금리는 다음과 같습니다.&#13;기간 및 소득별로 연 2.85~4.15% (생애최초 주택구입 신혼부부 2.55~3.85%, 출산가구 1.8~4.5%)&#13;금리는 정부부처 정책에 따라 달라질 수 있어 주택도시기금(nhuf.molit.go.kr) 홈페이지 통해 최신 적용기준 확인&#13;우대금리는 다음과 같습니다. (중복적용 불가)&#13;한부모가구, 장애인가구, 다문화가구 등에 우대금리를 제공 (최대 5년간 적용하며, 최대 0.5%p 제공 원칙)&#13;※ 상세내용은 주택도시기금(nhuf.molit.go.kr)에서 안내※ 우대금리 적용 후 최저 금리는 일반 1.5%(신혼/신생아 1.2%)&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1566-9009</rprsCtadr><wlfareInfoOutlCn>무주택 세대주가 주택구입 자금을 빌릴 수 있도록 지원하여 주거 안정을 돕습니다.</wlfareInfoOutlCn><sprtCycNm>1회성</sprtCycNm><srvPvsnNm>현금대여(융자)</srvPvsnNm><lifeArray>청년, 중장년, 노년</lifeArray><trgterIndvdlArray>다자녀</trgterIndvdlArray><intrsThemaArray>주거, 서민금융</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1566-9009</servSeDetailLink><servSeDetailNm>주택도시기금</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>https://nhuf.molit.go.kr</servSeDetailLink><servSeDetailNm>주택도시기금</servSeDetailNm></inqplHmpgReldList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>https://enhuf.molit.go.kr</servSeDetailLink><servSeDetailNm>기금e든든</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=5264GOWF15GOWF155264&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>주택도시기금법(법률)(제17453호)(20200609).hwp</servSeDetailNm></basfrmList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=5264GOWF15GOWF155264&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>주택도시기금법(법률)(제17453호)(20200609).hwp</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>주택도시기금법</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "무주택 세대주가 주택구입 자금을 빌릴 수 있도록 지원하여 주거 안정을 돕습니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003271&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "부부합산 연소득 6천만원 이하(생애최초 주택구입자, 2자녀이상 가구는 연소득 7천만원, 신혼가구는 연소득 8.5천만원 이하, 출산가구는 연소득 1.3억원(맞벌이 2억원)이하), 순자산가액 5.11억원 이하 무주택 세대주를 대상으로 합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003271&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "선정기준은 지원대상의 내용을 참고해주시기 바랍니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003271&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "대출한도는 다음과 같습니다.\n최고 2억원 이내(LTV, DTI 적용 / 생애최초 주택구입자일 경우 2.4억원 이내 / 신혼가구, 2자녀 이상 가구일 경우 3.2억원 이내 / 출산가구 4억원 이내)\nLTV 등은 정부부처 정책에 따라 달라질 수 있어 주택도시기금(nhuf.molit.go.kr) 홈페이지 통해 최신 적용기준 확인\n대출금리는 다음과 같습니다.\n기간 및 소득별로 연 2.85~4.15% (생애최초 주택구입 신혼부부 2.55~3.85%, 출산가구 1.8~4.5%)\n금리는 정부부처 정책에 따라 달라질 수 있어 주택도시기금(nhuf.molit.go.kr) 홈페이지 통해 최신 적용기준 확인\n우대금리는 다음과 같습니다. (중복적용 불가)\n한부모가구, 장애인가구, 다문화가구 등에 우대금리를 제공 (최대 5년간 적용하며, 최대 0.5%p 제공 원칙)\n※ 상세내용은 주택도시기금(nhuf.molit.go.kr)에서 안내※ 우대금리 적용 후 최저 금리는 일반 1.5%(신혼/신생아 1.2%)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003271&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 ‘서비스 신청’\n담당 시/군/구청 또는 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 조사 및 심사\n담당 시/군/구청 또는 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 보장 결정\n담당 시/군/구청 또는 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 주택도시기금 수탁은행 (우리, 국민, 신한, 하나, 농협 등)에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003271&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "국토교통부 주택기금과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003271&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

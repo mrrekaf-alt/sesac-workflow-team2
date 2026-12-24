@@ -1,0 +1,46 @@
+{
+  "id": "youth_policy:20250315005400210613",
+  "source_api": "youth_policy",
+  "source_id": "20250315005400210613",
+  "duplicate_group_id": null,
+  "title": "서울형 청년인턴 직무캠프",
+  "provider_name": "경제일자리기획관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "ㅇ 실무중심 직무교육과 인턴십 과정의 접목으로 청년 구직자에게 일경험 및 취업역량 강화 지원",
+  "support_content": "ㅇ (사업 근거)\n  - 청년고용촉진특별법 제8조의2(청년에 대한 직장체험 기회 제공)\n  - 서울특별시 일자리 정책 기본 조례 제6조(취업 지원 사업)\n  - 서울특별시 청년일자리 기본 조례 제7조(청년일자리 지원 사업)\n ㅇ (사업 기간)\n   - ’21년~ (계속사업)\n ㅇ (사업 대상)\n   - 서울시 거주 청년(18∼34세 )\n     ※「제대군인지원에 관한 법률 시행령」제19조에 따라 제대군인의 응시 연령을 군 복무기간만큼 최대 3년까지 연장\n ㅇ (사업 내용)  \n   - 사전직무교육 ✚ 인턴십 및 직장적응교육 ➔ 취업연계\n ㅇ (사업비) 4,316백만원 (지방비 100%)",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250315005400210613",
+  "last_updated": "2026-01-01 00:00:00",
+  "collected_at": "2026-12-24T10:38:06.599421+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250315005400210613\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"001\", \"bscPlanAsmtNo\": \"001\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"서울형 청년인턴 직무캠프\", \"plcyKywdNm\": \"인턴\", \"plcyExplnCn\": \"ㅇ 실무중심 직무교육과 인턴십 과정의 접목으로 청년 구직자에게 일경험 및 취업역량 강화 지원\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"취업\", \"plcySprtCn\": \"ㅇ (사업 근거)\\n  - 청년고용촉진특별법 제8조의2(청년에 대한 직장체험 기회 제공)\\n  - 서울특별시 일자리 정책 기본 조례 제6조(취업 지원 사업)\\n  - 서울특별시 청년일자리 기본 조례 제7조(청년일자리 지원 사업)\\n ㅇ (사업 기간)\\n   - ’21년~ (계속사업)\\n ㅇ (사업 대상)\\n   - 서울시 거주 청년(18∼34세 )\\n     ※「제대군인지원에 관한 법률 시행령」제19조에 따라 제대군인의 응시 연령을 군 복무기간만큼 최대 3년까지 연장\\n ㅇ (사업 내용)  \\n   - 사전직무교육 ✚ 인턴십 및 직장적응교육 ➔ 취업연계\\n ㅇ (사업비) 4,316백만원 (지방비 100%)\", \"sprvsnInstCd\": \"6114553\", \"sprvsnInstCdNm\": \"경제일자리기획관\", \"sprvsnInstPicNm\": \"일자리정책과 김애림\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057003\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"270\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"18\", \"sprtTrgtMaxAge\": \"34\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"2562\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2025-03-15 12:30:48\", \"lastMdfcnDt\": \"2026-01-01 00:00:00\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "ㅇ 실무중심 직무교육과 인턴십 과정의 접목으로 청년 구직자에게 일경험 및 취업역량 강화 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250315005400210613"
+    },
+    {
+      "section": "지원 내용",
+      "text": "ㅇ (사업 근거)\n  - 청년고용촉진특별법 제8조의2(청년에 대한 직장체험 기회 제공)\n  - 서울특별시 일자리 정책 기본 조례 제6조(취업 지원 사업)\n  - 서울특별시 청년일자리 기본 조례 제7조(청년일자리 지원 사업)\n ㅇ (사업 기간)\n   - ’21년~ (계속사업)\n ㅇ (사업 대상)\n   - 서울시 거주 청년(18∼34세 )\n     ※「제대군인지원에 관한 법률 시행령」제19조에 따라 제대군인의 응시 연령을 군 복무기간만큼 최대 3년까지 연장\n ㅇ (사업 내용)  \n   - 사전직무교육 ✚ 인턴십 및 직장적응교육 ➔ 취업연계\n ㅇ (사업비) 4,316백만원 (지방비 100%)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250315005400210613"
+    }
+  ],
+  "lookup": []
+}

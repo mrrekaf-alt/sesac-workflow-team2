@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00004637",
+  "source_api": "bokji_central",
+  "source_id": "WLF00004637",
+  "duplicate_group_id": null,
+  "title": "TV수신료 면제",
+  "provider_name": "방송통신위원회 방송정책기획과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "기초생활수급자(생계급여, 의료급여수급자), 시각 및 청각 장애인, 일부 국가유공자(독립유공자, 독립유공자 선순위 유족, 국가유공자, 5.18민주화운동 부상자) 등을 대상으로 지원합니다.",
+  "selection_criteria": "1. 「국민기초생활 보장법」 제7조제1항제1호에 따른 생계급여의 수급자 또는 같은 항 제3호에 따른 의료급여의 수급자가 가지고 있는 수상기\n2. 「국가유공자 등 예우 및 지원에 관한 법률」에 따라 등록된 국가유공자 중 같은 법 제4조제1항제2호·제4호·제6호·제12호·제15호 및 제17호에 따른 애국지사·전상군경·공상군경·4.19혁명부상자·공상공무원 및 국가사회발전 특별공로상이자가 가지고 있는 수상기\n3. 「독립유공자예우에 관한 법률」에 따라 등록된 순국선열 및 애국지사의 유족이 가지고 있는 수상기\n4. 「5ㆍ18민주유공자예우 및 단체설립에 관한 법률」에 따라 등록된 5ㆍ18민주유공자 중 같은 법 제4조제2호에 따른 5ㆍ18민주화운동부상자가 가지고 있는 수상기\n5. 「장애인복지법」에 따라 등록된 시각ㆍ청각장애인이 생활하는 가정의 수상기\n6. 질권이 설정되어 다른 사람이 보관 중인 수상기\n7. 국가기관에 의하여 압수 또는 압류 중인 수상기\n8. 영업을 목적으로 설치한 수상기 중 1개월 이상의 휴업으로 시청하지 않는 수상기\n9. 영업장소의 월 전력사용량이 0킬로와트인 경우에 해당 영업장소에 설치된 수상기(월 0킬로와트인 달의 수신료에 한정한다)\n10. 주거전용의 주택용 전력사용량이 월 50킬로와트 미만인 세대가 가지고 있는 수상기(월 50킬로와트 미만인 달의 수신료에 한정하며, 별장을 제외한다)\n11. 공사가 행하는 텔레비전방송 중 전부 또는 일부의 시청이 불가능한 지역(이하 “난시청지역”이라 한다)에 거주하거나 소재하는 자가 가지고 있는 수상기\n12. 그 밖에 방송미디어통신위원회가 지정하는 수상기",
+  "condition_codes_json": "{\"lifeArray\": \"청소년, 청년, 중장년, 노년\", \"trgterIndvdlArray\": \"보훈대상자, 장애인, 저소득\", \"intrsThemaArray\": \"서민금융\"}",
+  "description": "기초생활수급자, 차상위계층, 장애인, 국가유공자 등의 TV수신료 요금을 감면 지원합니다.",
+  "support_content": "TV수신료 전액 면제 지원합니다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, KBS 수신료 콜센터 및 관할 사업지사에서 ‘서비스 신청’\n담당 시/군/구청 또는 한국방송공사에서 조사 및 심사\n담당 시/군/구청 또는 KBS 수신료 콜센터 및 관할 사업지사에서 보장 결정\n이의가 있을 경우, 담당 시/군/구청 또는 한국방송공사에 이의 신청 접수\n담당 시/군/구청 또는 KBS 수신료 콜센터 및 관할 사업지사에서 대상자에게 서비스 제공",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004637&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:24.070174+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00004637</servId><servNm>TV수신료 면제</servNm><jurMnofNm>방송통신위원회 방송정책기획과</jurMnofNm><tgtrDtlCn>기초생활수급자(생계급여, 의료급여수급자), 시각 및 청각 장애인, 일부 국가유공자(독립유공자, 독립유공자 선순위 유족, 국가유공자, 5.18민주화운동 부상자) 등을 대상으로 지원합니다.&#13;</tgtrDtlCn><slctCritCn>1. 「국민기초생활 보장법」 제7조제1항제1호에 따른 생계급여의 수급자 또는 같은 항 제3호에 따른 의료급여의 수급자가 가지고 있는 수상기&#13;2. 「국가유공자 등 예우 및 지원에 관한 법률」에 따라 등록된 국가유공자 중 같은 법 제4조제1항제2호·제4호·제6호·제12호·제15호 및 제17호에 따른 애국지사·전상군경·공상군경·4.19혁명부상자·공상공무원 및 국가사회발전 특별공로상이자가 가지고 있는 수상기&#13;3. 「독립유공자예우에 관한 법률」에 따라 등록된 순국선열 및 애국지사의 유족이 가지고 있는 수상기&#13;4. 「5ㆍ18민주유공자예우 및 단체설립에 관한 법률」에 따라 등록된 5ㆍ18민주유공자 중 같은 법 제4조제2호에 따른 5ㆍ18민주화운동부상자가 가지고 있는 수상기&#13;5. 「장애인복지법」에 따라 등록된 시각ㆍ청각장애인이 생활하는 가정의 수상기&#13;6. 질권이 설정되어 다른 사람이 보관 중인 수상기&#13;7. 국가기관에 의하여 압수 또는 압류 중인 수상기&#13;8. 영업을 목적으로 설치한 수상기 중 1개월 이상의 휴업으로 시청하지 않는 수상기&#13;9. 영업장소의 월 전력사용량이 0킬로와트인 경우에 해당 영업장소에 설치된 수상기(월 0킬로와트인 달의 수신료에 한정한다)&#13;10. 주거전용의 주택용 전력사용량이 월 50킬로와트 미만인 세대가 가지고 있는 수상기(월 50킬로와트 미만인 달의 수신료에 한정하며, 별장을 제외한다)&#13;11. 공사가 행하는 텔레비전방송 중 전부 또는 일부의 시청이 불가능한 지역(이하 &amp;ldquo;난시청지역&amp;rdquo;이라 한다)에 거주하거나 소재하는 자가 가지고 있는 수상기&#13;12. 그 밖에 방송미디어통신위원회가 지정하는 수상기&#13;</slctCritCn><alwServCn>TV수신료 전액 면제 지원합니다.&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1588</rprsCtadr><wlfareInfoOutlCn>기초생활수급자, 차상위계층, 장애인, 국가유공자 등의 TV수신료 요금을 감면 지원합니다.</wlfareInfoOutlCn><sprtCycNm>월</sprtCycNm><srvPvsnNm>감면</srvPvsnNm><lifeArray>청소년, 청년, 중장년, 노년</lifeArray><trgterIndvdlArray>보훈대상자, 장애인, 저소득</trgterIndvdlArray><intrsThemaArray>서민금융</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, KBS 수신료 콜센터 및 관할 사업지사에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 한국방송공사에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 KBS 수신료 콜센터 및 관할 사업지사에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>이의가 있을 경우, 담당 시/군/구청 또는 한국방송공사에 이의 신청 접수</servSeDetailLink><servSeDetailNm>이의신청접수기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 KBS 수신료 콜센터 및 관할 사업지사에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1588-1801</servSeDetailLink><servSeDetailNm>한국방송공사(KBS) 수신료콜센터</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1335</servSeDetailLink><servSeDetailNm>방송통신위원회 민원상담센터</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>http://www.kcc.go.kr</servSeDetailLink><servSeDetailNm>방송통신위원회 민원상담센터</servSeDetailNm></inqplHmpgReldList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>방송법</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>방송법 시행령</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "기초생활수급자, 차상위계층, 장애인, 국가유공자 등의 TV수신료 요금을 감면 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004637&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "기초생활수급자(생계급여, 의료급여수급자), 시각 및 청각 장애인, 일부 국가유공자(독립유공자, 독립유공자 선순위 유족, 국가유공자, 5.18민주화운동 부상자) 등을 대상으로 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004637&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "1. 「국민기초생활 보장법」 제7조제1항제1호에 따른 생계급여의 수급자 또는 같은 항 제3호에 따른 의료급여의 수급자가 가지고 있는 수상기\n2. 「국가유공자 등 예우 및 지원에 관한 법률」에 따라 등록된 국가유공자 중 같은 법 제4조제1항제2호·제4호·제6호·제12호·제15호 및 제17호에 따른 애국지사·전상군경·공상군경·4.19혁명부상자·공상공무원 및 국가사회발전 특별공로상이자가 가지고 있는 수상기\n3. 「독립유공자예우에 관한 법률」에 따라 등록된 순국선열 및 애국지사의 유족이 가지고 있는 수상기\n4. 「5ㆍ18민주유공자예우 및 단체설립에 관한 법률」에 따라 등록된 5ㆍ18민주유공자 중 같은 법 제4조제2호에 따른 5ㆍ18민주화운동부상자가 가지고 있는 수상기\n5. 「장애인복지법」에 따라 등록된 시각ㆍ청각장애인이 생활하는 가정의 수상기\n6. 질권이 설정되어 다른 사람이 보관 중인 수상기\n7. 국가기관에 의하여 압수 또는 압류 중인 수상기\n8. 영업을 목적으로 설치한 수상기 중 1개월 이상의 휴업으로 시청하지 않는 수상기\n9. 영업장소의 월 전력사용량이 0킬로와트인 경우에 해당 영업장소에 설치된 수상기(월 0킬로와트인 달의 수신료에 한정한다)\n10. 주거전용의 주택용 전력사용량이 월 50킬로와트 미만인 세대가 가지고 있는 수상기(월 50킬로와트 미만인 달의 수신료에 한정하며, 별장을 제외한다)\n11. 공사가 행하는 텔레비전방송 중 전부 또는 일부의 시청이 불가능한 지역(이하 “난시청지역”이라 한다)에 거주하거나 소재하는 자가 가지고 있는 수상기\n12. 그 밖에 방송미디어통신위원회가 지정하는 수상기",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004637&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "TV수신료 전액 면제 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004637&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, KBS 수신료 콜센터 및 관할 사업지사에서 ‘서비스 신청’\n담당 시/군/구청 또는 한국방송공사에서 조사 및 심사\n담당 시/군/구청 또는 KBS 수신료 콜센터 및 관할 사업지사에서 보장 결정\n이의가 있을 경우, 담당 시/군/구청 또는 한국방송공사에 이의 신청 접수\n담당 시/군/구청 또는 KBS 수신료 콜센터 및 관할 사업지사에서 대상자에게 서비스 제공",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004637&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "방송통신위원회 방송정책기획과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004637&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

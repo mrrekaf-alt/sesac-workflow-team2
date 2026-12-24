@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00006795",
+  "source_api": "bokji_local",
+  "source_id": "WLF00006795",
+  "duplicate_group_id": null,
+  "title": "서울형 장애인 개인예산제 시범사업",
+  "provider_name": "서울특별시 복지실 복지기획관 장애인복지과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "서울시 거주 만18세 이상 장애 정도가 심한 장애인",
+  "selection_criteria": "개인예산계획서 -장애와의 연관성, 삶의 계획 목표와의 연관성, 삶의 변화가능성, 다른 제도를 통한 충족가능성",
+  "condition_codes_json": null,
+  "description": "장애인 당사자의 자기결정권 및 서비스 선택권 보장 강화",
+  "support_content": "개인예산지원금 240만원 한도 내 서비스 지원(본인부담금 10%적용, 기초생활수급자 및 차상위계층 면제)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "온라인접수 또는 현장접수",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006795&wlfareInfoReldBztpCd=02",
+  "last_updated": "20261016",
+  "collected_at": "2026-12-24T10:37:25.509623+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00006795</servId><servNm>서울형 장애인 개인예산제 시범사업</servNm><enfcBgngYmd>20240603</enfcBgngYmd><enfcEndYmd>20261231</enfcEndYmd><bizChrDeptNm>서울특별시 복지실 복지기획관 장애인복지과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><servDgst>장애인 당사자의 자기결정권 및 서비스 선택권 보장 강화</servDgst><lifeNmArray>청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>장애인</trgterIndvdlNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>방문, E-mail</aplyMtdNm><sprtTrgtCn>서울시 거주 만18세 이상 장애 정도가 심한 장애인 </sprtTrgtCn><slctCritCn>개인예산계획서 -장애와의 연관성, 삶의 계획 목표와의 연관성, 삶의 변화가능성, 다른 제도를 통한 충족가능성 </slctCritCn><alwServCn>개인예산지원금 240만원 한도 내 서비스 지원(본인부담금 10%적용, 기초생활수급자 및 차상위계층 면제) </alwServCn><aplyMtdCn>온라인접수 또는 현장접수 </aplyMtdCn><inqNum>1133</inqNum><lastModYmd>20261016</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2133-7465</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 복지실 복지기획관 장애인복지과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울형 장애인 개인예산제 3차 시범사업 추진계획(장애인복지과-1689호,26.1.23.)</wlfareInfoReldNm></baslawList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "장애인 당사자의 자기결정권 및 서비스 선택권 보장 강화",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006795&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "서울시 거주 만18세 이상 장애 정도가 심한 장애인",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006795&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "개인예산계획서 -장애와의 연관성, 삶의 계획 목표와의 연관성, 삶의 변화가능성, 다른 제도를 통한 충족가능성",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006795&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "개인예산지원금 240만원 한도 내 서비스 지원(본인부담금 10%적용, 기초생활수급자 및 차상위계층 면제)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006795&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "온라인접수 또는 현장접수",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006795&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 복지실 복지기획관 장애인복지과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006795&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006795&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

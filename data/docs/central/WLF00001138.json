@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00001138",
+  "source_api": "bokji_central",
+  "source_id": "WLF00001138",
+  "duplicate_group_id": null,
+  "title": "자활근로(기초, 차상위)",
+  "provider_name": "보건복지부 자활정책과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "※ 자활근로사업에는 조건부수급자를 우선적으로 선정하여야 함(「기초생활보장법」 시행규칙 제26조) ※ 조건부과여부 판단은 생계급여수급(권)자만을 대상으로 함\n② 자활급여특례자：의료급여 수급자가 자활근로, 자활기업 등 자활사업 또는 국민취업지원제도에 참가하여 발생한 소득으로 인하여 소득인정액이 기준 중위소득의 40%를 초과한 자(「국민기초생활보장사업안내」 자활급여 특례 참조)\n③ 일반수급자 : 근로능력 없는 생계급여수급권자 및 조건부과유예자, 의료·주거·교육급여수급(권)자 중 참여 희망자\n‑ 일반수급자의 경우 지역 및 개인 여건(예산·자원, 참여자·대기자 규모 및 대기기간, 근로능력 등)을 종합적으로 고려하여 시·군·구청장의 판단에 따라 참여 가능 ‑ 단, 정신질환･알코올질환자 등은 시·군·구청장의 판단 하에 참여 제한 가능\n④ 특례수급가구의 가구원：의료급여특례, 이행급여특례가구의 근로능력 있는 가구원 중 자활사업 참여를 희망하는 자\n⑤ 차상위자：근로능력이 있고, 소득인정액이 기준 중위소득 50% 이하인 사람 중 비수급권자\n‑ 소득인정액이 기준 중위소득 50% 이하인 자로서 한국 국적의 미성년 자녀를 양육하고 있는 국적 미취득의 결혼이민자 포함 ‑ 만 65세 이상의 경우, 지역 및 개인 여건(예산·자원, 참여자·대기자 규모 및 대기기간, 근로능력 등)을 종합적으로 고려하여 시·군·구청장의 판단에 따라 참여 가능\n⑥ 근로능력이 있는 시설수급자",
+  "income_condition": "② 자활급여특례자：의료급여 수급자가 자활근로, 자활기업 등 자활사업 또는 국민취업지원제도에 참가하여 발생한 소득으로 인하여 소득인정액이 기준 중위소득의 40%를 초과한 자(「국민기초생활보장사업안내」 자활급여 특례 참조)\n⑤ 차상위자：근로능력이 있고, 소득인정액이 기준 중위소득 50% 이하인 사람 중 비수급권자\n‑ 소득인정액이 기준 중위소득 50% 이하인 자로서 한국 국적의 미성년 자녀를 양육하고 있는 국적 미취득의 결혼이민자 포함 ‑ 만 65세 이상의 경우, 지역 및 개인 여건(예산·자원, 참여자·대기자 규모 및 대기기간, 근로능력 등)을 종합적으로 고려하여 시·군·구청장의 판단에 따라 참여 가능",
+  "housing_condition": null,
+  "target_condition": "「국민기초생활보장법」에 따른 수급자 및 차상위 계층을 지원합니다.",
+  "selection_criteria": "자활사업 참여 자격은 다음과 같습니다.\n① 조건부수급자：자활사업 참여를 조건으로 생계급여를 지급받는 수급자\n※ 자활근로사업에는 조건부수급자를 우선적으로 선정하여야 함(「기초생활보장법」 시행규칙 제26조) ※ 조건부과여부 판단은 생계급여수급(권)자만을 대상으로 함\n② 자활급여특례자：의료급여 수급자가 자활근로, 자활기업 등 자활사업 또는 국민취업지원제도에 참가하여 발생한 소득으로 인하여 소득인정액이 기준 중위소득의 40%를 초과한 자(「국민기초생활보장사업안내」 자활급여 특례 참조)\n③ 일반수급자 : 근로능력 없는 생계급여수급권자 및 조건부과유예자, 의료·주거·교육급여수급(권)자 중 참여 희망자\n‑ 일반수급자의 경우 지역 및 개인 여건(예산·자원, 참여자·대기자 규모 및 대기기간, 근로능력 등)을 종합적으로 고려하여 시·군·구청장의 판단에 따라 참여 가능 ‑ 단, 정신질환･알코올질환자 등은 시·군·구청장의 판단 하에 참여 제한 가능\n④ 특례수급가구의 가구원：의료급여특례, 이행급여특례가구의 근로능력 있는 가구원 중 자활사업 참여를 희망하는 자\n⑤ 차상위자：근로능력이 있고, 소득인정액이 기준 중위소득 50% 이하인 사람 중 비수급권자\n‑ 소득인정액이 기준 중위소득 50% 이하인 자로서 한국 국적의 미성년 자녀를 양육하고 있는 국적 미취득의 결혼이민자 포함 ‑ 만 65세 이상의 경우, 지역 및 개인 여건(예산·자원, 참여자·대기자 규모 및 대기기간, 근로능력 등)을 종합적으로 고려하여 시·군·구청장의 판단에 따라 참여 가능\n⑥ 근로능력이 있는 시설수급자\n‑ 시설수급자 중 생계·의료급여 수급자：행복이음 보장결정 필수(조건부수급자 전환 불필요) ‑ 일반시설생활자(주거·교육급여 수급자 및 기타)：차상위자 참여 절차 준용",
+  "condition_codes_json": "{\"lifeArray\": \"청소년, 청년, 중장년, 노년\", \"trgterIndvdlArray\": \"저소득\", \"intrsThemaArray\": \"생활지원, 일자리\"}",
+  "description": "국민기초생활보장법에 따른 수급자 및 차상위 계층이 스스로 자립할 수 있도록 자활능력 배양, 기술습득 지원 및 근로기회를 제공합니다.",
+  "support_content": "자활급여(자활근로인건비)는 다음과 같습니다.\n시장진입형(기술자격자): 1일 8시간, 주 5일, 단가(일/원) 62,080원(66,080원)\n사회서비스일자리형: 1일 8시간, 주 5일, 단가(일/원) 53,840원(57,840원)\n근로유지형: 1일 5시간, 주 5일, 단가(일/원) 29,940원(33,940원)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 읍면동에서 ‘서비스 신청’\n담당 시/군/구청 또는 시군구에서 조사 및 심사\n담당 시/군/구청 또는 시군구에서 보장 결정\n담당 시/군/구청 또는 지역자활센터에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 한국자활복지개발원에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001138&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:21.795028+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00001138</servId><servNm>자활근로(기초, 차상위)</servNm><jurMnofNm>보건복지부 자활정책과</jurMnofNm><tgtrDtlCn>「국민기초생활보장법」에 따른 수급자 및 차상위 계층을 지원합니다.&#13;</tgtrDtlCn><slctCritCn>자활사업 참여 자격은 다음과 같습니다.&#13;&amp;#9312; 조건부수급자：자활사업 참여를 조건으로 생계급여를 지급받는 수급자&#13; ※ 자활근로사업에는 조건부수급자를 우선적으로 선정하여야 함(「기초생활보장법」 시행규칙 제26조) ※ 조건부과여부 판단은 생계급여수급(권)자만을 대상으로 함&#13;&amp;#9313; 자활급여특례자：의료급여 수급자가 자활근로, 자활기업 등 자활사업 또는 국민취업지원제도에 참가하여 발생한 소득으로 인하여 소득인정액이 기준 중위소득의 40%를 초과한 자(「국민기초생활보장사업안내」 자활급여 특례 참조)&#13;&amp;#9314; 일반수급자 : 근로능력 없는 생계급여수급권자 및 조건부과유예자, 의료·주거·교육급여수급(권)자 중 참여 희망자&#13; ‑ 일반수급자의 경우 지역 및 개인 여건(예산·자원, 참여자·대기자 규모 및 대기기간, 근로능력 등)을 종합적으로 고려하여 시·군·구청장의 판단에 따라 참여 가능 ‑ 단, 정신질환･알코올질환자 등은 시·군·구청장의 판단 하에 참여 제한 가능&#13;&amp;#9315; 특례수급가구의 가구원：의료급여특례, 이행급여특례가구의 근로능력 있는 가구원 중 자활사업 참여를 희망하는 자&#13;&amp;#9316; 차상위자：근로능력이 있고, 소득인정액이 기준 중위소득 50% 이하인 사람 중 비수급권자&#13; ‑ 소득인정액이 기준 중위소득 50% 이하인 자로서 한국 국적의 미성년 자녀를 양육하고 있는 국적 미취득의 결혼이민자 포함 ‑ 만 65세 이상의 경우, 지역 및 개인 여건(예산·자원, 참여자·대기자 규모 및 대기기간, 근로능력 등)을 종합적으로 고려하여 시·군·구청장의 판단에 따라 참여 가능&#13;&amp;#9317; 근로능력이 있는 시설수급자&#13; ‑ 시설수급자 중 생계·의료급여 수급자：행복이음 보장결정 필수(조건부수급자 전환 불필요) ‑ 일반시설생활자(주거·교육급여 수급자 및 기타)：차상위자 참여 절차 준용&#13;</slctCritCn><alwServCn>자활급여(자활근로인건비)는 다음과 같습니다.&#13;시장진입형(기술자격자): 1일 8시간, 주 5일, 단가(일/원) 62,080원(66,080원)&#13;사회서비스일자리형: 1일 8시간, 주 5일, 단가(일/원) 53,840원(57,840원)&#13;근로유지형: 1일 5시간, 주 5일, 단가(일/원) 29,940원(33,940원)&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>129</rprsCtadr><wlfareInfoOutlCn>국민기초생활보장법에 따른 수급자 및 차상위 계층이 스스로 자립할 수 있도록 자활능력 배양, 기술습득 지원 및 근로기회를 제공합니다.</wlfareInfoOutlCn><sprtCycNm>월</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><lifeArray>청소년, 청년, 중장년, 노년</lifeArray><trgterIndvdlArray>저소득</trgterIndvdlArray><intrsThemaArray>생활지원, 일자리</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 읍면동에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 시군구에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 시군구에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 지역자활센터에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 한국자활복지개발원에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>129</servSeDetailLink><servSeDetailNm>보건복지상담센터</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>http://www.mohw.go.kr</servSeDetailLink><servSeDetailNm>보건복지부</servSeDetailNm></inqplHmpgReldList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>http://team.mw.go.kr/blss</servSeDetailLink><servSeDetailNm>보건복지부 국민기초생활보장제도</servSeDetailNm></inqplHmpgReldList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>http://www.129.go.kr</servSeDetailLink><servSeDetailNm>보건복지상담센터</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260326UUWBM1335580182312240&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>2026년 자활사업 안내_최종.pdf</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>국민기초생활 보장법 시행령</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>국민기초생활 보장법 시행규칙</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>국민기초생활 보장법</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "국민기초생활보장법에 따른 수급자 및 차상위 계층이 스스로 자립할 수 있도록 자활능력 배양, 기술습득 지원 및 근로기회를 제공합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001138&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "「국민기초생활보장법」에 따른 수급자 및 차상위 계층을 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001138&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "자활사업 참여 자격은 다음과 같습니다.\n① 조건부수급자：자활사업 참여를 조건으로 생계급여를 지급받는 수급자\n※ 자활근로사업에는 조건부수급자를 우선적으로 선정하여야 함(「기초생활보장법」 시행규칙 제26조) ※ 조건부과여부 판단은 생계급여수급(권)자만을 대상으로 함\n② 자활급여특례자：의료급여 수급자가 자활근로, 자활기업 등 자활사업 또는 국민취업지원제도에 참가하여 발생한 소득으로 인하여 소득인정액이 기준 중위소득의 40%를 초과한 자(「국민기초생활보장사업안내」 자활급여 특례 참조)\n③ 일반수급자 : 근로능력 없는 생계급여수급권자 및 조건부과유예자, 의료·주거·교육급여수급(권)자 중 참여 희망자\n‑ 일반수급자의 경우 지역 및 개인 여건(예산·자원, 참여자·대기자 규모 및 대기기간, 근로능력 등)을 종합적으로 고려하여 시·군·구청장의 판단에 따라 참여 가능 ‑ 단, 정신질환･알코올질환자 등은 시·군·구청장의 판단 하에 참여 제한 가능\n④ 특례수급가구의 가구원：의료급여특례, 이행급여특례가구의 근로능력 있는 가구원 중 자활사업 참여를 희망하는 자\n⑤ 차상위자：근로능력이 있고, 소득인정액이 기준 중위소득 50% 이하인 사람 중 비수급권자\n‑ 소득인정액이 기준 중위소득 50% 이하인 자로서 한국 국적의 미성년 자녀를 양육하고 있는 국적 미취득의 결혼이민자 포함 ‑ 만 65세 이상의 경우, 지역 및 개인 여건(예산·자원, 참여자·대기자 규모 및 대기기간, 근로능력 등)을 종합적으로 고려하여 시·군·구청장의 판단에 따라 참여 가능\n⑥ 근로능력이 있는 시설수급자\n‑ 시설수급자 중 생계·의료급여 수급자：행복이음 보장결정 필수(조건부수급자 전환 불필요) ‑ 일반시설생활자(주거·교육급여 수급자 및 기타)：차상위자 참여 절차 준용",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001138&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "자활급여(자활근로인건비)는 다음과 같습니다.\n시장진입형(기술자격자): 1일 8시간, 주 5일, 단가(일/원) 62,080원(66,080원)\n사회서비스일자리형: 1일 8시간, 주 5일, 단가(일/원) 53,840원(57,840원)\n근로유지형: 1일 5시간, 주 5일, 단가(일/원) 29,940원(33,940원)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001138&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 읍면동에서 ‘서비스 신청’\n담당 시/군/구청 또는 시군구에서 조사 및 심사\n담당 시/군/구청 또는 시군구에서 보장 결정\n담당 시/군/구청 또는 지역자활센터에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 한국자활복지개발원에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001138&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "보건복지부 자활정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001138&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

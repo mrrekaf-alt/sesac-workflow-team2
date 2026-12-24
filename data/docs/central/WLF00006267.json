@@ -1,0 +1,51 @@
+{
+  "id": "bokji_central:WLF00006267",
+  "source_api": "bokji_central",
+  "source_id": "WLF00006267",
+  "duplicate_group_id": null,
+  "title": "서민금융진흥원 금융교육",
+  "provider_name": "금융위원회",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"lifeArray\": \"청소년,청년,중장년,노년\"}",
+  "description": "서민·취약계층을 포함한 금융소비자가 금융역량을 강화하여 합리적인 금융의사결정을 하도록 지원합니다.",
+  "support_content": null,
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006267&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:38:48.373153+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"4169\", \"jurMnofNm\": \"금융위원회\", \"jurOrgNm\": \"서민금융과\", \"lifeArray\": \"청소년,청년,중장년,노년\", \"onapPsbltYn\": \"N\", \"rprsCtadr\": \"1397\", \"servDgst\": \"서민·취약계층을 포함한 금융소비자가 금융역량을 강화하여 합리적인 금융의사결정을 하도록 지원합니다.\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006267&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00006267\", \"servNm\": \"서민금융진흥원 금융교육\", \"sprtCycNm\": \"수시\", \"srvPvsnNm\": \"프로그램/서비스(서비스)\", \"svcfrstRegTs\": \"20260506\"}, \"detail\": {}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "서민·취약계층을 포함한 금융소비자가 금융역량을 강화하여 합리적인 금융의사결정을 하도록 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006267&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "금융위원회",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006267&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006267&wlfareInfoReldBztpCd=01",
+      "status": "목록 원문 수집, 상세 API 일일 한도 초과(HTTP 429)"
+    }
+  ]
+}

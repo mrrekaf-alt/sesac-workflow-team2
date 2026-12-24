@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:B37003100005",
+  "source_api": "gov24_benefit",
+  "source_id": "B37003100005",
+  "duplicate_group_id": null,
+  "title": "스포츠과학분야 견학 프로그램",
+  "provider_name": "서울올림픽기념국민체육진흥공단",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "자유학기제 및 체육분야 진로 탐색 학생(중,고,대학생)",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "학생 대상으로 스포츠과학분야 소개",
+  "support_content": "스포츠과학(운동역학, 운동생리학) 분야 소개 및 진로탐색 지원",
+  "application_period_raw": "상시신청",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "○ 유선 전화 신청(공문 필)\n- 한국스포츠과학원 02-970-9528\n* 5명 이상 신청가능(개인 불가), 견학은 매주 수요일만 (오전 또는 오후) 진행",
+  "required_documents": "해당없음",
+  "application_url": null,
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001022&bnefType=all&svcId=B37003100005",
+  "last_updated": "2026-10-22",
+  "collected_at": "2026-12-24T10:37:27.501276+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20220715000000\", \"부서명\": \"서울올림픽기념국민체육진흥공단\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001022&bnefType=all&svcId=B37003100005\", \"서비스ID\": \"B37003100005\", \"서비스명\": \"스포츠과학분야 견학 프로그램\", \"서비스목적요약\": \"학생 대상으로 스포츠과학분야 소개\", \"서비스분야\": \"보육·교육\", \"선정기준\": null, \"소관기관명\": \"서울올림픽기념국민체육진흥공단\", \"소관기관유형\": \"공공기관\", \"소관기관코드\": \"B551014\", \"수정일시\": \"20261022100453\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"직접입력\", \"전화문의\": \"스포츠과학연구실/02-970-9528\", \"접수기관\": null, \"조회수\": 1715, \"지원내용\": \"스포츠과학(운동역학, 운동생리학) 분야 소개 및 진로탐색 지원\", \"지원대상\": \"자유학기제 및 체육분야 진로 탐색 학생(중,고,대학생)\", \"지원유형\": \"시설이용\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"해당없음\", \"문의처\": \"스포츠과학연구실/02-970-9528\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"B37003100005\", \"서비스명\": \"스포츠과학분야 견학 프로그램\", \"서비스목적\": \"학생 대상으로 스포츠과학분야 소개\", \"선정기준\": null, \"소관기관명\": \"서울올림픽기념국민체육진흥공단\", \"수정일시\": \"2026-10-22\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"○ 유선 전화 신청(공문 필)\\r\\n - 한국스포츠과학원 02-970-9528\\r\\n\\r\\n* 5명 이상 신청가능(개인 불가), 견학은 매주 수요일만 (오전 또는 오후) 진행\", \"온라인신청사이트URL\": null, \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"스포츠과학(운동역학, 운동생리학) 분야 소개 및 진로탐색 지원\", \"지원대상\": \"자유학기제 및 체육분야 진로 탐색 학생(중,고,대학생)\", \"지원유형\": \"시설이용\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "학생 대상으로 스포츠과학분야 소개",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001022&bnefType=all&svcId=B37003100005"
+    },
+    {
+      "section": "지원 대상",
+      "text": "자유학기제 및 체육분야 진로 탐색 학생(중,고,대학생)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001022&bnefType=all&svcId=B37003100005"
+    },
+    {
+      "section": "지원 내용",
+      "text": "스포츠과학(운동역학, 운동생리학) 분야 소개 및 진로탐색 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001022&bnefType=all&svcId=B37003100005"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001022&bnefType=all&svcId=B37003100005"
+    },
+    {
+      "section": "신청 방법",
+      "text": "○ 유선 전화 신청(공문 필)\n- 한국스포츠과학원 02-970-9528\n* 5명 이상 신청가능(개인 불가), 견학은 매주 수요일만 (오전 또는 오후) 진행",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001022&bnefType=all&svcId=B37003100005"
+    },
+    {
+      "section": "제출 서류",
+      "text": "해당없음",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001022&bnefType=all&svcId=B37003100005"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울올림픽기념국민체육진흥공단",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001022&bnefType=all&svcId=B37003100005"
+    }
+  ],
+  "lookup": []
+}

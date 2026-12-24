@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00000063",
+  "source_api": "bokji_central",
+  "source_id": "WLF00000063",
+  "duplicate_group_id": null,
+  "title": "(북한이탈주민)교육비 지원",
+  "provider_name": "통일부 자립지원과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "북한이탈주민과 북한이탈주민의 자녀의 교육비를 지원합니다.",
+  "selection_criteria": "중·고등학교, 대학등의 지원기준은 다음과 같습니다.\n「초ㆍ중등교육법」 제2조 각 호의 학교의 수업료 등 : 면제 - 북한이탈주민 자녀의 경우 「초ㆍ중등교육법」 제10조의2제3항에 따른 사립학교는 제외\n대학등의 입학금, 수업료등 : 국공립은 면제, 사립은 반액 보조\n가. 대학등의 범위 - 「고등교육법」 제2조 각 호의 학교 -「평생교육법」에 따라 학력과 학위가 인정되는 평생교육시설 -「학점인정 등에 관한 법률」에 따라 평가인정을 받은 학습과정을 운영하는 교육훈련기관 -「국민 평생 직업능력 개발법」에 따라 학위과정을 운영하는 기능대학 포함\n나. 북한이탈주민 자녀의 경우 「고등교육법」 제2조 각 호의 학교만 해당\n지원제한(사립대학에 한함) 기준은 아래와 같습니다.\n국내에서 4년제 대학 이상을 졸업한 자\n직전 학기 평균성적이 100점 만점 중 연속 2회 70점(C학점) 미만인 사람은 당해학기 보조 제한\n※ 지원 제외 기간도 지원 기간(6년의 범위에서 8학기)에 포함 ※ 제적/자퇴 이후(동 대학에) 재입학하거나, 타 대학에 신입학 또는 편입학한 경우에도 이전 학교 학업성적을 기준으로 적용",
+  "condition_codes_json": "{\"lifeArray\": \"청소년, 청년\", \"trgterIndvdlArray\": \"다문화·탈북민\", \"intrsThemaArray\": \"교육\"}",
+  "description": "북한이탈주민이 안정적인 정착기반을 마련하고 교육적 어려움을 해소할 수 있도록 교육비를 지원합니다.",
+  "support_content": "중·고등학교는 학교 자체에서 입학금, 수업료, 학교운영지원비 및 기숙사 사용료를 면제합니다.\n국·공립대 해당 대학에서 입학금, 수업료 및 기성회비를 면제합니다.\n사립대 해당 학교가 보조금지급신청서(입학금, 수업료 및 기성회비)를 남북하나재단에 제출하면, 하나재단에서 50% 지급 보조합니다.\n대학 등에서 최초(처음)로 입학 또는 편입학 날로부터 6년의 범위에서 8학기 지원합니다.\n* 의학, 약학, 치의학, 수의학, 한의학 계통은 8년의 범위에서 12학기 지원\n* 타 대학으로 신입학 또는 편입학한 경우, 이전 학교에서 지원받은 학기는 차감하므로 6년의 범위내에서 8학기를 초과한 학기에 대한 등록금은 본인이 부담\n※ 중·고등학교, 국립·사립대학 등의 입학금은 1회에 한하여 면제·보조 ※ 학기제로 운영되지 않는 대학 등에 입학한 경우 20학점을 1학기로 산정",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 남북하나재단에서 ‘서비스 신청’\n담당 시/군/구청 또는 남북하나재단에서 조사 및 심사\n담당 시/군/구청 또는 남북하나재단에서 보장 결정\n담당 시/군/구청 또는 남북하나재단에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 남북하나재단에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000063&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:20.802541+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00000063</servId><servNm>(북한이탈주민)교육비 지원</servNm><jurMnofNm>통일부 자립지원과</jurMnofNm><tgtrDtlCn>북한이탈주민과 북한이탈주민의 자녀의 교육비를 지원합니다.&#13;</tgtrDtlCn><slctCritCn>중·고등학교, 대학등의 지원기준은 다음과 같습니다.&#13;「초ㆍ중등교육법」 제2조 각 호의 학교의 수업료 등 : 면제 - 북한이탈주민 자녀의 경우 「초ㆍ중등교육법」 제10조의2제3항에 따른 사립학교는 제외&#13;대학등의 입학금, 수업료등 : 국공립은 면제, 사립은 반액 보조&#13;가. 대학등의 범위 - 「고등교육법」 제2조 각 호의 학교  -「평생교육법」에 따라 학력과 학위가 인정되는 평생교육시설  -「학점인정 등에 관한 법률」에 따라 평가인정을 받은 학습과정을 운영하는 교육훈련기관  -「국민 평생 직업능력 개발법」에 따라 학위과정을 운영하는 기능대학 포함&#13;나. 북한이탈주민 자녀의 경우 「고등교육법」 제2조 각 호의 학교만 해당&#13;지원제한(사립대학에 한함) 기준은 아래와 같습니다. &#13;국내에서 4년제 대학 이상을 졸업한 자&#13;직전 학기 평균성적이 100점 만점 중 연속 2회 70점(C학점) 미만인 사람은 당해학기 보조 제한&#13;※ 지원 제외 기간도 지원 기간(6년의 범위에서 8학기)에 포함 ※ 제적/자퇴 이후(동 대학에) 재입학하거나, 타 대학에 신입학 또는 편입학한 경우에도 이전 학교 학업성적을 기준으로 적용&#13;</slctCritCn><alwServCn>중·고등학교는 학교 자체에서 입학금, 수업료, 학교운영지원비 및 기숙사 사용료를 면제합니다.&#13;국·공립대 해당 대학에서 입학금, 수업료 및 기성회비를 면제합니다.&#13;사립대 해당 학교가 보조금지급신청서(입학금, 수업료 및 기성회비)를 남북하나재단에 제출하면, 하나재단에서 50% 지급 보조합니다.&#13;대학 등에서 최초(처음)로 입학 또는 편입학 날로부터 6년의 범위에서 8학기 지원합니다.&#13; * 의학, 약학, 치의학, 수의학, 한의학 계통은 8년의 범위에서 12학기 지원&#13; * 타 대학으로 신입학 또는 편입학한 경우, 이전 학교에서 지원받은 학기는 차감하므로 6년의 범위내에서 8학기를 초과한 학기에 대한 등록금은 본인이 부담&#13; &#13; ※ 중·고등학교, 국립·사립대학 등의 입학금은 1회에 한하여 면제·보조 ※ 학기제로 운영되지 않는 대학 등에 입학한 경우 20학점을 1학기로 산정&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1577-6635</rprsCtadr><wlfareInfoOutlCn>북한이탈주민이 안정적인 정착기반을 마련하고 교육적 어려움을 해소할 수 있도록 교육비를 지원합니다.</wlfareInfoOutlCn><sprtCycNm>반기</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><lifeArray>청소년, 청년</lifeArray><trgterIndvdlArray>다문화·탈북민</trgterIndvdlArray><intrsThemaArray>교육</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 남북하나재단에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 남북하나재단에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 남북하나재단에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 남북하나재단에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 남북하나재단에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1577-6635</servSeDetailLink><servSeDetailNm>북한이탈주민 종합상담 콜센터</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>02-3215-5793</servSeDetailLink><servSeDetailNm>남북하나재단</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>https://www.koreahana.or.kr</servSeDetailLink><servSeDetailNm>남북하나재단</servSeDetailNm></inqplHmpgReldList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>www.unikorea.go.kr</servSeDetailLink><servSeDetailNm>통일부</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=5478GOWF15GOWF155478&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>[별지 제9호서식] 교육지원 신청서.hwp</servSeDetailNm></basfrmList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=5479GOWF15GOWF155479&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>[별지 제11호서식] 교육지원 보조금 지급신청서.hwp</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>북한이탈주민의 보호 및 정착지원에 관한 법률</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>북한이탈주민의 보호 및 정착지원에 관한 법률 시행령</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "북한이탈주민이 안정적인 정착기반을 마련하고 교육적 어려움을 해소할 수 있도록 교육비를 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000063&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "북한이탈주민과 북한이탈주민의 자녀의 교육비를 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000063&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "중·고등학교, 대학등의 지원기준은 다음과 같습니다.\n「초ㆍ중등교육법」 제2조 각 호의 학교의 수업료 등 : 면제 - 북한이탈주민 자녀의 경우 「초ㆍ중등교육법」 제10조의2제3항에 따른 사립학교는 제외\n대학등의 입학금, 수업료등 : 국공립은 면제, 사립은 반액 보조\n가. 대학등의 범위 - 「고등교육법」 제2조 각 호의 학교 -「평생교육법」에 따라 학력과 학위가 인정되는 평생교육시설 -「학점인정 등에 관한 법률」에 따라 평가인정을 받은 학습과정을 운영하는 교육훈련기관 -「국민 평생 직업능력 개발법」에 따라 학위과정을 운영하는 기능대학 포함\n나. 북한이탈주민 자녀의 경우 「고등교육법」 제2조 각 호의 학교만 해당\n지원제한(사립대학에 한함) 기준은 아래와 같습니다.\n국내에서 4년제 대학 이상을 졸업한 자\n직전 학기 평균성적이 100점 만점 중 연속 2회 70점(C학점) 미만인 사람은 당해학기 보조 제한\n※ 지원 제외 기간도 지원 기간(6년의 범위에서 8학기)에 포함 ※ 제적/자퇴 이후(동 대학에) 재입학하거나, 타 대학에 신입학 또는 편입학한 경우에도 이전 학교 학업성적을 기준으로 적용",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000063&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "중·고등학교는 학교 자체에서 입학금, 수업료, 학교운영지원비 및 기숙사 사용료를 면제합니다.\n국·공립대 해당 대학에서 입학금, 수업료 및 기성회비를 면제합니다.\n사립대 해당 학교가 보조금지급신청서(입학금, 수업료 및 기성회비)를 남북하나재단에 제출하면, 하나재단에서 50% 지급 보조합니다.\n대학 등에서 최초(처음)로 입학 또는 편입학 날로부터 6년의 범위에서 8학기 지원합니다.\n* 의학, 약학, 치의학, 수의학, 한의학 계통은 8년의 범위에서 12학기 지원\n* 타 대학으로 신입학 또는 편입학한 경우, 이전 학교에서 지원받은 학기는 차감하므로 6년의 범위내에서 8학기를 초과한 학기에 대한 등록금은 본인이 부담\n※ 중·고등학교, 국립·사립대학 등의 입학금은 1회에 한하여 면제·보조 ※ 학기제로 운영되지 않는 대학 등에 입학한 경우 20학점을 1학기로 산정",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000063&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 남북하나재단에서 ‘서비스 신청’\n담당 시/군/구청 또는 남북하나재단에서 조사 및 심사\n담당 시/군/구청 또는 남북하나재단에서 보장 결정\n담당 시/군/구청 또는 남북하나재단에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 남북하나재단에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000063&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "통일부 자립지원과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000063&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

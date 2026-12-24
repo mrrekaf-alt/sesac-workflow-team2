@@ -1,0 +1,51 @@
+{
+  "id": "youth_policy:20250316005400210634",
+  "source_api": "youth_policy",
+  "source_id": "20250316005400210634",
+  "duplicate_group_id": null,
+  "title": "서울희망직업전문학교장학금 (前, 등록금 지원 장학사업)",
+  "provider_name": "재단법인서울장학재단",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 0,
+  "target_age_max": 0,
+  "employment_condition": null,
+  "income_condition": "기초생활수급자 및 차상위계층",
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013009\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043003\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014003\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "ㅇ 경제적 어려움으로 학업에 어려움을 겪지 않도록 저소득 가정 직업전문학교생의 등록금 부담을 완화하는 것을 목표로 장학금 지원",
+  "support_content": " ㅇ (사업 근거) 서울특별시 장학재단 설립 및 운영에 관한 조례\n ㅇ (추진 경과)\n    - 2012년 서울희망대학장학금 신설 (연간 36~40억 규모)\n    - 2020년 직업전문학교 장학금 지원을 위한 조례 개정\n    - 2021년 서울희망직업전문학교장학금 신설\n    - 2024년 서울희망대학장학금 사업 종료\n ㅇ (사업 기간) ‘21년 ~ 현재\n ㅇ (사업 대상) 직업전문학교 학생\n   - (연령 기준) 무관\n   - (소득 기준) 기초생활수급자 및 차상위계층\n   - (기타 조건) 서울 소재 직업전문학교 재학(학점은행제)\n ㅇ (사업 내용)  \n   - 저소득 가정의 직업전문학교 학생 장학금 지원(등록금)\n ㅇ (사업비) 301백만원",
+  "application_period_raw": "20250301 ~ 20250930",
+  "application_start": "2025-03-01",
+  "application_end": "2025-09-30",
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210634",
+  "last_updated": "2025-03-27 15:39:26",
+  "collected_at": "2026-12-24T10:38:06.515853+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250316005400210634\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"003\", \"bscPlanFcsAsmtNo\": \"010\", \"bscPlanAsmtNo\": \"024\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042004\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"서울희망직업전문학교장학금 (前, 등록금 지원 장학사업)\", \"plcyKywdNm\": \"교육지원\", \"plcyExplnCn\": \"ㅇ 경제적 어려움으로 학업에 어려움을 겪지 않도록 저소득 가정 직업전문학교생의 등록금 부담을 완화하는 것을 목표로 장학금 지원\", \"lclsfNm\": \"교육\", \"mclsfNm\": \"교육비지원\", \"plcySprtCn\": \" ㅇ (사업 근거) 서울특별시 장학재단 설립 및 운영에 관한 조례\\n ㅇ (추진 경과)\\n    - 2012년 서울희망대학장학금 신설 (연간 36~40억 규모)\\n    - 2020년 직업전문학교 장학금 지원을 위한 조례 개정\\n    - 2021년 서울희망직업전문학교장학금 신설\\n    - 2024년 서울희망대학장학금 사업 종료\\n ㅇ (사업 기간) ‘21년 ~ 현재\\n ㅇ (사업 대상) 직업전문학교 학생\\n   - (연령 기준) 무관\\n   - (소득 기준) 기초생활수급자 및 차상위계층\\n   - (기타 조건) 서울 소재 직업전문학교 재학(학점은행제)\\n ㅇ (사업 내용)  \\n   - 저소득 가정의 직업전문학교 학생 장학금 지원(등록금)\\n ㅇ (사업비) 301백만원\", \"sprvsnInstCd\": \"B552748\", \"sprvsnInstCdNm\": \"재단법인서울장학재단\", \"sprvsnInstPicNm\": \"사업운영부 박지예\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"200\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"0\", \"sprtTrgtMaxAge\": \"0\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043003\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"기초생활수급자 및 차상위계층\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"363\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013009\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20250301 ~ 20250930\", \"frstRegDt\": \"2025-03-16 16:28:43\", \"lastMdfcnDt\": \"2025-03-27 15:39:26\", \"sbizCd\": \"0014003\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "ㅇ 경제적 어려움으로 학업에 어려움을 겪지 않도록 저소득 가정 직업전문학교생의 등록금 부담을 완화하는 것을 목표로 장학금 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210634"
+    },
+    {
+      "section": "지원 내용",
+      "text": " ㅇ (사업 근거) 서울특별시 장학재단 설립 및 운영에 관한 조례\n ㅇ (추진 경과)\n    - 2012년 서울희망대학장학금 신설 (연간 36~40억 규모)\n    - 2020년 직업전문학교 장학금 지원을 위한 조례 개정\n    - 2021년 서울희망직업전문학교장학금 신설\n    - 2024년 서울희망대학장학금 사업 종료\n ㅇ (사업 기간) ‘21년 ~ 현재\n ㅇ (사업 대상) 직업전문학교 학생\n   - (연령 기준) 무관\n   - (소득 기준) 기초생활수급자 및 차상위계층\n   - (기타 조건) 서울 소재 직업전문학교 재학(학점은행제)\n ㅇ (사업 내용)  \n   - 저소득 가정의 직업전문학교 학생 장학금 지원(등록금)\n ㅇ (사업비) 301백만원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210634"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250301 ~ 20250930",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210634"
+    }
+  ],
+  "lookup": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "bokji_local:WLF00002252",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002252",
+  "duplicate_group_id": null,
+  "title": "저소득 주민 국민건강보험료 지원",
+  "provider_name": "서울특별시 중구 복지환경국 생활보장과",
+  "region": "서울특별시",
+  "district": "중구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "1) 지 원 대 상 : 생계급여 또는 의료급여 수급자에 해당하지 않는 국민건강보험공단 중구지사 지역가입자로 건강보험료 부과금액이 최저보험료 이하 부과세대로 아래 각 호의 어느 하나에 해당하는 세대 - 주민등록상 만 65세 이상 노인으로 구성된 세대 (독거노인, 배우자65세 미만 포함) - 등록장애인 중 장애인연금을 지원받고 있는 세대 - 「한부모 가족 지원법」에 따른 한부모세대 (조부모와 18세 미만의 아동만으로 구성된 세대 포함) - 그 밖에 보험료 지원이 필요하다고 서울특별시 중구청장이 인정한 세대\n서울특별시 중구 건강보험료 지역가입자중 최저보험료 이하인 자중 65세노인, 장애인, 한부모세대등.",
+  "housing_condition": null,
+  "target_condition": "1) 지 원 대 상 : 생계급여 또는 의료급여 수급자에 해당하지 않는 국민건강보험공단 중구지사 지역가입자로 건강보험료 부과금액이 최저보험료 이하 부과세대로 아래 각 호의 어느 하나에 해당하는 세대 - 주민등록상 만 65세 이상 노인으로 구성된 세대 (독거노인, 배우자65세 미만 포함) - 등록장애인 중 장애인연금을 지원받고 있는 세대 - 「한부모 가족 지원법」에 따른 한부모세대 (조부모와 18세 미만의 아동만으로 구성된 세대 포함) - 그 밖에 보험료 지원이 필요하다고 서울특별시 중구청장이 인정한 세대",
+  "selection_criteria": "서울특별시 중구 건강보험료 지역가입자중 최저보험료 이하인 자중 65세노인, 장애인, 한부모세대등.",
+  "condition_codes_json": null,
+  "description": "국민기초생활보장법에 의한 수급권자에 해당하지 아니한 만65세 노인세대, 등록 장애인 세대,· 한 부모 세대 등 저소득 주민들에게 국민건강보험료를 지원함으로써 구민 의료복지증진과 구민을 위한 사회보장 향상을 도모하고자 함",
+  "support_content": "대상자의 본인부담금 전액을 구청에서 민간의료보조금으로 국민건강보험 서울특별시 중구지사에 납부",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002252&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260714",
+  "collected_at": "2026-12-24T10:37:22.608278+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002252</servId><servNm>저소득 주민 국민건강보험료 지원</servNm><enfcBgngYmd>20130101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 중구 복지환경국 생활보장과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>중구</sggNm><servDgst> 국민기초생활보장법에 의한 수급권자에 해당하지 아니한 만65세 노인세대,  등록 장애인 세대,· 한 부모 세대 등 저소득 주민들에게 국민건강보험료를 지원함으로써 구민 의료복지증진과 구민을 위한 사회보장 향상을 도모하고자 함 \n</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>한부모·조손</trgterIndvdlNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>기타</srvPvsnNm><sprtTrgtCn>1) 지 원 대 상 : 생계급여 또는 의료급여 수급자에 해당하지 않는 국민건강보험공단 중구지사 지역가입자로 건강보험료 부과금액이 최저보험료 이하 부과세대로 아래                       각 호의 어느 하나에 해당하는 세대           -  주민등록상 만 65세 이상 노인으로 구성된 세대 (독거노인, 배우자65세 미만 포함)     -  등록장애인 중 장애인연금을 지원받고 있는 세대     -  「한부모 가족 지원법」에 따른 한부모세대 (조부모와 18세 미만의 아동만으로 구성된 세대 포함)     -  그 밖에 보험료 지원이 필요하다고 서울특별시 중구청장이  인정한 세대</sprtTrgtCn><slctCritCn>서울특별시 중구 건강보험료 지역가입자중 최저보험료 이하인 자중 65세노인, 장애인, 한부모세대등.</slctCritCn><alwServCn>대상자의 본인부담금 전액을 구청에서 민간의료보조금으로 국민건강보험 서울특별시 중구지사에  납부  </alwServCn><aplyMtdCn></aplyMtdCn><inqNum>4094</inqNum><lastModYmd>20260714</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-3396-5355</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 중구 생활보장과 저소득주민 건강보험료 지원 담당자</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 중구 저소득 주민 국민건강보험료 지원 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=3012GOWF15GOWF153012&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 중구 저소득 주민 국민건강보험료 지원 조례.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "국민기초생활보장법에 의한 수급권자에 해당하지 아니한 만65세 노인세대, 등록 장애인 세대,· 한 부모 세대 등 저소득 주민들에게 국민건강보험료를 지원함으로써 구민 의료복지증진과 구민을 위한 사회보장 향상을 도모하고자 함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002252&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "1) 지 원 대 상 : 생계급여 또는 의료급여 수급자에 해당하지 않는 국민건강보험공단 중구지사 지역가입자로 건강보험료 부과금액이 최저보험료 이하 부과세대로 아래 각 호의 어느 하나에 해당하는 세대 - 주민등록상 만 65세 이상 노인으로 구성된 세대 (독거노인, 배우자65세 미만 포함) - 등록장애인 중 장애인연금을 지원받고 있는 세대 - 「한부모 가족 지원법」에 따른 한부모세대 (조부모와 18세 미만의 아동만으로 구성된 세대 포함) - 그 밖에 보험료 지원이 필요하다고 서울특별시 중구청장이 인정한 세대",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002252&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "서울특별시 중구 건강보험료 지역가입자중 최저보험료 이하인 자중 65세노인, 장애인, 한부모세대등.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002252&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "대상자의 본인부담금 전액을 구청에서 민간의료보조금으로 국민건강보험 서울특별시 중구지사에 납부",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002252&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 중구 복지환경국 생활보장과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002252&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002252&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

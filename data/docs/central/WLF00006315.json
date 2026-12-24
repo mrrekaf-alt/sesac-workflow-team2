@@ -1,0 +1,51 @@
+{
+  "id": "bokji_central:WLF00006315",
+  "source_api": "bokji_central",
+  "source_id": "WLF00006315",
+  "duplicate_group_id": null,
+  "title": "가족전용상담전화",
+  "provider_name": "성평등가족부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"lifeArray\": \"영유아,아동,청소년,청년,중장년,노년,임신 · 출산\", \"trgterIndvdlArray\": \"다문화·탈북민,다자녀\", \"intrsThemaArray\": \"정신건강,생활지원,안전·위기,임신·출산,보육\"}",
+  "description": "가족유형별, 특성별 생애주기 맞춤형 상담, 정보제공 등 수행, 종합적·전문적 가족정책 및 정보제공 상담으로 다양한 가족을 지원합니다.",
+  "support_content": null,
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006315&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:38:48.459687+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"4963\", \"intrsThemaArray\": \"정신건강,생활지원,안전·위기,임신·출산,보육\", \"jurMnofNm\": \"성평등가족부\", \"jurOrgNm\": \"가족정책과\", \"lifeArray\": \"영유아,아동,청소년,청년,중장년,노년,임신 · 출산\", \"onapPsbltYn\": \"N\", \"rprsCtadr\": \"1577-9337\", \"servDgst\": \"가족유형별, 특성별 생애주기 맞춤형 상담, 정보제공 등 수행, 종합적·전문적 가족정책 및 정보제공 상담으로 다양한 가족을 지원합니다.\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006315&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00006315\", \"servNm\": \"가족전용상담전화\", \"sprtCycNm\": \"수시\", \"srvPvsnNm\": \"기타\", \"svcfrstRegTs\": \"20260610\", \"trgterIndvdlArray\": \"다문화·탈북민,다자녀\"}, \"detail\": {}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "가족유형별, 특성별 생애주기 맞춤형 상담, 정보제공 등 수행, 종합적·전문적 가족정책 및 정보제공 상담으로 다양한 가족을 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006315&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "성평등가족부",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006315&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006315&wlfareInfoReldBztpCd=01",
+      "status": "목록 원문 수집, 상세 API 일일 한도 초과(HTTP 429)"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00004655",
+  "source_api": "bokji_central",
+  "source_id": "WLF00004655",
+  "duplicate_group_id": null,
+  "title": "장애인취업성공패키지",
+  "provider_name": "고용노동부 장애인고용과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "취업을 희망하는 만 18세 이상∼69세 이하 장애인(중위소득 60% 이하 저소득층 포함)을 대상으로 지원합니다.\n단, 69세를 초과하더라도 상담 및 평가를 통해 취업의욕 및 역량이 높을 경우에는 참여여부 판단",
+  "income_condition": "취업을 희망하는 만 18세 이상∼69세 이하 장애인(중위소득 60% 이하 저소득층 포함)을 대상으로 지원합니다.\n저소득층 참여자의 경우, 중위소득 60% 이하 여부 확인하여 별도 서비스 제공",
+  "housing_condition": null,
+  "target_condition": "취업을 희망하는 만 18세 이상∼69세 이하 장애인(중위소득 60% 이하 저소득층 포함)을 대상으로 지원합니다.\n단, 69세를 초과하더라도 상담 및 평가를 통해 취업의욕 및 역량이 높을 경우에는 참여여부 판단\n저소득층 참여자의 경우, 중위소득 60% 이하 여부 확인하여 별도 서비스 제공\n참여일 기준으로 장애등록사항과 국가유공자 상이등급 유지여부를 확인합니다.\n「장애인복지법 시행령」제2조에 따른 장애인 기준\n「국가유공자 등 예우 및 지원에 관한 법률 시행령 」 제14조 제3항(‘보훈보상대상자 지원에 관한 법률 시행령’ 제8조에 따라 준용되는 경우를 포함한다)에 따른 상이등급 기준에 해당하는 자\n※ 장애인과 중증장애인의 기준은 「장애인고용촉진 및 직업재활법 시행령」 제 3조와 제4조에 따름※ 참여일 기준으로 장애등록사항과 국가유공자 상이등급 유지여부를 반드시 확인",
+  "selection_criteria": "지원대상의 내용을 참고해주시기 바랍니다.",
+  "condition_codes_json": "{\"lifeArray\": \"청소년, 청년, 중장년, 노년\", \"trgterIndvdlArray\": \"장애인\", \"intrsThemaArray\": \"일자리\"}",
+  "description": "장애인의 취업역량을 강화하고 성공적인 취업을 지원하기 위해 '상담·취업계획수립→직업능력향상→집중 취업알선'에 이르는 통합적인 취업지원 프로그램을 집중 제공합니다.",
+  "support_content": "장애인취업성공패키지 참여 및 단계유형에 따라 참여수당을 지급합니다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "담당 시/군/구청 또는 한국장애인고용공단에서 조사 및 심사\n담당 시/군/구청 또는 한국장애인고용공단에서 보장 결정\n이의가 있을 경우, 담당 시/군/구청 또는 한국장애인고용공단에 이의 신청 접수\n담당 시/군/구청 또는 한국장애인고용공단에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 한국장애인고용공단에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004655&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:24.326566+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00004655</servId><servNm>장애인취업성공패키지</servNm><jurMnofNm>고용노동부 장애인고용과</jurMnofNm><tgtrDtlCn>취업을 희망하는 만 18세 이상&amp;sim;69세 이하 장애인(중위소득 60% 이하 저소득층 포함)을 대상으로 지원합니다.&#13;단, 69세를 초과하더라도 상담 및 평가를 통해 취업의욕 및 역량이 높을 경우에는 참여여부 판단&#13;저소득층 참여자의 경우, 중위소득 60% 이하 여부 확인하여 별도 서비스 제공&#13;참여일 기준으로 장애등록사항과 국가유공자 상이등급 유지여부를 확인합니다.&#13;「장애인복지법 시행령」제2조에 따른 장애인 기준&#13;「국가유공자 등 예우 및 지원에 관한 법률 시행령 」 제14조 제3항(&amp;lsquo;보훈보상대상자 지원에 관한 법률 시행령&amp;rsquo; 제8조에 따라 준용되는 경우를 포함한다)에 따른 상이등급 기준에 해당하는 자&#13;※ 장애인과 중증장애인의 기준은 「장애인고용촉진 및 직업재활법 시행령」 제 3조와 제4조에 따름※ 참여일 기준으로 장애등록사항과 국가유공자 상이등급 유지여부를 반드시 확인&#13;</tgtrDtlCn><slctCritCn>지원대상의 내용을 참고해주시기 바랍니다.&#13;</slctCritCn><alwServCn>장애인취업성공패키지 참여 및 단계유형에 따라 참여수당을 지급합니다.&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1588-1519</rprsCtadr><wlfareInfoOutlCn>장애인의 취업역량을 강화하고 성공적인 취업을 지원하기 위해 '상담·취업계획수립→직업능력향상→집중 취업알선'에 이르는 통합적인 취업지원 프로그램을 집중 제공합니다.</wlfareInfoOutlCn><sprtCycNm>1회성</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><lifeArray>청소년, 청년, 중장년, 노년</lifeArray><trgterIndvdlArray>장애인</trgterIndvdlArray><intrsThemaArray>일자리</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 한국장애인고용공단에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 한국장애인고용공단에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>이의가 있을 경우, 담당 시/군/구청 또는 한국장애인고용공단에 이의 신청 접수</servSeDetailLink><servSeDetailNm>이의신청접수기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 한국장애인고용공단에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 한국장애인고용공단에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1588-1519</servSeDetailLink><servSeDetailNm>한국장애인고용공단</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>https://www.kead.or.kr</servSeDetailLink><servSeDetailNm>한국장애인고용공단</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260331UUWBM0926160183002504&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>26년 장애인취업성공패키지 리플릿(최종).pdf</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>장애인고용촉진 및 직업재활법</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "장애인의 취업역량을 강화하고 성공적인 취업을 지원하기 위해 '상담·취업계획수립→직업능력향상→집중 취업알선'에 이르는 통합적인 취업지원 프로그램을 집중 제공합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004655&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "취업을 희망하는 만 18세 이상∼69세 이하 장애인(중위소득 60% 이하 저소득층 포함)을 대상으로 지원합니다.\n단, 69세를 초과하더라도 상담 및 평가를 통해 취업의욕 및 역량이 높을 경우에는 참여여부 판단\n저소득층 참여자의 경우, 중위소득 60% 이하 여부 확인하여 별도 서비스 제공\n참여일 기준으로 장애등록사항과 국가유공자 상이등급 유지여부를 확인합니다.\n「장애인복지법 시행령」제2조에 따른 장애인 기준\n「국가유공자 등 예우 및 지원에 관한 법률 시행령 」 제14조 제3항(‘보훈보상대상자 지원에 관한 법률 시행령’ 제8조에 따라 준용되는 경우를 포함한다)에 따른 상이등급 기준에 해당하는 자\n※ 장애인과 중증장애인의 기준은 「장애인고용촉진 및 직업재활법 시행령」 제 3조와 제4조에 따름※ 참여일 기준으로 장애등록사항과 국가유공자 상이등급 유지여부를 반드시 확인",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004655&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "지원대상의 내용을 참고해주시기 바랍니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004655&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "장애인취업성공패키지 참여 및 단계유형에 따라 참여수당을 지급합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004655&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "담당 시/군/구청 또는 한국장애인고용공단에서 조사 및 심사\n담당 시/군/구청 또는 한국장애인고용공단에서 보장 결정\n이의가 있을 경우, 담당 시/군/구청 또는 한국장애인고용공단에 이의 신청 접수\n담당 시/군/구청 또는 한국장애인고용공단에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 한국장애인고용공단에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004655&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "고용노동부 장애인고용과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004655&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

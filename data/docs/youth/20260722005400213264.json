@@ -1,0 +1,66 @@
+{
+  "id": "youth_policy:20260722005400213264",
+  "source_api": "youth_policy",
+  "source_id": "20260722005400213264",
+  "duplicate_group_id": null,
+  "title": "2026 서울영커리언스 점프업(미래 청년 일자리 사업)",
+  "provider_name": "서울특별시 미래청년기획관 청년정책담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "대학생 참여 불가",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013003\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "미래 변화를 주도할 신산업 분야 청년일자리 발굴 및 제공",
+  "support_content": "최대 6개월 일자리(서울형 생활임금) 지원 + 역량강화 교육 지원",
+  "application_period_raw": "20260504 ~ 20260531",
+  "application_start": "2026-05-04",
+  "application_end": "2026-05-31",
+  "application_method": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
+  "required_documents": "(필요시) 취업취약계층 증빙 등",
+  "application_url": "https://youth.seoul.go.kr",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260722005400213264",
+  "last_updated": "2026-10-22 09:52:47",
+  "collected_at": "2026-12-24T10:38:04.411738+09:00",
+  "raw_payload": "{\"plcyNo\": \"20260722005400213264\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"001\", \"bscPlanAsmtNo\": \"001\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 서울영커리언스 점프업(미래 청년 일자리 사업)\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"미래 변화를 주도할 신산업 분야 청년일자리 발굴 및 제공\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"취업\", \"plcySprtCn\": \"최대 6개월 일자리(서울형 생활임금) 지원 + 역량강화 교육 지원\", \"sprvsnInstCd\": \"6114550\", \"sprvsnInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"sprvsnInstPicNm\": \"김강\", \"operInstCd\": \"6114550\", \"operInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"operInstPicNm\": \"김강\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260701\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"청년몽땅정보통(youth.seoul.go.kr) 온라인 신청\", \"srngMthdCn\": \"청년몽땅정보통 공지사항 및 마이페이지 안내\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr\", \"sbmsnDcmntCn\": \"(필요시) 취업취약계층 증빙 등\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"https://youth.seoul.go.kr/infoData/youthPlcyInfo/view.do?key=2309160001&plcyBizId=20260722005400213264\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"대학생 참여 불가\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"681\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013003\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260504 ~ 20260531\", \"frstRegDt\": \"2026-07-22 09:12:52\", \"lastMdfcnDt\": \"2026-10-22 09:52:47\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "미래 변화를 주도할 신산업 분야 청년일자리 발굴 및 제공",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260722005400213264"
+    },
+    {
+      "section": "지원 내용",
+      "text": "최대 6개월 일자리(서울형 생활임금) 지원 + 역량강화 교육 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260722005400213264"
+    },
+    {
+      "section": "추가 자격",
+      "text": "대학생 참여 불가",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260722005400213264"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260504 ~ 20260531",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260722005400213264"
+    },
+    {
+      "section": "신청 방법",
+      "text": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260722005400213264"
+    },
+    {
+      "section": "제출 서류",
+      "text": "(필요시) 취업취약계층 증빙 등",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260722005400213264"
+    }
+  ],
+  "lookup": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00003270",
+  "source_api": "bokji_central",
+  "source_id": "WLF00003270",
+  "duplicate_group_id": null,
+  "title": "입양·가정위탁아동 심리치료 지원",
+  "provider_name": "보건복지부 아동보호자립과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "국내입양, 가정위탁아동 중 과잉행동장애(ADHD), 정서불안장애 등으로 인해 상담, 치료가 필요한 아동에게 지원합니다. ※ 만 18세 이상이더라도 고등학교 재학 중인 입양·위탁아동과 가정위탁 연장보호아동도 포함",
+  "selection_criteria": "치료비 지원자 선정기준은 아래와 같습니다.\n추천 당신 공공·민간 등 외부로부터 치료비 지원을 받지 않는 아동(중복지원제외)\n과거 심리치료 경험이 있다 하더라도 그 기간이 충분하지 않아 문제해결이 되지 않은 아동\n과거에 치료를 받았다 하더라도 이전과 다른 문제가 발생된 아동",
+  "condition_codes_json": "{\"lifeArray\": \"영유아, 아동, 청소년, 청년\", \"intrsThemaArray\": \"정신건강, 입양·위탁, 서민금융\"}",
+  "description": "국내입양, 가정위탁아동 중 과잉행동장애(ADHD), 정서불안장애 등으로 인해 상담, 치료가 필요한 아동의 심리정서 검사, 치료비를 지원합니다.",
+  "support_content": "심리정서치료비와 검사비를 지원합니다.\n치료 대상 아동의 증상에 따라 필요한 프로그램을 선별 또는 혼합하여 놀이치료, 미술치료, 음악치료, 집단치료, 인지치료, 언어치료, 기타 아동의 심리 정서 회복을 위한 치료\n지원금액 및 지원기간은 다음과 같습니다.\n(심리검사비) 20만 원(1회)* 단, 종합심리검사(Full Battery검사)는 예산지원 가능범위 내에서 30만원 이내 지원 가능\n(심리정서치료비 및 위탁부모 양육상담비) 위탁아동 및 위탁부모 각 월 20만 원 이내, 상담 및 치료횟수는 월4회 이상(1회당 50분 내외 원칙)* 시·군·구·청장이 필요하다고 인정하는 경우 치료·검사·상담 지원 금액을 각 10만원 이내에서 초과지급 가능\n(아동 및 보호자 교통비) 월 2만 원 이내(지역적 상황으로 택시를 이용해야 하는 경우 월 4만 원 이내)\n(지원기간) 12개월 이내\n신규 지원이 필요한 아동을 우선 지원하되, 필요 시 연장 가능하며, 연장 시 관련 내용이 명시된 치료기관의 진단서 또는 소견서를 제출받아 시장·군수·구청장이 결정합니다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 가정위탁지원센터에서 ‘서비스 신청’\n담당 시/군/구청 또는 시도(시군구 위임 가능)에서 조사 및 심사\n담당 시/군/구청 또는 시도(시군구 위임 가능)에서 보장 결정\n담당 시/군/구청 또는 심리치료기관에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 시도(시군구 위임 가능)에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003270&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:23.668042+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00003270</servId><servNm>입양·가정위탁아동 심리치료 지원</servNm><jurMnofNm>보건복지부 아동보호자립과</jurMnofNm><tgtrDtlCn>국내입양, 가정위탁아동 중 과잉행동장애(ADHD), 정서불안장애 등으로 인해 상담, 치료가 필요한 아동에게 지원합니다. ※ 만 18세 이상이더라도 고등학교 재학 중인 입양·위탁아동과 가정위탁 연장보호아동도 포함&#13;</tgtrDtlCn><slctCritCn>치료비 지원자 선정기준은 아래와 같습니다.&#13;추천 당신 공공·민간 등 외부로부터 치료비 지원을 받지 않는 아동(중복지원제외)&#13;과거 심리치료 경험이 있다 하더라도 그 기간이 충분하지 않아 문제해결이 되지 않은 아동&#13;과거에 치료를 받았다 하더라도 이전과 다른 문제가 발생된 아동&#13;</slctCritCn><alwServCn>심리정서치료비와 검사비를 지원합니다.&#13;치료 대상 아동의 증상에 따라 필요한 프로그램을 선별 또는 혼합하여 놀이치료, 미술치료, 음악치료, 집단치료, 인지치료, 언어치료, 기타 아동의 심리 정서 회복을 위한 치료&#13;지원금액 및 지원기간은 다음과 같습니다.&#13;(심리검사비) 20만 원(1회)* 단, 종합심리검사(Full Battery검사)는 예산지원 가능범위 내에서 30만원 이내 지원 가능&#13;(심리정서치료비 및 위탁부모 양육상담비) 위탁아동 및 위탁부모 각 월 20만 원 이내, 상담 및 치료횟수는 월4회 이상(1회당 50분 내외 원칙)* 시·군·구·청장이 필요하다고 인정하는 경우 치료·검사·상담 지원 금액을 각 10만원 이내에서 초과지급 가능&#13;(아동 및 보호자 교통비) 월 2만 원 이내(지역적 상황으로 택시를 이용해야 하는 경우 월 4만 원 이내)&#13;(지원기간) 12개월 이내&#13;신규 지원이 필요한 아동을 우선 지원하되, 필요 시 연장 가능하며, 연장 시 관련 내용이 명시된 치료기관의 진단서 또는 소견서를 제출받아 시장·군수·구청장이 결정합니다.&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1577-1406</rprsCtadr><wlfareInfoOutlCn>국내입양, 가정위탁아동 중 과잉행동장애(ADHD), 정서불안장애 등으로 인해 상담, 치료가 필요한 아동의 심리정서 검사, 치료비를 지원합니다.</wlfareInfoOutlCn><sprtCycNm>수시</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><lifeArray>영유아, 아동, 청소년, 청년</lifeArray><intrsThemaArray>정신건강, 입양·위탁, 서민금융</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 가정위탁지원센터에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 시도(시군구 위임 가능)에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 시도(시군구 위임 가능)에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 심리치료기관에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 시도(시군구 위임 가능)에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1577-1406</servSeDetailLink><servSeDetailNm>가정위탁지원센터</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>02-6283-0200</servSeDetailLink><servSeDetailNm>아동권리보장원</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>www.fostercare.or.kr/</servSeDetailLink><servSeDetailNm>가정위탁지원센터</servSeDetailNm></inqplHmpgReldList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>www.ncrc.or.kr/</servSeDetailLink><servSeDetailNm>아동권리보장원</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260428UUWBM1628340188591410&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>2026년 아동분야 사업안내(1권).pdf</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>아동복지법</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "국내입양, 가정위탁아동 중 과잉행동장애(ADHD), 정서불안장애 등으로 인해 상담, 치료가 필요한 아동의 심리정서 검사, 치료비를 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003270&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "국내입양, 가정위탁아동 중 과잉행동장애(ADHD), 정서불안장애 등으로 인해 상담, 치료가 필요한 아동에게 지원합니다. ※ 만 18세 이상이더라도 고등학교 재학 중인 입양·위탁아동과 가정위탁 연장보호아동도 포함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003270&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "치료비 지원자 선정기준은 아래와 같습니다.\n추천 당신 공공·민간 등 외부로부터 치료비 지원을 받지 않는 아동(중복지원제외)\n과거 심리치료 경험이 있다 하더라도 그 기간이 충분하지 않아 문제해결이 되지 않은 아동\n과거에 치료를 받았다 하더라도 이전과 다른 문제가 발생된 아동",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003270&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "심리정서치료비와 검사비를 지원합니다.\n치료 대상 아동의 증상에 따라 필요한 프로그램을 선별 또는 혼합하여 놀이치료, 미술치료, 음악치료, 집단치료, 인지치료, 언어치료, 기타 아동의 심리 정서 회복을 위한 치료\n지원금액 및 지원기간은 다음과 같습니다.\n(심리검사비) 20만 원(1회)* 단, 종합심리검사(Full Battery검사)는 예산지원 가능범위 내에서 30만원 이내 지원 가능\n(심리정서치료비 및 위탁부모 양육상담비) 위탁아동 및 위탁부모 각 월 20만 원 이내, 상담 및 치료횟수는 월4회 이상(1회당 50분 내외 원칙)* 시·군·구·청장이 필요하다고 인정하는 경우 치료·검사·상담 지원 금액을 각 10만원 이내에서 초과지급 가능\n(아동 및 보호자 교통비) 월 2만 원 이내(지역적 상황으로 택시를 이용해야 하는 경우 월 4만 원 이내)\n(지원기간) 12개월 이내\n신규 지원이 필요한 아동을 우선 지원하되, 필요 시 연장 가능하며, 연장 시 관련 내용이 명시된 치료기관의 진단서 또는 소견서를 제출받아 시장·군수·구청장이 결정합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003270&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 가정위탁지원센터에서 ‘서비스 신청’\n담당 시/군/구청 또는 시도(시군구 위임 가능)에서 조사 및 심사\n담당 시/군/구청 또는 시도(시군구 위임 가능)에서 보장 결정\n담당 시/군/구청 또는 심리치료기관에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 시도(시군구 위임 가능)에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003270&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "보건복지부 아동보호자립과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003270&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}
