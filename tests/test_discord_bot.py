@@ -7,7 +7,7 @@ from unittest.mock import AsyncMock, Mock, PropertyMock, patch
 import discord
 from pydantic import ValidationError
 
-from bot import bot_instance, SESSION_TTL, ChannelLauncher, DemoBackend, YouthBot, get_answer, render
+from bot import ActivityLauncher, bot_instance, SESSION_TTL, ChannelLauncher, DemoBackend, YouthBot, get_answer, render
 from schema import BotRequest, BotResponse, Policy, UserProfile
 
 
@@ -16,8 +16,12 @@ def interaction(user: int = 11, guild: int | None = 99) -> Mock:
     event = Mock(spec=discord.Interaction)
     event.user = Mock(id=user)
     event.guild_id = guild
+    event.type = discord.InteractionType.component
     event.response = AsyncMock()
+    event.response.is_done = Mock(return_value=False)
     event.edit_original_response = AsyncMock()
+    reply = Mock(spec=discord.WebhookMessage, edit=AsyncMock())
+    event.followup = Mock(send=AsyncMock(return_value=reply))
     return event
 
 
@@ -84,10 +88,15 @@ class DirectTests(unittest.IsolatedAsyncioTestCase):
             else:
                 component["values"] = [value]
         submitted = interaction(user=event.user.id)
+        submitted.type = discord.InteractionType.modal_submit
         submitted.user = event.user
         modal._refresh(submitted, components, {})
         await modal.on_submit(submitted)
-        submitted.response.defer.assert_awaited_once_with(ephemeral=True, thinking=True)
+        submitted.response.defer.assert_awaited_once_with(thinking=False)
+        submitted.followup.send.assert_awaited_once_with(
+            "입력을 접수했어요. 정책 정보를 확인하고 있어요.", ephemeral=True, wait=True,
+        )
+        submitted.edit_original_response.assert_not_awaited()
         return submitted
 
     async def test_channel_entry(self) -> None:
@@ -102,7 +111,7 @@ class DirectTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual([label.text for label in modal.children],
                              ["만 나이", "거주 지역 · 상세 주소 제외", "취업 상태", "관심 분야"])
             submitted = await self.submit_modal(event, ("26", "서울 마포구", "미취업", interest))
-            result = submitted.edit_original_response.await_args.kwargs
+            result = submitted.followup.send.return_value.edit.await_args.kwargs
             self.assertNotIn("https://", result["content"])
             send = event.user.create_dm.return_value.send
             send.assert_awaited_once()
@@ -139,7 +148,7 @@ class DirectTests(unittest.IsolatedAsyncioTestCase):
         await view.start.callback(blocked)
         submitted = await self.submit_modal(blocked, ("26", "서울 마포구", "미취업", "전체"))
         self.assertFalse(self.bot.allows_dm(24))
-        result = submitted.edit_original_response.await_args.kwargs
+        result = submitted.followup.send.return_value.edit.await_args.kwargs
         self.assertIn("DM을 보낼 수 없어요", result["content"])
         self.assertEqual(len(result["embed"].fields), 4)
         self.assertIn("질문", result["embed"].fields[-1].name)
@@ -147,7 +156,7 @@ class DirectTests(unittest.IsolatedAsyncioTestCase):
         question = self.launcher_event(24)
         await result["view"].question.callback(question)
         follow = await self.submit_modal(question, ("월세 신청 방법은?",))
-        self.assertIn("주민센터", follow.edit_original_response.await_args.kwargs["embed"].description)
+        self.assertIn("주민센터", follow.followup.send.return_value.edit.await_args.kwargs["embed"].description)
         edit = self.launcher_event(24)
         await result["view"].edit_profile.callback(edit)
         await self.submit_modal(edit, ("25", "부산 중구", "재직", "복지"))
@@ -223,6 +232,7 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
                 self.assertNotIn("disabled", component)
                 component["values"] = [value]
         submitted = interaction()
+        submitted.type = discord.InteractionType.modal_submit
         modal._refresh(submitted, components, {})
         await modal.on_submit(submitted)
         return submitted
@@ -264,8 +274,12 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
     async def test_recommend_detail_followup(self) -> None:
         """추천 목록에서 고른 정책을 후속 질문에서도 사용한다."""
         event = await self.submit()
-        event.response.defer.assert_awaited_once_with(ephemeral=True, thinking=True)
-        result = event.edit_original_response.await_args.kwargs
+        event.response.defer.assert_awaited_once_with(thinking=False)
+        event.followup.send.assert_awaited_once_with(
+            "입력을 접수했어요. 정책 정보를 확인하고 있어요.", ephemeral=True, wait=True,
+        )
+        event.edit_original_response.assert_not_awaited()
+        result = event.followup.send.return_value.edit.await_args.kwargs
         self.assertEqual(len(result["embed"].fields), 4)
         self.assertIn("질문", result["embed"].fields[-1].name)
         self.assertIn("시연용", result["embed"].title)
@@ -277,6 +291,79 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
         followup = interaction()
         await self.bot.question(followup, "필요한 서류는?")
         self.assertIn("임대차계약서", followup.edit_original_response.await_args.kwargs["embed"].fields[0].value)
+
+    async def test_modal_is_acknowledged_before_slow_backend(self) -> None:
+        """검색이 끝나지 않아도 입력창을 닫을 접수 응답을 먼저 보낸다."""
+        submitted = interaction()
+        submitted.type = discord.InteractionType.modal_submit
+        started, release = asyncio.Event(), asyncio.Event()
+
+        async def wait_for_reply(payload: dict) -> dict:
+            """실제 외부 조회처럼 완료 전까지 결과를 돌려주지 않는다."""
+            started.set()
+            await release.wait()
+            return {"status": "empty", "answer": "후보 없음"}
+
+        self.bot.backend = Mock(ainvoke=wait_for_reply)
+        task = asyncio.create_task(self.bot.ask(submitted, "recommend", "추천"))
+        try:
+            await asyncio.wait_for(started.wait(), timeout=2)
+            submitted.response.defer.assert_awaited_once_with(thinking=False)
+            submitted.followup.send.assert_awaited_once()
+            self.assertTrue(submitted.followup.send.await_args.kwargs["ephemeral"])
+            submitted.followup.send.return_value.edit.assert_not_awaited()
+            submitted.edit_original_response.assert_not_awaited()
+        finally:
+            release.set()
+            await task
+        self.assertIsNone(submitted.followup.send.return_value.edit.await_args.kwargs["content"])
+        submitted.edit_original_response.assert_not_awaited()
+
+    async def test_public_button_opens_profile_without_regional_launch(self) -> None:
+        """지역 제한 계정에서도 실패할 Activity 요청 없이 본인용 조건 입력을 연다."""
+        self.bot.guild_id, self.bot.launcher_channel = 99, 123
+        event = interaction()
+        event.channel_id, event.user.bot = 123, False
+        event.response.launch_activity.side_effect = discord.Forbidden(
+            Mock(status=403, reason="Forbidden"), {"code": 20060, "message": "지역 제한"},
+        )
+        self.bot.backend = Mock(ainvoke=AsyncMock())
+        launcher = ActivityLauncher(self.bot)
+        self.assertTrue(launcher.is_persistent())
+        await launcher.launch(event)
+        event.response.launch_activity.assert_not_awaited()
+        event.response.send_modal.assert_awaited_once()
+        self.assertTrue(event.response.send_modal.await_args.args[0].private_chat)
+        self.assertIsNotNone(self.bot.sessions.find((None, event.user.id)))
+        self.assertIsNone(self.bot.sessions.find((99, event.user.id)))
+        self.bot.backend.ainvoke.assert_not_awaited()
+
+    async def test_modal_scope_and_errors_never_edit_public_launcher(self) -> None:
+        """문서 밖 안내나 조회 실패도 공개 시작 메시지 대신 별도 비공개 메시지에만 쓴다."""
+        for status in ("out_of_scope", "error"):
+            submitted = interaction()
+            submitted.type = discord.InteractionType.modal_submit
+            self.bot.backend = Mock(ainvoke=AsyncMock(return_value={"status": status, "answer": "안내"}))
+            with self.subTest(status=status):
+                await self.bot.ask(submitted, "question", "정책 질문")
+                self.assertTrue(submitted.followup.send.await_args.kwargs["ephemeral"])
+                submitted.followup.send.return_value.edit.assert_awaited_once()
+                submitted.edit_original_response.assert_not_awaited()
+                submitted.response.edit_message.assert_not_awaited()
+
+    async def test_public_button_keeps_server_and_channel_limits(self) -> None:
+        """공개용 진입 경로에서도 지정한 서버·채널과 실제 사용자를 확인한다."""
+        self.bot.guild_id, self.bot.launcher_channel = 99, 123
+        launcher = ActivityLauncher(self.bot)
+        for guild, channel, robot in [(None, 123, False), (98, 123, False),
+                                      (99, 456, False), (99, 123, True)]:
+            blocked = interaction(guild=guild)
+            blocked.channel_id, blocked.user.bot = channel, robot
+            with self.subTest(guild=guild, channel=channel, robot=robot):
+                await launcher.launch(blocked)
+            blocked.response.send_modal.assert_not_awaited()
+            blocked.response.launch_activity.assert_not_awaited()
+            self.assertTrue(blocked.response.send_message.await_args.kwargs["ephemeral"])
 
     async def test_bad_profile(self) -> None:
         """잘못된 연령이나 상세 주소를 저장하지 않는다."""
@@ -290,7 +377,7 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
     async def test_empty(self) -> None:
         """추천할 시연 자료가 없을 때 빈 선택 메뉴를 만들지 않는다."""
         event = await self.submit(employment="재직", interest="취업")
-        result = event.edit_original_response.await_args.kwargs
+        result = event.followup.send.return_value.edit.await_args.kwargs
         self.assertIsNone(result["view"])
         self.assertIn("없어요", result["embed"].title)
 
@@ -342,7 +429,7 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
 
     async def test_isolation_expiry_and_reset(self) -> None:
         """다른 사람, 다른 서버, 초기화 이전 결과는 재사용할 수 없다."""
-        view = (await self.submit()).edit_original_response.await_args.kwargs["view"]
+        view = (await self.submit()).followup.send.return_value.edit.await_args.kwargs["view"]
         for event in (interaction(user=12), interaction(guild=98)):
             await view.menu.callback(event)
             self.assertTrue(event.response.send_message.await_args.kwargs["ephemeral"])

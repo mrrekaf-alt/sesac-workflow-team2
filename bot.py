@@ -24,7 +24,7 @@ import time
 from dataclasses import dataclass, field
 from functools import partial
 from pathlib import Path
-from typing import Protocol, get_args
+from typing import Any, Protocol, get_args
 from uuid import uuid4
 
 import discord
@@ -204,6 +204,16 @@ async def get_answer(backend: Backend, request: BotRequest) -> BotResponse:
     except (ValueError, TypeError, OSError, RuntimeError, LookupError):
         # 응답 원문과 예외에는 사용자 입력이 포함될 수 있다.
         return BotResponse(status="error", answer="정책 정보를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.")
+
+
+async def update_answer(
+    event: discord.Interaction, reply: discord.WebhookMessage | None = None, **fields: Any,
+) -> None:
+    """모달의 후속 비공개 메시지와 일반 상호작용의 응답을 각각 갱신한다."""
+    if reply is not None:
+        await reply.edit(**fields)
+    else:
+        await event.edit_original_response(**fields)
 
 
 def session_key(interaction: discord.Interaction, *, private_chat: bool = False) -> SessionKey:
@@ -570,7 +580,7 @@ class ChannelLauncher(ui.View):
 
 
 class ActivityLauncher(ui.View):
-    """고정된 채널 버튼에서 Discord Activity 대화 화면을 연다."""
+    """Activity 서버와 함께 제공하는 공개용 비공개 대화 시작 버튼이다."""
 
     def __init__(self, bot: "YouthBot") -> None:
         """재시작 뒤에도 Activity 시작 버튼을 처리한다."""
@@ -584,13 +594,14 @@ class ActivityLauncher(ui.View):
         self.add_item(self.start)
 
     async def launch(self, interaction: discord.Interaction) -> None:
-        """지정 서버의 버튼 클릭을 Activity 실행으로 응답한다."""
+        """Activity의 지역별 허용 여부에 의존하지 않고 본인용 조건 입력을 연다."""
         if (not interaction.guild_id or interaction.user.bot
                 or (self.bot.guild_id is not None and interaction.guild_id != self.bot.guild_id)
                 or (self.bot.launcher_channel is not None and interaction.channel_id != self.bot.launcher_channel)):
             await interaction.response.send_message("지정된 서버 채널에서 이용해 주세요.", ephemeral=True)
             return
-        await interaction.response.launch_activity()
+        # Activity 실행이 20060으로 거절되면 클릭 요청까지 폐기되어 입력창으로 재응답할 수 없다.
+        await self.bot.private_profile(interaction)
 
 
 class YouthBot(discord.Client):
@@ -665,7 +676,8 @@ class YouthBot(discord.Client):
         if self.activity_enabled:
             card.description = (
                 "**나에게 맞는 지원을 찾아보세요.**\n"
-                "아래 버튼을 누르면 Discord 안에서 청년봇 화면이 열려요.\n\n"
+                "아래 버튼을 누르면 본인만 볼 수 있는 조건 입력창이 열려요.\n"
+                "조건 입력 후 비공개 응답과 개인 DM에서 대화할 수 있어요.\n\n"
                 "나이·거주 지역·취업 상태·관심 분야를 입력하고, "
                 "정책 추천과 신청 방법을 확인하세요. 입력한 조건과 답변은 본인의 화면에 표시돼요."
             )
@@ -791,6 +803,7 @@ class YouthBot(discord.Client):
 
     async def send_private_answer(
         self, event: discord.Interaction, card: discord.Embed, view: ui.View | None, session: Session,
+        reply: discord.WebhookMessage | None = None,
     ) -> None:
         """제출한 사용자에게만 같은 답을 보여 주고 DM 수신이 막혀도 대화를 유지한다."""
         private_menu = PrivateMenu(
@@ -805,7 +818,7 @@ class YouthBot(discord.Client):
         else:
             self.opened_dms.add(event.user.id)
             note = "개인 DM에서도 대화를 이어갈 수 있어요."
-        await event.edit_original_response(content=note, embed=card, view=private_menu)
+        await update_answer(event, reply, content=note, embed=card, view=private_menu)
 
     async def ask(
         self, event: discord.Interaction | discord.Message, action: Action, question: str, policy: Policy | None = None,
@@ -826,19 +839,28 @@ class YouthBot(discord.Client):
             policy_id=context.policy_id if context else None,
             source=context.source if context else None,
         )
+        reply = None
         if isinstance(event, discord.Interaction):
-            await event.response.defer(ephemeral=event.guild_id is not None, thinking=True)
+            if event.type is discord.InteractionType.modal_submit:
+                # 모달 제출을 먼저 완료하고, 공개 시작 메시지와 별개의 비공개 응답만 갱신한다.
+                await event.response.defer(thinking=False)
+                reply = await event.followup.send(
+                    "입력을 접수했어요. 정책 정보를 확인하고 있어요.",
+                    ephemeral=event.guild_id is not None, wait=True,
+                )
+            else:
+                await event.response.defer(ephemeral=event.guild_id is not None, thinking=True)
         response = await get_answer(self.backend, request)
         if self.sessions.find(key) is not session or request_no != session.request_no:
             if isinstance(event, discord.Interaction):
-                await event.edit_original_response(content=SESSION_EXPIRED)
+                await update_answer(event, reply, content=SESSION_EXPIRED)
             return
         session.followups = response.followups
         if response.status == "out_of_scope":
             if isinstance(event, discord.Message):
                 await event.channel.send(OUT_OF_SCOPE)
             else:
-                await event.edit_original_response(content=OUT_OF_SCOPE)
+                await update_answer(event, reply, content=OUT_OF_SCOPE)
                 if private_chat:
                     try:
                         room = await event.user.create_dm()
@@ -868,9 +890,9 @@ class YouthBot(discord.Client):
         if isinstance(event, discord.Message):
             await event.channel.send(embed=card, view=view)
         elif private_chat:
-            await self.send_private_answer(event, card, view, session)
+            await self.send_private_answer(event, card, view, session, reply)
         else:
-            await event.edit_original_response(embed=card, view=view)
+            await update_answer(event, reply, content=None, embed=card, view=view)
 
 
 async def demo() -> None:
