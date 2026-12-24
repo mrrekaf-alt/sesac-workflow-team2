@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00001000",
+  "source_api": "bokji_local",
+  "source_id": "WLF00001000",
+  "duplicate_group_id": null,
+  "title": "장애인무료급식소 운영",
+  "provider_name": "서울특별시 성동구 통합돌봄국 장애인복지과",
+  "region": "서울특별시",
+  "district": "성동구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "성동구 관내 기초생활수급자 및 차상위 계층 장애인",
+  "selection_criteria": "성동구에 거주하는 기초생활수급자 및 차상위 계층 장애인",
+  "condition_codes_json": null,
+  "description": "장애인무료급식소 운영- 지역 저소득 장애인의 양질의 점심제공으로 건강증진과 장애인단체의 사회적 기능 활성화\n결식우려 저소득장애인발굴- 거동불편 장애인의 건강증진 및 사회참여 기회확대 도모",
+  "support_content": "저소득장애인에게 양질의 점심식사 무료 제공",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "1) 신청대상: 지역 저소득 장애인2) 신청방법: 신청자가 방문3) 이용요금: 무료",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001000&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260801",
+  "collected_at": "2026-12-24T10:37:22.043714+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00001000</servId><servNm>장애인무료급식소 운영</servNm><enfcBgngYmd>20130101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 성동구 통합돌봄국 장애인복지과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>성동구</sggNm><servDgst>장애인무료급식소 운영- 지역 저소득 장애인의 양질의 점심제공으로 건강증진과 장애인단체의 사회적 기능 활성화\n결식우려 저소득장애인발굴- 거동불편 장애인의 건강증진 및 사회참여 기회확대 도모 </servDgst><lifeNmArray>아동, 청소년, 청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>장애인</trgterIndvdlNmArray><intrsThemaNmArray>안전·위기</intrsThemaNmArray><sprtCycNm>년</sprtCycNm><srvPvsnNm>기타</srvPvsnNm><aplyMtdNm>방문</aplyMtdNm><sprtTrgtCn>성동구 관내 기초생활수급자 및 차상위 계층 장애인</sprtTrgtCn><slctCritCn>성동구에 거주하는 기초생활수급자 및 차상위 계층 장애인</slctCritCn><alwServCn>저소득장애인에게 양질의 점심식사 무료 제공&#13;</alwServCn><aplyMtdCn>1) 신청대상: 지역 저소득 장애인2) 신청방법: 신청자가 방문3) 이용요금: 무료</aplyMtdCn><inqNum>3129</inqNum><lastModYmd>20260801</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2294-3008</wlfareInfoReldCn><wlfareInfoReldNm>기능장애인협회 성동구지회 </wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>장애인복지법</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20230607UUWBM1450190038111713&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>(23.1.)무료급식소현황.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "장애인무료급식소 운영- 지역 저소득 장애인의 양질의 점심제공으로 건강증진과 장애인단체의 사회적 기능 활성화\n결식우려 저소득장애인발굴- 거동불편 장애인의 건강증진 및 사회참여 기회확대 도모",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001000&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "성동구 관내 기초생활수급자 및 차상위 계층 장애인",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001000&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "성동구에 거주하는 기초생활수급자 및 차상위 계층 장애인",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001000&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "저소득장애인에게 양질의 점심식사 무료 제공",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001000&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "1) 신청대상: 지역 저소득 장애인2) 신청방법: 신청자가 방문3) 이용요금: 무료",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001000&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 성동구 통합돌봄국 장애인복지과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001000&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001000&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

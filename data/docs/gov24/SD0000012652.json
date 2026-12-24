@@ -1,0 +1,76 @@
+{
+  "id": "gov24_benefit:SD0000012652",
+  "source_api": "gov24_benefit",
+  "source_id": "SD0000012652",
+  "duplicate_group_id": null,
+  "title": "사회적 약자의 지재권 보호 지원",
+  "provider_name": "지식재산처",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "중위소득125% 이하인 국민 등 사회적약자",
+  "housing_condition": null,
+  "target_condition": "발명진흥법에서 정하는 사회적 약자",
+  "selection_criteria": "의료급여 수급권자\n국가유공자 및 유가족\n장애인\n학생\n소기업\n만 6세 이상 만 19세 미만\n대기업과 분쟁 중인 중기업\n5.18 민주유공자 및 유가족\n고엽제후유(의)증 환자\n특수임무유공자 및 유가족\n병(兵) 또는 사회복무요원\n독립유공자 및 유가족\n참전유공자\n다문화가족\n한부모가족\n(예비)청년창업자\n차상위계층\n중위소득125% 이하인 국민 등 사회적약자",
+  "condition_codes_json": null,
+  "description": "사회적 약자의 지식재산권 창출 및 보호기반을 확대하여 사회적 형평성 제고",
+  "support_content": "사회적 약자의 지식재산권에 대한 상담, 서류작성 지원, 심판 및 심결취소소송 대리, 침해관련 민사소송 비용지원 등 무료 변리서비스 제공",
+  "application_period_raw": "상시신청",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "방문, 전화(02-6006-4300), 이메일, 온라인 신청",
+  "required_documents": "신청인 제출 서류 : 지원신청서",
+  "application_url": "https://www.pcc.or.kr/pcc/",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=512413&bnefType=all&svcId=SD0000012652",
+  "last_updated": "2026-11-11",
+  "collected_at": "2026-12-24T10:37:31.300462+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20201217142613\", \"부서명\": \"디자인분쟁대응과\", \"사용자구분\": \"개인||소상공인||법인/시설/단체\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=512413&bnefType=all&svcId=SD0000012652\", \"서비스ID\": \"SD0000012652\", \"서비스명\": \"사회적 약자의 지재권 보호 지원\", \"서비스목적요약\": \"사회적 약자 대상 지식재산 상담 등 무료 변리서비스 제공\", \"서비스분야\": \"행정·안전\", \"선정기준\": \"의료급여 수급권자\\r\\n국가유공자 및 유가족\\r\\n장애인\\r\\n학생\\r\\n소기업\\r\\n만 6세 이상 만 19세 미만\\r\\n대기업과 분쟁 중인 중기업\\r\\n5.18 민주유공자 및 유가족\\r\\n고엽제후유(의)증 환자\\r\\n특수임무유공자 및 유가족\\r\\n병(兵) 또는 사회복무요원\\r\\n독립유공자 및 유가족\\r\\n참전유공자\\r\\n다문화가족\\r\\n한부모가족\\r\\n(예비)청년창업자\\r\\n차상위계층\\r\\n중위소득125% 이하인 국민 등 사회적약자\", \"소관기관명\": \"지식재산처\", \"소관기관유형\": \"중앙행정기관\", \"소관기관코드\": \"1431000\", \"수정일시\": \"20261111080425\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청||방문신청\", \"전화문의\": \"공익변리사 특허상담센터/02-6006-4300\", \"접수기관\": \"공익변리사 특허상담센터\", \"조회수\": 2187, \"지원내용\": \"사회적 약자의 지식재산권에 대한 상담, 서류작성 지원, 심판 및 심결취소소송 대리, 침해관련 민사소송 비용지원 등 무료 변리서비스 제공\", \"지원대상\": \"발명진흥법에서 정하는 사회적 약자\", \"지원유형\": \"기타(상담)||상담/법률지원\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"신청인 제출 서류 : 지원신청서\", \"문의처\": \"공익변리사 특허상담센터/02-6006-4300\", \"법령\": \"발명진흥법(제26조의2, 제1항)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"SD0000012652\", \"서비스명\": \"사회적 약자의 지재권 보호 지원\", \"서비스목적\": \"사회적 약자의 지식재산권 창출 및 보호기반을 확대하여 사회적 형평성 제고\", \"선정기준\": \"의료급여 수급권자\\r\\n국가유공자 및 유가족\\r\\n장애인\\r\\n학생\\r\\n소기업\\r\\n만 6세 이상 만 19세 미만\\r\\n대기업과 분쟁 중인 중기업\\r\\n5.18 민주유공자 및 유가족\\r\\n고엽제후유(의)증 환자\\r\\n특수임무유공자 및 유가족\\r\\n병(兵) 또는 사회복무요원\\r\\n독립유공자 및 유가족\\r\\n참전유공자\\r\\n다문화가족\\r\\n한부모가족\\r\\n(예비)청년창업자\\r\\n차상위계층\\r\\n중위소득125% 이하인 국민 등 사회적약자\", \"소관기관명\": \"지식재산처\", \"수정일시\": \"2026-11-11\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"방문, 전화(02-6006-4300), 이메일, 온라인 신청\", \"온라인신청사이트URL\": \"https://www.pcc.or.kr/pcc/\", \"자치법규\": null, \"접수기관명\": \"공익변리사 특허상담센터\", \"지원내용\": \"사회적 약자의 지식재산권에 대한 상담, 서류작성 지원, 심판 및 심결취소소송 대리, 침해관련 민사소송 비용지원 등 무료 변리서비스 제공\", \"지원대상\": \"발명진흥법에서 정하는 사회적 약자\", \"지원유형\": \"기타(상담)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "사회적 약자의 지식재산권 창출 및 보호기반을 확대하여 사회적 형평성 제고",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=512413&bnefType=all&svcId=SD0000012652"
+    },
+    {
+      "section": "지원 대상",
+      "text": "발명진흥법에서 정하는 사회적 약자",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=512413&bnefType=all&svcId=SD0000012652"
+    },
+    {
+      "section": "선정 기준",
+      "text": "의료급여 수급권자\n국가유공자 및 유가족\n장애인\n학생\n소기업\n만 6세 이상 만 19세 미만\n대기업과 분쟁 중인 중기업\n5.18 민주유공자 및 유가족\n고엽제후유(의)증 환자\n특수임무유공자 및 유가족\n병(兵) 또는 사회복무요원\n독립유공자 및 유가족\n참전유공자\n다문화가족\n한부모가족\n(예비)청년창업자\n차상위계층\n중위소득125% 이하인 국민 등 사회적약자",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=512413&bnefType=all&svcId=SD0000012652"
+    },
+    {
+      "section": "지원 내용",
+      "text": "사회적 약자의 지식재산권에 대한 상담, 서류작성 지원, 심판 및 심결취소소송 대리, 침해관련 민사소송 비용지원 등 무료 변리서비스 제공",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=512413&bnefType=all&svcId=SD0000012652"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=512413&bnefType=all&svcId=SD0000012652"
+    },
+    {
+      "section": "신청 방법",
+      "text": "방문, 전화(02-6006-4300), 이메일, 온라인 신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=512413&bnefType=all&svcId=SD0000012652"
+    },
+    {
+      "section": "제출 서류",
+      "text": "신청인 제출 서류 : 지원신청서",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=512413&bnefType=all&svcId=SD0000012652"
+    },
+    {
+      "section": "담당 기관",
+      "text": "지식재산처",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=512413&bnefType=all&svcId=SD0000012652"
+    }
+  ],
+  "lookup": []
+}

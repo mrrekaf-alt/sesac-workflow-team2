@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00000747",
+  "source_api": "bokji_central",
+  "source_id": "WLF00000747",
+  "duplicate_group_id": null,
+  "title": "중장기복무 제대군인 무료법률 구조지원",
+  "provider_name": "국가보훈부 제대군인일자리과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "「국민기초생활보장법」에 따라 보건복지부장관이 고시하는 기준중위소득 125% 이하인 자 중,",
+  "housing_condition": null,
+  "target_condition": "군인연금수급권이 없는 5년이상 19년 6개월미만 복무한 중ㆍ장기복무 제대군인 중에서 지방보훈청 또는 보훈지청에 지원대상으로 결정된 사람으로,\n「국민기초생활보장법」에 따라 보건복지부장관이 고시하는 기준중위소득 125% 이하인 자 중,\n「대한법률구조공단」에서 법률구조사건 조사, 구조타당성 등의 심사를 거쳐 소송구조를 받을 수 있도록 결정된 사람을 선정하여 지원합니다.",
+  "selection_criteria": "지원대상의 내용을 참고해주시기 바랍니다.",
+  "condition_codes_json": "{\"lifeArray\": \"청년, 중장년\", \"trgterIndvdlArray\": \"보훈대상자\", \"intrsThemaArray\": \"안전·위기, 법률\"}",
+  "description": "제대군인이 사회적응 과정에서 겪는 법률문제를 대한법률구조공단을 통해 무료로 지원합니다.",
+  "support_content": "변호사 비용, 인지대, 송달료 등 제반 소송비용을 지원합니다.\n소송비용을 대한법률구조공단에서 대납 후 청구하면, 예산 범위내에서 국가에서 대한법률구조공단에 지급합니다.\n당해년도 예산 소진 시, 변호사 보수을 제외한 수수료·인지대 등의 소송실비는 본인이 부담합니다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 대한법률구조공단에서 ‘서비스 신청’\n담당 시/군/구청 또는 대한법률구조공단에서 조사 및 심사\n담당 시/군/구청 또는 대한법률구조공단에서 보장 결정\n담당 시/군/구청 또는 대한법률구조공단에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 대한법률구조공단에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000747&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:21.098048+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00000747</servId><servNm>중장기복무 제대군인 무료법률 구조지원</servNm><jurMnofNm>국가보훈부 제대군인일자리과</jurMnofNm><tgtrDtlCn>군인연금수급권이 없는 5년이상 19년 6개월미만 복무한 중ㆍ장기복무 제대군인 중에서 지방보훈청 또는 보훈지청에 지원대상으로 결정된 사람으로,&#13;「국민기초생활보장법」에 따라 보건복지부장관이 고시하는 기준중위소득 125% 이하인 자 중,&#13;「대한법률구조공단」에서 법률구조사건 조사, 구조타당성 등의 심사를 거쳐 소송구조를 받을 수 있도록 결정된 사람을 선정하여 지원합니다.&#13;</tgtrDtlCn><slctCritCn>지원대상의 내용을 참고해주시기 바랍니다.&#13;</slctCritCn><alwServCn>변호사 비용, 인지대, 송달료 등 제반 소송비용을 지원합니다.&#13;소송비용을 대한법률구조공단에서 대납 후 청구하면, 예산 범위내에서 국가에서 대한법률구조공단에 지급합니다.&#13;당해년도 예산 소진 시, 변호사 보수을 제외한 수수료·인지대 등의 소송실비는 본인이 부담합니다.&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1577-0606</rprsCtadr><wlfareInfoOutlCn>제대군인이 사회적응 과정에서 겪는 법률문제를 대한법률구조공단을 통해 무료로 지원합니다.</wlfareInfoOutlCn><sprtCycNm>수시</sprtCycNm><srvPvsnNm>프로그램/서비스(서비스)</srvPvsnNm><lifeArray>청년, 중장년</lifeArray><trgterIndvdlArray>보훈대상자</trgterIndvdlArray><intrsThemaArray>안전·위기, 법률</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 대한법률구조공단에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 대한법률구조공단에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 대한법률구조공단에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 대한법률구조공단에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 대한법률구조공단에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>국번없이 132</servSeDetailLink><servSeDetailNm>대한법률구조공단</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1577-0606</servSeDetailLink><servSeDetailNm>보훈상담센터</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1666-9279</servSeDetailLink><servSeDetailNm>제대군인지원센터</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>http://www.klac.or.kr/</servSeDetailLink><servSeDetailNm>대한법률구조공단</servSeDetailNm></inqplHmpgReldList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>http://www.vnet.go.kr/</servSeDetailLink><servSeDetailNm>제대군인지원센터</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260325UUWBM0933100182067636&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>★2026년도 보훈업무 시행지침Ⅱ.hwpx</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>제대군인지원에 관한 법률</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>제대군인지원에 관한 법률 시행규칙</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>제대군인지원에 관한 법률 시행령</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>법률구조법 시행령</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>법률구조법</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>법률구조법 시행규칙</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "제대군인이 사회적응 과정에서 겪는 법률문제를 대한법률구조공단을 통해 무료로 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000747&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "군인연금수급권이 없는 5년이상 19년 6개월미만 복무한 중ㆍ장기복무 제대군인 중에서 지방보훈청 또는 보훈지청에 지원대상으로 결정된 사람으로,\n「국민기초생활보장법」에 따라 보건복지부장관이 고시하는 기준중위소득 125% 이하인 자 중,\n「대한법률구조공단」에서 법률구조사건 조사, 구조타당성 등의 심사를 거쳐 소송구조를 받을 수 있도록 결정된 사람을 선정하여 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000747&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "지원대상의 내용을 참고해주시기 바랍니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000747&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "변호사 비용, 인지대, 송달료 등 제반 소송비용을 지원합니다.\n소송비용을 대한법률구조공단에서 대납 후 청구하면, 예산 범위내에서 국가에서 대한법률구조공단에 지급합니다.\n당해년도 예산 소진 시, 변호사 보수을 제외한 수수료·인지대 등의 소송실비는 본인이 부담합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000747&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 대한법률구조공단에서 ‘서비스 신청’\n담당 시/군/구청 또는 대한법률구조공단에서 조사 및 심사\n담당 시/군/구청 또는 대한법률구조공단에서 보장 결정\n담당 시/군/구청 또는 대한법률구조공단에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 대한법률구조공단에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000747&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "국가보훈부 제대군인일자리과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000747&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

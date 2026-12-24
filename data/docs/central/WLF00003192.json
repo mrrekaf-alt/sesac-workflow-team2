@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00003192",
+  "source_api": "bokji_central",
+  "source_id": "WLF00003192",
+  "duplicate_group_id": null,
+  "title": "다문화가족 방문교육 서비스",
+  "provider_name": "성평등가족부 다문화가족과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "방문 한국어교육 서비스는 최초 입국 5년 이하*의 결혼이민자와 중도입국 자녀를 지원합니다. * 단, 입국 5년 이상이 경과한 경우라도 임신, 출산, 취업 등 타당한 이유가 있는 경우, 지자체장과 협의 하에 지원 가능",
+  "income_condition": "기준 중위소득 150% 이하(가구별 건강보험료 본인부담 부과액 적용)\n중위 소득기준에 따라 본인부담금을 차등 부과합니다.",
+  "housing_condition": null,
+  "target_condition": "방문 한국어교육 서비스는 최초 입국 5년 이하*의 결혼이민자와 중도입국 자녀를 지원합니다. * 단, 입국 5년 이상이 경과한 경우라도 임신, 출산, 취업 등 타당한 이유가 있는 경우, 지자체장과 협의 하에 지원 가능\n방문 부모교육 서비스는 임신·출산·영아기, 유아기, 아동기 각 생애주기별 각 1회 지원합니다.\n방문 자녀생활 서비스는 만 3세~만 12세 이하의 다문화가족 자녀, 중도입국 자녀를 지원합니다.",
+  "selection_criteria": "다문화가족은「다문화가족지원법」상 다문화가족을 의미합니다.\n중도입국자녀는 외국에서 태어나 성장하다가 부모의 재혼에 따른 신분상의 변화로 부모를 따라 동반 입국하는 국제결혼 재혼가정 자녀로 한정합니다.\n무상지원 대상자는 아래와 같습니다.\n다문화 가족 중 「노인장기요양보험법」제24조 가족요양비를 지급하는 도서·벽지지역 거주자\n기초생활수급자, 차상위 본인 부담 경감 대상자\n기준 중위소득 150% 이하(가구별 건강보험료 본인부담 부과액 적용)\n중위 소득기준에 따라 본인부담금을 차등 부과합니다.",
+  "condition_codes_json": "{\"lifeArray\": \"영유아, 아동, 청소년, 청년, 중장년\", \"trgterIndvdlArray\": \"다문화·탈북민\", \"intrsThemaArray\": \"생활지원, 교육\"}",
+  "description": "집합교육 참여가 어려운 다문화 가정에 방문하여 한국어 교육, 부모 교육, 자녀생활 교육을 제공하고 다문화 가족의 정착과 자녀양육을 돕습니다.",
+  "support_content": "다문화가정에게 방문교육 지도사가 방문하여 한국어교육, 부모교육, 자녀생활교육을 제공합니다.\n한국어교육 서비스: 방문 지도사와 한국어 학습\n부모교육 서비스: 생애주기별(임신·출산·영아기, 유아기, 아동기) 각 1회 지원\n자녀생활 서비스: 자녀에게 학교생활 및 사회성 발달지원 지도\n한국어교육, 부모교육, 자녀생활 서비스를 동시에 지원받을 수 없습니다.\n지역 내 타 기관의 유사서비스 중복지원이 불가능합니다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 방문교육서비스:주민센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\n담당 시/군/구청 또는 방문교육서비스:주민센터에서 조사 및 심사\n담당 시/군/구청 또는 방문교육서비스:주민센터에서 보장 결정\n담당 시/군/구청 또는 전국다문화가족지원센터에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 방문교육서비스:주민센터에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003192&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:22.158300+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00003192</servId><servNm>다문화가족 방문교육 서비스</servNm><jurMnofNm>성평등가족부 다문화가족과</jurMnofNm><tgtrDtlCn>방문 한국어교육 서비스는 최초 입국 5년 이하*의 결혼이민자와 중도입국 자녀를 지원합니다. * 단, 입국 5년 이상이 경과한 경우라도 임신, 출산, 취업 등 타당한 이유가 있는 경우, 지자체장과 협의 하에 지원 가능&#13;방문 부모교육 서비스는 임신·출산·영아기, 유아기, 아동기 각 생애주기별 각 1회 지원합니다.&#13;방문 자녀생활 서비스는 만 3세~만 12세 이하의 다문화가족 자녀, 중도입국 자녀를 지원합니다.&#13;</tgtrDtlCn><slctCritCn>다문화가족은「다문화가족지원법」상 다문화가족을 의미합니다.&#13;중도입국자녀는 외국에서 태어나 성장하다가 부모의 재혼에 따른 신분상의 변화로 부모를 따라 동반 입국하는 국제결혼 재혼가정 자녀로 한정합니다.&#13;무상지원 대상자는 아래와 같습니다. &#13;다문화 가족 중 「노인장기요양보험법」제24조 가족요양비를 지급하는 도서·벽지지역 거주자&#13;기초생활수급자, 차상위 본인 부담 경감 대상자&#13;기준 중위소득 150% 이하(가구별 건강보험료 본인부담 부과액 적용)&#13;중위 소득기준에 따라 본인부담금을 차등 부과합니다.&#13;</slctCritCn><alwServCn>다문화가정에게 방문교육 지도사가 방문하여 한국어교육, 부모교육, 자녀생활교육을 제공합니다. &#13;한국어교육 서비스: 방문 지도사와 한국어 학습&#13;부모교육 서비스: 생애주기별(임신·출산·영아기, 유아기, 아동기) 각 1회 지원&#13;자녀생활 서비스: 자녀에게 학교생활 및 사회성 발달지원 지도&#13;한국어교육, 부모교육, 자녀생활 서비스를 동시에 지원받을 수 없습니다.&#13;지역 내 타 기관의 유사서비스 중복지원이 불가능합니다.&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1577-1366</rprsCtadr><wlfareInfoOutlCn>집합교육 참여가 어려운 다문화 가정에 방문하여 한국어 교육, 부모 교육, 자녀생활 교육을 제공하고 다문화 가족의 정착과 자녀양육을 돕습니다.</wlfareInfoOutlCn><sprtCycNm>월</sprtCycNm><srvPvsnNm>프로그램/서비스(서비스)</srvPvsnNm><lifeArray>영유아, 아동, 청소년, 청년, 중장년</lifeArray><trgterIndvdlArray>다문화·탈북민</trgterIndvdlArray><intrsThemaArray>생활지원, 교육</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 방문교육서비스:주민센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 방문교육서비스:주민센터에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 방문교육서비스:주민센터에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 전국다문화가족지원센터에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 방문교육서비스:주민센터에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>02-3479-7600</servSeDetailLink><servSeDetailNm>한국건강가정진흥원</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1577-1366</servSeDetailLink><servSeDetailNm>다누리콜센터</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>www.kihf.or.kr</servSeDetailLink><servSeDetailNm>한국건강가정진흥원</servSeDetailNm></inqplHmpgReldList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>www.liveinkorea.kr</servSeDetailLink><servSeDetailNm>다문화가족지원포털 다누리</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260326UUWBM1103060182285204&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>2026년 가족사업안내(2권)_인쇄본.pdf</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>다문화가족지원법</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "집합교육 참여가 어려운 다문화 가정에 방문하여 한국어 교육, 부모 교육, 자녀생활 교육을 제공하고 다문화 가족의 정착과 자녀양육을 돕습니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003192&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "방문 한국어교육 서비스는 최초 입국 5년 이하*의 결혼이민자와 중도입국 자녀를 지원합니다. * 단, 입국 5년 이상이 경과한 경우라도 임신, 출산, 취업 등 타당한 이유가 있는 경우, 지자체장과 협의 하에 지원 가능\n방문 부모교육 서비스는 임신·출산·영아기, 유아기, 아동기 각 생애주기별 각 1회 지원합니다.\n방문 자녀생활 서비스는 만 3세~만 12세 이하의 다문화가족 자녀, 중도입국 자녀를 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003192&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "다문화가족은「다문화가족지원법」상 다문화가족을 의미합니다.\n중도입국자녀는 외국에서 태어나 성장하다가 부모의 재혼에 따른 신분상의 변화로 부모를 따라 동반 입국하는 국제결혼 재혼가정 자녀로 한정합니다.\n무상지원 대상자는 아래와 같습니다.\n다문화 가족 중 「노인장기요양보험법」제24조 가족요양비를 지급하는 도서·벽지지역 거주자\n기초생활수급자, 차상위 본인 부담 경감 대상자\n기준 중위소득 150% 이하(가구별 건강보험료 본인부담 부과액 적용)\n중위 소득기준에 따라 본인부담금을 차등 부과합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003192&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "다문화가정에게 방문교육 지도사가 방문하여 한국어교육, 부모교육, 자녀생활교육을 제공합니다.\n한국어교육 서비스: 방문 지도사와 한국어 학습\n부모교육 서비스: 생애주기별(임신·출산·영아기, 유아기, 아동기) 각 1회 지원\n자녀생활 서비스: 자녀에게 학교생활 및 사회성 발달지원 지도\n한국어교육, 부모교육, 자녀생활 서비스를 동시에 지원받을 수 없습니다.\n지역 내 타 기관의 유사서비스 중복지원이 불가능합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003192&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 방문교육서비스:주민센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\n담당 시/군/구청 또는 방문교육서비스:주민센터에서 조사 및 심사\n담당 시/군/구청 또는 방문교육서비스:주민센터에서 보장 결정\n담당 시/군/구청 또는 전국다문화가족지원센터에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 방문교육서비스:주민센터에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003192&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "성평등가족부 다문화가족과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003192&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

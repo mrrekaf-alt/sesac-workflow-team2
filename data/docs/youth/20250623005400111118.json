@@ -1,0 +1,56 @@
+{
+  "id": "youth_policy:20250623005400111118",
+  "source_api": "youth_policy",
+  "source_id": "20250623005400111118",
+  "duplicate_group_id": null,
+  "title": "청년중독관리사업",
+  "provider_name": "보건복지부",
+  "region": null,
+  "district": null,
+  "region_code": "11320,12240,28245,30110,31110,41271,41273,47190,50110",
+  "target_age_min": 0,
+  "target_age_max": 0,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "청년층 대상 알코올, 마약류 등 중독 저신건강문제 예방, 조기발견 및 중독자 지원(상담, 치료과리, 자조모임 등 운영) ",
+  "support_content": "지역내 청년(만15-39세) 대상\n1. 홍보, 교육\n - 유관 지역자원 연계, 청년층 대상 중독예방 홍보, 교육 실시 및 지원\n - 청년층 집중지역, 시설(대학, 직장, 청년센터, 지역 고용센터, 병무청 등) 등 유관 지역자원과 협력해 예방 등 홍보, 교육\n2. 발굴, 개입\n - 연계 또는 직접 발굴 통해 검사, 초기상담 및 등록, 치료 연계\n - 보건소(정신건강복지센터), 정신의료기관, 병무청, 청년센터, 지역고용센터, 대학교(학생상담센터, 영서포터즈 등) 등 지역자원과 연계하여 수요자 발굴, 지원 및 검사, 초기상담 등 연계체계 구축\n3. 지원\n - 중독자 사례관리, 주야(비대면) 프로그램 운영, 치료연계 및 동기강화를 통한 중증, 만성화 방지 및 사회복귀 도모\n4. 지지\n - 자조모임, 중독자 가족지원, 지역공헌활동(인식개선) 등 운영, 지원",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "청년중독관리사업 운영 중독관리통합지원센터 6개소(서울 도봉구, 인천 계양구, 광주 서구, 대전 동구, 울산 중구, 경기 안산시, 경북 구미시, 제주 제주시) 방문 신청",
+  "required_documents": "중독관리통합지원센터로 문의바람",
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250623005400111118",
+  "last_updated": "2026-01-01 00:00:00",
+  "collected_at": "2026-12-24T10:38:05.695900+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250623005400111118\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"015\", \"bscPlanAsmtNo\": \"039\", \"pvsnInstGroupCd\": \"0054001\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"청년중독관리사업\", \"plcyKywdNm\": \"맞춤형상담서비스\", \"plcyExplnCn\": \"청년층 대상 알코올, 마약류 등 중독 저신건강문제 예방, 조기발견 및 중독자 지원(상담, 치료과리, 자조모임 등 운영) \", \"lclsfNm\": \"복지문화\", \"mclsfNm\": \"건강\", \"plcySprtCn\": \"지역내 청년(만15-39세) 대상\\n1. 홍보, 교육\\n - 유관 지역자원 연계, 청년층 대상 중독예방 홍보, 교육 실시 및 지원\\n - 청년층 집중지역, 시설(대학, 직장, 청년센터, 지역 고용센터, 병무청 등) 등 유관 지역자원과 협력해 예방 등 홍보, 교육\\n2. 발굴, 개입\\n - 연계 또는 직접 발굴 통해 검사, 초기상담 및 등록, 치료 연계\\n - 보건소(정신건강복지센터), 정신의료기관, 병무청, 청년센터, 지역고용센터, 대학교(학생상담센터, 영서포터즈 등) 등 지역자원과 연계하여 수요자 발굴, 지원 및 검사, 초기상담 등 연계체계 구축\\n3. 지원\\n - 중독자 사례관리, 주야(비대면) 프로그램 운영, 치료연계 및 동기강화를 통한 중증, 만성화 방지 및 사회복귀 도모\\n4. 지지\\n - 자조모임, 중독자 가족지원, 지역공헌활동(인식개선) 등 운영, 지원\", \"sprvsnInstCd\": \"1352000\", \"sprvsnInstCdNm\": \"보건복지부\", \"sprvsnInstPicNm\": \"조선영\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057003\", \"bizPrdSeCd\": \"0056002\", \"bizPrdBgngYmd\": \"        \", \"bizPrdEndYmd\": \"        \", \"bizPrdEtcCn\": \"상시\", \"plcyAplyMthdCn\": \"청년중독관리사업 운영 중독관리통합지원센터 6개소(서울 도봉구, 인천 계양구, 광주 서구, 대전 동구, 울산 중구, 경기 안산시, 경북 구미시, 제주 제주시) 방문 신청\", \"srngMthdCn\": \"중독관리톻합지원센터 일반상담 및 단기개입 결과, 중독자의 경중도 및 중독자의 등록의사 확인에 따름\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"중독관리통합지원센터로 문의바람\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://www.mohw.go.kr/menu.es?mid=a10706040400\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"0\", \"sprtTrgtMaxAge\": \"0\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"756\", \"rgtrInstCd\": \"1352753\", \"rgtrInstCdNm\": \"보건복지부 건강정책국 정신건강정책관\", \"rgtrUpInstCd\": \"1352039\", \"rgtrUpInstCdNm\": \"보건복지부 건강정책국\", \"rgtrHghrkInstCd\": \"1352000\", \"rgtrHghrkInstCdNm\": \"보건복지부\", \"zipCd\": \"11320,12240,28245,30110,31110,41271,41273,47190,50110\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2025-06-23 17:22:26\", \"lastMdfcnDt\": \"2026-01-01 00:00:00\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년층 대상 알코올, 마약류 등 중독 저신건강문제 예방, 조기발견 및 중독자 지원(상담, 치료과리, 자조모임 등 운영) ",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250623005400111118"
+    },
+    {
+      "section": "지원 내용",
+      "text": "지역내 청년(만15-39세) 대상\n1. 홍보, 교육\n - 유관 지역자원 연계, 청년층 대상 중독예방 홍보, 교육 실시 및 지원\n - 청년층 집중지역, 시설(대학, 직장, 청년센터, 지역 고용센터, 병무청 등) 등 유관 지역자원과 협력해 예방 등 홍보, 교육\n2. 발굴, 개입\n - 연계 또는 직접 발굴 통해 검사, 초기상담 및 등록, 치료 연계\n - 보건소(정신건강복지센터), 정신의료기관, 병무청, 청년센터, 지역고용센터, 대학교(학생상담센터, 영서포터즈 등) 등 지역자원과 연계하여 수요자 발굴, 지원 및 검사, 초기상담 등 연계체계 구축\n3. 지원\n - 중독자 사례관리, 주야(비대면) 프로그램 운영, 치료연계 및 동기강화를 통한 중증, 만성화 방지 및 사회복귀 도모\n4. 지지\n - 자조모임, 중독자 가족지원, 지역공헌활동(인식개선) 등 운영, 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250623005400111118"
+    },
+    {
+      "section": "신청 방법",
+      "text": "청년중독관리사업 운영 중독관리통합지원센터 6개소(서울 도봉구, 인천 계양구, 광주 서구, 대전 동구, 울산 중구, 경기 안산시, 경북 구미시, 제주 제주시) 방문 신청",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250623005400111118"
+    },
+    {
+      "section": "제출 서류",
+      "text": "중독관리통합지원센터로 문의바람",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250623005400111118"
+    }
+  ],
+  "lookup": []
+}

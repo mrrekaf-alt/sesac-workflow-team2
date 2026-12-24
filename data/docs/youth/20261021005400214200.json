@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20261021005400214200",
+  "source_api": "youth_policy",
+  "source_id": "20261021005400214200",
+  "duplicate_group_id": null,
+  "title": "2026 대학생 동아리 사회기여활동 지원",
+  "provider_name": "서울특별시 미래청년기획관 청년정책담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "서울 소재 대학 학부생으로 구성된 대학생 동아리",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049005\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "사회기여활동에 참여하는 대학생 동아리 활동 지원",
+  "support_content": "대학생 동아리 사회기여활동 지원을 통해 청년들의 사회적 관계망 회복을 도모하고, 사회구성원으로서의 성장 도움 및 지역사회 개선에 참여할 수 있는 기회 제공",
+  "application_period_raw": "20260401 ~ 20260430",
+  "application_start": "2026-04-01",
+  "application_end": "2026-04-30",
+  "application_method": "사업계획 수립→사업수행기관 선정→동아리 모집·선발",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/youthConts.do?key=2503190001&sc_pbancSeCd=027&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2503180018&sc_faqCtgryCd=099",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214200",
+  "last_updated": "2026-10-22 10:20:37",
+  "collected_at": "2026-12-24T10:37:35.671847+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261021005400214200\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"005\", \"bscPlanFcsAsmtNo\": \"016\", \"bscPlanAsmtNo\": \"059\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 대학생 동아리 사회기여활동 지원\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"사회기여활동에 참여하는 대학생 동아리 활동 지원\", \"lclsfNm\": \"참여･기반\", \"mclsfNm\": \"정책인프라구축\", \"plcySprtCn\": \"대학생 동아리 사회기여활동 지원을 통해 청년들의 사회적 관계망 회복을 도모하고, 사회구성원으로서의 성장 도움 및 지역사회 개선에 참여할 수 있는 기회 제공\", \"sprvsnInstCd\": \"6114550\", \"sprvsnInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114550\", \"operInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"사업계획 수립→사업수행기관 선정→동아리 모집·선발\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/youthConts.do?key=2503190001&sc_pbancSeCd=027&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2503180018&sc_faqCtgryCd=099\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"1500\", \"sprtArvlSeqYn\": \"\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"서울 소재 대학 학부생으로 구성된 대학생 동아리\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"22\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049005\", \"aplyYmd\": \"20260401 ~ 20260430\", \"frstRegDt\": \"2026-10-21 15:11:56\", \"lastMdfcnDt\": \"2026-10-22 10:20:37\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "사회기여활동에 참여하는 대학생 동아리 활동 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214200"
+    },
+    {
+      "section": "지원 내용",
+      "text": "대학생 동아리 사회기여활동 지원을 통해 청년들의 사회적 관계망 회복을 도모하고, 사회구성원으로서의 성장 도움 및 지역사회 개선에 참여할 수 있는 기회 제공",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214200"
+    },
+    {
+      "section": "추가 자격",
+      "text": "서울 소재 대학 학부생으로 구성된 대학생 동아리",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214200"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260401 ~ 20260430",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214200"
+    },
+    {
+      "section": "신청 방법",
+      "text": "사업계획 수립→사업수행기관 선정→동아리 모집·선발",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214200"
+    }
+  ],
+  "lookup": []
+}

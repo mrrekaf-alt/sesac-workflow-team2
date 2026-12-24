@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00005567",
+  "source_api": "bokji_central",
+  "source_id": "WLF00005567",
+  "duplicate_group_id": null,
+  "title": "정신건강 심리상담 바우처사업",
+  "provider_name": "보건복지부 자살예방정책과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "우울, 불안 등 정서적 어려움으로 심리 상담이 필요한 국민에게 전문심리상담 서비스 바우처를 제공합니다.",
+  "selection_criteria": "우울·불안 등 정서적 어려움으로 심리상담이 필요한 자로, 아래 기준 중 하나에 해당되어야 합니다.\n정신건강복지센터, 대학교상담센터, 청소년상담복지센터, Wee센터/Wee클래스 등에서 심리상담이 필요하다고 인정하는 자※ (증빙서류) 기관에서 발급하는 의뢰서 (신청일 기준 최근 3개월 이내)\n정신의료기관 등에서 우울·불안 등으로 인하여 심리상담이 필요하다고 인정하는 자※ (증빙서류) 정신건강의학과 의사, 한방신경정신과 한의사가 발급하는 진단서 또는 소견서 (신청일 기준 최근 3개월 이내)\n국가건강검진 중 정신건강검사(우울증 선별검사, PHQ-9) 결과에서 중간 정도 이상의 우울(10점 이상)이 확인된 자※ (증빙서류) 신청일 기준 1년 이내에 실시한 국가 일반건강검진 결과서\n자립준비청년 및 보호연장아동※ (증빙서류) ▴보호종료된 자립준비청년은 보호종료확인서, ▴보호연장아동은 시설재원증명서 또는 가정위탁보호확인서\n「동네의원 마음건강돌봄 연계 시범사업」통해 의뢰된 자\n* 동네의원 이용환자 중 정신건강 위험군에 대해 의사 면담 등을 통해 선별하여 지역의 정신건강의료기관 또는 정신건강복지센터에 연계하는 시범사업(’22∼, 부산)※ (증빙서류) 해당사업 지침의 별지 제4호 연계의뢰서 (신청일 기준 최근 3개월 이내)\n서비스 신청일로부터 5년 이내의 재난피해를 입은 본인 또는 재난피해로 사망한 자(실종자 포함)의 유가족\n* 유가족 범위 : 배우자(사실혼 포함), 직계존비속, 형제자매※ (증빙서류) 사회재난 피해사실확인서, 피해자 인정결정서",
+  "condition_codes_json": "{\"lifeArray\": \"청소년, 청년, 중장년, 노년\", \"intrsThemaArray\": \"정신건강\"}",
+  "description": "우울·불안 등 정서적 어려움으로 인해 심리상담이 필요한 국민에게 전문적인 심리상담 서비스를 제공합니다.",
+  "support_content": "서비스 내용\n(지원내용) 우울·불안 등 정서적 어려움으로 인해 심리상담이 필요한 국민에게 전문 심리상담 서비스를 총 8회(1회당 최소 50분 이상) 이용할 수 있는 바우처 제공\n(지원기간) 바우처 생성일로부터 120일간(연장 불가)* 당해연도 사업은 1회만 신청 가능(재신청 불가)\n서비스 유형\n(1급 유형) (국가전문자격)정신건강전문요원 1급, 청소년상담사 1급, 전문상담교사 1급, (민간자격)임상심리전문가, 상담심리사 1급, 전문상담사 1급\n(2급 유형) (국가전문자격)정신건강전문요원 2급, 청소년상담사 2급, 전문상담교사 2급, (국가기술자격)임상심리사 1급, (민간자격)상담심리사 2급, 전문상담사 2급\n서비스 가격\n(서비스단가) 1회당 1급 유형은 8만원, 2급 유형은 7만원\n(본인부담금) 이용자는 정부지원금을 제외한 차액을 부담\n- 기준 중위소득 70% 이하 : 본인부담률 0%\n- 기준 중위소득 70% 초과～120% 이하 : 본인부담률 10%\n- 기준 중위소득 120% 초과～180% 이하 : 본인부담률 30%\n- 기준 중위소득 180% 초과 : 본인부담률 50%\n* 기초생활수급자, 차상위계층, 자립준비청년 및 보호연장아동, 법정한부모가족은 본인부담률, 재난피해자는 본인부담률 0% * 사회보장정보시스템을 통해 신청일 기준 전월 건강보험료 부과액 기준으로 산정 ※ 자세한 내용은 사업지침을 참고하시기 바랍니다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 행정복지센터(구 주민센터, 동사무소) 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\n담당 시/군/구청 또는 주민등록상 거주지 읍면동에서 조사 및 심사\n담당 시/군/구청 또는 주민등록상 거주지 보건소 사업담당과에서 조사 및 심사\n담당 시/군/구청 또는 관할 보건소 사업담당과에서 보장 결정\n이의가 있을 경우, 담당 시/군/구청 또는 관할 보건소 사업담당과에 이의 신청 접수\n담당 시/군/구청 또는 관할 보건소 사업담당과에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 관할 보건소 사업담당과에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005567&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:25.764496+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00005567</servId><servNm>정신건강 심리상담 바우처사업</servNm><jurMnofNm>보건복지부 자살예방정책과</jurMnofNm><tgtrDtlCn>우울, 불안 등 정서적 어려움으로 심리 상담이 필요한 국민에게 전문심리상담 서비스 바우처를 제공합니다.&#13;</tgtrDtlCn><slctCritCn>우울·불안 등 정서적 어려움으로 심리상담이 필요한 자로, 아래 기준 중 하나에 해당되어야 합니다.&#13;정신건강복지센터, 대학교상담센터, 청소년상담복지센터, Wee센터/Wee클래스 등에서 심리상담이 필요하다고 인정하는 자※ (증빙서류) 기관에서 발급하는 의뢰서 (신청일 기준 최근 3개월 이내)&#13;정신의료기관 등에서 우울·불안 등으로 인하여 심리상담이 필요하다고 인정하는 자※ (증빙서류) 정신건강의학과 의사, 한방신경정신과 한의사가 발급하는 진단서 또는 소견서 (신청일 기준 최근 3개월 이내)&#13;국가건강검진 중 정신건강검사(우울증 선별검사, PHQ-9) 결과에서 중간 정도 이상의 우울(10점 이상)이 확인된 자※ (증빙서류) 신청일 기준 1년 이내에 실시한 국가 일반건강검진 결과서&#13;자립준비청년 및 보호연장아동※ (증빙서류) ▴보호종료된 자립준비청년은 보호종료확인서, ▴보호연장아동은 시설재원증명서 또는 가정위탁보호확인서&#13;「동네의원 마음건강돌봄 연계 시범사업」통해 의뢰된 자&#13; * 동네의원 이용환자 중 정신건강 위험군에 대해 의사 면담 등을 통해 선별하여 지역의 정신건강의료기관 또는 정신건강복지센터에 연계하는 시범사업(&amp;rsquo;22&amp;sim;, 부산)※ (증빙서류) 해당사업 지침의 별지 제4호 연계의뢰서 (신청일 기준 최근 3개월 이내)&#13;서비스 신청일로부터 5년 이내의 재난피해를 입은 본인 또는 재난피해로 사망한 자(실종자 포함)의 유가족&#13; * 유가족 범위 : 배우자(사실혼 포함), 직계존비속, 형제자매※ (증빙서류) 사회재난 피해사실확인서, 피해자 인정결정서&#13;</slctCritCn><alwServCn>서비스 내용&#13;(지원내용) 우울·불안 등 정서적 어려움으로 인해 심리상담이 필요한 국민에게 전문 심리상담 서비스를 총 8회(1회당 최소 50분 이상) 이용할 수 있는 바우처 제공&#13;(지원기간) 바우처 생성일로부터 120일간(연장 불가)* 당해연도 사업은 1회만 신청 가능(재신청 불가)&#13;서비스 유형&#13;(1급 유형) (국가전문자격)정신건강전문요원 1급, 청소년상담사 1급, 전문상담교사 1급, (민간자격)임상심리전문가, 상담심리사 1급, 전문상담사 1급&#13;(2급 유형) (국가전문자격)정신건강전문요원 2급, 청소년상담사 2급, 전문상담교사 2급, (국가기술자격)임상심리사 1급, (민간자격)상담심리사 2급, 전문상담사 2급&#13;서비스 가격&#13;(서비스단가) 1회당 1급 유형은 8만원, 2급 유형은 7만원&#13;(본인부담금) 이용자는 정부지원금을 제외한 차액을 부담&#13; - 기준 중위소득 70% 이하 : 본인부담률 0%&#13; - 기준 중위소득 70% 초과～120% 이하 : 본인부담률 10%&#13; - 기준 중위소득 120% 초과～180% 이하 : 본인부담률 30%&#13; - 기준 중위소득 180% 초과 : 본인부담률 50%&#13; * 기초생활수급자, 차상위계층, 자립준비청년 및 보호연장아동, 법정한부모가족은 본인부담률, 재난피해자는 본인부담률 0% * 사회보장정보시스템을 통해 신청일 기준 전월 건강보험료 부과액 기준으로 산정 ※ 자세한 내용은 사업지침을 참고하시기 바랍니다. &#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>129</rprsCtadr><wlfareInfoOutlCn>우울·불안 등 정서적 어려움으로 인해 심리상담이 필요한 국민에게 전문적인 심리상담 서비스를 제공합니다.</wlfareInfoOutlCn><sprtCycNm>년</sprtCycNm><srvPvsnNm>전자바우처(바우처)</srvPvsnNm><lifeArray>청소년, 청년, 중장년, 노년</lifeArray><intrsThemaArray>정신건강</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 행정복지센터(구 주민센터, 동사무소) 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 주민등록상 거주지 읍면동에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 주민등록상 거주지 보건소 사업담당과에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 관할 보건소 사업담당과에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>이의가 있을 경우, 담당 시/군/구청 또는 관할 보건소 사업담당과에 이의 신청 접수</servSeDetailLink><servSeDetailNm>이의신청접수기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 관할 보건소 사업담당과에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 관할 보건소 사업담당과에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1566-3232</servSeDetailLink><servSeDetailNm>사회서비스전자바우처</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>129</servSeDetailLink><servSeDetailNm>보건복지상담센터</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>https://www.socialservice.or.kr:444/</servSeDetailLink><servSeDetailNm>사회서비스전자바우처</servSeDetailNm></inqplHmpgReldList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>https://www.129.go.kr</servSeDetailLink><servSeDetailNm>보건복지상담센터</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20250107UUWBM1613230116474272&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>★2025년 전국민 마음투자 지원사업 안내.pdf</servSeDetailNm></basfrmList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20250107UUWBM1620430116476821&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>사회서비스 이용자 준수사항 안내확인 동의서.hwp</servSeDetailNm></basfrmList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20250107UUWBM1620190116476124&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>법정대리인 동의서.hwp</servSeDetailNm></basfrmList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20250107UUWBM1619500116475997&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>위임장.hwp</servSeDetailNm></basfrmList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20250107UUWBM1619290116475904&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>사회보장급여(사회서비스이용권) 신청(변경)서.hwp</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "우울·불안 등 정서적 어려움으로 인해 심리상담이 필요한 국민에게 전문적인 심리상담 서비스를 제공합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005567&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "우울, 불안 등 정서적 어려움으로 심리 상담이 필요한 국민에게 전문심리상담 서비스 바우처를 제공합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005567&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "우울·불안 등 정서적 어려움으로 심리상담이 필요한 자로, 아래 기준 중 하나에 해당되어야 합니다.\n정신건강복지센터, 대학교상담센터, 청소년상담복지센터, Wee센터/Wee클래스 등에서 심리상담이 필요하다고 인정하는 자※ (증빙서류) 기관에서 발급하는 의뢰서 (신청일 기준 최근 3개월 이내)\n정신의료기관 등에서 우울·불안 등으로 인하여 심리상담이 필요하다고 인정하는 자※ (증빙서류) 정신건강의학과 의사, 한방신경정신과 한의사가 발급하는 진단서 또는 소견서 (신청일 기준 최근 3개월 이내)\n국가건강검진 중 정신건강검사(우울증 선별검사, PHQ-9) 결과에서 중간 정도 이상의 우울(10점 이상)이 확인된 자※ (증빙서류) 신청일 기준 1년 이내에 실시한 국가 일반건강검진 결과서\n자립준비청년 및 보호연장아동※ (증빙서류) ▴보호종료된 자립준비청년은 보호종료확인서, ▴보호연장아동은 시설재원증명서 또는 가정위탁보호확인서\n「동네의원 마음건강돌봄 연계 시범사업」통해 의뢰된 자\n* 동네의원 이용환자 중 정신건강 위험군에 대해 의사 면담 등을 통해 선별하여 지역의 정신건강의료기관 또는 정신건강복지센터에 연계하는 시범사업(’22∼, 부산)※ (증빙서류) 해당사업 지침의 별지 제4호 연계의뢰서 (신청일 기준 최근 3개월 이내)\n서비스 신청일로부터 5년 이내의 재난피해를 입은 본인 또는 재난피해로 사망한 자(실종자 포함)의 유가족\n* 유가족 범위 : 배우자(사실혼 포함), 직계존비속, 형제자매※ (증빙서류) 사회재난 피해사실확인서, 피해자 인정결정서",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005567&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "서비스 내용\n(지원내용) 우울·불안 등 정서적 어려움으로 인해 심리상담이 필요한 국민에게 전문 심리상담 서비스를 총 8회(1회당 최소 50분 이상) 이용할 수 있는 바우처 제공\n(지원기간) 바우처 생성일로부터 120일간(연장 불가)* 당해연도 사업은 1회만 신청 가능(재신청 불가)\n서비스 유형\n(1급 유형) (국가전문자격)정신건강전문요원 1급, 청소년상담사 1급, 전문상담교사 1급, (민간자격)임상심리전문가, 상담심리사 1급, 전문상담사 1급\n(2급 유형) (국가전문자격)정신건강전문요원 2급, 청소년상담사 2급, 전문상담교사 2급, (국가기술자격)임상심리사 1급, (민간자격)상담심리사 2급, 전문상담사 2급\n서비스 가격\n(서비스단가) 1회당 1급 유형은 8만원, 2급 유형은 7만원\n(본인부담금) 이용자는 정부지원금을 제외한 차액을 부담\n- 기준 중위소득 70% 이하 : 본인부담률 0%\n- 기준 중위소득 70% 초과～120% 이하 : 본인부담률 10%\n- 기준 중위소득 120% 초과～180% 이하 : 본인부담률 30%\n- 기준 중위소득 180% 초과 : 본인부담률 50%\n* 기초생활수급자, 차상위계층, 자립준비청년 및 보호연장아동, 법정한부모가족은 본인부담률, 재난피해자는 본인부담률 0% * 사회보장정보시스템을 통해 신청일 기준 전월 건강보험료 부과액 기준으로 산정 ※ 자세한 내용은 사업지침을 참고하시기 바랍니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005567&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 행정복지센터(구 주민센터, 동사무소) 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\n담당 시/군/구청 또는 주민등록상 거주지 읍면동에서 조사 및 심사\n담당 시/군/구청 또는 주민등록상 거주지 보건소 사업담당과에서 조사 및 심사\n담당 시/군/구청 또는 관할 보건소 사업담당과에서 보장 결정\n이의가 있을 경우, 담당 시/군/구청 또는 관할 보건소 사업담당과에 이의 신청 접수\n담당 시/군/구청 또는 관할 보건소 사업담당과에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 관할 보건소 사업담당과에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005567&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "보건복지부 자살예방정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005567&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

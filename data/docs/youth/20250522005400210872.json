@@ -1,0 +1,46 @@
+{
+  "id": "youth_policy:20250522005400210872",
+  "source_api": "youth_policy",
+  "source_id": "20250522005400210872",
+  "duplicate_group_id": null,
+  "title": "서울광역청년센터 운영",
+  "provider_name": "청년사업담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "ㅇ 서울청년센터 안정적 운영지원, 청년수당 등 주요 시책사업 추진 및 청년 사회안전망 구축 등 서울시 청년정책 집행·전달의 종합 컨트롤타워 기능 수행",
+  "support_content": " ㅇ 추진 근거\n   - 청년기본법 제24조의2(청년시설의 설치·운영 등)\n   - 서울특별시 청년 기본 조례 제20조(청년지원기관의 설치·운영)\n\n ㅇ 추진 경과\n   - 청년 일자리허브 사무 위·수탁 체결(‘12.12월) 및 개관(’13.4월)\n   - 청년기본조례 제정(’15.1월)에 따른 명칭 변경(청년일자리허브→청년허브)\n   - 청년활동지원센터(사무형) 위·수탁계약 체결(‘16.7월) \n   - 서울 청년공간 기능혁신 및 재구조화 추진계획 수립(’22.11월)\n   - 서울광역청년센터 민간위탁 추진계획(’23.6월)\n   - 민간위탁운영평가위원회 심의(‘23.7월)\n   - 서울광역청년센터 민간위탁 동의안 시의회 가결(’23.9월)\n   - 서울광역청년센터 민간위탁기관 선정(’23.12월)\n    ▸ 수탁기관 : 사단법인 희망가치\n    ▸ 위탁기간 : 2024. 1. 1. ~ 2026. 12. 31. (3년)\n\n ㅇ (사업 기간) 2024. 1. 1. ~\n\n ㅇ (사업 대상) 19~39세 서울 거주 청년\n  \n ㅇ (사업 내용) 서울광역청년센터 관리 및 운영 사무 위탁\n\n ㅇ (사업비) 3,360백만원 (전액 시비)",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250522005400210872",
+  "last_updated": "2026-01-01 00:00:00",
+  "collected_at": "2026-12-24T10:38:06.061283+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250522005400210872\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"005\", \"bscPlanFcsAsmtNo\": \"019\", \"bscPlanAsmtNo\": \"049\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"서울광역청년센터 운영\", \"plcyKywdNm\": \"맞춤형상담서비스\", \"plcyExplnCn\": \"ㅇ 서울청년센터 안정적 운영지원, 청년수당 등 주요 시책사업 추진 및 청년 사회안전망 구축 등 서울시 청년정책 집행·전달의 종합 컨트롤타워 기능 수행\", \"lclsfNm\": \"참여권리\", \"mclsfNm\": \"정책인프라구축\", \"plcySprtCn\": \" ㅇ 추진 근거\\n   - 청년기본법 제24조의2(청년시설의 설치·운영 등)\\n   - 서울특별시 청년 기본 조례 제20조(청년지원기관의 설치·운영)\\n\\n ㅇ 추진 경과\\n   - 청년 일자리허브 사무 위·수탁 체결(‘12.12월) 및 개관(’13.4월)\\n   - 청년기본조례 제정(’15.1월)에 따른 명칭 변경(청년일자리허브→청년허브)\\n   - 청년활동지원센터(사무형) 위·수탁계약 체결(‘16.7월) \\n   - 서울 청년공간 기능혁신 및 재구조화 추진계획 수립(’22.11월)\\n   - 서울광역청년센터 민간위탁 추진계획(’23.6월)\\n   - 민간위탁운영평가위원회 심의(‘23.7월)\\n   - 서울광역청년센터 민간위탁 동의안 시의회 가결(’23.9월)\\n   - 서울광역청년센터 민간위탁기관 선정(’23.12월)\\n    ▸ 수탁기관 : 사단법인 희망가치\\n    ▸ 위탁기간 : 2024. 1. 1. ~ 2026. 12. 31. (3년)\\n\\n ㅇ (사업 기간) 2024. 1. 1. ~\\n\\n ㅇ (사업 대상) 19~39세 서울 거주 청년\\n  \\n ㅇ (사업 내용) 서울광역청년센터 관리 및 운영 사무 위탁\\n\\n ㅇ (사업비) 3,360백만원 (전액 시비)\", \"sprvsnInstCd\": \"6114551\", \"sprvsnInstCdNm\": \"청년사업담당관\", \"sprvsnInstPicNm\": \"구혜림\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057003\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"1453\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2025-05-22 15:57:09\", \"lastMdfcnDt\": \"2026-01-01 00:00:00\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "ㅇ 서울청년센터 안정적 운영지원, 청년수당 등 주요 시책사업 추진 및 청년 사회안전망 구축 등 서울시 청년정책 집행·전달의 종합 컨트롤타워 기능 수행",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250522005400210872"
+    },
+    {
+      "section": "지원 내용",
+      "text": " ㅇ 추진 근거\n   - 청년기본법 제24조의2(청년시설의 설치·운영 등)\n   - 서울특별시 청년 기본 조례 제20조(청년지원기관의 설치·운영)\n\n ㅇ 추진 경과\n   - 청년 일자리허브 사무 위·수탁 체결(‘12.12월) 및 개관(’13.4월)\n   - 청년기본조례 제정(’15.1월)에 따른 명칭 변경(청년일자리허브→청년허브)\n   - 청년활동지원센터(사무형) 위·수탁계약 체결(‘16.7월) \n   - 서울 청년공간 기능혁신 및 재구조화 추진계획 수립(’22.11월)\n   - 서울광역청년센터 민간위탁 추진계획(’23.6월)\n   - 민간위탁운영평가위원회 심의(‘23.7월)\n   - 서울광역청년센터 민간위탁 동의안 시의회 가결(’23.9월)\n   - 서울광역청년센터 민간위탁기관 선정(’23.12월)\n    ▸ 수탁기관 : 사단법인 희망가치\n    ▸ 위탁기간 : 2024. 1. 1. ~ 2026. 12. 31. (3년)\n\n ㅇ (사업 기간) 2024. 1. 1. ~\n\n ㅇ (사업 대상) 19~39세 서울 거주 청년\n  \n ㅇ (사업 내용) 서울광역청년센터 관리 및 운영 사무 위탁\n\n ㅇ (사업비) 3,360백만원 (전액 시비)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250522005400210872"
+    }
+  ],
+  "lookup": []
+}

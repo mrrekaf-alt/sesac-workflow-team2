@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:O00082800004",
+  "source_api": "gov24_benefit",
+  "source_id": "O00082800004",
+  "duplicate_group_id": null,
+  "title": "청년 골목창업 지원",
+  "provider_name": "서울신용보증재단",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "서울특별시 거주 외식업 창업희망청년(만19세~39세)\n※ 의무복무 제대군인에 한하여 모집대상 연령 기준에 군 복무 기간 가산(최대 3년)",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "외식업 종사 경력을 바탕으로 조리실력은 갖추고 있으나, 창업지식 함양과 사업모델 점검을 통해 점포 창업을 희망하는 청년 선발하여 지역상권 변화를 선도할 외식업 분야 청년 창업가 집중 양성",
+  "support_content": "○ 청년 창업가를 대상으로, 이론-실습-멘토링-자금지원까지 지원하는 완성형 창업 지원\n- 현장중심의 체계적인 창업교육지원으로 도전적 창의적 청년창업가를 육성",
+  "application_period_raw": "별도 공고 시,  정규과정 연 2회 선발",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "○ 온라인 신청\n- 자영업지원센터 포털 : https://www.seoulsbdc.or.kr",
+  "required_documents": "지원신청서\n사업계획서\n개인정보 수집,이용/제공 동의서 등",
+  "application_url": "https://www.seoulsbdc.or.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000328&bnefType=all&svcId=O00082800004",
+  "last_updated": "2026-10-21",
+  "collected_at": "2026-12-24T10:37:30.062205+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20220715000000\", \"부서명\": \"서비스 관리부서\", \"사용자구분\": \"소상공인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000328&bnefType=all&svcId=O00082800004\", \"서비스ID\": \"O00082800004\", \"서비스명\": \"청년 골목창업 지원\", \"서비스목적요약\": \"청년 창업가 대상으로 이론-실습-멘토링-자금지원까지 완성형 창업 지원\", \"서비스분야\": \"고용·창업\", \"선정기준\": null, \"소관기관명\": \"서울신용보증재단\", \"소관기관유형\": \"지방출자_출연기관\", \"소관기관코드\": \"6110000\", \"수정일시\": \"20261021101628\", \"신청기한\": \"별도 공고 시,  정규과정 연 2회 선발\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청\", \"전화문의\": \"상권지원부/02-2174-4212\", \"접수기관\": null, \"조회수\": 1220, \"지원내용\": \"○ 청년 창업가를 대상으로, 이론-실습-멘토링-자금지원까지 지원하는 완성형 창업 지원\\r\\n - 현장중심의 체계적인 창업교육지원으로 도전적 창의적 청년창업가를 육성\", \"지원대상\": \"서울특별시 거주 외식업 창업희망청년(만19세~39세)\\r\\n※ 의무복무 제대군인에 한하여 모집대상 연령 기준에 군 복무 기간 가산(최대 3년)\", \"지원유형\": \"기타(교육)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"지원신청서\\r\\n사업계획서\\r\\n개인정보 수집,이용/제공 동의서 등\", \"문의처\": \"상권지원부/02-2174-4212\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"O00082800004\", \"서비스명\": \"청년 골목창업 지원\", \"서비스목적\": \"외식업 종사 경력을 바탕으로 조리실력은 갖추고 있으나, 창업지식 함양과 사업모델 점검을 통해 점포 창업을 희망하는 청년 선발하여 지역상권 변화를 선도할 외식업 분야 청년 창업가 집중 양성\", \"선정기준\": null, \"소관기관명\": \"서울신용보증재단\", \"수정일시\": \"2026-10-21\", \"신청기한\": \"별도 공고 시,  정규과정 연 2회 선발\", \"신청기한유형\": null, \"신청방법\": \"○ 온라인 신청 \\r\\n - 자영업지원센터 포털 : https://www.seoulsbdc.or.kr\", \"온라인신청사이트URL\": \"https://www.seoulsbdc.or.kr\", \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"○ 청년 창업가를 대상으로, 이론-실습-멘토링-자금지원까지 지원하는 완성형 창업 지원\\r\\n - 현장중심의 체계적인 창업교육지원으로 도전적 창의적 청년창업가를 육성\", \"지원대상\": \"서울특별시 거주 외식업 창업희망청년(만19세~39세)\\r\\n※ 의무복무 제대군인에 한하여 모집대상 연령 기준에 군 복무 기간 가산(최대 3년)\", \"지원유형\": \"기타(교육)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "외식업 종사 경력을 바탕으로 조리실력은 갖추고 있으나, 창업지식 함양과 사업모델 점검을 통해 점포 창업을 희망하는 청년 선발하여 지역상권 변화를 선도할 외식업 분야 청년 창업가 집중 양성",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000328&bnefType=all&svcId=O00082800004"
+    },
+    {
+      "section": "지원 대상",
+      "text": "서울특별시 거주 외식업 창업희망청년(만19세~39세)\n※ 의무복무 제대군인에 한하여 모집대상 연령 기준에 군 복무 기간 가산(최대 3년)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000328&bnefType=all&svcId=O00082800004"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 청년 창업가를 대상으로, 이론-실습-멘토링-자금지원까지 지원하는 완성형 창업 지원\n- 현장중심의 체계적인 창업교육지원으로 도전적 창의적 청년창업가를 육성",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000328&bnefType=all&svcId=O00082800004"
+    },
+    {
+      "section": "신청 기간",
+      "text": "별도 공고 시, 정규과정 연 2회 선발",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000328&bnefType=all&svcId=O00082800004"
+    },
+    {
+      "section": "신청 방법",
+      "text": "○ 온라인 신청\n- 자영업지원센터 포털 : https://www.seoulsbdc.or.kr",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000328&bnefType=all&svcId=O00082800004"
+    },
+    {
+      "section": "제출 서류",
+      "text": "지원신청서\n사업계획서\n개인정보 수집,이용/제공 동의서 등",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000328&bnefType=all&svcId=O00082800004"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울신용보증재단",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000328&bnefType=all&svcId=O00082800004"
+    }
+  ],
+  "lookup": []
+}

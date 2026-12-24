@@ -1,0 +1,56 @@
+{
+  "id": "youth_policy:20261018005400213990",
+  "source_api": "youth_policy",
+  "source_id": "20261018005400213990",
+  "duplicate_group_id": null,
+  "title": "2026 청년취업사관학교 조성 및 운영",
+  "provider_name": "서울특별시 미래청년기획관 청년정책담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "AI 교육(3~6개월) + 취·창업지원",
+  "support_content": "청년취업사관학교 직업훈련을 통한 AI 인재 양성",
+  "application_period_raw": "20260101 ~ 20261231",
+  "application_start": "2026-01-01",
+  "application_end": "2026-12-31",
+  "application_method": "교육기관 모집·선정 후 교육기관별 교육생 모집\n",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213990",
+  "last_updated": "2026-10-20 09:54:52",
+  "collected_at": "2026-12-24T10:37:57.002665+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261018005400213990\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"001\", \"bscPlanAsmtNo\": \"001\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 청년취업사관학교 조성 및 운영\", \"plcyKywdNm\": \"교육지원\", \"plcyExplnCn\": \"AI 교육(3~6개월) + 취·창업지원\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"취업\", \"plcySprtCn\": \"청년취업사관학교 직업훈련을 통한 AI 인재 양성\", \"sprvsnInstCd\": \"6114550\", \"sprvsnInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"B554894\", \"operInstCdNm\": \"재단법인서울경제진흥원\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"교육기관 모집·선정 후 교육기관별 교육생 모집\\n\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://sesac.seoul.kr/sesac/main/main.do\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"4000\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"15\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"215\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260101 ~ 20261231\", \"frstRegDt\": \"2026-10-18 17:24:16\", \"lastMdfcnDt\": \"2026-10-20 09:54:52\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "AI 교육(3~6개월) + 취·창업지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213990"
+    },
+    {
+      "section": "지원 내용",
+      "text": "청년취업사관학교 직업훈련을 통한 AI 인재 양성",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213990"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260101 ~ 20261231",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213990"
+    },
+    {
+      "section": "신청 방법",
+      "text": "교육기관 모집·선정 후 교육기관별 교육생 모집\n",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213990"
+    }
+  ],
+  "lookup": []
+}

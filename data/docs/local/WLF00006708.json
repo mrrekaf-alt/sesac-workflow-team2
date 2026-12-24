@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00006708",
+  "source_api": "bokji_local",
+  "source_id": "WLF00006708",
+  "duplicate_group_id": null,
+  "title": "서울 영테크",
+  "provider_name": "서울특별시 미래청년기획관 청년사업담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "서울시 거주 만19~39세 청년(소득,재산 기준 없음)- 의무복무 제대군인은 복무기간에 따라 최대 42세",
+  "housing_condition": null,
+  "target_condition": "서울 거주 만 19~39세 청년(의무복무 제대군인은 최대 42세)",
+  "selection_criteria": "서울시 거주 만19~39세 청년(소득,재산 기준 없음)- 의무복무 제대군인은 복무기간에 따라 최대 42세",
+  "condition_codes_json": null,
+  "description": "청년들에게 맞춤형 재무상담 및 금융교육을 제공하여 건강한 자산습관을 형성하고 안정적으로 자립할 수 있도록 지원하고자 함",
+  "support_content": "서울 거주 만 19~39세 청년(의무복무 제대군인은 최대 42세) 대상 재무상담 및 금융교육 지원",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "서울영테크 홈페이지(https://youth.seoul.go.kr/youngtech/main)에서 재무상담 및 금융교육 신청하기",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006708&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260731",
+  "collected_at": "2026-12-24T10:37:25.988171+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00006708</servId><servNm>서울 영테크</servNm><enfcBgngYmd>20211112</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 미래청년기획관 청년사업담당관</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><servDgst>청년들에게 맞춤형 재무상담 및 금융교육을 제공하여 건강한 자산습관을 형성하고 안정적으로 자립할 수 있도록 지원하고자 함 </servDgst><lifeNmArray>청년</lifeNmArray><sprtCycNm>년</sprtCycNm><srvPvsnNm>프로그램/서비스(서비스)</srvPvsnNm><aplyMtdNm>인터넷</aplyMtdNm><sprtTrgtCn>서울 거주 만 19~39세 청년(의무복무 제대군인은 최대 42세)</sprtTrgtCn><slctCritCn>서울시 거주 만19~39세 청년(소득,재산 기준 없음)- 의무복무 제대군인은 복무기간에 따라 최대 42세</slctCritCn><alwServCn>서울 거주 만 19~39세 청년(의무복무 제대군인은 최대 42세) 대상 재무상담 및 금융교육 지원</alwServCn><aplyMtdCn>서울영테크 홈페이지(https://youth.seoul.go.kr/youngtech/main)에서 재무상담 및 금융교육 신청하기</aplyMtdCn><inqNum>1397</inqNum><lastModYmd>20260731</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2133-6578</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 미래청년기획관 청년사업담당관</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 청년 기본 조례 제14조</wlfareInfoReldNm></baslawList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년들에게 맞춤형 재무상담 및 금융교육을 제공하여 건강한 자산습관을 형성하고 안정적으로 자립할 수 있도록 지원하고자 함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006708&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "서울 거주 만 19~39세 청년(의무복무 제대군인은 최대 42세)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006708&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "서울시 거주 만19~39세 청년(소득,재산 기준 없음)- 의무복무 제대군인은 복무기간에 따라 최대 42세",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006708&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "서울 거주 만 19~39세 청년(의무복무 제대군인은 최대 42세) 대상 재무상담 및 금융교육 지원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006708&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "서울영테크 홈페이지(https://youth.seoul.go.kr/youngtech/main)에서 재무상담 및 금융교육 신청하기",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006708&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 미래청년기획관 청년사업담당관",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006708&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006708&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

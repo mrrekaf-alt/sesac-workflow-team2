@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20261021005400214214",
+  "source_api": "youth_policy",
+  "source_id": "20261021005400214214",
+  "duplicate_group_id": null,
+  "title": "2026 서울독립유공자후손장학금",
+  "provider_name": "서울특별시 평생교육국 교육지원정책과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "독립유공자(순국선열, 애국지사)의 증손자녀 이하(4대~6대) 후손",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049005,0049006\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014009\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "연간 300만 원 장학금 지원",
+  "support_content": "독립유공자 예우와 학업에 대한 경제적 부담 완화를 위해 독립유공자 증손 이하 후손에 대한 장학금 지원",
+  "application_period_raw": "20260401 ~ 20260630",
+  "application_start": "2026-04-01",
+  "application_end": "2026-06-30",
+  "application_method": "장학금 신청→심사→장학생 선발 및 관리",
+  "required_documents": null,
+  "application_url": "https://www.seoulfuture.or.kr/home/kor/M821806781/scholarship/business/view.do?idx=cb00d1a0008a85e71a41b8741facbffe5e332525fc9e2a16810cacf8fbce903d&act=%5Bobject+HTMLInputElement%5D&searchValue4=&searchValue1=&searchValue2=&eSearchValue1=&searchValue3=&searchKeyword=&pageIndex=1",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214214",
+  "last_updated": "2026-10-22 10:41:30",
+  "collected_at": "2026-12-24T10:37:31.326961+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261021005400214214\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"002\", \"bscPlanFcsAsmtNo\": \"005\", \"bscPlanAsmtNo\": \"017\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 서울독립유공자후손장학금\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"연간 300만 원 장학금 지원\", \"lclsfNm\": \"교육･직업훈련\", \"mclsfNm\": \"미래역량강화\", \"plcySprtCn\": \"독립유공자 예우와 학업에 대한 경제적 부담 완화를 위해 독립유공자 증손 이하 후손에 대한 장학금 지원\", \"sprvsnInstCd\": \"6114213\", \"sprvsnInstCdNm\": \"서울특별시 평생교육국 교육지원정책과\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"\", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"장학금 신청→심사→장학생 선발 및 관리\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://www.seoulfuture.or.kr/home/kor/M821806781/scholarship/business/view.do?idx=cb00d1a0008a85e71a41b8741facbffe5e332525fc9e2a16810cacf8fbce903d&act=%5Bobject+HTMLInputElement%5D&searchValue4=&searchValue1=&searchValue2=&eSearchValue1=&searchValue3=&searchKeyword=&pageIndex=1\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"https://www.seoulfuture.or.kr\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"0\", \"sprtTrgtMaxAge\": \"0\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"독립유공자(순국선열, 애국지사)의 증손자녀 이하(4대~6대) 후손\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"30\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049005,0049006\", \"aplyYmd\": \"20260401 ~ 20260630\", \"frstRegDt\": \"2026-10-21 15:20:23\", \"lastMdfcnDt\": \"2026-10-22 10:41:30\", \"sbizCd\": \"0014009\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "연간 300만 원 장학금 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214214"
+    },
+    {
+      "section": "지원 내용",
+      "text": "독립유공자 예우와 학업에 대한 경제적 부담 완화를 위해 독립유공자 증손 이하 후손에 대한 장학금 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214214"
+    },
+    {
+      "section": "추가 자격",
+      "text": "독립유공자(순국선열, 애국지사)의 증손자녀 이하(4대~6대) 후손",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214214"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260401 ~ 20260630",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214214"
+    },
+    {
+      "section": "신청 방법",
+      "text": "장학금 신청→심사→장학생 선발 및 관리",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214214"
+    }
+  ],
+  "lookup": []
+}

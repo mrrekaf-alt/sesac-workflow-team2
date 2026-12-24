@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00001145",
+  "source_api": "bokji_central",
+  "source_id": "WLF00001145",
+  "duplicate_group_id": null,
+  "title": "디지털미디어 피해 청소년 회복 지원 사업(청소년 인터넷·스마트폰 과의존 치료비 지원)",
+  "provider_name": "성평등가족부 청소년보호환경과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "치료비 지원 : 일반-40만 원 이내/기준중위소득 50% 이하 등 취약계층-60만 원 이내)※ 취약계층 지원 대상 : 기준 중위소득 50% 이하, 한부모가정, 소년소녀가장 등 취약계층 청소년에 대하여는 청소년복지실무위원회 또는 청소년복지심의위원회에서 결정",
+  "housing_condition": null,
+  "target_condition": "만 19세 미만의 청소년을 대상으로 합니다.\n치료비 지원 : 일반-40만 원 이내/기준중위소득 50% 이하 등 취약계층-60만 원 이내)※ 취약계층 지원 대상 : 기준 중위소득 50% 이하, 한부모가정, 소년소녀가장 등 취약계층 청소년에 대하여는 청소년복지실무위원회 또는 청소년복지심의위원회에서 결정",
+  "selection_criteria": "지원대상의 내용을 참고해주시기 바랍니다.",
+  "condition_codes_json": "{\"lifeArray\": \"아동, 청소년, 청년\", \"intrsThemaArray\": \"정신건강\"}",
+  "description": "급격한 미디어 환경의 변화와 청소년의 매체이용 증가로 인한 사이버도박, 인터넷･스마트폰 과의존 등의 디지털미디어 역기능으로부터 청소년을 보호합니다.",
+  "support_content": "미디어 이용습관 진단 전수조사결과 인터넷·스마트폰 과의존 및 사이버도박 위험군 청소년에게 치유서비스를 지원합니다.\n개인/집단 상담\n중고등-인터넷 스마트폰 치유캠프, 초등-가족치유캠프\n부모교육\n미디어 과의존 위험군 중 우울증, ADHD 등 기타 공존질환이 있는 청소년을 대상으로 치료비를 지원합니다.\n치료비 지원 : 일반계층 최대 40만원, 취약계층 최대 60만원* 취약계층 지원 대상 : 기준 중위소득 50% 이하, 한부모가정, 소년소녀가장 등 취약계층 청소년에 대하여는 청소년복지실무위원회 또는 청소년복지심의위원회에서 결정\n디지털미디어 피해 청소년 회복을 위한 상담전문인력을 양성하고 전문교재를 개발합니다.\n기초생활수급자, 차상위계층, 한부모가족지원대상자 등 취약계층 청소년에 대한 사항은 관련증명서로 증빙이 되어야 함\n관련증명서 : 초･중･고교 교육급여 수급자 확인서, 한부모가정 증명서 등 기관장이 판단 결정\n취약계층 청소년에 해당하는 서비스가 필요하지만 증빙서류가 없거나 판단이 모호한 기타의 경우, 청소년복지실무위원회, 청소년복지심의위원회 또는 사례판정회의를 통해 결정할 수 있음",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 17개 시·도 청소년상담복지센터에서 ‘서비스 신청’\n담당 시/군/구청 또는 17개 시·도청소년상담복지센터에서 조사 및 심사\n담당 시/군/구청 또는 17개 시·도청소년상담복지센터에서 보장 결정\n담당 시/군/구청 또는 17개 시·도청소년상담복지센터에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 청소년상담복지센터에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001145&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:22.058724+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00001145</servId><servNm>디지털미디어 피해 청소년 회복 지원 사업(청소년 인터넷·스마트폰 과의존 치료비 지원)</servNm><jurMnofNm>성평등가족부 청소년보호환경과</jurMnofNm><tgtrDtlCn>만 19세 미만의 청소년을 대상으로 합니다.&#13;치료비 지원 : 일반-40만 원 이내/기준중위소득 50% 이하 등 취약계층-60만 원 이내)※ 취약계층 지원 대상 : 기준 중위소득 50% 이하, 한부모가정, 소년소녀가장 등 취약계층 청소년에 대하여는 청소년복지실무위원회 또는 청소년복지심의위원회에서 결정&#13;</tgtrDtlCn><slctCritCn>지원대상의 내용을 참고해주시기 바랍니다.&#13;</slctCritCn><alwServCn>미디어 이용습관 진단 전수조사결과 인터넷·스마트폰 과의존 및 사이버도박 위험군 청소년에게 치유서비스를 지원합니다.&#13;개인/집단 상담&#13;중고등-인터넷 스마트폰 치유캠프, 초등-가족치유캠프&#13;부모교육&#13;미디어 과의존 위험군 중 우울증, ADHD 등 기타 공존질환이 있는 청소년을 대상으로 치료비를 지원합니다.&#13;치료비 지원 : 일반계층 최대 40만원, 취약계층 최대 60만원* 취약계층 지원 대상 : 기준 중위소득 50% 이하, 한부모가정, 소년소녀가장 등 취약계층 청소년에 대하여는 청소년복지실무위원회 또는 청소년복지심의위원회에서 결정&#13;디지털미디어 피해 청소년 회복을 위한 상담전문인력을 양성하고 전문교재를 개발합니다.&#13;기초생활수급자, 차상위계층, 한부모가족지원대상자 등 취약계층 청소년에 대한 사항은 관련증명서로 증빙이 되어야 함&#13;관련증명서 : 초･중･고교 교육급여 수급자 확인서, 한부모가정 증명서 등 기관장이 판단 결정&#13;취약계층 청소년에 해당하는 서비스가 필요하지만 증빙서류가 없거나 판단이 모호한 기타의 경우, 청소년복지실무위원회, 청소년복지심의위원회 또는 사례판정회의를 통해 결정할 수 있음&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1388</rprsCtadr><wlfareInfoOutlCn>급격한 미디어 환경의 변화와 청소년의 매체이용 증가로 인한 사이버도박, 인터넷･스마트폰 과의존 등의 디지털미디어 역기능으로부터 청소년을 보호합니다.</wlfareInfoOutlCn><sprtCycNm>1회성</sprtCycNm><srvPvsnNm>프로그램/서비스(서비스)</srvPvsnNm><lifeArray>아동, 청소년, 청년</lifeArray><intrsThemaArray>정신건강</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 17개 시·도 청소년상담복지센터에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 17개 시·도청소년상담복지센터에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 17개 시·도청소년상담복지센터에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 17개 시·도청소년상담복지센터에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 청소년상담복지센터에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1388</servSeDetailLink><servSeDetailNm>헬프콜 청소년전화</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>051-662-3230</servSeDetailLink><servSeDetailNm>한국청소년상담복지개발원</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>www.1388.go.kr</servSeDetailLink><servSeDetailNm>한국청소년상담복지개발원(1388청소년사이버상담센터)</servSeDetailNm></inqplHmpgReldList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>http://www.mogef.go.kr/</servSeDetailLink><servSeDetailNm>성평등가족부</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260129UUWBM1312300173459504&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>★최종★ (2권) 2026년 청소년사업 안내(01.19).pdf</servSeDetailNm></basfrmList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260325UUWBM1419370182133656&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>청소년 미디어 과의존 치유서비스 동의서.hwp</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>청소년 보호법</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "급격한 미디어 환경의 변화와 청소년의 매체이용 증가로 인한 사이버도박, 인터넷･스마트폰 과의존 등의 디지털미디어 역기능으로부터 청소년을 보호합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001145&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "만 19세 미만의 청소년을 대상으로 합니다.\n치료비 지원 : 일반-40만 원 이내/기준중위소득 50% 이하 등 취약계층-60만 원 이내)※ 취약계층 지원 대상 : 기준 중위소득 50% 이하, 한부모가정, 소년소녀가장 등 취약계층 청소년에 대하여는 청소년복지실무위원회 또는 청소년복지심의위원회에서 결정",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001145&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "지원대상의 내용을 참고해주시기 바랍니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001145&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "미디어 이용습관 진단 전수조사결과 인터넷·스마트폰 과의존 및 사이버도박 위험군 청소년에게 치유서비스를 지원합니다.\n개인/집단 상담\n중고등-인터넷 스마트폰 치유캠프, 초등-가족치유캠프\n부모교육\n미디어 과의존 위험군 중 우울증, ADHD 등 기타 공존질환이 있는 청소년을 대상으로 치료비를 지원합니다.\n치료비 지원 : 일반계층 최대 40만원, 취약계층 최대 60만원* 취약계층 지원 대상 : 기준 중위소득 50% 이하, 한부모가정, 소년소녀가장 등 취약계층 청소년에 대하여는 청소년복지실무위원회 또는 청소년복지심의위원회에서 결정\n디지털미디어 피해 청소년 회복을 위한 상담전문인력을 양성하고 전문교재를 개발합니다.\n기초생활수급자, 차상위계층, 한부모가족지원대상자 등 취약계층 청소년에 대한 사항은 관련증명서로 증빙이 되어야 함\n관련증명서 : 초･중･고교 교육급여 수급자 확인서, 한부모가정 증명서 등 기관장이 판단 결정\n취약계층 청소년에 해당하는 서비스가 필요하지만 증빙서류가 없거나 판단이 모호한 기타의 경우, 청소년복지실무위원회, 청소년복지심의위원회 또는 사례판정회의를 통해 결정할 수 있음",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001145&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 17개 시·도 청소년상담복지센터에서 ‘서비스 신청’\n담당 시/군/구청 또는 17개 시·도청소년상담복지센터에서 조사 및 심사\n담당 시/군/구청 또는 17개 시·도청소년상담복지센터에서 보장 결정\n담당 시/군/구청 또는 17개 시·도청소년상담복지센터에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 청소년상담복지센터에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001145&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "성평등가족부 청소년보호환경과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001145&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}
