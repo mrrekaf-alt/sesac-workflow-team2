@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00002795",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002795",
+  "duplicate_group_id": null,
+  "title": "장애인 일자리박람회",
+  "provider_name": "서울특별시 중랑구 생활복지국 장애인복지과",
+  "region": "서울특별시",
+  "district": "중랑구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "장애인복지법상 등록된 미취업 장애인",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "장애인복지법상 등록된 미취업 장애인",
+  "selection_criteria": "없음",
+  "condition_codes_json": null,
+  "description": "구직 장애인과 구인 기업과의 만남의 장을 통하여 장애인의 다양한 직업 선택 기회 제공으로 자립의지 제고 및 장애인식개선 도모",
+  "support_content": "구인업체와 구직자간 1:1 현장 면접 및 채용\n개별맞춤형 취업상담, 직업훈련기관 안내\n이력서 작성, 면접방법 등 취업지원 컨설팅",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "직접 지원(별도 신청사항 없음)",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002795&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260723",
+  "collected_at": "2026-12-24T10:37:24.161348+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002795</servId><servNm>장애인 일자리박람회</servNm><enfcBgngYmd>20190101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 중랑구 생활복지국 장애인복지과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>중랑구</sggNm><servDgst>구직 장애인과 구인 기업과의 만남의 장을 통하여 장애인의 다양한 직업 선택 기회 제공으로 자립의지 제고 및 장애인식개선 도모</servDgst><lifeNmArray>청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>장애인</trgterIndvdlNmArray><intrsThemaNmArray>일자리</intrsThemaNmArray><sprtCycNm>1회성</sprtCycNm><srvPvsnNm>기타</srvPvsnNm><sprtTrgtCn>장애인복지법상 등록된 미취업 장애인</sprtTrgtCn><slctCritCn>없음</slctCritCn><alwServCn>구인업체와 구직자간 1:1 현장 면접 및 채용&#13;개별맞춤형 취업상담, 직업훈련기관 안내&#13;이력서 작성, 면접방법 등 취업지원 컨설팅</alwServCn><aplyMtdCn>직접 지원(별도 신청사항 없음)</aplyMtdCn><inqNum>5523</inqNum><lastModYmd>20260723</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2094-2472</wlfareInfoReldCn><wlfareInfoReldNm>중랑구청 장애인복지과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>장애인복지법 제21조(직업)</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20240627UUWBM1540410091554095&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>첨부파일없음.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "구직 장애인과 구인 기업과의 만남의 장을 통하여 장애인의 다양한 직업 선택 기회 제공으로 자립의지 제고 및 장애인식개선 도모",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002795&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "장애인복지법상 등록된 미취업 장애인",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002795&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "없음",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002795&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "구인업체와 구직자간 1:1 현장 면접 및 채용\n개별맞춤형 취업상담, 직업훈련기관 안내\n이력서 작성, 면접방법 등 취업지원 컨설팅",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002795&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "직접 지원(별도 신청사항 없음)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002795&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 중랑구 생활복지국 장애인복지과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002795&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002795&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "youth_policy:20260706005400213250",
+  "source_api": "youth_policy",
+  "source_id": "20260706005400213250",
+  "duplicate_group_id": null,
+  "title": "2026 청년 취업교육(N잡/프리랜서, 진로/취업 커리어 개발 교육)",
+  "provider_name": "서울특별시 중랑구",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11260",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "선착순 지원 / 원하는 일정 선택 시 미참여자 우선 회차별 선발",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "취업·프리랜서 등 다양한 진로를 가진 청년 대상 맞춤형 커리어 개발 교육을 통해 청년들의 취업 역량을 강화하고 구직활동을 독려하고자 함",
+  "support_content": "1차) N잡·프리랜서 교육(7회) : 7.14.~8.25. (화) 19시 운영 * 신청 : ~7.12.(선착순 마감)\n      - 교육내용 : 포트폴리오 작성, 비즈니스매너, 상황별 스타일링, 웹페이지 제작 등\n\n2차) 진로·취업교육(7회) : 9.4.~10.30.(금) 14시 운영 * 신청 : 8월경(선착순 마감)\n      - 교육내용 : 진로탐색, 이력서 작성, 면접 준비, 퍼스널컨설팅 등 \n\n3차) 연말정산 특강(1회) : 11.10.(화) 19시 운영 * 신청 : 10~11월경(선착순 마감)\n      - 교육내용 : 사회초년생 연말정산 특강",
+  "application_period_raw": "20260626 ~ 20260712",
+  "application_start": "2026-06-26",
+  "application_end": "2026-07-12",
+  "application_method": "중랑청년청 인스타그램 참조 및 링크 네이버폼 작성 신청(1차)\n",
+  "required_documents": null,
+  "application_url": "https://forms.gle/9q7YJFCCpry7fg8r7",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260706005400213250",
+  "last_updated": "2026-07-08 16:09:44",
+  "collected_at": "2026-12-24T10:38:04.449278+09:00",
+  "raw_payload": "{\"plcyNo\": \"20260706005400213250\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"002\", \"bscPlanFcsAsmtNo\": \"005\", \"bscPlanAsmtNo\": \"019\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 청년 취업교육(N잡/프리랜서, 진로/취업 커리어 개발 교육)\", \"plcyKywdNm\": \"교육지원,장기미취업청년,맞춤형상담서비스\", \"plcyExplnCn\": \"취업·프리랜서 등 다양한 진로를 가진 청년 대상 맞춤형 커리어 개발 교육을 통해 청년들의 취업 역량을 강화하고 구직활동을 독려하고자 함\", \"lclsfNm\": \"교육･직업훈련\", \"mclsfNm\": \"미래역량강화\", \"plcySprtCn\": \"1차) N잡·프리랜서 교육(7회) : 7.14.~8.25. (화) 19시 운영 * 신청 : ~7.12.(선착순 마감)\\n      - 교육내용 : 포트폴리오 작성, 비즈니스매너, 상황별 스타일링, 웹페이지 제작 등\\n\\n2차) 진로·취업교육(7회) : 9.4.~10.30.(금) 14시 운영 * 신청 : 8월경(선착순 마감)\\n      - 교육내용 : 진로탐색, 이력서 작성, 면접 준비, 퍼스널컨설팅 등 \\n\\n3차) 연말정산 특강(1회) : 11.10.(화) 19시 운영 * 신청 : 10~11월경(선착순 마감)\\n      - 교육내용 : 사회초년생 연말정산 특강\", \"sprvsnInstCd\": \"3060000\", \"sprvsnInstCdNm\": \"서울특별시 중랑구\", \"sprvsnInstPicNm\": \"한찬송\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"운영사무국\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260714\", \"bizPrdEndYmd\": \"20261110\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"중랑청년청 인스타그램 참조 및 링크 네이버폼 작성 신청(1차)\\n\", \"srngMthdCn\": \"운영사무국에서 별도 연락\", \"aplyUrlAddr\": \"https://forms.gle/9q7YJFCCpry7fg8r7\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr/infoData/sprtInfo/view.do?sprtInfoId=71822&key=2309130006\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"230\", \"sprtArvlSeqYn\": \"Y\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"선착순 지원 / 원하는 일정 선택 시 미참여자 우선 회차별 선발\", \"ptcpPrpTrgtCn\": \"당일 불참자 등\", \"inqCnt\": \"1086\", \"rgtrInstCd\": \"3060000\", \"rgtrInstCdNm\": \"서울특별시 중랑구\", \"rgtrUpInstCd\": \"6110000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11260\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260626 ~ 20260712\", \"frstRegDt\": \"2026-07-06 15:43:50\", \"lastMdfcnDt\": \"2026-07-08 16:09:44\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "취업·프리랜서 등 다양한 진로를 가진 청년 대상 맞춤형 커리어 개발 교육을 통해 청년들의 취업 역량을 강화하고 구직활동을 독려하고자 함",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260706005400213250"
+    },
+    {
+      "section": "지원 내용",
+      "text": "1차) N잡·프리랜서 교육(7회) : 7.14.~8.25. (화) 19시 운영 * 신청 : ~7.12.(선착순 마감)\n      - 교육내용 : 포트폴리오 작성, 비즈니스매너, 상황별 스타일링, 웹페이지 제작 등\n\n2차) 진로·취업교육(7회) : 9.4.~10.30.(금) 14시 운영 * 신청 : 8월경(선착순 마감)\n      - 교육내용 : 진로탐색, 이력서 작성, 면접 준비, 퍼스널컨설팅 등 \n\n3차) 연말정산 특강(1회) : 11.10.(화) 19시 운영 * 신청 : 10~11월경(선착순 마감)\n      - 교육내용 : 사회초년생 연말정산 특강",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260706005400213250"
+    },
+    {
+      "section": "추가 자격",
+      "text": "선착순 지원 / 원하는 일정 선택 시 미참여자 우선 회차별 선발",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260706005400213250"
+    },
+    {
+      "section": "참여 제한",
+      "text": "당일 불참자 등",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260706005400213250"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260626 ~ 20260712",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260706005400213250"
+    },
+    {
+      "section": "신청 방법",
+      "text": "중랑청년청 인스타그램 참조 및 링크 네이버폼 작성 신청(1차)\n",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260706005400213250"
+    }
+  ],
+  "lookup": []
+}

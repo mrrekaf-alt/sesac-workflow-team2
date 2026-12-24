@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00000060",
+  "source_api": "bokji_central",
+  "source_id": "WLF00000060",
+  "duplicate_group_id": null,
+  "title": "청년내일저축계좌",
+  "provider_name": "보건복지부 자활정책과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "근로·사업소득 : 근로,사업소득이 월10만원 이상 발생",
+  "income_condition": "근로·사업소득 : 근로,사업소득이 월10만원 이상 발생\n가구소득 : 소득인정액 기준 중위소득 50% 이하",
+  "housing_condition": null,
+  "target_condition": "가입연령 : 신청 당시 만 15세~ 39세 ※ 신청 월의 전월에 만 15세가 된 자 ~ 신청 월에 만 40세가 되는 자\n근로·사업소득 : 근로,사업소득이 월10만원 이상 발생\n가구소득 : 소득인정액 기준 중위소득 50% 이하",
+  "selection_criteria": "지원대상의 내용을 참고해주시기 바랍니다.",
+  "condition_codes_json": "{\"lifeArray\": \"청년\", \"trgterIndvdlArray\": \"저소득\", \"intrsThemaArray\": \"서민금융\"}",
+  "description": "근로빈곤층 청년의 생계수급자 등으로의 하락을 사전에 예방하고, 일하는 중간계층 청년이 사회에 안착할 수 있도록 자산형성을 지원합니다. (2026년 모집기간: '26.5.4.(월) ~ '26.5.20.(수))",
+  "support_content": "매월 본인 저축 납입자에 한하여 본인저축액 10만원 이상(매월 전월 23일~현월 22일 입금마감일 이전) 대비 정부지원금을 정액 매칭합니다.\n중위소득 50%초과~100%이하 : 10만원 정액 매칭\n중위소득 50%이하 : 30만원 정액 매칭(3년간 통장유지, 근로활동 지속, 교육이수, 자금사용계획서 제출시 적립금 전액 지급)\n정책대상별 추가지원금(근로소득공제금(생계급여 수급 청년), 탈수급장려금, 내일키움장려금, 내일키움수익금 등) 지급이 가능합니다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 주민센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\n거주지 읍/면/동 주민센터, 복지로(www.bokjiro.go.kr) 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\n담당 시/군/구청 또는 주민센터에서 조사 및 심사\n담당 시/군/구청 또는 시군구에서 보장 결정\n담당 시/군/구청 또는 한국자활복지개발원에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000060&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-23T10:04:30.802827+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"12974362\", \"intrsThemaArray\": \"서민금융\", \"jurMnofNm\": \"보건복지부\", \"jurOrgNm\": \"자활정책과\", \"lifeArray\": \"청년\", \"onapPsbltYn\": \"Y\", \"rprsCtadr\": \"129\", \"servDgst\": \"근로빈곤층 청년의 생계수급자 등으로의 하락을 사전에 예방하고, 일하는 중간계층 청년이 사회에 안착할 수 있도록 자산형성을 지원합니다. (2026년 모집기간: '26.5.4.(월) ~ '26.5.20.(수))\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000060&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00000060\", \"servNm\": \"청년내일저축계좌\", \"sprtCycNm\": \"월\", \"srvPvsnNm\": \"현금지급\", \"svcfrstRegTs\": \"20210903\", \"trgterIndvdlArray\": \"저소득\"}, \"detail\": {\"servId\": \"WLF00000060\", \"servNm\": \"청년내일저축계좌\", \"jurMnofNm\": \"보건복지부 자활정책과\", \"tgtrDtlCn\": \"가입연령 : 신청 당시 만 15세~ 39세 ※ 신청 월의 전월에 만 15세가 된 자 ~ 신청 월에 만 40세가 되는 자\\r근로·사업소득 : 근로,사업소득이 월10만원 이상 발생\\r가구소득 : 소득인정액 기준 중위소득 50% 이하\", \"slctCritCn\": \"지원대상의 내용을 참고해주시기 바랍니다.\", \"alwServCn\": \"매월 본인 저축 납입자에 한하여 본인저축액 10만원 이상(매월 전월 23일~현월 22일 입금마감일 이전) 대비 정부지원금을 정액 매칭합니다.\\r중위소득 50%초과~100%이하 : 10만원 정액 매칭\\r중위소득 50%이하 : 30만원 정액 매칭(3년간 통장유지, 근로활동 지속, 교육이수, 자금사용계획서 제출시 적립금 전액 지급)\\r정책대상별 추가지원금(근로소득공제금(생계급여 수급 청년), 탈수급장려금, 내일키움장려금, 내일키움수익금 등) 지급이 가능합니다.\", \"crtrYr\": \"2026\", \"rprsCtadr\": \"129\", \"wlfareInfoOutlCn\": \"근로빈곤층 청년의 생계수급자 등으로의 하락을 사전에 예방하고, 일하는 중간계층 청년이 사회에 안착할 수 있도록 자산형성을 지원합니다. (2026년 모집기간: '26.5.4.(월) ~ '26.5.20.(수))\", \"sprtCycNm\": \"월\", \"srvPvsnNm\": \"현금지급\", \"lifeArray\": \"청년\", \"trgterIndvdlArray\": \"저소득\", \"intrsThemaArray\": \"서민금융\", \"applmetList\": [{\"servSeCode\": \"070\", \"servSeDetailLink\": \"거주지 읍/면/동 주민센터, 주민센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\", \"servSeDetailNm\": \"신청기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"거주지 읍/면/동 주민센터, 복지로(www.bokjiro.go.kr) 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\", \"servSeDetailNm\": \"신청기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 주민센터에서 조사 및 심사\", \"servSeDetailNm\": \"조사기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 시군구에서 보장 결정\", \"servSeDetailNm\": \"결정기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 한국자활복지개발원에서 대상자에게 서비스 제공\", \"servSeDetailNm\": \"지급기관연락처목록\"}, {\"servSeCode\": \"070\", \"servSeDetailLink\": \"담당 시/군/구청 또는 시군구에서 서비스 제공 이후 대상자의 상황 관리\", \"servSeDetailNm\": \"사후관리기관목록\"}], \"inqplCtadrList\": [{\"servSeCode\": \"010\", \"servSeDetailLink\": \"129\", \"servSeDetailNm\": \"보건복지상담센터\"}, {\"servSeCode\": \"010\", \"servSeDetailLink\": \"1522-3690\", \"servSeDetailNm\": \"자산형성지원 콜센터\"}], \"inqplHmpgReldList\": [{\"servSeCode\": \"020\", \"servSeDetailLink\": \"http://www.129.go.kr\", \"servSeDetailNm\": \"보건복지상담센터\"}, {\"servSeCode\": \"020\", \"servSeDetailLink\": \"https://hope.welfareinfo.or.kr\", \"servSeDetailNm\": \"자산형성포털\"}], \"basfrmList\": [{\"servSeCode\": \"040\", \"servSeDetailLink\": \"https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230403UUWBM0950460028916387&atcflSn=1\", \"servSeDetailNm\": \"청년내일저축계좌 신청 시 제출서류 안내문.hwpx\"}, {\"servSeCode\": \"040\", \"servSeDetailLink\": \"https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260401UUWBM1336010183420929&atcflSn=1\", \"servSeDetailNm\": \"(최종) 2026년 자활사업안내(II) 자산형성지원 통장사업 안내.pdf\"}], \"baslawList\": [{\"servSeCode\": \"030\", \"servSeDetailNm\": \"국민기초생활 보장법\"}], \"resultCode\": \"0\", \"resultMessage\": \"SUCCESS\"}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "근로빈곤층 청년의 생계수급자 등으로의 하락을 사전에 예방하고, 일하는 중간계층 청년이 사회에 안착할 수 있도록 자산형성을 지원합니다. (2026년 모집기간: '26.5.4.(월) ~ '26.5.20.(수))",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000060&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "가입연령 : 신청 당시 만 15세~ 39세 ※ 신청 월의 전월에 만 15세가 된 자 ~ 신청 월에 만 40세가 되는 자\n근로·사업소득 : 근로,사업소득이 월10만원 이상 발생\n가구소득 : 소득인정액 기준 중위소득 50% 이하",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000060&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "지원대상의 내용을 참고해주시기 바랍니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000060&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "매월 본인 저축 납입자에 한하여 본인저축액 10만원 이상(매월 전월 23일~현월 22일 입금마감일 이전) 대비 정부지원금을 정액 매칭합니다.\n중위소득 50%초과~100%이하 : 10만원 정액 매칭\n중위소득 50%이하 : 30만원 정액 매칭(3년간 통장유지, 근로활동 지속, 교육이수, 자금사용계획서 제출시 적립금 전액 지급)\n정책대상별 추가지원금(근로소득공제금(생계급여 수급 청년), 탈수급장려금, 내일키움장려금, 내일키움수익금 등) 지급이 가능합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000060&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 주민센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\n거주지 읍/면/동 주민센터, 복지로(www.bokjiro.go.kr) 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’\n담당 시/군/구청 또는 주민센터에서 조사 및 심사\n담당 시/군/구청 또는 시군구에서 보장 결정\n담당 시/군/구청 또는 한국자활복지개발원에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000060&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "보건복지부 자활정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000060&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

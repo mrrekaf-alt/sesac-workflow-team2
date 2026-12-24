@@ -1,0 +1,46 @@
+{
+  "id": "youth_policy:20250316005400210624",
+  "source_api": "youth_policy",
+  "source_id": "20250316005400210624",
+  "duplicate_group_id": null,
+  "title": "로컬크리에이터 양성(로컬인서울)",
+  "provider_name": "상권활성화과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013006\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "ㅇ 지역의 역사적․문화적 특색을 살린 상품․서비스로 로컬브랜드 상권 활성화에 앞장설 수 있는 청년 창업가 양성 및 지원",
+  "support_content": " ㅇ (사업 근거)\n   - 서울시 소상공인 지원에 관한 조례 제8조(경영 및 창업지원)\n   - 서울시 청년창업 지원 조례 제5조(청년창업 지원사업), 제6조(청년창업 경진대회 개최)\n   - 로컬브랜드 상권 육성계획(노동‧공정‧상생정책관-4896 ’21.10.29.)\n ㅇ (추진 경과)\n   - 로컬브랜드 상권육성사업 연계 로컬크리에이터 양성과정 운영계획 수립 : ’22.6.\n   - 로컬크리에이터 양성과정(로컬인서울) 1~3기 시행 : ’22.9.~’24.12.\n ㅇ (사업 기간) ’22년 9월~계속\n ㅇ (사업 대상) 로컬브랜드 상권 내에서 창업할 서울시 거주 중인 청년\n   - (연령기준) 19세~39세\n   - (신청분야) 라이프스타일 편집샵, 복합문화공간, F&B 등 창업가의 개성 및 경험을 반영해 로컬브랜드 상권에서 공간창업을 진행할 수 있는 전 분야\n ㅇ (사업 내용)  \n   - 서울형 로컬크리에이터 전문과정(로컬인서울) 운영\n   - 사업화 자금 3,000만원 및 창업자금 융자 최대 1억원 지원\n   - 상권내 안정적 창업을 위한 후속컨설팅 지원\n ㅇ (사업비)  235백만원",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210624",
+  "last_updated": "2026-01-01 00:00:00",
+  "collected_at": "2026-12-24T10:38:06.542855+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250316005400210624\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"002\", \"bscPlanAsmtNo\": \"005\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"로컬크리에이터 양성(로컬인서울)\", \"plcyKywdNm\": \"보조금,금리혜택,교육지원,대출\", \"plcyExplnCn\": \"ㅇ 지역의 역사적․문화적 특색을 살린 상품․서비스로 로컬브랜드 상권 활성화에 앞장설 수 있는 청년 창업가 양성 및 지원\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"창업\", \"plcySprtCn\": \" ㅇ (사업 근거)\\n   - 서울시 소상공인 지원에 관한 조례 제8조(경영 및 창업지원)\\n   - 서울시 청년창업 지원 조례 제5조(청년창업 지원사업), 제6조(청년창업 경진대회 개최)\\n   - 로컬브랜드 상권 육성계획(노동‧공정‧상생정책관-4896 ’21.10.29.)\\n ㅇ (추진 경과)\\n   - 로컬브랜드 상권육성사업 연계 로컬크리에이터 양성과정 운영계획 수립 : ’22.6.\\n   - 로컬크리에이터 양성과정(로컬인서울) 1~3기 시행 : ’22.9.~’24.12.\\n ㅇ (사업 기간) ’22년 9월~계속\\n ㅇ (사업 대상) 로컬브랜드 상권 내에서 창업할 서울시 거주 중인 청년\\n   - (연령기준) 19세~39세\\n   - (신청분야) 라이프스타일 편집샵, 복합문화공간, F&B 등 창업가의 개성 및 경험을 반영해 로컬브랜드 상권에서 공간창업을 진행할 수 있는 전 분야\\n ㅇ (사업 내용)  \\n   - 서울형 로컬크리에이터 전문과정(로컬인서울) 운영\\n   - 사업화 자금 3,000만원 및 창업자금 융자 최대 1억원 지원\\n   - 상권내 안정적 창업을 위한 후속컨설팅 지원\\n ㅇ (사업비)  235백만원\", \"sprvsnInstCd\": \"6114596\", \"sprvsnInstCdNm\": \"상권활성화과\", \"sprvsnInstPicNm\": \"상권활성화과 박지민\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057003\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"235\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"3986\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013006\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2025-03-16 14:35:34\", \"lastMdfcnDt\": \"2026-01-01 00:00:00\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "ㅇ 지역의 역사적․문화적 특색을 살린 상품․서비스로 로컬브랜드 상권 활성화에 앞장설 수 있는 청년 창업가 양성 및 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210624"
+    },
+    {
+      "section": "지원 내용",
+      "text": " ㅇ (사업 근거)\n   - 서울시 소상공인 지원에 관한 조례 제8조(경영 및 창업지원)\n   - 서울시 청년창업 지원 조례 제5조(청년창업 지원사업), 제6조(청년창업 경진대회 개최)\n   - 로컬브랜드 상권 육성계획(노동‧공정‧상생정책관-4896 ’21.10.29.)\n ㅇ (추진 경과)\n   - 로컬브랜드 상권육성사업 연계 로컬크리에이터 양성과정 운영계획 수립 : ’22.6.\n   - 로컬크리에이터 양성과정(로컬인서울) 1~3기 시행 : ’22.9.~’24.12.\n ㅇ (사업 기간) ’22년 9월~계속\n ㅇ (사업 대상) 로컬브랜드 상권 내에서 창업할 서울시 거주 중인 청년\n   - (연령기준) 19세~39세\n   - (신청분야) 라이프스타일 편집샵, 복합문화공간, F&B 등 창업가의 개성 및 경험을 반영해 로컬브랜드 상권에서 공간창업을 진행할 수 있는 전 분야\n ㅇ (사업 내용)  \n   - 서울형 로컬크리에이터 전문과정(로컬인서울) 운영\n   - 사업화 자금 3,000만원 및 창업자금 융자 최대 1억원 지원\n   - 상권내 안정적 창업을 위한 후속컨설팅 지원\n ㅇ (사업비)  235백만원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210624"
+    }
+  ],
+  "lookup": []
+}

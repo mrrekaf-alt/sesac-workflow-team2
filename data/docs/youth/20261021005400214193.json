@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20261021005400214193",
+  "source_api": "youth_policy",
+  "source_id": "20261021005400214193",
+  "duplicate_group_id": null,
+  "title": "2026 청년위원회담 운영",
+  "provider_name": "서울특별시 미래청년기획관 청년정책담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "市 위원회 위촉 경험이 있거나 활동하는 청년",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014009\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "30대 중·후반 전문가 등 대상으로 교류증진 등 연결 욕구를 충족시키는 워크숍 추진",
+  "support_content": "청년위원에게 시정 및 소속 위원회에 대한 정보 제공의 기회를 마련하고, 위원 간 소통 및 교류의 장을 제공하여 인적 네트워크를 확장하고자 함",
+  "application_period_raw": "20260701 ~ 20260831",
+  "application_start": "2026-07-01",
+  "application_end": "2026-08-31",
+  "application_method": "시행계획 수립→1차 참여자 모집·구성→1차 청년위원회담→2차 참여자 모집·구성→2차 청년위원회담\r\n",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214193",
+  "last_updated": "2026-10-30 10:15:48",
+  "collected_at": "2026-12-24T10:37:41.881030+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261021005400214193\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"005\", \"bscPlanFcsAsmtNo\": \"015\", \"bscPlanAsmtNo\": \"058\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 청년위원회담 운영\", \"plcyKywdNm\": \"맞춤형상담서비스\", \"plcyExplnCn\": \"30대 중·후반 전문가 등 대상으로 교류증진 등 연결 욕구를 충족시키는 워크숍 추진\", \"lclsfNm\": \"참여･기반\", \"mclsfNm\": \"청년참여\", \"plcySprtCn\": \"청년위원에게 시정 및 소속 위원회에 대한 정보 제공의 기회를 마련하고, 위원 간 소통 및 교류의 장을 제공하여 인적 네트워크를 확장하고자 함\", \"sprvsnInstCd\": \"6114550\", \"sprvsnInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114550\", \"operInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"시행계획 수립→1차 참여자 모집·구성→1차 청년위원회담→2차 참여자 모집·구성→2차 청년위원회담\\r\\n\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"40\", \"sprtArvlSeqYn\": \"\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"市 위원회 위촉 경험이 있거나 활동하는 청년\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"32\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260701 ~ 20260831\", \"frstRegDt\": \"2026-10-21 15:09:24\", \"lastMdfcnDt\": \"2026-10-30 10:15:48\", \"sbizCd\": \"0014009\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "30대 중·후반 전문가 등 대상으로 교류증진 등 연결 욕구를 충족시키는 워크숍 추진",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214193"
+    },
+    {
+      "section": "지원 내용",
+      "text": "청년위원에게 시정 및 소속 위원회에 대한 정보 제공의 기회를 마련하고, 위원 간 소통 및 교류의 장을 제공하여 인적 네트워크를 확장하고자 함",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214193"
+    },
+    {
+      "section": "추가 자격",
+      "text": "市 위원회 위촉 경험이 있거나 활동하는 청년",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214193"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260701 ~ 20260831",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214193"
+    },
+    {
+      "section": "신청 방법",
+      "text": "시행계획 수립→1차 참여자 모집·구성→1차 청년위원회담→2차 참여자 모집·구성→2차 청년위원회담\r\n",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214193"
+    }
+  ],
+  "lookup": []
+}

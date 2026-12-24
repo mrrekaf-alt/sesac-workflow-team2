@@ -1,0 +1,62 @@
+{
+  "id": "youth_policy:20250404005400210690",
+  "source_api": "youth_policy",
+  "source_id": "20250404005400210690",
+  "duplicate_group_id": null,
+  "title": "서울 동아리ON(대학생 동아리 사회 기여 활동 지원) 사업",
+  "provider_name": "서울특별시",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 0,
+  "target_age_max": 0,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "동아리 활동과 관련해서 다른 기관에서 지원 받은 것이 있으면 제한될 수 있음",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049005\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014009\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "서울시 대학생 동아리를 대상으로 사회 기여 활동을 위한 활동비를 지원하여 동아리 활동 활성화를 통한 사회적 관계 회복과 함께 지역 사회 문제 해결에 기여할 수 있도록 지원하는 사업",
+  "support_content": "□ 모집 대상\nㅇ 지원대상 : 서울 소재 대학 소속 동아리(최대 200개) \n   - 대학 학부생 10명 이상으로 구성된 중앙동아리 또는 단과대학·학과동아리 등\n   - 타 대학과 연합(5개교 이상 참여)하여 구성한 동아리\nㅇ 지원제외 \n   - 동일 유사사업으로 국가, 지방자치단체, 공공기관 등으로부터 국비·시비·구비 등을 지원받고 있거나 지원받을 예정인 동아리 \n   - 공고일 기준 설립 6개월 미만 동아리 \n\n□ 지원 내용\nㅇ 사회 기여 참여 동아리 활동비 최대 200만원  \n   ※ 연합동아리의 경우 최대 500만원 지원\n\n□ 활동 개요\nㅇ 활동기간 : 2025. 5월 ~ 11월\nㅇ 활동장소 : 서울시 내\nㅇ 활동내용 : 서울 시정가치(동행·매력)와 연계된 사회 기여 활동\n\n□ 신청 방법\nㅇ 신청기간 : 2025. 3. 12.(수) 10:00 ∼ 4. 25.(금) 18:00 [45일 간]\nㅇ 신청방법 : 이메일 접수(서울시 청년정책담당관) \n   - 접수처 : jina7900@seoul.go.kr, kim6521954@seoul.go.kr\n\n□ 문의사항\nㅇ 문의처 : 서울시 미래청년기획관 청년정책담당관(02-2133-6588/4328)",
+  "application_period_raw": "20250312 ~ 20250425",
+  "application_start": "2025-03-12",
+  "application_end": "2025-04-25",
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250404005400210690",
+  "last_updated": "2026-06-11 15:27:38",
+  "collected_at": "2026-12-24T10:38:06.389775+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250404005400210690\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"005\", \"bscPlanFcsAsmtNo\": \"019\", \"bscPlanAsmtNo\": \"050\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"서울 동아리ON(대학생 동아리 사회 기여 활동 지원) 사업\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"서울시 대학생 동아리를 대상으로 사회 기여 활동을 위한 활동비를 지원하여 동아리 활동 활성화를 통한 사회적 관계 회복과 함께 지역 사회 문제 해결에 기여할 수 있도록 지원하는 사업\", \"lclsfNm\": \"참여권리,참여권리\", \"mclsfNm\": \"청년참여,정책인프라구축\", \"plcySprtCn\": \"□ 모집 대상\\nㅇ 지원대상 : 서울 소재 대학 소속 동아리(최대 200개) \\n   - 대학 학부생 10명 이상으로 구성된 중앙동아리 또는 단과대학·학과동아리 등\\n   - 타 대학과 연합(5개교 이상 참여)하여 구성한 동아리\\nㅇ 지원제외 \\n   - 동일 유사사업으로 국가, 지방자치단체, 공공기관 등으로부터 국비·시비·구비 등을 지원받고 있거나 지원받을 예정인 동아리 \\n   - 공고일 기준 설립 6개월 미만 동아리 \\n\\n□ 지원 내용\\nㅇ 사회 기여 참여 동아리 활동비 최대 200만원  \\n   ※ 연합동아리의 경우 최대 500만원 지원\\n\\n□ 활동 개요\\nㅇ 활동기간 : 2025. 5월 ~ 11월\\nㅇ 활동장소 : 서울시 내\\nㅇ 활동내용 : 서울 시정가치(동행·매력)와 연계된 사회 기여 활동\\n\\n□ 신청 방법\\nㅇ 신청기간 : 2025. 3. 12.(수) 10:00 ∼ 4. 25.(금) 18:00 [45일 간]\\nㅇ 신청방법 : 이메일 접수(서울시 청년정책담당관) \\n   - 접수처 : jina7900@seoul.go.kr, kim6521954@seoul.go.kr\\n\\n□ 문의사항\\nㅇ 문의처 : 서울시 미래청년기획관 청년정책담당관(02-2133-6588/4328)\", \"sprvsnInstCd\": \"6110000\", \"sprvsnInstCdNm\": \"서울특별시\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://news.seoul.go.kr/gov/archives/566450\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"2000\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"0\", \"sprtTrgtMaxAge\": \"0\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"동아리 활동과 관련해서 다른 기관에서 지원 받은 것이 있으면 제한될 수 있음\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"610\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049005\", \"aplyYmd\": \"20250312 ~ 20250425\", \"frstRegDt\": \"2025-04-04 14:45:07\", \"lastMdfcnDt\": \"2026-06-11 15:27:38\", \"sbizCd\": \"0014009\"}",
+  "deadline_at": "2025-04-25T18:00:00+09:00",
+  "evidence": [
+    {
+      "deadline_at": "2025-04-25T18:00:00+09:00",
+      "quote": "신청기간 : 2025. 3. 12.(수) 10:00 ∼ 4. 25.(금) 18:00",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250404005400210690"
+    }
+  ],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "서울시 대학생 동아리를 대상으로 사회 기여 활동을 위한 활동비를 지원하여 동아리 활동 활성화를 통한 사회적 관계 회복과 함께 지역 사회 문제 해결에 기여할 수 있도록 지원하는 사업",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250404005400210690"
+    },
+    {
+      "section": "지원 내용",
+      "text": "□ 모집 대상\nㅇ 지원대상 : 서울 소재 대학 소속 동아리(최대 200개) \n   - 대학 학부생 10명 이상으로 구성된 중앙동아리 또는 단과대학·학과동아리 등\n   - 타 대학과 연합(5개교 이상 참여)하여 구성한 동아리\nㅇ 지원제외 \n   - 동일 유사사업으로 국가, 지방자치단체, 공공기관 등으로부터 국비·시비·구비 등을 지원받고 있거나 지원받을 예정인 동아리 \n   - 공고일 기준 설립 6개월 미만 동아리 \n\n□ 지원 내용\nㅇ 사회 기여 참여 동아리 활동비 최대 200만원  \n   ※ 연합동아리의 경우 최대 500만원 지원\n\n□ 활동 개요\nㅇ 활동기간 : 2025. 5월 ~ 11월\nㅇ 활동장소 : 서울시 내\nㅇ 활동내용 : 서울 시정가치(동행·매력)와 연계된 사회 기여 활동\n\n□ 신청 방법\nㅇ 신청기간 : 2025. 3. 12.(수) 10:00 ∼ 4. 25.(금) 18:00 [45일 간]\nㅇ 신청방법 : 이메일 접수(서울시 청년정책담당관) \n   - 접수처 : jina7900@seoul.go.kr, kim6521954@seoul.go.kr\n\n□ 문의사항\nㅇ 문의처 : 서울시 미래청년기획관 청년정책담당관(02-2133-6588/4328)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250404005400210690"
+    },
+    {
+      "section": "추가 자격",
+      "text": "동아리 활동과 관련해서 다른 기관에서 지원 받은 것이 있으면 제한될 수 있음",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250404005400210690"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250312 ~ 20250425",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250404005400210690"
+    }
+  ],
+  "lookup": []
+}

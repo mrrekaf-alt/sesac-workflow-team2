@@ -1,0 +1,46 @@
+{
+  "id": "youth_policy:20250519005400210856",
+  "source_api": "youth_policy",
+  "source_id": "20250519005400210856",
+  "duplicate_group_id": null,
+  "title": "자립준비청년 자립수당 지원",
+  "provider_name": "아동담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014009\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "ㅇ 자립준비청년에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지향상을 통해 안정적인 사회 정착 및 성공적 자립 기여",
+  "support_content": " ㅇ (사업 근거) \n   - 아동복지법 제38조제1항제1의2(자립에 필요한 자립정착금 및 자립수당 지급)\n\n ㅇ (추진 경과)\n   - 2019. 4. 보건복지부 시범사업 실시\n   - 2021. 7. 지원대상, 지원기간 확대(’17.5월 이후 자립준비청년, 3년 → 18.8월 이후 자립준비청년, 5년)※ 보건복지부 자립준비청년 지원강화 방안(‘21.7.13)\n   - 2022. 8. 자립수당 월 30만원 → 월 35만원 증액\n   - 2023. 1. 자립수당 월 35만원 → 월 40만원 증액\n   - 2024. 1. 자립수당 월 40만원 → 월 50만원 증액\n\n ㅇ (사업 기간) ‘19년~\n\n ㅇ (사업 대상) \n   - (연령 기준) 보호종료 5년 이내 자립준비청년\n    · 만 18세 이후 만기 또는 연장 보호종료된 자(단, ’18.8월 이후 보호종료된 자)\n    · 만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 자\n\n   - (기타 조건)\n    · 보호종료일을 기준으로, 과거 2년 이상 연속하여 보호를 받은 자 \n\n ㅇ (사업 내용)\n   - 방문·우편·온라인 신청 시, 자치구에서 지급결정하여 매월 50만원 지급(최대 60개월)\n\n ㅇ (사업비)  8,464백만원 (국비 4,232백만원, 지방비 4,232백만원)",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210856",
+  "last_updated": "2026-01-01 00:00:00",
+  "collected_at": "2026-12-24T10:38:06.098288+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250519005400210856\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"014\", \"bscPlanAsmtNo\": \"034\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"자립준비청년 자립수당 지원\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"ㅇ 자립준비청년에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지향상을 통해 안정적인 사회 정착 및 성공적 자립 기여\", \"lclsfNm\": \"복지문화\", \"mclsfNm\": \"취약계층 및 금융지원\", \"plcySprtCn\": \" ㅇ (사업 근거) \\n   - 아동복지법 제38조제1항제1의2(자립에 필요한 자립정착금 및 자립수당 지급)\\n\\n ㅇ (추진 경과)\\n   - 2019. 4. 보건복지부 시범사업 실시\\n   - 2021. 7. 지원대상, 지원기간 확대(’17.5월 이후 자립준비청년, 3년 → 18.8월 이후 자립준비청년, 5년)※ 보건복지부 자립준비청년 지원강화 방안(‘21.7.13)\\n   - 2022. 8. 자립수당 월 30만원 → 월 35만원 증액\\n   - 2023. 1. 자립수당 월 35만원 → 월 40만원 증액\\n   - 2024. 1. 자립수당 월 40만원 → 월 50만원 증액\\n\\n ㅇ (사업 기간) ‘19년~\\n\\n ㅇ (사업 대상) \\n   - (연령 기준) 보호종료 5년 이내 자립준비청년\\n    · 만 18세 이후 만기 또는 연장 보호종료된 자(단, ’18.8월 이후 보호종료된 자)\\n    · 만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 자\\n\\n   - (기타 조건)\\n    · 보호종료일을 기준으로, 과거 2년 이상 연속하여 보호를 받은 자 \\n\\n ㅇ (사업 내용)\\n   - 방문·우편·온라인 신청 시, 자치구에서 지급결정하여 매월 50만원 지급(최대 60개월)\\n\\n ㅇ (사업비)  8,464백만원 (국비 4,232백만원, 지방비 4,232백만원)\", \"sprvsnInstCd\": \"6114542\", \"sprvsnInstCdNm\": \"아동담당관\", \"sprvsnInstPicNm\": \"김은호\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057003\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"15\", \"sprtTrgtMaxAge\": \"23\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"1048\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2025-05-19 20:47:41\", \"lastMdfcnDt\": \"2026-01-01 00:00:00\", \"sbizCd\": \"0014009\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "ㅇ 자립준비청년에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지향상을 통해 안정적인 사회 정착 및 성공적 자립 기여",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210856"
+    },
+    {
+      "section": "지원 내용",
+      "text": " ㅇ (사업 근거) \n   - 아동복지법 제38조제1항제1의2(자립에 필요한 자립정착금 및 자립수당 지급)\n\n ㅇ (추진 경과)\n   - 2019. 4. 보건복지부 시범사업 실시\n   - 2021. 7. 지원대상, 지원기간 확대(’17.5월 이후 자립준비청년, 3년 → 18.8월 이후 자립준비청년, 5년)※ 보건복지부 자립준비청년 지원강화 방안(‘21.7.13)\n   - 2022. 8. 자립수당 월 30만원 → 월 35만원 증액\n   - 2023. 1. 자립수당 월 35만원 → 월 40만원 증액\n   - 2024. 1. 자립수당 월 40만원 → 월 50만원 증액\n\n ㅇ (사업 기간) ‘19년~\n\n ㅇ (사업 대상) \n   - (연령 기준) 보호종료 5년 이내 자립준비청년\n    · 만 18세 이후 만기 또는 연장 보호종료된 자(단, ’18.8월 이후 보호종료된 자)\n    · 만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 자\n\n   - (기타 조건)\n    · 보호종료일을 기준으로, 과거 2년 이상 연속하여 보호를 받은 자 \n\n ㅇ (사업 내용)\n   - 방문·우편·온라인 신청 시, 자치구에서 지급결정하여 매월 50만원 지급(최대 60개월)\n\n ㅇ (사업비)  8,464백만원 (국비 4,232백만원, 지방비 4,232백만원)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210856"
+    }
+  ],
+  "lookup": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gov24_benefit:321000000123",
+  "source_api": "gov24_benefit",
+  "source_id": "321000000123",
+  "duplicate_group_id": null,
+  "title": "서리풀 희망사다리 프로젝트 자립준비청년(보호종료아동) 자립컨설팅 지원",
+  "provider_name": "서울특별시 서초구",
+  "region": "서울특별시",
+  "district": "서초구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "서초구에서 거주중인 자립준비청년(보호종료아동)",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "자립준비청년을 대상으로 자립컨설팅 및 전화 모니터링 지원",
+  "support_content": "홀로 서기를 시작한 자립준비청년(보호종료아동)의 안전한 자립을 위해 생활, 주거, 학업, 재무관리 등 전반적인 자립컨설팅 제공",
+  "application_period_raw": "상시신청",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "- 동주민센터 또는 구청 아동보호팀 신청\n- 방문상담 진행 후 컨설팅 참여",
+  "required_documents": "해당없음",
+  "application_url": null,
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005151&bnefType=all&svcId=321000000123",
+  "last_updated": "2026-11-10",
+  "collected_at": "2026-12-23T10:16:54.813442+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20210923123456\", \"부서명\": \"아동청년과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005151&bnefType=all&svcId=321000000123\", \"서비스ID\": \"321000000123\", \"서비스명\": \"서리풀 희망사다리 프로젝트 자립준비청년(보호종료아동) 자립컨설팅 지원\", \"서비스목적요약\": \"자립준비청년을 대상으로 자립컨설팅 및 전화 모니터링 지원\", \"서비스분야\": \"주거·자립\", \"선정기준\": null, \"소관기관명\": \"서울특별시 서초구\", \"소관기관유형\": \"시군구\", \"소관기관코드\": \"3210000\", \"수정일시\": \"20261110103145\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"방문신청\", \"전화문의\": \"아동청년과/02-2155-8900\", \"접수기관\": null, \"조회수\": 1185, \"지원내용\": \"홀로 서기를 시작한 자립준비청년(보호종료아동)의 안전한 자립을 위해 생활, 주거, 학업, 재무관리 등 전반적인 자립컨설팅 제공\", \"지원대상\": \"서초구에서 거주중인 자립준비청년(보호종료아동)\", \"지원유형\": \"기타(교육)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"해당없음\", \"문의처\": \"아동청년과/02-2155-8900\", \"법령\": \"아동복지법\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"321000000123\", \"서비스명\": \"서리풀 희망사다리 프로젝트 자립준비청년(보호종료아동) 자립컨설팅 지원\", \"서비스목적\": null, \"선정기준\": null, \"소관기관명\": \"서울특별시 서초구\", \"수정일시\": \"2026-11-10\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"- 동주민센터 또는 구청 아동보호팀 신청 \\r\\n\\r\\n- 방문상담 진행 후 컨설팅 참여\", \"온라인신청사이트URL\": null, \"자치법규\": \"서울특별시 서초구 보호대상아동 및 자립준비청년의 자립 지원 조례\", \"접수기관명\": null, \"지원내용\": \"홀로 서기를 시작한 자립준비청년(보호종료아동)의 안전한 자립을 위해 생활, 주거, 학업, 재무관리 등 전반적인 자립컨설팅 제공\", \"지원대상\": \"서초구에서 거주중인 자립준비청년(보호종료아동)\", \"지원유형\": \"기타(교육)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "지원 대상",
+      "text": "서초구에서 거주중인 자립준비청년(보호종료아동)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005151&bnefType=all&svcId=321000000123"
+    },
+    {
+      "section": "지원 내용",
+      "text": "홀로 서기를 시작한 자립준비청년(보호종료아동)의 안전한 자립을 위해 생활, 주거, 학업, 재무관리 등 전반적인 자립컨설팅 제공",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005151&bnefType=all&svcId=321000000123"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005151&bnefType=all&svcId=321000000123"
+    },
+    {
+      "section": "신청 방법",
+      "text": "- 동주민센터 또는 구청 아동보호팀 신청\n- 방문상담 진행 후 컨설팅 참여",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005151&bnefType=all&svcId=321000000123"
+    },
+    {
+      "section": "제출 서류",
+      "text": "해당없음",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005151&bnefType=all&svcId=321000000123"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 서초구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005151&bnefType=all&svcId=321000000123"
+    }
+  ],
+  "lookup": []
+}

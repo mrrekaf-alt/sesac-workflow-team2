@@ -1,0 +1,76 @@
+{
+  "id": "gov24_benefit:174100000087",
+  "source_api": "gov24_benefit",
+  "source_id": "174100000087",
+  "duplicate_group_id": null,
+  "title": "청년성장프로젝트",
+  "provider_name": "고용노동부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "[청년카페]\n15세 이상~34세 이하* 청년으로, 구체적인 지원대상은 사업 수행 자치단체에서 자율적으로 설정\n(해당 기준에 포함되지 않더라도 자치단체 조례 등에서 지원의 필요성이 있다고\n인정하는 경우에는 자치단체별 목표인원의 30%까지 참여 가능)",
+  "selection_criteria": "자치단체가 직접 또는 민간 운영기관과 컨소시엄을 체결하여 제출한 사업계획서 및 예산집행계획서를 평가하여 선정",
+  "condition_codes_json": null,
+  "description": "고용노동부·자치단체가 협업하여 미취업 청년 등에게 청년친화적 인프라 및 다양한 프로그램을 제공하여 쉬었음 전환 예방",
+  "support_content": "① (인프라 제공) 청년 1:1 상담 등에 필요한 청년 친화적 공간 및 시설 등 인프라 제공\n② (프로그램 제공) ▴초기상담을 통해 개인 맞춤형 프로그램 설계·제안, ▴지역 청년의 일자리 상황 및 정주여건 등에 부합하는 다양한 프로그램 개설·제공\n③ (후속지원) 관련 청년고용정책을 안내·홍보하고, 참여자 취업상태 등 관리\n* 청년일경험지원, 청년도전지원사업, 국민취업지원제도, 국민내일배움카드(직업훈련) 등",
+  "application_period_raw": "상시신청",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "고용24 신청 및 주요 지자체별 청년카페",
+  "required_documents": "해당없음",
+  "application_url": null,
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128277&bnefType=all&svcId=174100000087",
+  "last_updated": "2026-11-13",
+  "collected_at": "2026-12-23T10:16:53.914528+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20241218151430\", \"부서명\": \"청년취업지원과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128277&bnefType=all&svcId=174100000087\", \"서비스ID\": \"174100000087\", \"서비스명\": \"청년성장프로젝트\", \"서비스목적요약\": \"미취업 청년 등의 일상 및 구직의욕 유지를 지원하는 지역사회 중심의 다양한 프로그램을 제공\", \"서비스분야\": \"생활안정\", \"선정기준\": \"자치단체가 직접 또는 민간 운영기관과 컨소시엄을 체결하여 제출한 사업계획서 및 예산집행계획서를 평가하여 선정\", \"소관기관명\": \"고용노동부\", \"소관기관유형\": \"중앙행정기관\", \"소관기관코드\": \"1492000\", \"수정일시\": \"20261113163140\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"직접입력\", \"전화문의\": \"고용노동부 청년취업지원과/044-202-7450\", \"접수기관\": null, \"조회수\": 2544, \"지원내용\": \"① (인프라 제공) 청년 1:1 상담 등에 필요한 청년 친화적 공간 및 시설 등 인프라 제공\\r\\n② (프로그램 제공) ▴초기상담을 통해 개인 맞춤형 프로그램 설계·제안,  ▴지역 청년의 일자리 상황 및 정주여건 등에 부합하는 다양한 프로그램 개설·제공\\r\\n③ (후속지원) 관련 청년고용정책을 안내·홍보하고, 참여자 취업상태 등 관리\\r\\n   * 청년일경험지원, 청년도전지원사업, 국민취업지원제도, 국민내일배움카드(직업훈련) 등\", \"지원대상\": \"[청년카페]\\r\\n15세 이상~34세 이하* 청년으로, 구체적인 지원대상은 사업 수행 자치단체에서 자율적으로 설정\\r\\n(해당 기준에 포함되지 않더라도 자치단체 조례 등에서 지원의 필요성이 있다고\\r\\n인정하는 경우에는 자치단체별 목표인원의 30%까지 참여 가능)\", \"지원유형\": \"서비스(일자리)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"해당없음\", \"문의처\": \"고용노동부 청년취업지원과/044-202-7450\", \"법령\": \"청년고용촉진 특별법(제3조)||청년고용촉진 특별법(제8조의3)||청년고용촉진 특별법(제8조의4)||고용정책 기본법(제6조)||고용정책 기본법(제12조)||고용정책 기본법(제25조)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"174100000087\", \"서비스명\": \"청년성장프로젝트\", \"서비스목적\": \"고용노동부·자치단체가 협업하여 미취업 청년 등에게 청년친화적 인프라 및 다양한 프로그램을 제공하여 쉬었음 전환 예방\", \"선정기준\": \"자치단체가 직접 또는 민간 운영기관과 컨소시엄을 체결하여 제출한 사업계획서 및 예산집행계획서를 평가하여 선정\", \"소관기관명\": \"고용노동부\", \"수정일시\": \"2026-11-13\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"고용24 신청 및 주요 지자체별 청년카페\", \"온라인신청사이트URL\": null, \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"① (인프라 제공) 청년 1:1 상담 등에 필요한 청년 친화적 공간 및 시설 등 인프라 제공\\r\\n② (프로그램 제공) ▴초기상담을 통해 개인 맞춤형 프로그램 설계·제안,  ▴지역 청년의 일자리 상황 및 정주여건 등에 부합하는 다양한 프로그램 개설·제공\\r\\n③ (후속지원) 관련 청년고용정책을 안내·홍보하고, 참여자 취업상태 등 관리\\r\\n   * 청년일경험지원, 청년도전지원사업, 국민취업지원제도, 국민내일배움카드(직업훈련) 등\", \"지원대상\": \"[청년카페]\\r\\n15세 이상~34세 이하* 청년으로, 구체적인 지원대상은 사업 수행 자치단체에서 자율적으로 설정\\r\\n(해당 기준에 포함되지 않더라도 자치단체 조례 등에서 지원의 필요성이 있다고\\r\\n인정하는 경우에는 자치단체별 목표인원의 30%까지 참여 가능)\", \"지원유형\": \"서비스(일자리)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "고용노동부·자치단체가 협업하여 미취업 청년 등에게 청년친화적 인프라 및 다양한 프로그램을 제공하여 쉬었음 전환 예방",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128277&bnefType=all&svcId=174100000087"
+    },
+    {
+      "section": "지원 대상",
+      "text": "[청년카페]\n15세 이상~34세 이하* 청년으로, 구체적인 지원대상은 사업 수행 자치단체에서 자율적으로 설정\n(해당 기준에 포함되지 않더라도 자치단체 조례 등에서 지원의 필요성이 있다고\n인정하는 경우에는 자치단체별 목표인원의 30%까지 참여 가능)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128277&bnefType=all&svcId=174100000087"
+    },
+    {
+      "section": "선정 기준",
+      "text": "자치단체가 직접 또는 민간 운영기관과 컨소시엄을 체결하여 제출한 사업계획서 및 예산집행계획서를 평가하여 선정",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128277&bnefType=all&svcId=174100000087"
+    },
+    {
+      "section": "지원 내용",
+      "text": "① (인프라 제공) 청년 1:1 상담 등에 필요한 청년 친화적 공간 및 시설 등 인프라 제공\n② (프로그램 제공) ▴초기상담을 통해 개인 맞춤형 프로그램 설계·제안, ▴지역 청년의 일자리 상황 및 정주여건 등에 부합하는 다양한 프로그램 개설·제공\n③ (후속지원) 관련 청년고용정책을 안내·홍보하고, 참여자 취업상태 등 관리\n* 청년일경험지원, 청년도전지원사업, 국민취업지원제도, 국민내일배움카드(직업훈련) 등",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128277&bnefType=all&svcId=174100000087"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128277&bnefType=all&svcId=174100000087"
+    },
+    {
+      "section": "신청 방법",
+      "text": "고용24 신청 및 주요 지자체별 청년카페",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128277&bnefType=all&svcId=174100000087"
+    },
+    {
+      "section": "제출 서류",
+      "text": "해당없음",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128277&bnefType=all&svcId=174100000087"
+    },
+    {
+      "section": "담당 기관",
+      "text": "고용노동부",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128277&bnefType=all&svcId=174100000087"
+    }
+  ],
+  "lookup": []
+}

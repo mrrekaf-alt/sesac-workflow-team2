@@ -1,0 +1,66 @@
+{
+  "id": "youth_policy:20250107005400210058",
+  "source_api": "youth_policy",
+  "source_id": "20250107005400210058",
+  "duplicate_group_id": null,
+  "title": "지역상생 청년일자리 창출 사업",
+  "provider_name": "전남광주통합특별시 목포시 미래전략산업국",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "목포-서울시 지역 간 협력 청년 일자리 구축, 지역자원 탐색 및 청년창업 자원을 지원하여 청년의 지역 정착 및 일자리 창출을 도모하고자 함",
+  "support_content": "○ 지원대상 : 서울시 거주 청년(만19세~39세이하)\n○ 지원기준 : 목포시를 선택한 서울시 청년\n○ 지원내용 : 지역자원조사 기간 우리시 소개 및 관련 기관 연계 및 숙박비, 식비, 사무공간 등",
+  "application_period_raw": "20250501 ~ 20251231",
+  "application_start": "2025-05-01",
+  "application_end": "2025-12-31",
+  "application_method": "서울시에서 지역별 인원 모집 후 사업팀 선발",
+  "required_documents": "사업에 참여할 사업 아이템 홍보 및 사업계획서",
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250107005400210058",
+  "last_updated": "2025-01-16 20:29:53",
+  "collected_at": "2026-12-24T10:38:06.929541+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250107005400210058\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"002\", \"bscPlanAsmtNo\": \"005\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"지역상생 청년일자리 창출 사업\", \"plcyKywdNm\": \"보조금,해외진출\", \"plcyExplnCn\": \"목포-서울시 지역 간 협력 청년 일자리 구축, 지역자원 탐색 및 청년창업 자원을 지원하여 청년의 지역 정착 및 일자리 창출을 도모하고자 함\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"창업\", \"plcySprtCn\": \"○ 지원대상 : 서울시 거주 청년(만19세~39세이하)\\n○ 지원기준 : 목포시를 선택한 서울시 청년\\n○ 지원내용 : 지역자원조사 기간 우리시 소개 및 관련 기관 연계 및 숙박비, 식비, 사무공간 등\", \"sprvsnInstCd\": \"5780062\", \"sprvsnInstCdNm\": \"전남광주통합특별시 목포시 미래전략산업국\", \"sprvsnInstPicNm\": \"박지선\", \"operInstCd\": \"5780062\", \"operInstCdNm\": \"전남광주통합특별시 목포시 미래전략산업국\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250301\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"서울시에서 지역별 인원 모집 후 사업팀 선발\", \"srngMthdCn\": \"1단계 : 서울시에서 인원별 모집(25.6.)\\n2단계 : 1단계 통과팀 상대로 사업 과정을 심사하여 선정 후 추가 지원금 지급(25.8.)\\n3단계 : 2단계 통과팀 상대로 사업 과정을 심사하여 선정 후 추가 지원금 지급(25.12.)\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"사업에 참여할 사업 아이템 홍보 및 사업계획서\", \"etcMttrCn\": \"서울시에서는 사업 총괄 운영 및 사업팀 선정하며 선정팀은 지자체를 선택하여 지역자원조사과정을 거쳐 아이템 구상을 하게 됨\\n각 지자체에서는 사업 참여 신청 후 정보 제공 및 각 지자체 별 혜택 제공\", \"refUrlAddr1\": \"http://seoulnextlocal.co.kr/\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"18\", \"sprtTrgtMaxAge\": \"34\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"838\", \"rgtrInstCd\": \"4800349\", \"rgtrInstCdNm\": \"전라남도 목포시 미래전략산업국\", \"rgtrUpInstCd\": \"4800000\", \"rgtrUpInstCdNm\": \"전라남도 목포시\", \"rgtrHghrkInstCd\": \"6460000\", \"rgtrHghrkInstCdNm\": \"전라남도\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20250501 ~ 20251231\", \"frstRegDt\": \"2025-01-07 11:30:35\", \"lastMdfcnDt\": \"2025-01-16 20:29:53\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "목포-서울시 지역 간 협력 청년 일자리 구축, 지역자원 탐색 및 청년창업 자원을 지원하여 청년의 지역 정착 및 일자리 창출을 도모하고자 함",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250107005400210058"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 지원대상 : 서울시 거주 청년(만19세~39세이하)\n○ 지원기준 : 목포시를 선택한 서울시 청년\n○ 지원내용 : 지역자원조사 기간 우리시 소개 및 관련 기관 연계 및 숙박비, 식비, 사무공간 등",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250107005400210058"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250501 ~ 20251231",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250107005400210058"
+    },
+    {
+      "section": "신청 방법",
+      "text": "서울시에서 지역별 인원 모집 후 사업팀 선발",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250107005400210058"
+    },
+    {
+      "section": "제출 서류",
+      "text": "사업에 참여할 사업 아이템 홍보 및 사업계획서",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250107005400210058"
+    },
+    {
+      "section": "기타 안내",
+      "text": "서울시에서는 사업 총괄 운영 및 사업팀 선정하며 선정팀은 지자체를 선택하여 지역자원조사과정을 거쳐 아이템 구상을 하게 됨\n각 지자체에서는 사업 참여 신청 후 정보 제공 및 각 지자체 별 혜택 제공",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250107005400210058"
+    }
+  ],
+  "lookup": []
+}

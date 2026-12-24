@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:611000019633",
+  "source_api": "gov24_benefit",
+  "source_id": "611000019633",
+  "duplicate_group_id": null,
+  "title": "중증장애인 자산형성지원(이룸통장)",
+  "provider_name": "서울특별시",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "④ 소득인정액이 기준중위소득 100% 이하인 가구",
+  "housing_condition": null,
+  "target_condition": "① 공고일 기준 서울시 거주자\n② 공고일이 속한 연도에 만 15세 ~ 39세\n③「장애인복지법」에 의한 장애의 정도가 심한 장애인\n④ 소득인정액이 기준중위소득 100% 이하인 가구",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "근로가 어려운 청년 중증장애인이 성인기로 전환하는 과정에서 자립에 필요한 자산을 마련할 수 있도록 자산형성 지원",
+  "support_content": "ㅇ 사업목적 : 근로가 어려운 중증장애인의 자립 자금 마련 지원\nㅇ 지원대상 : 만 15세 이상 39세 이하 중증장애인 중 기준중위소득 100% 이하\nㅇ 지원금액 : 10·15·20만원 중 선택 저축, 월 15만원 정액 지원(3년, 총 36회)\nㅇ 지급방법 : 3년 만기 시 본인 계좌로 저축된 만기적립금 지급",
+  "application_period_raw": "접수기관 별 상이",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "주소지 동주민센터 방문신청",
+  "required_documents": "제출서류\n- (공 통) 가입신청서, 개인정보수집․이용․제공동의서, 사회보장급여신청서, 금융정보제공동의서, 가족관계증명서\n- (해당자) 부채증명원, 가족관계해체 및 부양거부․기피 사유서, 위임장",
+  "application_url": null,
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154318&bnefType=all&svcId=611000019633",
+  "last_updated": "2026-08-10",
+  "collected_at": "2026-12-24T10:37:26.815819+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20250908093847\", \"부서명\": \"장애인복지과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154318&bnefType=all&svcId=611000019633\", \"서비스ID\": \"611000019633\", \"서비스명\": \"중증장애인 자산형성지원(이룸통장)\", \"서비스목적요약\": \"청년 중증장애인(만 15세~39세)의 자산형성 지원\", \"서비스분야\": \"생활안정\", \"선정기준\": null, \"소관기관명\": \"서울특별시\", \"소관기관유형\": \"광역시도\", \"소관기관코드\": \"6110000\", \"수정일시\": \"20260810100633\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"방문신청\", \"전화문의\": \"서울시복재재단 금융복지센터/02-6353-0319||서울시 장애인복지과/02-2133-7991\", \"접수기관\": null, \"조회수\": 539, \"지원내용\": \"ㅇ 사업목적 : 근로가 어려운 중증장애인의 자립 자금 마련 지원\\r\\nㅇ 지원대상 : 만 15세 이상 39세 이하 중증장애인 중 기준중위소득 100% 이하\\r\\nㅇ 지원금액 : 10·15·20만원 중 선택 저축, 월 15만원 정액 지원(3년, 총 36회)\\r\\nㅇ 지급방법 : 3년 만기 시 본인 계좌로 저축된 만기적립금 지급\", \"지원대상\": \"① 공고일 기준 서울시 거주자\\r\\n② 공고일이 속한 연도에 만 15세 ~ 39세\\r\\n③「장애인복지법」에 의한 장애의 정도가 심한 장애인\\r\\n④ 소득인정액이 기준중위소득 100% 이하인 가구\", \"지원유형\": \"현금\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"제출서류\\r\\n- (공    통) 가입신청서, 개인정보수집․이용․제공동의서, 사회보장급여신청서, 금융정보제공동의서, 가족관계증명서\\r\\n- (해당자) 부채증명원, 가족관계해체 및 부양거부․기피 사유서, 위임장\", \"문의처\": \"서울시복재재단 금융복지센터/02-6353-0319||서울시 장애인복지과/02-2133-7991\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"611000019633\", \"서비스명\": \"중증장애인 자산형성지원(이룸통장)\", \"서비스목적\": \"근로가 어려운 청년 중증장애인이 성인기로 전환하는 과정에서 자립에 필요한 자산을 마련할 수 있도록 자산형성 지원\", \"선정기준\": null, \"소관기관명\": \"서울특별시\", \"수정일시\": \"2026-08-10\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"주소지 동주민센터 방문신청\", \"온라인신청사이트URL\": null, \"자치법규\": \"서울특별시 장애인 자립생활 및 지역사회 정착 지원에 관한 조례(제18조)\", \"접수기관명\": null, \"지원내용\": \"ㅇ 사업목적 : 근로가 어려운 중증장애인의 자립 자금 마련 지원\\r\\nㅇ 지원대상 : 만 15세 이상 39세 이하 중증장애인 중 기준중위소득 100% 이하\\r\\nㅇ 지원금액 : 10·15·20만원 중 선택 저축, 월 15만원 정액 지원(3년, 총 36회)\\r\\nㅇ 지급방법 : 3년 만기 시 본인 계좌로 저축된 만기적립금 지급\", \"지원대상\": \"① 공고일 기준 서울시 거주자\\r\\n② 공고일이 속한 연도에 만 15세 ~ 39세\\r\\n③「장애인복지법」에 의한 장애의 정도가 심한 장애인\\r\\n④ 소득인정액이 기준중위소득 100% 이하인 가구\", \"지원유형\": \"현금\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "근로가 어려운 청년 중증장애인이 성인기로 전환하는 과정에서 자립에 필요한 자산을 마련할 수 있도록 자산형성 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154318&bnefType=all&svcId=611000019633"
+    },
+    {
+      "section": "지원 대상",
+      "text": "① 공고일 기준 서울시 거주자\n② 공고일이 속한 연도에 만 15세 ~ 39세\n③「장애인복지법」에 의한 장애의 정도가 심한 장애인\n④ 소득인정액이 기준중위소득 100% 이하인 가구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154318&bnefType=all&svcId=611000019633"
+    },
+    {
+      "section": "지원 내용",
+      "text": "ㅇ 사업목적 : 근로가 어려운 중증장애인의 자립 자금 마련 지원\nㅇ 지원대상 : 만 15세 이상 39세 이하 중증장애인 중 기준중위소득 100% 이하\nㅇ 지원금액 : 10·15·20만원 중 선택 저축, 월 15만원 정액 지원(3년, 총 36회)\nㅇ 지급방법 : 3년 만기 시 본인 계좌로 저축된 만기적립금 지급",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154318&bnefType=all&svcId=611000019633"
+    },
+    {
+      "section": "신청 기간",
+      "text": "접수기관 별 상이",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154318&bnefType=all&svcId=611000019633"
+    },
+    {
+      "section": "신청 방법",
+      "text": "주소지 동주민센터 방문신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154318&bnefType=all&svcId=611000019633"
+    },
+    {
+      "section": "제출 서류",
+      "text": "제출서류\n- (공 통) 가입신청서, 개인정보수집․이용․제공동의서, 사회보장급여신청서, 금융정보제공동의서, 가족관계증명서\n- (해당자) 부채증명원, 가족관계해체 및 부양거부․기피 사유서, 위임장",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154318&bnefType=all&svcId=611000019633"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154318&bnefType=all&svcId=611000019633"
+    }
+  ],
+  "lookup": []
+}

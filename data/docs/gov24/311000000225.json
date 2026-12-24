@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:311000000225",
+  "source_api": "gov24_benefit",
+  "source_id": "311000000225",
+  "duplicate_group_id": null,
+  "title": "1인가구 전입 생활 지원 은빛SOL 라이프",
+  "provider_name": "서울특별시 은평구",
+  "region": "서울특별시",
+  "district": "은평구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "타 시도, 타 구에서 은평구로 전입한 청년, 중장년(1961-2006년생) 1인가구",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "은평구로 전입한 청년, 중장년 1인가구에게 안내서와 생활 물품을 포함한 웰컴행복박스 지원을 통해 취약 정보의 접근성 강화 및 전입 환경 적응을 지원하여 건강한 돌봄 공동체를 조성",
+  "support_content": "은평구로 전입한 청년, 중장년 1인가구에게 안내서와 생활 물품을 포함한 웰컴행복박스 지원",
+  "application_period_raw": "상시신청",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "○ 신청방법 : 동 주민센터 및 온라인 신청(구 누리집 신청링크 확인)",
+  "required_documents": "○ 신청인 제출서류\n- 주민등록등본 1부(세대원, 동거인 포함)\n- 주민등록초본 1부(전입일, 전출지, 전입지 포함)\n※ 행정정보 공동이용 동의시 해당 서류제출 제외",
+  "application_url": null,
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128503&bnefType=all&svcId=311000000225",
+  "last_updated": "2026-10-28",
+  "collected_at": "2026-12-24T10:37:25.271011+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20241220141413\", \"부서명\": \"가족정책과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128503&bnefType=all&svcId=311000000225\", \"서비스ID\": \"311000000225\", \"서비스명\": \"1인가구 전입 생활 지원 은빛SOL 라이프\", \"서비스목적요약\": \"은평구로 전입한 청년, 중장년 1인가구에게 안내서와 생활 물품을 포함한 웰컴행복박스 지원\", \"서비스분야\": \"생활안정\", \"선정기준\": null, \"소관기관명\": \"서울특별시 은평구\", \"소관기관유형\": \"시군구\", \"소관기관코드\": \"3110000\", \"수정일시\": \"20261028090824\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"방문신청||직접입력\", \"전화문의\": \"은평구청/0000\", \"접수기관\": null, \"조회수\": 1380, \"지원내용\": \"은평구로 전입한 청년, 중장년 1인가구에게 안내서와 생활 물품을 포함한 웰컴행복박스 지원\", \"지원대상\": \"타 시도, 타 구에서 은평구로 전입한 청년, 중장년(1961-2006년생) 1인가구\", \"지원유형\": \"현물\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"○ 신청인 제출서류\\r\\n  - 주민등록등본 1부(세대원, 동거인 포함)\\r\\n  - 주민등록초본 1부(전입일, 전출지, 전입지 포함)\\r\\n※ 행정정보 공동이용 동의시 해당 서류제출 제외\", \"문의처\": \"은평구청/0000\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"311000000225\", \"서비스명\": \"1인가구 전입 생활 지원 은빛SOL 라이프\", \"서비스목적\": \"은평구로 전입한 청년, 중장년 1인가구에게 안내서와 생활 물품을 포함한 웰컴행복박스 지원을 통해 취약 정보의 접근성 강화 및 전입 환경 적응을 지원하여 건강한 돌봄 공동체를 조성\", \"선정기준\": null, \"소관기관명\": \"서울특별시 은평구\", \"수정일시\": \"2026-10-28\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"○ 신청방법 : 동 주민센터 및 온라인 신청(구 누리집 신청링크 확인)\", \"온라인신청사이트URL\": null, \"자치법규\": \"서울특별시 은평구 1인가구 지원 조례\", \"접수기관명\": null, \"지원내용\": \"은평구로 전입한 청년, 중장년 1인가구에게 안내서와 생활 물품을 포함한 웰컴행복박스 지원\", \"지원대상\": \"타 시도, 타 구에서 은평구로 전입한 청년, 중장년(1961-2006년생) 1인가구\", \"지원유형\": \"현물\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "은평구로 전입한 청년, 중장년 1인가구에게 안내서와 생활 물품을 포함한 웰컴행복박스 지원을 통해 취약 정보의 접근성 강화 및 전입 환경 적응을 지원하여 건강한 돌봄 공동체를 조성",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128503&bnefType=all&svcId=311000000225"
+    },
+    {
+      "section": "지원 대상",
+      "text": "타 시도, 타 구에서 은평구로 전입한 청년, 중장년(1961-2006년생) 1인가구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128503&bnefType=all&svcId=311000000225"
+    },
+    {
+      "section": "지원 내용",
+      "text": "은평구로 전입한 청년, 중장년 1인가구에게 안내서와 생활 물품을 포함한 웰컴행복박스 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128503&bnefType=all&svcId=311000000225"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128503&bnefType=all&svcId=311000000225"
+    },
+    {
+      "section": "신청 방법",
+      "text": "○ 신청방법 : 동 주민센터 및 온라인 신청(구 누리집 신청링크 확인)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128503&bnefType=all&svcId=311000000225"
+    },
+    {
+      "section": "제출 서류",
+      "text": "○ 신청인 제출서류\n- 주민등록등본 1부(세대원, 동거인 포함)\n- 주민등록초본 1부(전입일, 전출지, 전입지 포함)\n※ 행정정보 공동이용 동의시 해당 서류제출 제외",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128503&bnefType=all&svcId=311000000225"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 은평구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128503&bnefType=all&svcId=311000000225"
+    }
+  ],
+  "lookup": []
+}

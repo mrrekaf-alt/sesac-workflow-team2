@@ -1,0 +1,56 @@
+{
+  "id": "youth_policy:20261021005400214166",
+  "source_api": "youth_policy",
+  "source_id": "20261021005400214166",
+  "duplicate_group_id": null,
+  "title": "2026 서울형 강소기업 육성 지원",
+  "provider_name": "서울특별시 경제실 경제일자리기획관 일자리정책과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 18,
+  "target_age_max": 39,
+  "employment_condition": null,
+  "income_condition": "정규직 채용 후 12개월 만근",
+  "housing_condition": null,
+  "target_condition": "청년 정규직 채용 및 12개월 만근 후 신청 가능(기업별 상이)",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043003\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "청년 일자리창출 확대 및 일생활균형 조직문화, 복지혜택이 우수한 서울시 소재 중소기업 발굴",
+  "support_content": "청년 정규직 채용 및 12개월 만근 시 근무환경개선금 지급(기업당 3명, 최대 4,500만원)",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "모집공고→정량심사→면접심사→최종선정",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/content.do?key=2310100029",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214166",
+  "last_updated": "2026-10-21 14:27:46",
+  "collected_at": "2026-12-24T10:37:53.310620+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261021005400214166\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"003\", \"bscPlanAsmtNo\": \"009\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 서울형 강소기업 육성 지원\", \"plcyKywdNm\": \"보조금,중소기업\", \"plcyExplnCn\": \"청년 일자리창출 확대 및 일생활균형 조직문화, 복지혜택이 우수한 서울시 소재 중소기업 발굴\", \"lclsfNm\": \"일자리,일자리\", \"mclsfNm\": \"재직자,권익보호\", \"plcySprtCn\": \"청년 정규직 채용 및 12개월 만근 시 근무환경개선금 지급(기업당 3명, 최대 4,500만원)\", \"sprvsnInstCd\": \"6114555\", \"sprvsnInstCdNm\": \"서울특별시 경제실 경제일자리기획관 일자리정책과\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114555\", \"operInstCdNm\": \"서울특별시 경제실 경제일자리기획관 일자리정책과\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057002\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"모집공고→정량심사→면접심사→최종선정\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/content.do?key=2310100029\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"https://job.seoul.go.kr/hmpg/bcop/bcop/bcopPage.do\", \"sprtSclCnt\": \"91\", \"sprtArvlSeqYn\": \"Y\", \"sprtTrgtMinAge\": \"18\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043003\", \"earnMinAmt\": \"10000000\", \"earnMaxAmt\": \"15000000\", \"earnEtcCn\": \"정규직 채용 후 12개월 만근\", \"addAplyQlfcCndCn\": \"청년 정규직 채용 및 12개월 만근 후 신청 가능(기업별 상이)\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"196\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2026-10-21 09:22:04\", \"lastMdfcnDt\": \"2026-10-21 14:27:46\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년 일자리창출 확대 및 일생활균형 조직문화, 복지혜택이 우수한 서울시 소재 중소기업 발굴",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214166"
+    },
+    {
+      "section": "지원 내용",
+      "text": "청년 정규직 채용 및 12개월 만근 시 근무환경개선금 지급(기업당 3명, 최대 4,500만원)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214166"
+    },
+    {
+      "section": "추가 자격",
+      "text": "청년 정규직 채용 및 12개월 만근 후 신청 가능(기업별 상이)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214166"
+    },
+    {
+      "section": "신청 방법",
+      "text": "모집공고→정량심사→면접심사→최종선정",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214166"
+    }
+  ],
+  "lookup": []
+}

@@ -1,0 +1,76 @@
+{
+  "id": "youth_policy:20250729005400211499",
+  "source_api": "youth_policy",
+  "source_id": "20250729005400211499",
+  "duplicate_group_id": null,
+  "title": "청년 창업점포(청년식당) 신규 입점 청년 모집",
+  "provider_name": "은평구",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11380",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "5. 신규사업자 등록에 결격 사유가 없는 자 ※ 점포 개소 후 1개월 이내 사업자등록증 사본 제출 ",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "1. 은평구에 주소를 둔 19세 ~ 39세(공고일 기준) 대한민국 국적보유 청년\n2. 창업 교육 이수자  ※ 은평구청 홈페이지 공고문 참조\n3. 개성 있는 창업 아이템을 보유한 자\n4. 도전정신, 끈기, 열정을 가지고 성실히 전념할 수 있는 자\n5. 신규사업자 등록에 결격 사유가 없는 자 ※ 점포 개소 후 1개월 이내 사업자등록증 사본 제출 ",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "청년 창업자의 도전을 장려하여 청년사업가를 육성하고 일자리 창출 및 지역경제 활성화를 위한 청년 창업점포 입점 청년 모집",
+  "support_content": "보증금(100%), 임차료(50%), 인테리어 비용 일부, 맞춤형 컨설팅 등",
+  "application_period_raw": "20250724 ~ 20250806",
+  "application_start": "2025-07-24",
+  "application_end": "2025-08-06",
+  "application_method": "제출서류 구비 후 이메일 또는 방문 접수\n※ 자세한 사항은 은평구청 홈페이지 공고문 확인",
+  "required_documents": "은평구청 홈페이지 공고문 확인",
+  "application_url": "https://www.ep.go.kr/www/selectEminwonView.do?pageUnit=10&pageIndex=1&searchCnd=notAncmtSj&searchKrwd=%EC%A0%90%ED%8F%AC&key=754&notAncmtMgtNo=46597&notAncmtSeCode=01",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250729005400211499",
+  "last_updated": "2025-07-29 14:16:42",
+  "collected_at": "2026-12-24T10:38:05.522910+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250729005400211499\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"002\", \"bscPlanAsmtNo\": \"005\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042001\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"청년 창업점포(청년식당) 신규 입점 청년 모집\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"청년 창업자의 도전을 장려하여 청년사업가를 육성하고 일자리 창출 및 지역경제 활성화를 위한 청년 창업점포 입점 청년 모집\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"창업\", \"plcySprtCn\": \"보증금(100%), 임차료(50%), 인테리어 비용 일부, 맞춤형 컨설팅 등\", \"sprvsnInstCd\": \"3110000\", \"sprvsnInstCdNm\": \"은평구\", \"sprvsnInstPicNm\": \"강민기\", \"operInstCd\": \"3110276\", \"operInstCdNm\": \"돌봄복지국\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056002\", \"bizPrdBgngYmd\": \"        \", \"bizPrdEndYmd\": \"        \", \"bizPrdEtcCn\": \"입점일(2025. 9. 1.)로부터 12개월, 연장심사를 통해 2년차 연장 지원 가능\", \"plcyAplyMthdCn\": \"제출서류 구비 후 이메일 또는 방문 접수\\n※ 자세한 사항은 은평구청 홈페이지 공고문 확인\", \"srngMthdCn\": \"□ 사전신청 : 2025. 8. 6.(수) 18:00까지\\n□ 창업교육 : 2025. 8. 8.(금) 예정 ※ 내부사정에 따라 변동가능\\n□ 최종신청 : 2025. 8. 13(수) 18:00까지\\n□ 서류심사 : 2025. 8. 14.(목) ~ 8. 18.(월)\\n□ 면접심사 : 2025. 8. 19.(화)\\n□ 최종발표 : 심사 종료 후 3일 이내 구청 홈페이지 공고게재\", \"aplyUrlAddr\": \"https://www.ep.go.kr/www/selectEminwonView.do?pageUnit=10&pageIndex=1&searchCnd=notAncmtSj&searchKrwd=%EC%A0%90%ED%8F%AC&key=754&notAncmtMgtNo=46597&notAncmtSeCode=01\", \"sbmsnDcmntCn\": \"은평구청 홈페이지 공고문 확인\", \"etcMttrCn\": \"은평구청 홈페이지 공고문 확인\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"2\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"1. 은평구에 주소를 둔 19세 ~ 39세(공고일 기준) 대한민국 국적보유 청년\\n2. 창업 교육 이수자  ※ 은평구청 홈페이지 공고문 참조\\n3. 개성 있는 창업 아이템을 보유한 자\\n4. 도전정신, 끈기, 열정을 가지고 성실히 전념할 수 있는 자\\n5. 신규사업자 등록에 결격 사유가 없는 자 ※ 점포 개소 후 1개월 이내 사업자등록증 사본 제출 \", \"ptcpPrpTrgtCn\": \"1. 창업 교육 미이수자\\n2. 신용불량 등 금융 거래에 제한이 있는 자\\n3. 사업신청서 및 제출서류를 허위로 기재한 자\\n4. 동일 또는 유사 지원사업의 사업 기간 내 중복지원 수혜자\\n5. 기타 제외하는 것이 합당하다고 공통적으로 판단되는 자\", \"inqCnt\": \"1184\", \"rgtrInstCd\": \"3110000\", \"rgtrInstCdNm\": \"서울특별시 은평구\", \"rgtrUpInstCd\": \"6110000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11380\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20250724 ~ 20250806\", \"frstRegDt\": \"2025-07-29 11:05:31\", \"lastMdfcnDt\": \"2025-07-29 14:16:42\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년 창업자의 도전을 장려하여 청년사업가를 육성하고 일자리 창출 및 지역경제 활성화를 위한 청년 창업점포 입점 청년 모집",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250729005400211499"
+    },
+    {
+      "section": "지원 내용",
+      "text": "보증금(100%), 임차료(50%), 인테리어 비용 일부, 맞춤형 컨설팅 등",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250729005400211499"
+    },
+    {
+      "section": "추가 자격",
+      "text": "1. 은평구에 주소를 둔 19세 ~ 39세(공고일 기준) 대한민국 국적보유 청년\n2. 창업 교육 이수자  ※ 은평구청 홈페이지 공고문 참조\n3. 개성 있는 창업 아이템을 보유한 자\n4. 도전정신, 끈기, 열정을 가지고 성실히 전념할 수 있는 자\n5. 신규사업자 등록에 결격 사유가 없는 자 ※ 점포 개소 후 1개월 이내 사업자등록증 사본 제출 ",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250729005400211499"
+    },
+    {
+      "section": "참여 제한",
+      "text": "1. 창업 교육 미이수자\n2. 신용불량 등 금융 거래에 제한이 있는 자\n3. 사업신청서 및 제출서류를 허위로 기재한 자\n4. 동일 또는 유사 지원사업의 사업 기간 내 중복지원 수혜자\n5. 기타 제외하는 것이 합당하다고 공통적으로 판단되는 자",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250729005400211499"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250724 ~ 20250806",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250729005400211499"
+    },
+    {
+      "section": "신청 방법",
+      "text": "제출서류 구비 후 이메일 또는 방문 접수\n※ 자세한 사항은 은평구청 홈페이지 공고문 확인",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250729005400211499"
+    },
+    {
+      "section": "제출 서류",
+      "text": "은평구청 홈페이지 공고문 확인",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250729005400211499"
+    },
+    {
+      "section": "기타 안내",
+      "text": "은평구청 홈페이지 공고문 확인",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250729005400211499"
+    }
+  ],
+  "lookup": []
+}

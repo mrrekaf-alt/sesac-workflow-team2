@@ -1,0 +1,46 @@
+{
+  "id": "youth_policy:20250522005400210865",
+  "source_api": "youth_policy",
+  "source_id": "20250522005400210865",
+  "duplicate_group_id": null,
+  "title": "기후동행카드(청년할인 서비스)",
+  "provider_name": "교통기획관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "ㅇ 청년의 사회진출 지원 및 생활안정을 목적으로 청년할인 대상(만 19~39세)에게 기후동행카드 정기권의 할인 제공",
+  "support_content": " ㅇ 사업 근거\n   - 「청년기본법」 제4조(국가와 지방자치단체의 책무) 1항\n   - 「서울특별시 청년 기본 조례」 제15조(청년의 생활안정) 3항\n \nㅇ 추진 경과\n   - 기후동행카드 기자설명회                          : ’23.9.11\n   - 기후동행카드 시범사업 서비스 개시                : ’24.1.27\n   - 기후동행카드 청년할인 혜택 적용                  : ’24.2.26\n   - 본사업 개시(청년할인 적용 및 사후환급 추진)       : ’24.7.1 \n \nㅇ 사업 기간 : ’24.7.1. 이후~ 계속\n \nㅇ 사업 대상 : 만 19~39세에 해당하는 청년 \n   - ’24년 기준 ’85.1.1부터 ’05.12.31에 해당하는 모든 청년 대상\n   - 단, 티머니 홈페이지 가입을 통해 본인 연령 인증 필수  \n\n ㅇ 사업 내용  \n   - 청년할인 연령 대상에게 기후동행카드 정기권 7천원 할인 혜택 \n\n ㅇ ’25년 사업비 : 10,500 백만원 (지방비 100%)",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250522005400210865",
+  "last_updated": "2026-01-01 00:00:00",
+  "collected_at": "2026-12-24T10:38:06.068286+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250522005400210865\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"014\", \"bscPlanAsmtNo\": \"038\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"기후동행카드(청년할인 서비스)\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"ㅇ 청년의 사회진출 지원 및 생활안정을 목적으로 청년할인 대상(만 19~39세)에게 기후동행카드 정기권의 할인 제공\", \"lclsfNm\": \"복지문화\", \"mclsfNm\": \"취약계층 및 금융지원\", \"plcySprtCn\": \" ㅇ 사업 근거\\n   - 「청년기본법」 제4조(국가와 지방자치단체의 책무) 1항\\n   - 「서울특별시 청년 기본 조례」 제15조(청년의 생활안정) 3항\\n \\nㅇ 추진 경과\\n   - 기후동행카드 기자설명회                          : ’23.9.11\\n   - 기후동행카드 시범사업 서비스 개시                : ’24.1.27\\n   - 기후동행카드 청년할인 혜택 적용                  : ’24.2.26\\n   - 본사업 개시(청년할인 적용 및 사후환급 추진)       : ’24.7.1 \\n \\nㅇ 사업 기간 : ’24.7.1. 이후~ 계속\\n \\nㅇ 사업 대상 : 만 19~39세에 해당하는 청년 \\n   - ’24년 기준 ’85.1.1부터 ’05.12.31에 해당하는 모든 청년 대상\\n   - 단, 티머니 홈페이지 가입을 통해 본인 연령 인증 필수  \\n\\n ㅇ 사업 내용  \\n   - 청년할인 연령 대상에게 기후동행카드 정기권 7천원 할인 혜택 \\n\\n ㅇ ’25년 사업비 : 10,500 백만원 (지방비 100%)\", \"sprvsnInstCd\": \"6114577\", \"sprvsnInstCdNm\": \"교통기획관\", \"sprvsnInstPicNm\": \"교통정책과 정창욱\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057003\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"4173\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2025-05-22 15:07:18\", \"lastMdfcnDt\": \"2026-01-01 00:00:00\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "ㅇ 청년의 사회진출 지원 및 생활안정을 목적으로 청년할인 대상(만 19~39세)에게 기후동행카드 정기권의 할인 제공",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250522005400210865"
+    },
+    {
+      "section": "지원 내용",
+      "text": " ㅇ 사업 근거\n   - 「청년기본법」 제4조(국가와 지방자치단체의 책무) 1항\n   - 「서울특별시 청년 기본 조례」 제15조(청년의 생활안정) 3항\n \nㅇ 추진 경과\n   - 기후동행카드 기자설명회                          : ’23.9.11\n   - 기후동행카드 시범사업 서비스 개시                : ’24.1.27\n   - 기후동행카드 청년할인 혜택 적용                  : ’24.2.26\n   - 본사업 개시(청년할인 적용 및 사후환급 추진)       : ’24.7.1 \n \nㅇ 사업 기간 : ’24.7.1. 이후~ 계속\n \nㅇ 사업 대상 : 만 19~39세에 해당하는 청년 \n   - ’24년 기준 ’85.1.1부터 ’05.12.31에 해당하는 모든 청년 대상\n   - 단, 티머니 홈페이지 가입을 통해 본인 연령 인증 필수  \n\n ㅇ 사업 내용  \n   - 청년할인 연령 대상에게 기후동행카드 정기권 7천원 할인 혜택 \n\n ㅇ ’25년 사업비 : 10,500 백만원 (지방비 100%)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250522005400210865"
+    }
+  ],
+  "lookup": []
+}

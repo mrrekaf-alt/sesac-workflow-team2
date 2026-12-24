@@ -1,0 +1,51 @@
+{
+  "id": "youth_policy:20250317005400210643",
+  "source_api": "youth_policy",
+  "source_id": "20250317005400210643",
+  "duplicate_group_id": null,
+  "title": "서울 러닝크루",
+  "provider_name": "체육진흥과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 0,
+  "target_age_max": 0,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "ㅇ 목요일 저녁 7시부터 9시까지 도심 속 야간 코스를 함께 뛰며 친구(79)가 될 수 있는 ‘7979 서울 러닝크루’를 통해 서울시 청년들의 건강한 생활체육 경험기회 확대",
+  "support_content": " ㅇ 사업 근거\n   - 서울특별시 체육진흥 조례 제16조(생활체육의 진흥), 제18조(재정지원)\n   - 생활체육도시 ‘서울’ 만들기 종합계획(’22.6.9. 시장방침 제126호)\n ㅇ 추진 경과\n   - (‘22년) 「7979 서울 어반 러닝크루」 시범사업 운영\n   - (‘23년) 「7979 서울 러닝크루」 사업 운영(2개 권역)\n   - (‘24년) 「7979 서울 러닝크루」 사업 운영(3개 권역)\n ㅇ 사업 기간 : ‘22년 ~ (계속사업)\n ㅇ 사업 대상 : 서울시 모든 시민, 청년 등 \n ㅇ 사업 내용  \n   - 참가인원 : 1권역당 40~60명 참여   ※ 3개 권역 진행 시 5,400여명  \n   - 참 가 비 : 무료\n   - 내    용 : 러닝주법 강습 및 러닝 전․후 스트레칭\n              안전한 도심 러닝을 위한 런티켓 및 안전 교육 등 \n ㅇ 사 업 비 :  400백만원",
+  "application_period_raw": "20250401 ~ 20251031",
+  "application_start": "2025-04-01",
+  "application_end": "2025-10-31",
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250317005400210643",
+  "last_updated": "2025-03-27 15:36:35",
+  "collected_at": "2026-12-24T10:38:06.415353+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250317005400210643\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"014\", \"bscPlanAsmtNo\": \"036\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"서울 러닝크루\", \"plcyKywdNm\": \"맞춤형상담서비스\", \"plcyExplnCn\": \"ㅇ 목요일 저녁 7시부터 9시까지 도심 속 야간 코스를 함께 뛰며 친구(79)가 될 수 있는 ‘7979 서울 러닝크루’를 통해 서울시 청년들의 건강한 생활체육 경험기회 확대\", \"lclsfNm\": \"복지문화\", \"mclsfNm\": \"취약계층 및 금융지원\", \"plcySprtCn\": \" ㅇ 사업 근거\\n   - 서울특별시 체육진흥 조례 제16조(생활체육의 진흥), 제18조(재정지원)\\n   - 생활체육도시 ‘서울’ 만들기 종합계획(’22.6.9. 시장방침 제126호)\\n ㅇ 추진 경과\\n   - (‘22년) 「7979 서울 어반 러닝크루」 시범사업 운영\\n   - (‘23년) 「7979 서울 러닝크루」 사업 운영(2개 권역)\\n   - (‘24년) 「7979 서울 러닝크루」 사업 운영(3개 권역)\\n ㅇ 사업 기간 : ‘22년 ~ (계속사업)\\n ㅇ 사업 대상 : 서울시 모든 시민, 청년 등 \\n ㅇ 사업 내용  \\n   - 참가인원 : 1권역당 40~60명 참여   ※ 3개 권역 진행 시 5,400여명  \\n   - 참 가 비 : 무료\\n   - 내    용 : 러닝주법 강습 및 러닝 전․후 스트레칭\\n              안전한 도심 러닝을 위한 런티켓 및 안전 교육 등 \\n ㅇ 사 업 비 :  400백만원\", \"sprvsnInstCd\": \"6113644\", \"sprvsnInstCdNm\": \"체육진흥과\", \"sprvsnInstPicNm\": \"체육진흥과 지순영\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"5400\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"0\", \"sprtTrgtMaxAge\": \"0\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"498\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20250401 ~ 20251031\", \"frstRegDt\": \"2025-03-17 20:17:32\", \"lastMdfcnDt\": \"2025-03-27 15:36:35\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "ㅇ 목요일 저녁 7시부터 9시까지 도심 속 야간 코스를 함께 뛰며 친구(79)가 될 수 있는 ‘7979 서울 러닝크루’를 통해 서울시 청년들의 건강한 생활체육 경험기회 확대",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250317005400210643"
+    },
+    {
+      "section": "지원 내용",
+      "text": " ㅇ 사업 근거\n   - 서울특별시 체육진흥 조례 제16조(생활체육의 진흥), 제18조(재정지원)\n   - 생활체육도시 ‘서울’ 만들기 종합계획(’22.6.9. 시장방침 제126호)\n ㅇ 추진 경과\n   - (‘22년) 「7979 서울 어반 러닝크루」 시범사업 운영\n   - (‘23년) 「7979 서울 러닝크루」 사업 운영(2개 권역)\n   - (‘24년) 「7979 서울 러닝크루」 사업 운영(3개 권역)\n ㅇ 사업 기간 : ‘22년 ~ (계속사업)\n ㅇ 사업 대상 : 서울시 모든 시민, 청년 등 \n ㅇ 사업 내용  \n   - 참가인원 : 1권역당 40~60명 참여   ※ 3개 권역 진행 시 5,400여명  \n   - 참 가 비 : 무료\n   - 내    용 : 러닝주법 강습 및 러닝 전․후 스트레칭\n              안전한 도심 러닝을 위한 런티켓 및 안전 교육 등 \n ㅇ 사 업 비 :  400백만원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250317005400210643"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250401 ~ 20251031",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250317005400210643"
+    }
+  ],
+  "lookup": []
+}

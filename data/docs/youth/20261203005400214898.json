@@ -1,0 +1,56 @@
+{
+  "id": "youth_policy:20261203005400214898",
+  "source_api": "youth_policy",
+  "source_id": "20261203005400214898",
+  "duplicate_group_id": null,
+  "title": "청년층 자살시도자 치료비 지원",
+  "provider_name": "전남광주통합특별시",
+  "region": null,
+  "district": null,
+  "region_code": "12110,12130,12150,12170,12190,12210,12240,12270,12300,12330,12710,12720,12730,12740,12750,12760,12770,12780,12790,12800,12810,12820,12830,12840,12850,12860,12870",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "청년층 자살시도자에게 자살위기 상담 서비스 제공 및 치료비 지원을 통해 건강한 일상 회복을 지원합니다.",
+  "support_content": "전국 응급의료기관에 자살시도로 내원한 자에게 지역 정신건강복지센터 사례관리 서비스 및 자살 시도로 인한 신체 손상치료비, 입원·외래 치료비 지원\r\n* 지원금액 : 1인당 연간 100만원 한도",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "① 응급의료기관 내원 및 기초정신건강복지센터 사례관리서비스 동의(기초정신건강복지센터)\r\n* 순천성가롤로병원, 목포중앙병원(생명사랑위기대응센터 운영) 치료비 자체 지원\r\n② 대상자 등록 및 치료비 지원 신청(기초정신건강복지센터)\r\n③ 지원대상 접수·승인 및 치료비 지급(전남광역정신건강복지센터)",
+  "required_documents": "① 치료비 지원 신청서\r\n② 주민등록증 사본 등 본인인증 가능한 서류\r\n③ 개인정보동의서\r\n④ 진단서 또는 소견서\r\n⑤ 진료비 영수증 및 계산서\r\n⑥ 본인명의통장사본",
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261203005400214898",
+  "last_updated": "2026-12-03 17:52:36",
+  "collected_at": "2026-12-23T14:27:59.614754+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261203005400214898\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"013\", \"bscPlanAsmtNo\": \"049\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"청년층 자살시도자 치료비 지원\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"청년층 자살시도자에게 자살위기 상담 서비스 제공 및 치료비 지원을 통해 건강한 일상 회복을 지원합니다.\", \"lclsfNm\": \"금융･복지･문화\", \"mclsfNm\": \"건강\", \"plcySprtCn\": \"전국 응급의료기관에 자살시도로 내원한 자에게 지역 정신건강복지센터 사례관리 서비스 및 자살 시도로 인한 신체 손상치료비, 입원·외래 치료비 지원\\r\\n* 지원금액 : 1인당 연간 100만원 한도\", \"sprvsnInstCd\": \"6130000\", \"sprvsnInstCdNm\": \"전남광주통합특별시\", \"sprvsnInstPicNm\": \"청년정책담당자\", \"operInstCd\": \"6130000\", \"operInstCdNm\": \"전남광주통합특별시\", \"operInstPicNm\": \"청년정책담당자\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057002\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"① 응급의료기관 내원 및 기초정신건강복지센터 사례관리서비스 동의(기초정신건강복지센터)\\r\\n* 순천성가롤로병원, 목포중앙병원(생명사랑위기대응센터 운영) 치료비 자체 지원\\r\\n② 대상자 등록 및 치료비 지원 신청(기초정신건강복지센터)\\r\\n③ 지원대상 접수·승인 및 치료비 지급(전남광역정신건강복지센터)\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"① 치료비 지원 신청서\\r\\n② 주민등록증 사본 등 본인인증 가능한 서류\\r\\n③ 개인정보동의서\\r\\n④ 진단서 또는 소견서\\r\\n⑤ 진료비 영수증 및 계산서\\r\\n⑥ 본인명의통장사본\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.jeonnam-gwangju.go.kr/www/50?mapngColumn=policy_id&policyId=1647&url=%2Fwww%2Fpolicy%2FgjYgPolicyView\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"15\", \"sprtTrgtMaxAge\": \"35\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"395\", \"rgtrInstCd\": \"6130000\", \"rgtrInstCdNm\": \"전남광주통합특별시\", \"rgtrUpInstCd\": \"6130000\", \"rgtrUpInstCdNm\": \"전남광주통합특별시\", \"rgtrHghrkInstCd\": \"6130000\", \"rgtrHghrkInstCdNm\": \"전남광주통합특별시\", \"zipCd\": \"12110,12130,12150,12170,12190,12210,12240,12270,12300,12330,12710,12720,12730,12740,12750,12760,12770,12780,12790,12800,12810,12820,12830,12840,12850,12860,12870\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2026-12-03 17:52:00\", \"lastMdfcnDt\": \"2026-12-03 17:52:36\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년층 자살시도자에게 자살위기 상담 서비스 제공 및 치료비 지원을 통해 건강한 일상 회복을 지원합니다.",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261203005400214898"
+    },
+    {
+      "section": "지원 내용",
+      "text": "전국 응급의료기관에 자살시도로 내원한 자에게 지역 정신건강복지센터 사례관리 서비스 및 자살 시도로 인한 신체 손상치료비, 입원·외래 치료비 지원\r\n* 지원금액 : 1인당 연간 100만원 한도",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261203005400214898"
+    },
+    {
+      "section": "신청 방법",
+      "text": "① 응급의료기관 내원 및 기초정신건강복지센터 사례관리서비스 동의(기초정신건강복지센터)\r\n* 순천성가롤로병원, 목포중앙병원(생명사랑위기대응센터 운영) 치료비 자체 지원\r\n② 대상자 등록 및 치료비 지원 신청(기초정신건강복지센터)\r\n③ 지원대상 접수·승인 및 치료비 지급(전남광역정신건강복지센터)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261203005400214898"
+    },
+    {
+      "section": "제출 서류",
+      "text": "① 치료비 지원 신청서\r\n② 주민등록증 사본 등 본인인증 가능한 서류\r\n③ 개인정보동의서\r\n④ 진단서 또는 소견서\r\n⑤ 진료비 영수증 및 계산서\r\n⑥ 본인명의통장사본",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261203005400214898"
+    }
+  ],
+  "lookup": []
+}

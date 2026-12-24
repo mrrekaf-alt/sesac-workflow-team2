@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00002161",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002161",
+  "duplicate_group_id": null,
+  "title": "현역병 문화체육활동지원",
+  "provider_name": "서울특별시 성동구 복지국 아동청년과",
+  "region": "서울특별시",
+  "district": "성동구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "기준중위소득 150%이하 가구 현역병\n기준중위소득 150% 이하 가구 현역병",
+  "housing_condition": null,
+  "target_condition": "기준중위소득 150%이하 가구 현역병",
+  "selection_criteria": "기준중위소득 150% 이하 가구 현역병",
+  "condition_codes_json": null,
+  "description": "성동구 거주 현역병을 대상으로 문화체육활동비를 지원하여 휴가기간 중 재충전의 기회를 제공함으로써 현역병의 사기진작을 도모하여 병역의무이행을 지원하고자 함",
+  "support_content": "문화·체육활동비 100,000원(연 1회)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 동 주민센터에 신청 -> 본인 계좌에 무통장 입금",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002161&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260630",
+  "collected_at": "2026-12-24T10:37:21.119652+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002161</servId><servNm>현역병 문화체육활동지원</servNm><enfcBgngYmd>20160101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 성동구 복지국 아동청년과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>성동구</sggNm><servDgst>성동구 거주 현역병을 대상으로 문화체육활동비를 지원하여 휴가기간 중 재충전의 기회를 제공함으로써 현역병의 사기진작을 도모하여 병역의무이행을 지원하고자 함</servDgst><lifeNmArray>청년</lifeNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>년</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>방문</aplyMtdNm><sprtTrgtCn>기준중위소득 150%이하 가구 현역병</sprtTrgtCn><slctCritCn>기준중위소득 150% 이하 가구 현역병</slctCritCn><alwServCn>문화·체육활동비 100,000원(연 1회)</alwServCn><aplyMtdCn>거주지 동 주민센터에 신청 -&gt; 본인 계좌에 무통장 입금</aplyMtdCn><inqNum>3144</inqNum><lastModYmd>20260630</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2286-5482</wlfareInfoReldCn><wlfareInfoReldNm>성동구청 아동청년과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 성동구 청년 기본 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260615UUWBM1053420196919746&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>2026년 현역병 문화체육활동 지원 계획.hwpx</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "성동구 거주 현역병을 대상으로 문화체육활동비를 지원하여 휴가기간 중 재충전의 기회를 제공함으로써 현역병의 사기진작을 도모하여 병역의무이행을 지원하고자 함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002161&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "기준중위소득 150%이하 가구 현역병",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002161&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "기준중위소득 150% 이하 가구 현역병",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002161&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "문화·체육활동비 100,000원(연 1회)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002161&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 동 주민센터에 신청 -> 본인 계좌에 무통장 입금",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002161&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 성동구 복지국 아동청년과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002161&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002161&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

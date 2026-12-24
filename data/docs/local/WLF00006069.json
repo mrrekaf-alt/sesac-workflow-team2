@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00006069",
+  "source_api": "bokji_local",
+  "source_id": "WLF00006069",
+  "duplicate_group_id": null,
+  "title": "청년 자격증 등 응시료 지원",
+  "provider_name": "서울특별시 중구 경제문화국 일자리경제과",
+  "region": "서울특별시",
+  "district": "중구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "(연령) 시험 응시일 기준 만19~39세(주소) 신청일 기준 서울특별시 중구에 주민등록을 하고 거주 중인 자(미취업) 신청일 기준 미취업자이며, 사업자등록사실이 없는자(시험응시) 2026년 1월 1일 이후 실시한 어학시험, 국가기술(전문)자격시험, 국가공인(민간)자격시험, 한국사능력검정시험 응시자\n(연령) 시험 응시일 기준 만19~39세(주소) 신청일 기준 서울특별시 중구에 주민등록을 하고 거주 중인 자(미취업) 신청일 기준 미취업자이며, 사업자등록사실이 없는자(시험응시) 2026년 1월 1일 이후 실시한 어학시험, 국가기술(전문)자격시험, 국가공인(민간)자격시험, 한국사능력검정시험 응시자",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "(연령) 시험 응시일 기준 만19~39세(주소) 신청일 기준 서울특별시 중구에 주민등록을 하고 거주 중인 자(미취업) 신청일 기준 미취업자이며, 사업자등록사실이 없는자(시험응시) 2026년 1월 1일 이후 실시한 어학시험, 국가기술(전문)자격시험, 국가공인(민간)자격시험, 한국사능력검정시험 응시자",
+  "selection_criteria": "(연령) 시험 응시일 기준 만19~39세(주소) 신청일 기준 서울특별시 중구에 주민등록을 하고 거주 중인 자(미취업) 신청일 기준 미취업자이며, 사업자등록사실이 없는자(시험응시) 2026년 1월 1일 이후 실시한 어학시험, 국가기술(전문)자격시험, 국가공인(민간)자격시험, 한국사능력검정시험 응시자",
+  "condition_codes_json": null,
+  "description": "중구 미취업 청년들을 대상으로 취업 동기를 부여하고 경제적 부담을 경감하기 위해, 어학·자격시험 응시료 지원사업을 추진하여 청년들의 구직 활동을 돕고자 함.",
+  "support_content": "신청자 명의 계좌 응시료 실비 지원(1인 생애 10만원 이내)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "중구청 홈페이지 방문하여 서류 구비하여 메일 접수",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006069&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260806",
+  "collected_at": "2026-12-24T10:37:24.818336+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00006069</servId><servNm>청년 자격증 등 응시료 지원 </servNm><enfcBgngYmd>20250701</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 중구 경제문화국 일자리경제과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>중구</sggNm><servDgst>중구 미취업 청년들을 대상으로 취업 동기를 부여하고 경제적 부담을 경감하기 위해, 어학·자격시험 응시료 지원사업을 추진하여 청년들의 구직 활동을 돕고자 함.</servDgst><lifeNmArray>청년</lifeNmArray><intrsThemaNmArray>일자리, 서민금융</intrsThemaNmArray><sprtCycNm>년</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>E-mail</aplyMtdNm><sprtTrgtCn>(연령) 시험 응시일 기준 만19~39세(주소) 신청일 기준 서울특별시 중구에 주민등록을 하고 거주 중인 자(미취업) 신청일 기준 미취업자이며, 사업자등록사실이 없는자(시험응시) 2026년 1월 1일 이후 실시한 어학시험, 국가기술(전문)자격시험, 국가공인(민간)자격시험, 한국사능력검정시험 응시자</sprtTrgtCn><slctCritCn>(연령) 시험 응시일 기준 만19~39세(주소) 신청일 기준 서울특별시 중구에 주민등록을 하고 거주 중인 자(미취업) 신청일 기준 미취업자이며, 사업자등록사실이 없는자(시험응시) 2026년 1월 1일 이후 실시한 어학시험, 국가기술(전문)자격시험, 국가공인(민간)자격시험, 한국사능력검정시험 응시자</slctCritCn><alwServCn>신청자 명의 계좌 응시료 실비 지원(1인 생애 10만원 이내)</alwServCn><aplyMtdCn>중구청 홈페이지 방문하여 서류 구비하여 메일 접수</aplyMtdCn><inqNum>12322</inqNum><lastModYmd>20260806</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-3396-5285</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 중구청 일자리경제과 청년지원팀</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 중구 청년 기본조례 제16조제3항</wlfareInfoReldNm></baslawList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "중구 미취업 청년들을 대상으로 취업 동기를 부여하고 경제적 부담을 경감하기 위해, 어학·자격시험 응시료 지원사업을 추진하여 청년들의 구직 활동을 돕고자 함.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006069&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "(연령) 시험 응시일 기준 만19~39세(주소) 신청일 기준 서울특별시 중구에 주민등록을 하고 거주 중인 자(미취업) 신청일 기준 미취업자이며, 사업자등록사실이 없는자(시험응시) 2026년 1월 1일 이후 실시한 어학시험, 국가기술(전문)자격시험, 국가공인(민간)자격시험, 한국사능력검정시험 응시자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006069&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "(연령) 시험 응시일 기준 만19~39세(주소) 신청일 기준 서울특별시 중구에 주민등록을 하고 거주 중인 자(미취업) 신청일 기준 미취업자이며, 사업자등록사실이 없는자(시험응시) 2026년 1월 1일 이후 실시한 어학시험, 국가기술(전문)자격시험, 국가공인(민간)자격시험, 한국사능력검정시험 응시자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006069&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "신청자 명의 계좌 응시료 실비 지원(1인 생애 10만원 이내)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006069&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "중구청 홈페이지 방문하여 서류 구비하여 메일 접수",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006069&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 중구 경제문화국 일자리경제과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006069&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006069&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

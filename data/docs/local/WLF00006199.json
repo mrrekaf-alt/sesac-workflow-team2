@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00006199",
+  "source_api": "bokji_local",
+  "source_id": "WLF00006199",
+  "duplicate_group_id": null,
+  "title": "자립준비청년 생활보조수당 지원",
+  "provider_name": "서울특별시 용산구 생활지원국 아동청소년과",
+  "region": "서울특별시",
+  "district": "용산구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "○ 사업대상 : 용산구 거주 자립준비청년 - 아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로 다음 사항 중 어느 하나에 해당되는 경우 ‧ 18세 이후 만기 및 연장 보호종료 또는 재보호종료된 자로서 보호종료 5년 이내인 자 ‧ 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 때로부터 5년 이내인 자",
+  "selection_criteria": "아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로, 만 18세 이후 만기 및 연장 보호종료 또는 재보호종료된 자로서 보호종료 5년 이내인 자 또는 만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 때로부터 5년 이내인 자",
+  "condition_codes_json": null,
+  "description": "용산구 자립준비청년에게 생활보조수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지 향상을 통해 안정적인 사회정착 및 성공적 자립에 기여",
+  "support_content": "- 지원내용 : 자립준비청년 1인당 월 20만원 지급- 지원기간 : 최대 60회('보건복지부 자립준비청년 자립수당' 지원 기간과 동일)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "(1) 방문신청 - 사전신청 : 보호종료 예정자(본인 또는 아동복지시설 종사자, 가정위탁 대리인이 보호종료 전 30일 이내 본인 주민등록상 주소지 동주민센터에서 사전신청 가능) - 일반신청 : 보호종료자(본인 또는 대리인이 본인 주민등록 상 주소지 동주민센터 방문 신청)(2) 우편 또는 팩스 신청 : 해외 유학 등 직접 방문 신청이 제한되는 경우에는 우편 또는 팩스 신청 가능",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006199&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260723",
+  "collected_at": "2026-12-24T10:37:25.196001+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00006199</servId><servNm>자립준비청년 생활보조수당 지원</servNm><enfcBgngYmd>20260101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 용산구 생활지원국 아동청소년과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>용산구</sggNm><servDgst>용산구 자립준비청년에게 생활보조수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지 향상을 통해 안정적인 사회정착 및 성공적 자립에 기여 </servDgst><lifeNmArray>청년</lifeNmArray><intrsThemaNmArray>보호·돌봄, 서민금융</intrsThemaNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>방문, 전화, 우편, E-mail</aplyMtdNm><sprtTrgtCn>○ 사업대상 : 용산구 거주 자립준비청년    - 아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로 다음 사항 중 어느 하나에 해당되는 경우      ‧ 18세 이후 만기 및 연장 보호종료 또는 재보호종료된 자로서 보호종료 5년 이내인 자      ‧ 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 때로부터 5년 이내인 자</sprtTrgtCn><slctCritCn>아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로, 만 18세 이후 만기 및 연장 보호종료 또는 재보호종료된 자로서 보호종료 5년 이내인 자 또는 만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 때로부터 5년 이내인 자</slctCritCn><alwServCn>- 지원내용 : 자립준비청년 1인당 월 20만원 지급- 지원기간 : 최대 60회('보건복지부 자립준비청년 자립수당' 지원 기간과 동일)</alwServCn><aplyMtdCn>(1) 방문신청 - 사전신청 : 보호종료 예정자(본인 또는 아동복지시설 종사자, 가정위탁 대리인이 보호종료 전 30일 이내 본인 주민등록상 주소지 동주민센터에서 사전신청 가능) - 일반신청 : 보호종료자(본인 또는 대리인이 본인 주민등록 상 주소지 동주민센터 방문 신청)(2) 우편 또는 팩스 신청 : 해외 유학 등 직접 방문 신청이 제한되는 경우에는 우편 또는 팩스 신청 가능</aplyMtdCn><inqNum>4507</inqNum><lastModYmd>20260723</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2199-7033</wlfareInfoReldCn><wlfareInfoReldNm>용산구청 아동청소년과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 용산구 보호대상아동 및 자립준비청년 지원에 관한 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260112UUWBM1832220170784174&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 용산구 보호대상아동 및 자립준비청년 지원에 관한 조례.hwp</wlfareInfoReldNm></basfrmList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260112UUWBM1954040170808041&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>(신청서) 자립준비청년 생활보조수당 지급 신청서.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "용산구 자립준비청년에게 생활보조수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지 향상을 통해 안정적인 사회정착 및 성공적 자립에 기여",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006199&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "○ 사업대상 : 용산구 거주 자립준비청년 - 아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로 다음 사항 중 어느 하나에 해당되는 경우 ‧ 18세 이후 만기 및 연장 보호종료 또는 재보호종료된 자로서 보호종료 5년 이내인 자 ‧ 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 때로부터 5년 이내인 자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006199&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로, 만 18세 이후 만기 및 연장 보호종료 또는 재보호종료된 자로서 보호종료 5년 이내인 자 또는 만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 때로부터 5년 이내인 자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006199&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "- 지원내용 : 자립준비청년 1인당 월 20만원 지급- 지원기간 : 최대 60회('보건복지부 자립준비청년 자립수당' 지원 기간과 동일)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006199&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "(1) 방문신청 - 사전신청 : 보호종료 예정자(본인 또는 아동복지시설 종사자, 가정위탁 대리인이 보호종료 전 30일 이내 본인 주민등록상 주소지 동주민센터에서 사전신청 가능) - 일반신청 : 보호종료자(본인 또는 대리인이 본인 주민등록 상 주소지 동주민센터 방문 신청)(2) 우편 또는 팩스 신청 : 해외 유학 등 직접 방문 신청이 제한되는 경우에는 우편 또는 팩스 신청 가능",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006199&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 용산구 생활지원국 아동청소년과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006199&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006199&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

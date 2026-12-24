@@ -1,0 +1,66 @@
+{
+  "id": "gov24_benefit:307000000163",
+  "source_api": "gov24_benefit",
+  "source_id": "307000000163",
+  "duplicate_group_id": null,
+  "title": "청년 행정체험단",
+  "provider_name": "서울특별시 성북구",
+  "region": "서울특별시",
+  "district": "성북구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "○ 일반선발 : 성북구에 주민등록 등재된 19세~29세 청년\n○ 우선선발 : 성북구에 주민등록 등재된 19세 ~ 29세 청년 중 한부모,차상위,장애인 등\n- 성북구 청년 행정체험단(舊대학생 아르바이트 ) 아르바이트 직전 3회기 중 단 1회라도 참여한 자 제외\n○ 연 220명 모집",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "구정 업무 참여를 통한 청년의 실무경험 및 자립역량 강화 지원\r\n",
+  "support_content": "구정 업무 참여를 통한 청년의 실무경험 및 자립역량 강화 지원",
+  "application_period_raw": "매년 11월(겨울방학), 5월(여름방학) 중",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "성북통합예약포털 신청",
+  "required_documents": "주민등록초본, 신분증, 통장사본 등",
+  "application_url": "https://www.sb.go.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810624&bnefType=all&svcId=307000000163",
+  "last_updated": "2026-05-11",
+  "collected_at": "2026-12-24T10:37:24.884511+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20220805091231\", \"부서명\": \"일자리정책과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810624&bnefType=all&svcId=307000000163\", \"서비스ID\": \"307000000163\", \"서비스명\": \"청년 행정체험단\", \"서비스목적요약\": \"구정 업무 참여를 통한 청년의 실무경험 및 자립역량 강화 지원\\r\\n\", \"서비스분야\": \"고용·창업\", \"선정기준\": null, \"소관기관명\": \"서울특별시 성북구\", \"소관기관유형\": \"시군구\", \"소관기관코드\": \"3070000\", \"수정일시\": \"20260511092038\", \"신청기한\": \"매년 11월(겨울방학), 5월(여름방학) 중\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청\", \"전화문의\": \"성북구청/02-2241-3994\", \"접수기관\": null, \"조회수\": 1546, \"지원내용\": \"구정 업무 참여를 통한 청년의 실무경험 및 자립역량 강화 지원\", \"지원대상\": \"○ 일반선발 : 성북구에 주민등록 등재된 19세~29세 청년 \\r\\n○ 우선선발 : 성북구에 주민등록 등재된 19세 ~ 29세  청년 중 한부모,차상위,장애인 등\\r\\n- 성북구 청년 행정체험단(舊대학생 아르바이트 ) 아르바이트 직전 3회기 중 단 1회라도 참여한 자 제외 \\r\\n\\r\\n○ 연 220명 모집\", \"지원유형\": \"서비스(일자리)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"주민등록초본, 신분증, 통장사본 등\", \"문의처\": \"성북구청/02-2241-3994\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"307000000163\", \"서비스명\": \"청년 행정체험단\", \"서비스목적\": null, \"선정기준\": null, \"소관기관명\": \"서울특별시 성북구\", \"수정일시\": \"2026-05-11\", \"신청기한\": \"매년 11월(겨울방학), 5월(여름방학) 중\", \"신청기한유형\": null, \"신청방법\": \"성북통합예약포털 신청\", \"온라인신청사이트URL\": \"https://www.sb.go.kr\", \"자치법규\": \"서울특별시 성북구 청년 행정체험단 운영 조례\", \"접수기관명\": null, \"지원내용\": \"구정 업무 참여를 통한 청년의 실무경험 및 자립역량 강화 지원\", \"지원대상\": \"○ 일반선발 : 성북구에 주민등록 등재된 19세~29세 청년 \\r\\n○ 우선선발 : 성북구에 주민등록 등재된 19세 ~ 29세  청년 중 한부모,차상위,장애인 등\\r\\n- 성북구 청년 행정체험단(舊대학생 아르바이트 ) 아르바이트 직전 3회기 중 단 1회라도 참여한 자 제외 \\r\\n\\r\\n○ 연 220명 모집\", \"지원유형\": \"서비스(일자리)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "지원 대상",
+      "text": "○ 일반선발 : 성북구에 주민등록 등재된 19세~29세 청년\n○ 우선선발 : 성북구에 주민등록 등재된 19세 ~ 29세 청년 중 한부모,차상위,장애인 등\n- 성북구 청년 행정체험단(舊대학생 아르바이트 ) 아르바이트 직전 3회기 중 단 1회라도 참여한 자 제외\n○ 연 220명 모집",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810624&bnefType=all&svcId=307000000163"
+    },
+    {
+      "section": "지원 내용",
+      "text": "구정 업무 참여를 통한 청년의 실무경험 및 자립역량 강화 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810624&bnefType=all&svcId=307000000163"
+    },
+    {
+      "section": "신청 기간",
+      "text": "매년 11월(겨울방학), 5월(여름방학) 중",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810624&bnefType=all&svcId=307000000163"
+    },
+    {
+      "section": "신청 방법",
+      "text": "성북통합예약포털 신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810624&bnefType=all&svcId=307000000163"
+    },
+    {
+      "section": "제출 서류",
+      "text": "주민등록초본, 신분증, 통장사본 등",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810624&bnefType=all&svcId=307000000163"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 성북구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810624&bnefType=all&svcId=307000000163"
+    }
+  ],
+  "lookup": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gov24_benefit:B55263500013",
+  "source_api": "gov24_benefit",
+  "source_id": "B55263500013",
+  "duplicate_group_id": null,
+  "title": "사립학교 교직원 국고 학자금 대여",
+  "provider_name": "사립학교교직원연금공단",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "사립학교교직원연금법 적용 대상 교직원 본인 및 교직원 자녀",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "교직원 본인 및 자녀의 대학학자금 융자(무이자)",
+  "support_content": "○ 교직원 자녀(교직원 포함)의 대학 학자금을 무이자로 대여함으로써 생활안정과 복리증진에 기여\n- 사립학교교직원연금법 대상 교직원 본인 및 교직원 자녀의 대학등록금 융자",
+  "application_period_raw": "상시신청",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "○ 인터넷 신청\n- 사학연금 홈페이지 : www.tp.or.kr 로그인 > 연금서비스 > 국고대여신청(통합) > 신청서 작성 및 전자서명 (*증빙서류 첨부)\n○ 모바일 신청\n- 사학연금 앱 로그인 >연금서비스 >신청 >국고학자금대여신청> 신청서 작성 및 전자서명 (*증빙서류 첨부)\n○ 우편신청\n- 공단홈페이지 > 서식자료실 >대여 > [제302호 서식]\n국고학자금대여 신청서 작성 후 대여사업팀으로 우편 송부\n*증빙서류, 개인정보동의서(제305호 서식)함께 첨부",
+  "required_documents": "해당없음",
+  "application_url": "www.tp.or.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002132&bnefType=all&svcId=B55263500013",
+  "last_updated": "2026-10-22",
+  "collected_at": "2026-12-24T10:41:47.921056+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20220715000000\", \"부서명\": \"대여사업팀\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002132&bnefType=all&svcId=B55263500013\", \"서비스ID\": \"B55263500013\", \"서비스명\": \"사립학교 교직원 국고 학자금 대여\", \"서비스목적요약\": \"교직원 본인 및 자녀의 대학학자금 융자(무이자)\", \"서비스분야\": \"생활안정\", \"선정기준\": null, \"소관기관명\": \"사립학교교직원연금공단\", \"소관기관유형\": \"공공기관\", \"소관기관코드\": \"B552635\", \"수정일시\": \"20261022143914\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청||직접입력\", \"전화문의\": \"대여사업팀/061-338-0242\", \"접수기관\": null, \"조회수\": 3126, \"지원내용\": \"○ 교직원 자녀(교직원 포함)의 대학 학자금을 무이자로 대여함으로써 생활안정과 복리증진에 기여\\r\\n - 사립학교교직원연금법 대상 교직원 본인 및 교직원 자녀의 대학등록금 융자\", \"지원대상\": \"사립학교교직원연금법 적용 대상 교직원 본인 및 교직원 자녀\", \"지원유형\": \"현금(융자)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"해당없음\", \"문의처\": \"대여사업팀/061-338-0242\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"B55263500013\", \"서비스명\": \"사립학교 교직원 국고 학자금 대여\", \"서비스목적\": null, \"선정기준\": null, \"소관기관명\": \"사립학교교직원연금공단\", \"수정일시\": \"2026-10-22\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"○ 인터넷 신청\\r\\n - 사학연금 홈페이지 : www.tp.or.kr 로그인 > 연금서비스 > 국고대여신청(통합) > 신청서 작성 및 전자서명 (*증빙서류 첨부)\\r\\n\\r\\n○ 모바일 신청\\r\\n- 사학연금 앱 로그인 >연금서비스 >신청 >국고학자금대여신청> 신청서 작성 및 전자서명 (*증빙서류 첨부)\\r\\n\\r\\n\\r\\n○ 우편신청\\r\\n - 공단홈페이지 > 서식자료실 >대여 > [제302호 서식]\\r\\n   국고학자금대여 신청서 작성 후 대여사업팀으로 우편 송부\\r\\n   *증빙서류, 개인정보동의서(제305호 서식)함께 첨부\", \"온라인신청사이트URL\": \"www.tp.or.kr\", \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"○ 교직원 자녀(교직원 포함)의 대학 학자금을 무이자로 대여함으로써 생활안정과 복리증진에 기여\\r\\n - 사립학교교직원연금법 대상 교직원 본인 및 교직원 자녀의 대학등록금 융자\", \"지원대상\": \"사립학교교직원연금법 적용 대상 교직원 본인 및 교직원 자녀\", \"지원유형\": \"현금(융자)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "지원 대상",
+      "text": "사립학교교직원연금법 적용 대상 교직원 본인 및 교직원 자녀",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002132&bnefType=all&svcId=B55263500013"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 교직원 자녀(교직원 포함)의 대학 학자금을 무이자로 대여함으로써 생활안정과 복리증진에 기여\n- 사립학교교직원연금법 대상 교직원 본인 및 교직원 자녀의 대학등록금 융자",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002132&bnefType=all&svcId=B55263500013"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002132&bnefType=all&svcId=B55263500013"
+    },
+    {
+      "section": "신청 방법",
+      "text": "○ 인터넷 신청\n- 사학연금 홈페이지 : www.tp.or.kr 로그인 > 연금서비스 > 국고대여신청(통합) > 신청서 작성 및 전자서명 (*증빙서류 첨부)\n○ 모바일 신청\n- 사학연금 앱 로그인 >연금서비스 >신청 >국고학자금대여신청> 신청서 작성 및 전자서명 (*증빙서류 첨부)\n○ 우편신청\n- 공단홈페이지 > 서식자료실 >대여 > [제302호 서식]\n국고학자금대여 신청서 작성 후 대여사업팀으로 우편 송부\n*증빙서류, 개인정보동의서(제305호 서식)함께 첨부",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002132&bnefType=all&svcId=B55263500013"
+    },
+    {
+      "section": "제출 서류",
+      "text": "해당없음",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002132&bnefType=all&svcId=B55263500013"
+    },
+    {
+      "section": "담당 기관",
+      "text": "사립학교교직원연금공단",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002132&bnefType=all&svcId=B55263500013"
+    }
+  ],
+  "lookup": []
+}

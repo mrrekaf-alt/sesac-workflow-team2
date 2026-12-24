@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:318000000431",
+  "source_api": "gov24_benefit",
+  "source_id": "318000000431",
+  "duplicate_group_id": null,
+  "title": "청년 중개보수 감면 사업",
+  "provider_name": "서울특별시 영등포구",
+  "region": "서울특별시",
+  "district": "영등포구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "서울시로 전입 또는 서울시 내에서 이사한 만 19~39세 청년가구",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "청년 부동산 중개보수 지원",
+  "support_content": "○ 사 업 명: 청년 부동산 중개보수 및 이사비 지원사업\n○ 지원대상: 서울시로 전입 또는 서울시 내에서 이사한 만 19~39세 청년가구\n○ 지원내용: 부동산 중개보수, 이사비 최대 40만원 실비 지원 *생애1회\n○ 신청기간: 별도공고\n○ 신청방법: 청년몽땅정보통(youth.seoul.go.kr) 온라인 신청(방문,우편접수 등 불가)\n○ 신청문의: 전담 콜센터(☎ 1877-9358)",
+  "application_period_raw": "접수기관 별 상이",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "온라인 신청",
+  "required_documents": "해당없음",
+  "application_url": "http://youth.seoul.go.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169518&bnefType=all&svcId=318000000431",
+  "last_updated": "2026-08-18",
+  "collected_at": "2026-12-24T10:37:26.011351+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20251209130343\", \"부서명\": \"부동산정보과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169518&bnefType=all&svcId=318000000431\", \"서비스ID\": \"318000000431\", \"서비스명\": \"청년 중개보수 감면 사업\", \"서비스목적요약\": \" 청년 부동산 중개보수 지원\", \"서비스분야\": \"주거·자립\", \"선정기준\": null, \"소관기관명\": \"서울특별시 영등포구\", \"소관기관유형\": \"시군구\", \"소관기관코드\": \"3180000\", \"수정일시\": \"20260818092505\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청\", \"전화문의\": \"콜센터/1877-9358\", \"접수기관\": null, \"조회수\": 463, \"지원내용\": \"○ 사 업 명: 청년 부동산 중개보수 및 이사비 지원사업\\r\\n○ 지원대상: 서울시로 전입 또는 서울시 내에서 이사한 만 19~39세 청년가구\\r\\n○ 지원내용: 부동산 중개보수, 이사비 최대 40만원 실비 지원 *생애1회\\r\\n○ 신청기간: 별도공고\\r\\n○ 신청방법: 청년몽땅정보통(youth.seoul.go.kr) 온라인 신청(방문,우편접수 등 불가)\\r\\n○ 신청문의: 전담 콜센터(☎ 1877-9358)\", \"지원대상\": \"서울시로 전입 또는 서울시 내에서 이사한 만 19~39세 청년가구\", \"지원유형\": \"현금(감면)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"해당없음\", \"문의처\": \"콜센터/1877-9358\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"318000000431\", \"서비스명\": \"청년 중개보수 감면 사업\", \"서비스목적\": \"청년 부동산 중개보수 지원\", \"선정기준\": null, \"소관기관명\": \"서울특별시 영등포구\", \"수정일시\": \"2026-08-18\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"온라인 신청\", \"온라인신청사이트URL\": \"http://youth.seoul.go.kr\", \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"○ 사 업 명: 청년 부동산 중개보수 및 이사비 지원사업\\r\\n○ 지원대상: 서울시로 전입 또는 서울시 내에서 이사한 만 19~39세 청년가구\\r\\n○ 지원내용: 부동산 중개보수, 이사비 최대 40만원 실비 지원 *생애1회\\r\\n○ 신청기간: 별도공고\\r\\n○ 신청방법: 청년몽땅정보통(youth.seoul.go.kr) 온라인 신청(방문,우편접수 등 불가)\\r\\n○ 신청문의: 전담 콜센터(☎ 1877-9358)\", \"지원대상\": \"서울시로 전입 또는 서울시 내에서 이사한 만 19~39세 청년가구\", \"지원유형\": \"현금(감면)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년 부동산 중개보수 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169518&bnefType=all&svcId=318000000431"
+    },
+    {
+      "section": "지원 대상",
+      "text": "서울시로 전입 또는 서울시 내에서 이사한 만 19~39세 청년가구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169518&bnefType=all&svcId=318000000431"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 사 업 명: 청년 부동산 중개보수 및 이사비 지원사업\n○ 지원대상: 서울시로 전입 또는 서울시 내에서 이사한 만 19~39세 청년가구\n○ 지원내용: 부동산 중개보수, 이사비 최대 40만원 실비 지원 *생애1회\n○ 신청기간: 별도공고\n○ 신청방법: 청년몽땅정보통(youth.seoul.go.kr) 온라인 신청(방문,우편접수 등 불가)\n○ 신청문의: 전담 콜센터(☎ 1877-9358)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169518&bnefType=all&svcId=318000000431"
+    },
+    {
+      "section": "신청 기간",
+      "text": "접수기관 별 상이",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169518&bnefType=all&svcId=318000000431"
+    },
+    {
+      "section": "신청 방법",
+      "text": "온라인 신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169518&bnefType=all&svcId=318000000431"
+    },
+    {
+      "section": "제출 서류",
+      "text": "해당없음",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169518&bnefType=all&svcId=318000000431"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 영등포구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169518&bnefType=all&svcId=318000000431"
+    }
+  ],
+  "lookup": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "bokji_local:WLF00001001",
+  "source_api": "bokji_local",
+  "source_id": "WLF00001001",
+  "duplicate_group_id": null,
+  "title": "중증 재가 장애인 밑반찬 지원",
+  "provider_name": "서울특별시 성동구 복지국 어르신장애인복지과",
+  "region": "서울특별시",
+  "district": "성동구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "거동곤란 중증 재가 장애인",
+  "selection_criteria": "거동곤란 중증재가장애인",
+  "condition_codes_json": null,
+  "description": "복지 사각지대에 있는 저소득 독고 장애인 가구에게 맞춤형 무료 밑반찬 제공사업을 추진하여\n장애인의 복지증진에 기여",
+  "support_content": "무침류, 나물류, 깻잎 등 밑반찬을 조리하여 배달 지원(주1회)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001001&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260724",
+  "collected_at": "2026-12-24T10:37:22.101079+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00001001</servId><servNm>중증 재가 장애인 밑반찬 지원</servNm><enfcBgngYmd>20130101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 성동구 복지국 어르신장애인복지과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>성동구</sggNm><servDgst>복지 사각지대에 있는 저소득 독고 장애인 가구에게 맞춤형 무료 밑반찬 제공사업을 추진하여&#13;\n장애인의 복지증진에 기여</servDgst><lifeNmArray>청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>장애인</trgterIndvdlNmArray><intrsThemaNmArray>안전·위기</intrsThemaNmArray><sprtCycNm>주</sprtCycNm><srvPvsnNm>현물지급</srvPvsnNm><sprtTrgtCn>거동곤란 중증 재가 장애인&#13;</sprtTrgtCn><slctCritCn>거동곤란 중증재가장애인</slctCritCn><alwServCn>무침류, 나물류, 깻잎 등 밑반찬을 조리하여 배달 지원(주1회)</alwServCn><aplyMtdCn></aplyMtdCn><inqNum>2715</inqNum><lastModYmd>20260724</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2290-3100</wlfareInfoReldCn><wlfareInfoReldNm>성동장애인종합복지관</wlfareInfoReldNm></inqplCtadrList><inqplHmpgReldList><wlfareInfoDtlCd>020</wlfareInfoDtlCd><wlfareInfoReldCn>http://www.omni.or.kr/</wlfareInfoReldCn><wlfareInfoReldNm>성동장애인종합복지관</wlfareInfoReldNm></inqplHmpgReldList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>장애인복지법</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260722UUWBM1801570202115548&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>2026년 사업계획서(밑반찬 서비스).hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "복지 사각지대에 있는 저소득 독고 장애인 가구에게 맞춤형 무료 밑반찬 제공사업을 추진하여\n장애인의 복지증진에 기여",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001001&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "거동곤란 중증 재가 장애인",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001001&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "거동곤란 중증재가장애인",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001001&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "무침류, 나물류, 깻잎 등 밑반찬을 조리하여 배달 지원(주1회)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001001&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 성동구 복지국 어르신장애인복지과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001001&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001001&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

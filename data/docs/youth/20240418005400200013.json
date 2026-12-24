@@ -1,0 +1,66 @@
+{
+  "id": "youth_policy:20240418005400200013",
+  "source_api": "youth_policy",
+  "source_id": "20240418005400200013",
+  "duplicate_group_id": null,
+  "title": "미취업 청년 어학 및 자격증 응시료 지원(성북구)",
+  "provider_name": "서울특별시 성북구",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11290",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013003\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "서울특별시 성북구 청년 기본 조례에 의거, 청년들의 능력개발과 구직활동 촉진을 위해 「2026 미취업 청년 자격증 응시료 지원사업」대상자 지원 사업",
+  "support_content": "2026.1.1. 이후 응시한 국가공인자격증 및 어학시험 응시료(1인당 10만원 한도 실비지원)",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "성북구청 홈페이지 온라인 신청",
+  "required_documents": "미취업 청년 응시료 지원 신청페이지 참조",
+  "application_url": "https://www.sb.go.kr/yeyak/contents.do?key=6602",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20240418005400200013",
+  "last_updated": "2026-03-10 10:40:36",
+  "collected_at": "2026-12-24T10:38:06.948552+09:00",
+  "raw_payload": "{\"plcyNo\": \"20240418005400200013\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"002\", \"bscPlanAsmtNo\": \"004\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042013\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"미취업 청년 어학 및 자격증 응시료 지원(성북구)\", \"plcyKywdNm\": \"교육지원\", \"plcyExplnCn\": \"서울특별시 성북구 청년 기본 조례에 의거, 청년들의 능력개발과 구직활동 촉진을 위해 「2026 미취업 청년 자격증 응시료 지원사업」대상자 지원 사업\", \"lclsfNm\": \"일자리,일자리\", \"mclsfNm\": \"취업,창업\", \"plcySprtCn\": \"2026.1.1. 이후 응시한 국가공인자격증 및 어학시험 응시료(1인당 10만원 한도 실비지원)\", \"sprvsnInstCd\": \"3070000\", \"sprvsnInstCdNm\": \"서울특별시 성북구\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"3070000\", \"operInstCdNm\": \"서울특별시 성북구\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057002\", \"bizPrdSeCd\": \"0056002\", \"bizPrdBgngYmd\": \"        \", \"bizPrdEndYmd\": \"        \", \"bizPrdEtcCn\": \"예산 소진시까지\", \"plcyAplyMthdCn\": \"성북구청 홈페이지 온라인 신청\", \"srngMthdCn\": \"신청서 및 제출서류 심사 후 선정\\n\", \"aplyUrlAddr\": \"https://www.sb.go.kr/yeyak/contents.do?key=6602\", \"sbmsnDcmntCn\": \"미취업 청년 응시료 지원 신청페이지 참조\", \"etcMttrCn\": \"문의:  02-2241-3996\", \"refUrlAddr1\": \"https://www.sb.go.kr/yeyak/contents.do?key=6602\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"\", \"sprtArvlSeqYn\": \"Y\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"\", \"earnMaxAmt\": \"\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"취업청년, 타지자체 청년\", \"inqCnt\": \"2343\", \"rgtrInstCd\": \"3070000\", \"rgtrInstCdNm\": \"서울특별시 성북구\", \"rgtrUpInstCd\": \"6110000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11290\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013003\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2024-04-18 13:09:46\", \"lastMdfcnDt\": \"2026-03-10 10:40:36\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "서울특별시 성북구 청년 기본 조례에 의거, 청년들의 능력개발과 구직활동 촉진을 위해 「2026 미취업 청년 자격증 응시료 지원사업」대상자 지원 사업",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20240418005400200013"
+    },
+    {
+      "section": "지원 내용",
+      "text": "2026.1.1. 이후 응시한 국가공인자격증 및 어학시험 응시료(1인당 10만원 한도 실비지원)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20240418005400200013"
+    },
+    {
+      "section": "참여 제한",
+      "text": "취업청년, 타지자체 청년",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20240418005400200013"
+    },
+    {
+      "section": "신청 방법",
+      "text": "성북구청 홈페이지 온라인 신청",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20240418005400200013"
+    },
+    {
+      "section": "제출 서류",
+      "text": "미취업 청년 응시료 지원 신청페이지 참조",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20240418005400200013"
+    },
+    {
+      "section": "기타 안내",
+      "text": "문의:  02-2241-3996",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20240418005400200013"
+    }
+  ],
+  "lookup": []
+}

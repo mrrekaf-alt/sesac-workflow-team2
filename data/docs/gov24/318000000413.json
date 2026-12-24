@@ -1,0 +1,66 @@
+{
+  "id": "gov24_benefit:318000000413",
+  "source_api": "gov24_benefit",
+  "source_id": "318000000413",
+  "duplicate_group_id": null,
+  "title": "청년 국가자격시험 응시료 지원",
+  "provider_name": "서울특별시 영등포구",
+  "region": "서울특별시",
+  "district": "영등포구",
+  "region_code": null,
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": "근로이력: 신청일 현재 미취업자 및 사업자등록사실이 없는 자(사업자등록사실이 있는 경우 휴업중인 자)",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "연령: 19~39세 청년\n거주기간: 신청일 기준 1개월 이상 영등포구에 주민등록을 두고 있는 자\n근로이력: 신청일 현재 미취업자 및 사업자등록사실이 없는 자(사업자등록사실이 있는 경우 휴업중인 자)\n시험종류: 당해연도 실시한 어학, 한국사, 국가공인자격시험(국가기술, 국가전문, 국가공인민간) 등",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "영등포구 거주 미취업 청년에 대한 국가자격시험 응시료 실비 지원",
+  "support_content": "청년 국가자격시험 응시료 지원\n- 영등포구 거주 청년\n- 미취업 청년 및 사업자등록 사실이 없는 자 (사업자등록사실이 있는 경우 휴업중인 자)\n- 응시한 시험에 대한 응시료 실비 지원",
+  "application_period_raw": "상시신청",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "온라인 신청: 영등포구청 홈페이지 - 국가자격응시료",
+  "required_documents": "개인정보 수집·이용·제공 및 고유식별정보 처리에 관한 동의서 및 행정정보 공동이용 사전동의서\n주민등록표 초본\n건강보험자격득실확인서\n사실증명(사업자등록사실여부)\n응시 사실 확인 증빙\n응시료 결제 영수증\n통장 사본",
+  "application_url": "https://www.ydp.go.kr/www/contents.do?key=5998",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167716&bnefType=all&svcId=318000000413",
+  "last_updated": "2026-11-02",
+  "collected_at": "2026-12-23T10:16:54.206637+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20251124162103\", \"부서명\": \"청년정책과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167716&bnefType=all&svcId=318000000413\", \"서비스ID\": \"318000000413\", \"서비스명\": \"청년 국가자격시험 응시료 지원\", \"서비스목적요약\": \"영등포구 거주 미취업 청년에 대한 국가자격시험 응시료 실비 지원\", \"서비스분야\": \"고용·창업\", \"선정기준\": null, \"소관기관명\": \"서울특별시 영등포구\", \"소관기관유형\": \"시군구\", \"소관기관코드\": \"3180000\", \"수정일시\": \"20261102154542\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청\", \"전화문의\": \"청년정책과/02-2670-1666\", \"접수기관\": null, \"조회수\": 707, \"지원내용\": \"청년 국가자격시험 응시료 지원\\r\\n - 영등포구 거주 청년\\r\\n - 미취업 청년 및 사업자등록 사실이 없는 자 (사업자등록사실이 있는 경우 휴업중인 자)\\r\\n - 응시한 시험에 대한 응시료 실비 지원\", \"지원대상\": \"연령: 19~39세 청년\\r\\n거주기간: 신청일 기준 1개월 이상 영등포구에 주민등록을 두고 있는 자\\r\\n근로이력: 신청일 현재 미취업자 및 사업자등록사실이 없는 자(사업자등록사실이 있는 경우 휴업중인 자)\\r\\n시험종류: 당해연도 실시한 어학, 한국사, 국가공인자격시험(국가기술, 국가전문, 국가공인민간) 등\", \"지원유형\": \"현금\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"개인정보 수집·이용·제공 및 고유식별정보 처리에 관한 동의서 및 행정정보 공동이용 사전동의서\\r\\n주민등록표 초본\\r\\n건강보험자격득실확인서\\r\\n사실증명(사업자등록사실여부)\\r\\n응시 사실 확인 증빙\\r\\n응시료 결제 영수증\\r\\n통장 사본\", \"문의처\": \"청년정책과/02-2670-1666\", \"법령\": null, \"본인확인필요구비서류\": \"행정정보 공동이용 동의 시 주민등록표 초본 및 건강보험자격득실확인서\", \"서비스ID\": \"318000000413\", \"서비스명\": \"청년 국가자격시험 응시료 지원\", \"서비스목적\": null, \"선정기준\": null, \"소관기관명\": \"서울특별시 영등포구\", \"수정일시\": \"2026-11-02\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"온라인 신청: 영등포구청 홈페이지 - 국가자격응시료\", \"온라인신청사이트URL\": \"https://www.ydp.go.kr/www/contents.do?key=5998\", \"자치법규\": \"서울특별시 영등포구 청년 자격증 시험 응시 지원 조례\", \"접수기관명\": null, \"지원내용\": \"청년 국가자격시험 응시료 지원\\r\\n - 영등포구 거주 청년\\r\\n - 미취업 청년 및 사업자등록 사실이 없는 자 (사업자등록사실이 있는 경우 휴업중인 자)\\r\\n - 응시한 시험에 대한 응시료 실비 지원\", \"지원대상\": \"연령: 19~39세 청년\\r\\n거주기간: 신청일 기준 1개월 이상 영등포구에 주민등록을 두고 있는 자\\r\\n근로이력: 신청일 현재 미취업자 및 사업자등록사실이 없는 자(사업자등록사실이 있는 경우 휴업중인 자)\\r\\n시험종류: 당해연도 실시한 어학, 한국사, 국가공인자격시험(국가기술, 국가전문, 국가공인민간) 등\", \"지원유형\": \"현금\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "지원 대상",
+      "text": "연령: 19~39세 청년\n거주기간: 신청일 기준 1개월 이상 영등포구에 주민등록을 두고 있는 자\n근로이력: 신청일 현재 미취업자 및 사업자등록사실이 없는 자(사업자등록사실이 있는 경우 휴업중인 자)\n시험종류: 당해연도 실시한 어학, 한국사, 국가공인자격시험(국가기술, 국가전문, 국가공인민간) 등",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167716&bnefType=all&svcId=318000000413"
+    },
+    {
+      "section": "지원 내용",
+      "text": "청년 국가자격시험 응시료 지원\n- 영등포구 거주 청년\n- 미취업 청년 및 사업자등록 사실이 없는 자 (사업자등록사실이 있는 경우 휴업중인 자)\n- 응시한 시험에 대한 응시료 실비 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167716&bnefType=all&svcId=318000000413"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167716&bnefType=all&svcId=318000000413"
+    },
+    {
+      "section": "신청 방법",
+      "text": "온라인 신청: 영등포구청 홈페이지 - 국가자격응시료",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167716&bnefType=all&svcId=318000000413"
+    },
+    {
+      "section": "제출 서류",
+      "text": "개인정보 수집·이용·제공 및 고유식별정보 처리에 관한 동의서 및 행정정보 공동이용 사전동의서\n주민등록표 초본\n건강보험자격득실확인서\n사실증명(사업자등록사실여부)\n응시 사실 확인 증빙\n응시료 결제 영수증\n통장 사본",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167716&bnefType=all&svcId=318000000413"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 영등포구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167716&bnefType=all&svcId=318000000413"
+    }
+  ],
+  "lookup": []
+}

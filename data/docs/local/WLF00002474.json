@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00002474",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002474",
+  "duplicate_group_id": null,
+  "title": "장애인활동지원 구비추가지원사업",
+  "provider_name": "서울특별시 서초구 주민생활국 사회복지과",
+  "region": "서울특별시",
+  "district": "서초구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "1.장애인활동지원 국고보조 대상자로 19세 이상 65세 미만의 장애정도가 심한 발달(지적 및 자폐성)장애인 ※ 학생, 직장인, 주간보호시설 이용자 제외2.희귀질환관리법 제2조에 따른 희귀질환자이면서 기능제한(X1) 점수 426점 이상인 독거 장애인 ※ 서울시 추가지원사업(월 350시간) 대상자 제외",
+  "selection_criteria": "1.장애인활동지원 국고보조 대상자로 19세 이상 65세 미만의 장애정도가 심한 발달(지적 및 자폐성)장애인 ※ 학생, 직장인, 주간보호시설 이용자 제외2.희귀질환관리법 제2조에 따른 희귀질환자이면서 기능제한(X1) 점수 426점 이상인 독거 장애인 ※ 서울시 추가지원사업(월 350시간) 대상자 제외",
+  "condition_codes_json": null,
+  "description": "활동지원급여를 추가지원하여 중증장애인의 자립을 지원하고 돌봄가족의 부담을 감소",
+  "support_content": "매월 활동지원급여 지원- 성인 발달장애인 : 30시간- 최중증(와상‧사지마비, 희귀난치) 독거 장애인 : 50~200시간",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "1.신청방법 : 관할 동주민센터에 신청2.서비스 이용 : 활동지원 국고보조 및 시비추가 소진 후 사용",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002474&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260819",
+  "collected_at": "2026-12-24T10:37:23.483217+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002474</servId><servNm>장애인활동지원 구비추가지원사업</servNm><enfcBgngYmd>20170101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 서초구 주민생활국 사회복지과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>서초구</sggNm><servDgst>활동지원급여를 추가지원하여 중증장애인의 자립을 지원하고 돌봄가족의 부담을 감소</servDgst><lifeNmArray>청년, 중장년</lifeNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>전자바우처(바우처)</srvPvsnNm><aplyMtdNm>방문</aplyMtdNm><sprtTrgtCn>1.장애인활동지원 국고보조 대상자로 19세 이상 65세 미만의 장애정도가 심한 발달(지적 및 자폐성)장애인 ※ 학생, 직장인, 주간보호시설 이용자 제외2.희귀질환관리법 제2조에 따른 희귀질환자이면서 기능제한(X1) 점수 426점 이상인 독거 장애인 ※ 서울시 추가지원사업(월 350시간) 대상자 제외</sprtTrgtCn><slctCritCn>1.장애인활동지원 국고보조 대상자로 19세 이상 65세 미만의 장애정도가 심한 발달(지적 및 자폐성)장애인 ※ 학생, 직장인, 주간보호시설 이용자 제외2.희귀질환관리법 제2조에 따른 희귀질환자이면서 기능제한(X1) 점수 426점 이상인 독거 장애인 ※ 서울시 추가지원사업(월 350시간) 대상자 제외</slctCritCn><alwServCn>매월 활동지원급여 지원- 성인 발달장애인 : 30시간- 최중증(와상‧사지마비, 희귀난치) 독거 장애인 : 50~200시간</alwServCn><aplyMtdCn>1.신청방법 : 관할 동주민센터에 신청2.서비스 이용 : 활동지원 국고보조 및 시비추가 소진 후 사용</aplyMtdCn><inqNum>5706</inqNum><lastModYmd>20260819</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2155-6653</wlfareInfoReldCn><wlfareInfoReldNm>서초구청 사회복지과 장애인정책팀</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 서초구 중증장애인 자립생활 지원 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=3337GOWF15GOWF153337&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>2019년 중증장애인 활동지원 구비지원사업 추진 계획.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "활동지원급여를 추가지원하여 중증장애인의 자립을 지원하고 돌봄가족의 부담을 감소",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002474&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "1.장애인활동지원 국고보조 대상자로 19세 이상 65세 미만의 장애정도가 심한 발달(지적 및 자폐성)장애인 ※ 학생, 직장인, 주간보호시설 이용자 제외2.희귀질환관리법 제2조에 따른 희귀질환자이면서 기능제한(X1) 점수 426점 이상인 독거 장애인 ※ 서울시 추가지원사업(월 350시간) 대상자 제외",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002474&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "1.장애인활동지원 국고보조 대상자로 19세 이상 65세 미만의 장애정도가 심한 발달(지적 및 자폐성)장애인 ※ 학생, 직장인, 주간보호시설 이용자 제외2.희귀질환관리법 제2조에 따른 희귀질환자이면서 기능제한(X1) 점수 426점 이상인 독거 장애인 ※ 서울시 추가지원사업(월 350시간) 대상자 제외",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002474&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "매월 활동지원급여 지원- 성인 발달장애인 : 30시간- 최중증(와상‧사지마비, 희귀난치) 독거 장애인 : 50~200시간",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002474&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "1.신청방법 : 관할 동주민센터에 신청2.서비스 이용 : 활동지원 국고보조 및 시비추가 소진 후 사용",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002474&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 서초구 주민생활국 사회복지과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002474&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002474&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}
