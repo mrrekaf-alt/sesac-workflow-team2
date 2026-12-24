@@ -1,0 +1,76 @@
+{
+  "id": "gov24_benefit:508000000565",
+  "source_api": "gov24_benefit",
+  "source_id": "508000000565",
+  "duplicate_group_id": null,
+  "title": "자립준비청년(보호종료아동) 자립수당 지급",
+  "provider_name": "보건복지부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "○ 아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로서, 다음 사항 중 어느 하나에 해당하는 경우\n- 만 18세 이후 만기 또는 연장 보호종료된 자로서 보호종료 5년 이내인 자(단, '18.8월 이후 보호종료된 자)\n- 만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 때로부터 5년 이내인 자 (단, 아동복지법 시행(’24.2.9.)이후 만 18세가 된 자부터 적용)\n※ 지원 불가: ① 보호 조기종료 후 원가정으로 복귀한 경우, ② 자립수당 신청 시 타 법령에 따라 자립수당 등을 지원받고 있는 경우",
+  "selection_criteria": "지원대상과 동일",
+  "condition_codes_json": null,
+  "description": "보호종료아동에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 안정적인 사회정착 및 복지향상을 통해 성공적 자립에 기여",
+  "support_content": "매월 50만원의 자립수당 지원",
+  "application_period_raw": "상시신청",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "주민등록상 읍면동 행정복지센터 방문 신청\n복지로 온라인 신청",
+  "required_documents": "신분증, 신청서, 통장사본(압류방지통장일 경우), 대리인 신분증(대리신청시) 등 관련서류, 사이버강의 이수증",
+  "application_url": "https://www.bokjiro.go.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999138&bnefType=all&svcId=508000000565",
+  "last_updated": "2026-11-11",
+  "collected_at": "2026-12-23T10:16:54.896947+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20201217142613\", \"부서명\": \"청년정책팀\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999138&bnefType=all&svcId=508000000565\", \"서비스ID\": \"508000000565\", \"서비스명\": \"자립준비청년(보호종료아동) 자립수당 지급\", \"서비스목적요약\": \"보호가 종료된 아동을 대상으로 본인 명의 계좌로 매월 50만원의 자립수당을 지원\", \"서비스분야\": \"주거·자립\", \"선정기준\": \"지원대상과 동일\", \"소관기관명\": \"보건복지부\", \"소관기관유형\": \"중앙행정기관\", \"소관기관코드\": \"1352000\", \"수정일시\": \"20261111161750\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청||방문신청\", \"전화문의\": \"보건복지상담센터/129\", \"접수기관\": \"주민센터\", \"조회수\": 4197, \"지원내용\": \"매월 50만원의 자립수당 지원\", \"지원대상\": \"○ 아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로서, 다음 사항 중 어느 하나에 해당하는 경우\\r\\n- 만 18세 이후 만기 또는 연장 보호종료된 자로서 보호종료 5년 이내인 자(단, '18.8월 이후 보호종료된 자)\\r\\n- 만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 때로부터 5년 이내인 자 (단, 아동복지법 시행(’24.2.9.)이후 만 18세가 된 자부터 적용)\\r\\n\\r\\n※ 지원 불가: ① 보호 조기종료 후 원가정으로 복귀한 경우, ② 자립수당 신청 시 타 법령에 따라 자립수당 등을 지원받고 있는 경우\", \"지원유형\": \"현금\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"신분증, 신청서, 통장사본(압류방지통장일 경우), 대리인 신분증(대리신청시) 등 관련서류, 사이버강의 이수증\", \"문의처\": \"보건복지상담센터/129\", \"법령\": \"아동복지법(제38조, 제1항)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"508000000565\", \"서비스명\": \"자립준비청년(보호종료아동) 자립수당 지급\", \"서비스목적\": \"보호종료아동에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 안정적인 사회정착 및 복지향상을 통해 성공적 자립에 기여\", \"선정기준\": \"지원대상과 동일\", \"소관기관명\": \"보건복지부\", \"수정일시\": \"2026-11-11\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"주민등록상 읍면동 행정복지센터 방문 신청\\r\\n복지로 온라인 신청\", \"온라인신청사이트URL\": \"https://www.bokjiro.go.kr\", \"자치법규\": null, \"접수기관명\": \"주민센터\", \"지원내용\": \"매월 50만원의 자립수당 지원\", \"지원대상\": \"○ 아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로서, 다음 사항 중 어느 하나에 해당하는 경우\\r\\n- 만 18세 이후 만기 또는 연장 보호종료된 자로서 보호종료 5년 이내인 자(단, '18.8월 이후 보호종료된 자)\\r\\n- 만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 때로부터 5년 이내인 자 (단, 아동복지법 시행(’24.2.9.)이후 만 18세가 된 자부터 적용)\\r\\n\\r\\n※ 지원 불가: ① 보호 조기종료 후 원가정으로 복귀한 경우, ② 자립수당 신청 시 타 법령에 따라 자립수당 등을 지원받고 있는 경우\", \"지원유형\": \"현금\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "보호종료아동에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 안정적인 사회정착 및 복지향상을 통해 성공적 자립에 기여",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999138&bnefType=all&svcId=508000000565"
+    },
+    {
+      "section": "지원 대상",
+      "text": "○ 아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로서, 다음 사항 중 어느 하나에 해당하는 경우\n- 만 18세 이후 만기 또는 연장 보호종료된 자로서 보호종료 5년 이내인 자(단, '18.8월 이후 보호종료된 자)\n- 만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 때로부터 5년 이내인 자 (단, 아동복지법 시행(’24.2.9.)이후 만 18세가 된 자부터 적용)\n※ 지원 불가: ① 보호 조기종료 후 원가정으로 복귀한 경우, ② 자립수당 신청 시 타 법령에 따라 자립수당 등을 지원받고 있는 경우",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999138&bnefType=all&svcId=508000000565"
+    },
+    {
+      "section": "선정 기준",
+      "text": "지원대상과 동일",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999138&bnefType=all&svcId=508000000565"
+    },
+    {
+      "section": "지원 내용",
+      "text": "매월 50만원의 자립수당 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999138&bnefType=all&svcId=508000000565"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999138&bnefType=all&svcId=508000000565"
+    },
+    {
+      "section": "신청 방법",
+      "text": "주민등록상 읍면동 행정복지센터 방문 신청\n복지로 온라인 신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999138&bnefType=all&svcId=508000000565"
+    },
+    {
+      "section": "제출 서류",
+      "text": "신분증, 신청서, 통장사본(압류방지통장일 경우), 대리인 신분증(대리신청시) 등 관련서류, 사이버강의 이수증",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999138&bnefType=all&svcId=508000000565"
+    },
+    {
+      "section": "담당 기관",
+      "text": "보건복지부",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999138&bnefType=all&svcId=508000000565"
+    }
+  ],
+  "lookup": []
+}

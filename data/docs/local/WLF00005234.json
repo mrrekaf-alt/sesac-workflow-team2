@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00005234",
+  "source_api": "bokji_local",
+  "source_id": "WLF00005234",
+  "duplicate_group_id": null,
+  "title": "성동구 청년 등 탈모 치료 지원",
+  "provider_name": "서울특별시 성동구 복지국 아동청년과",
+  "region": "서울특별시",
+  "district": "성동구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "* 성동구에 주민등록을 두고 3개월 이상 거주하고 있고, 탈모증을 앓고 있는 39세 이하 성동구민（2026년 기준 1987. 1. 1. 生 이후）",
+  "selection_criteria": "* 성동구에 주민등록을 두고 3개월 이상 계속 거주 중인 39세 이하 성동구민（2026년 기준 1987. 1. 1. 生 이후）* 탈모증 진단을 받고, 경구용 치료약을 복용하고 있는자.",
+  "condition_codes_json": null,
+  "description": "청년 등의 탈모로 인한 정신적·육제적 고통을 해소하고 자신감 넘치는 일상생활을 영위할 수 있도록 탈모 치료 지원",
+  "support_content": "* 본인 탈모 치료약 구매비 지원, 1인당 연간 20만원 한도(약제비 구매금액의 80% 지원)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "* 성동구청 홈페이지 온라인 접수(구비서류 첨부)* 아동청년과에서 온라인 접수자 확인, 지원대상자 선정 및 통보, 지원금 계좌이체",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005234&wlfareInfoReldBztpCd=02",
+  "last_updated": "20261110",
+  "collected_at": "2026-12-23T10:16:56.227736+09:00",
+  "raw_payload": "{\"list\": {\"aplyMtdNm\": \"인터넷\", \"bizChrDeptNm\": \"서울특별시 성동구 복지국 아동청년과\", \"ctpvNm\": \"서울특별시\", \"inqNum\": \"7456\", \"intrsThemaNmArray\": \"신체건강, 서민금융\", \"lastModYmd\": \"20261110\", \"lifeNmArray\": \"영유아, 아동, 청소년, 청년\", \"servDgst\": \"청년 등의 탈모로 인한 정신적·육제적 고통을 해소하고 자신감 넘치는 일상생활을 영위할 수 있도록 탈모 치료 지원\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005234&wlfareInfoReldBztpCd=02\", \"servId\": \"WLF00005234\", \"servNm\": \"성동구 청년 등 탈모 치료 지원\", \"sggNm\": \"성동구\", \"sprtCycNm\": \"월\", \"srvPvsnNm\": \"현금지급\"}, \"detail\": {\"resultCode\": \"0\", \"resultMessage\": \"SUCCESS\", \"servId\": \"WLF00005234\", \"servNm\": \"성동구 청년 등 탈모 치료 지원\", \"enfcBgngYmd\": \"20230101\", \"enfcEndYmd\": \"99991231\", \"bizChrDeptNm\": \"서울특별시 성동구 복지국 아동청년과\", \"ctpvNm\": \"서울특별시\", \"sggNm\": \"성동구\", \"servDgst\": \"청년 등의 탈모로 인한 정신적·육제적 고통을 해소하고 자신감 넘치는 일상생활을 영위할 수 있도록 탈모 치료 지원\", \"lifeNmArray\": \"영유아, 아동, 청소년, 청년\", \"intrsThemaNmArray\": \"신체건강, 서민금융\", \"sprtCycNm\": \"월\", \"srvPvsnNm\": \"현금지급\", \"aplyMtdNm\": \"인터넷\", \"sprtTrgtCn\": \"* 성동구에 주민등록을 두고 3개월 이상 거주하고 있고, 탈모증을 앓고 있는 39세 이하 성동구민（2026년 기준 1987. 1. 1. 生 이후）\", \"slctCritCn\": \"* 성동구에 주민등록을 두고 3개월 이상 계속 거주 중인 39세 이하 성동구민（2026년 기준 1987. 1. 1. 生 이후）* 탈모증 진단을 받고, 경구용 치료약을 복용하고 있는자.\", \"alwServCn\": \"* 본인 탈모 치료약 구매비 지원, 1인당 연간 20만원 한도(약제비 구매금액의 80% 지원)\", \"aplyMtdCn\": \"* 성동구청 홈페이지 온라인 접수(구비서류 첨부)* 아동청년과에서 온라인 접수자  확인, 지원대상자 선정 및 통보, 지원금 계좌이체\", \"inqNum\": \"7456\", \"lastModYmd\": \"20261110\", \"inqplCtadrList\": [{\"wlfareInfoDtlCd\": \"010\", \"wlfareInfoReldCn\": \"02-2286-5483\", \"wlfareInfoReldNm\": \"성동구 아동청년과\"}], \"baslawList\": [{\"wlfareInfoDtlCd\": \"030\", \"wlfareInfoReldNm\": \"서울특별시 성동구 청년 등 탈모 치료 지원 조례\"}], \"basfrmList\": [{\"wlfareInfoDtlCd\": \"040\", \"wlfareInfoReldCn\": \"https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20230608UUWBM1317090038286106&atcflSn=1\", \"wlfareInfoReldNm\": \"성동구 청년 등 탈모 치료 지원 조례.pdf\"}]}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년 등의 탈모로 인한 정신적·육제적 고통을 해소하고 자신감 넘치는 일상생활을 영위할 수 있도록 탈모 치료 지원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005234&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "* 성동구에 주민등록을 두고 3개월 이상 거주하고 있고, 탈모증을 앓고 있는 39세 이하 성동구민（2026년 기준 1987. 1. 1. 生 이후）",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005234&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "* 성동구에 주민등록을 두고 3개월 이상 계속 거주 중인 39세 이하 성동구민（2026년 기준 1987. 1. 1. 生 이후）* 탈모증 진단을 받고, 경구용 치료약을 복용하고 있는자.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005234&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "* 본인 탈모 치료약 구매비 지원, 1인당 연간 20만원 한도(약제비 구매금액의 80% 지원)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005234&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "* 성동구청 홈페이지 온라인 접수(구비서류 첨부)* 아동청년과에서 온라인 접수자 확인, 지원대상자 선정 및 통보, 지원금 계좌이체",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005234&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 성동구 복지국 아동청년과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005234&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005234&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}
