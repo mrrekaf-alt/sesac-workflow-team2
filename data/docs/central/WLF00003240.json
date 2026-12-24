@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00003240",
+  "source_api": "bokji_central",
+  "source_id": "WLF00003240",
+  "duplicate_group_id": null,
+  "title": "평생교육이용권 지원",
+  "provider_name": "교육부 평생학습정책과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "저소득층(기초생활수급자, 차상위계층), 지역별 특성화 대상자, 디지털 교육 수요자(30세이상), 노인(65세이상) 등 103,000명 대상\n만 19세 이상 등록 장애인(장애인복지법 제2조 근거) 중 12,000명 지원- 단, 신청규모가 예산 범위를 초과할 경우 신청 장애인 중 소득수준 고려 선정",
+  "housing_condition": null,
+  "target_condition": "저소득층(기초생활수급자, 차상위계층), 지역별 특성화 대상자, 디지털 교육 수요자(30세이상), 노인(65세이상) 등 103,000명 대상\n만 19세 이상 등록 장애인(장애인복지법 제2조 근거) 중 12,000명 지원- 단, 신청규모가 예산 범위를 초과할 경우 신청 장애인 중 소득수준 고려 선정",
+  "selection_criteria": "평생교육바우처 이용자 선정을 위한 신청자격은 다음과 같습니다.\n기초생계급여수급자\n기초의료급여수급자\n기초주거급여수급자\n기초교육급여수급자\n한부모가족보호대상자\n차상위장애연금 대상자\n차상위장애수당 대상자\n차상위자활대상자\n차상위본인부담경감대상자\n차상위계층대상자\n광역지자체별 특성화대상자 30세 이상 디지털 교육 수요자 65세 이상 노인\n등록장애인(만19세이상)",
+  "condition_codes_json": "{\"lifeArray\": \"청년, 중장년, 노년\", \"trgterIndvdlArray\": \"저소득, 한부모·조손\", \"intrsThemaArray\": \"교육\"}",
+  "description": "사회적 취약계층(저소득층, 장애인)을 대상으로 바우처를 제공하여 실질적인 평생교육 기회를 제공합니다.",
+  "support_content": "1인당 연간 35만원 이내 평생교육 바우처를 제공합니다.\n평생교육 바우처는 평생교육강좌 수강료 및 수강에 필요한 교재비에 사용 가능합니다.\n평생교육바우처 사용기관은 다음과 같습니다.\n- 학점취득교육(학점은행제 등)\n- 지자체평생학습관, 대학 부설 평생교육원\n- 평생교육 바우처 사용기관으로 등록된 시설\n바우처 사용방법 및 사용기관 정보는 ‘평생교육 바우처(www.lllcard.kr)’ 홈페이지를 통해 확인 가능합니다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 17개 광역지자체에서 ‘서비스 신청’\n담당 시/군/구청 또는 국가평생교육진흥원, 광역지자체에서 조사 및 심사\n담당 시/군/구청 또는 국가평생교육진흥원, 광역지자체에서 보장 결정\n이의가 있을 경우, 담당 시/군/구청 또는 국가평생교육진흥원, 광역지자체에 이의 신청 접수\n담당 시/군/구청 또는 국가평생교육진흥원, 광역지자체에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 국가평생교육진흥원, 광역자치단체에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003240&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:22.920543+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00003240</servId><servNm>평생교육이용권 지원</servNm><jurMnofNm>교육부 평생학습정책과</jurMnofNm><tgtrDtlCn>저소득층(기초생활수급자, 차상위계층), 지역별 특성화 대상자, 디지털 교육 수요자(30세이상), 노인(65세이상) 등 103,000명 대상&#13;만 19세 이상 등록 장애인(장애인복지법 제2조 근거) 중 12,000명 지원- 단, 신청규모가 예산 범위를 초과할 경우 신청 장애인 중 소득수준 고려 선정 &#13;</tgtrDtlCn><slctCritCn>평생교육바우처 이용자 선정을 위한 신청자격은 다음과 같습니다.&#13;기초생계급여수급자&#13;기초의료급여수급자&#13;기초주거급여수급자&#13;기초교육급여수급자&#13;한부모가족보호대상자&#13;차상위장애연금 대상자&#13;차상위장애수당 대상자&#13;차상위자활대상자&#13;차상위본인부담경감대상자&#13;차상위계층대상자&#13;광역지자체별 특성화대상자 30세 이상 디지털 교육 수요자 65세 이상 노인&#13;등록장애인(만19세이상)&#13;</slctCritCn><alwServCn>1인당 연간 35만원 이내 평생교육 바우처를 제공합니다.&#13;평생교육 바우처는 평생교육강좌 수강료 및 수강에 필요한 교재비에 사용 가능합니다.&#13;평생교육바우처 사용기관은 다음과 같습니다.&#13;- 학점취득교육(학점은행제 등)&#13;- 지자체평생학습관, 대학 부설 평생교육원&#13;- 평생교육 바우처 사용기관으로 등록된 시설&#13;바우처 사용방법 및 사용기관 정보는 &amp;lsquo;평생교육 바우처(www.lllcard.kr)&amp;rsquo; 홈페이지를 통해 확인 가능합니다.&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1600-3005</rprsCtadr><wlfareInfoOutlCn>사회적 취약계층(저소득층, 장애인)을 대상으로 바우처를 제공하여 실질적인 평생교육 기회를 제공합니다.</wlfareInfoOutlCn><sprtCycNm>년</sprtCycNm><srvPvsnNm>전자바우처(바우처)</srvPvsnNm><lifeArray>청년, 중장년, 노년</lifeArray><trgterIndvdlArray>저소득, 한부모·조손</trgterIndvdlArray><intrsThemaArray>교육</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 17개 광역지자체에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 국가평생교육진흥원, 광역지자체에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 국가평생교육진흥원, 광역지자체에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>이의가 있을 경우, 담당 시/군/구청 또는 국가평생교육진흥원, 광역지자체에 이의 신청 접수</servSeDetailLink><servSeDetailNm>이의신청접수기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 국가평생교육진흥원, 광역지자체에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 국가평생교육진흥원, 광역자치단체에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1600-3005</servSeDetailLink><servSeDetailNm>평생교육 바우처 콜센터</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>http://www.lllcard.kr</servSeDetailLink><servSeDetailNm>평생교육 바우처</servSeDetailNm></inqplHmpgReldList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>https://plus.gov.kr</servSeDetailLink><servSeDetailNm>정부24+</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20250221UUWBM1745390125014212&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>평생교육이용권 운영 규정(교육부고시)(제2021-34호)(20211209).hwp</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>장애인복지법</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>평생교육법</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>평생교육법 시행령</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "사회적 취약계층(저소득층, 장애인)을 대상으로 바우처를 제공하여 실질적인 평생교육 기회를 제공합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003240&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "저소득층(기초생활수급자, 차상위계층), 지역별 특성화 대상자, 디지털 교육 수요자(30세이상), 노인(65세이상) 등 103,000명 대상\n만 19세 이상 등록 장애인(장애인복지법 제2조 근거) 중 12,000명 지원- 단, 신청규모가 예산 범위를 초과할 경우 신청 장애인 중 소득수준 고려 선정",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003240&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "평생교육바우처 이용자 선정을 위한 신청자격은 다음과 같습니다.\n기초생계급여수급자\n기초의료급여수급자\n기초주거급여수급자\n기초교육급여수급자\n한부모가족보호대상자\n차상위장애연금 대상자\n차상위장애수당 대상자\n차상위자활대상자\n차상위본인부담경감대상자\n차상위계층대상자\n광역지자체별 특성화대상자 30세 이상 디지털 교육 수요자 65세 이상 노인\n등록장애인(만19세이상)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003240&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "1인당 연간 35만원 이내 평생교육 바우처를 제공합니다.\n평생교육 바우처는 평생교육강좌 수강료 및 수강에 필요한 교재비에 사용 가능합니다.\n평생교육바우처 사용기관은 다음과 같습니다.\n- 학점취득교육(학점은행제 등)\n- 지자체평생학습관, 대학 부설 평생교육원\n- 평생교육 바우처 사용기관으로 등록된 시설\n바우처 사용방법 및 사용기관 정보는 ‘평생교육 바우처(www.lllcard.kr)’ 홈페이지를 통해 확인 가능합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003240&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 17개 광역지자체에서 ‘서비스 신청’\n담당 시/군/구청 또는 국가평생교육진흥원, 광역지자체에서 조사 및 심사\n담당 시/군/구청 또는 국가평생교육진흥원, 광역지자체에서 보장 결정\n이의가 있을 경우, 담당 시/군/구청 또는 국가평생교육진흥원, 광역지자체에 이의 신청 접수\n담당 시/군/구청 또는 국가평생교육진흥원, 광역지자체에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 국가평생교육진흥원, 광역자치단체에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003240&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "교육부 평생학습정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003240&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

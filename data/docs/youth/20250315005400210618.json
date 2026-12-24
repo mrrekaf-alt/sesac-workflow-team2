@@ -1,0 +1,51 @@
+{
+  "id": "youth_policy:20250315005400210618",
+  "source_api": "youth_policy",
+  "source_id": "20250315005400210618",
+  "duplicate_group_id": null,
+  "title": "미래 청년 일자리 사업",
+  "provider_name": "청년정책담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013003\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "ㅇ 미래 변화를 주도할 신산업 분야 청년일자리 발굴 및 제공\nㅇ 기업맞춤형 직무교육과 일경험 병행을 통해 기업-청년 미스매치 완화",
+  "support_content": "ㅇ (사업 근거)\n   - 청년기본법 제17조(청년 고용촉진 및 일자리 질 향상)\n   - 청년고용촉진특별법 제1조(목적) · 제3조(국가 및 지방자치단체 등의 책무)\n   - 서울시청년기본조례 제11조(청년의 능력개발 및 교육지원 등) · 제12조(청년의 고용확대 등)\n   - 서울시일자리정책기본조례 제5조(일자리 창출 사업) · 제6조(취업지원 사업)\n ㅇ (추진 경과)\n   - 서울청년시민회의 청년자율예산 정책 제안 : 20. 7.\n   - 서울청년시민회의 대시민투표 추진 : 20. 8.\n   - 청년 일자리 ‘1,000개의 꿈’ 사업 추진 : 21. 1. ~ 12.\n   - 미래 청년 일자리 사업 추진 : 22. 1. ~ \n    · 서울시-한국콘텐츠진흥원 업무협약 체결 : 22. 3.\n    · 서울시-한국사회적기업진흥원 업무협약 체결 : 23. 3.\n ㅇ (사업 기간) : ’22년 ~ (계속사업)\n ㅇ (사업 대상) : 서울 거주 미취업 청년(※대학 및 대학원 재학생 참여 제외)\n   - (연령 기준) : 만19~39세 \n   - (소득 기준) : 무관\n    · 취업취약계층(저소득층·장애인·국가유공자 등) 서류심사 가점을 통한 우대 지원\n ㅇ (사업 내용)  \n   - 최대 6개월 일자리 지원 + 역량강화 교육 지원\n ㅇ (사업비) : 8,953백만원 (지방비 8,953백만원)",
+  "application_period_raw": "20250301 ~ 20250731",
+  "application_start": "2025-03-01",
+  "application_end": "2025-07-31",
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250315005400210618",
+  "last_updated": "2025-03-27 15:49:29",
+  "collected_at": "2026-12-24T10:38:06.557867+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250315005400210618\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"001\", \"bscPlanAsmtNo\": \"001\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"미래 청년 일자리 사업\", \"plcyKywdNm\": \"인턴\", \"plcyExplnCn\": \"ㅇ 미래 변화를 주도할 신산업 분야 청년일자리 발굴 및 제공\\nㅇ 기업맞춤형 직무교육과 일경험 병행을 통해 기업-청년 미스매치 완화\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"취업\", \"plcySprtCn\": \"ㅇ (사업 근거)\\n   - 청년기본법 제17조(청년 고용촉진 및 일자리 질 향상)\\n   - 청년고용촉진특별법 제1조(목적) · 제3조(국가 및 지방자치단체 등의 책무)\\n   - 서울시청년기본조례 제11조(청년의 능력개발 및 교육지원 등) · 제12조(청년의 고용확대 등)\\n   - 서울시일자리정책기본조례 제5조(일자리 창출 사업) · 제6조(취업지원 사업)\\n ㅇ (추진 경과)\\n   - 서울청년시민회의 청년자율예산 정책 제안 : 20. 7.\\n   - 서울청년시민회의 대시민투표 추진 : 20. 8.\\n   - 청년 일자리 ‘1,000개의 꿈’ 사업 추진 : 21. 1. ~ 12.\\n   - 미래 청년 일자리 사업 추진 : 22. 1. ~ \\n    · 서울시-한국콘텐츠진흥원 업무협약 체결 : 22. 3.\\n    · 서울시-한국사회적기업진흥원 업무협약 체결 : 23. 3.\\n ㅇ (사업 기간) : ’22년 ~ (계속사업)\\n ㅇ (사업 대상) : 서울 거주 미취업 청년(※대학 및 대학원 재학생 참여 제외)\\n   - (연령 기준) : 만19~39세 \\n   - (소득 기준) : 무관\\n    · 취업취약계층(저소득층·장애인·국가유공자 등) 서류심사 가점을 통한 우대 지원\\n ㅇ (사업 내용)  \\n   - 최대 6개월 일자리 지원 + 역량강화 교육 지원\\n ㅇ (사업비) : 8,953백만원 (지방비 8,953백만원)\", \"sprvsnInstCd\": \"6114550\", \"sprvsnInstCdNm\": \"청년정책담당관\", \"sprvsnInstPicNm\": \"청년정책담당관 김강\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"500\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"562\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013003\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20250301 ~ 20250731\", \"frstRegDt\": \"2025-03-15 14:19:22\", \"lastMdfcnDt\": \"2025-03-27 15:49:29\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "ㅇ 미래 변화를 주도할 신산업 분야 청년일자리 발굴 및 제공\nㅇ 기업맞춤형 직무교육과 일경험 병행을 통해 기업-청년 미스매치 완화",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250315005400210618"
+    },
+    {
+      "section": "지원 내용",
+      "text": "ㅇ (사업 근거)\n   - 청년기본법 제17조(청년 고용촉진 및 일자리 질 향상)\n   - 청년고용촉진특별법 제1조(목적) · 제3조(국가 및 지방자치단체 등의 책무)\n   - 서울시청년기본조례 제11조(청년의 능력개발 및 교육지원 등) · 제12조(청년의 고용확대 등)\n   - 서울시일자리정책기본조례 제5조(일자리 창출 사업) · 제6조(취업지원 사업)\n ㅇ (추진 경과)\n   - 서울청년시민회의 청년자율예산 정책 제안 : 20. 7.\n   - 서울청년시민회의 대시민투표 추진 : 20. 8.\n   - 청년 일자리 ‘1,000개의 꿈’ 사업 추진 : 21. 1. ~ 12.\n   - 미래 청년 일자리 사업 추진 : 22. 1. ~ \n    · 서울시-한국콘텐츠진흥원 업무협약 체결 : 22. 3.\n    · 서울시-한국사회적기업진흥원 업무협약 체결 : 23. 3.\n ㅇ (사업 기간) : ’22년 ~ (계속사업)\n ㅇ (사업 대상) : 서울 거주 미취업 청년(※대학 및 대학원 재학생 참여 제외)\n   - (연령 기준) : 만19~39세 \n   - (소득 기준) : 무관\n    · 취업취약계층(저소득층·장애인·국가유공자 등) 서류심사 가점을 통한 우대 지원\n ㅇ (사업 내용)  \n   - 최대 6개월 일자리 지원 + 역량강화 교육 지원\n ㅇ (사업비) : 8,953백만원 (지방비 8,953백만원)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250315005400210618"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250301 ~ 20250731",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250315005400210618"
+    }
+  ],
+  "lookup": []
+}

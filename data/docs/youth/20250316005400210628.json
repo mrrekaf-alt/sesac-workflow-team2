@@ -1,0 +1,51 @@
+{
+  "id": "youth_policy:20250316005400210628",
+  "source_api": "youth_policy",
+  "source_id": "20250316005400210628",
+  "duplicate_group_id": null,
+  "title": "신혼부부 청년 임차보증금 지원사업",
+  "provider_name": "주택정책관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043002\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "신혼부부 · 청년의 주거안정을 위한 주거비 부담 완화",
+  "support_content": "ㅇ 추진근거\n   - 서울특별시 주거기본조례 제7조\n   - 서울특별시 출산 및 양육지원에 관한 조례 제4조\n   - 서울특별시 청년주거 기본 조례 제7조\n ㅇ 추진경과\n   - 2017.01.   청년 임차보증금 이자지원 사업 시행 \n   - 2018.05.   신혼부부 임차보증금 이자지원 사업 시행\n   - 2020.01.   1차 금융지원 확대(소득기준, 지원금리 확대)\n   - 2023.05.   2차 금융지원 확대(대출한도 확대, 추가 지원금리 신설 등) \n   - 2024.07.   3차 금융지원 확대(소득기준, 지원금리 확대 등)\n ㅇ 사업 내용\n   - 신혼부부 보증금 이자지원\n   - 청년 보증금 이자지원\n ㅇ 사업비 : 90,071백만원",
+  "application_period_raw": "20250701 ~ 20251231",
+  "application_start": "2025-07-01",
+  "application_end": "2025-12-31",
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210628",
+  "last_updated": "2025-03-27 15:43:42",
+  "collected_at": "2026-12-24T10:38:06.530855+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250316005400210628\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"002\", \"bscPlanFcsAsmtNo\": \"006\", \"bscPlanAsmtNo\": \"013\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"신혼부부 청년 임차보증금 지원사업\", \"plcyKywdNm\": \"금리혜택\", \"plcyExplnCn\": \"신혼부부 · 청년의 주거안정을 위한 주거비 부담 완화\", \"lclsfNm\": \"주거\", \"mclsfNm\": \"전월세 및 주거급여 지원\", \"plcySprtCn\": \"ㅇ 추진근거\\n   - 서울특별시 주거기본조례 제7조\\n   - 서울특별시 출산 및 양육지원에 관한 조례 제4조\\n   - 서울특별시 청년주거 기본 조례 제7조\\n ㅇ 추진경과\\n   - 2017.01.   청년 임차보증금 이자지원 사업 시행 \\n   - 2018.05.   신혼부부 임차보증금 이자지원 사업 시행\\n   - 2020.01.   1차 금융지원 확대(소득기준, 지원금리 확대)\\n   - 2023.05.   2차 금융지원 확대(대출한도 확대, 추가 지원금리 신설 등) \\n   - 2024.07.   3차 금융지원 확대(소득기준, 지원금리 확대 등)\\n ㅇ 사업 내용\\n   - 신혼부부 보증금 이자지원\\n   - 청년 보증금 이자지원\\n ㅇ 사업비 : 90,071백만원\", \"sprvsnInstCd\": \"6114630\", \"sprvsnInstCdNm\": \"주택정책관\", \"sprvsnInstPicNm\": \"주택정책과 김민정\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043002\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"4000\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"1309\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20250701 ~ 20251231\", \"frstRegDt\": \"2025-03-16 15:16:01\", \"lastMdfcnDt\": \"2025-03-27 15:43:42\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "신혼부부 · 청년의 주거안정을 위한 주거비 부담 완화",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210628"
+    },
+    {
+      "section": "지원 내용",
+      "text": "ㅇ 추진근거\n   - 서울특별시 주거기본조례 제7조\n   - 서울특별시 출산 및 양육지원에 관한 조례 제4조\n   - 서울특별시 청년주거 기본 조례 제7조\n ㅇ 추진경과\n   - 2017.01.   청년 임차보증금 이자지원 사업 시행 \n   - 2018.05.   신혼부부 임차보증금 이자지원 사업 시행\n   - 2020.01.   1차 금융지원 확대(소득기준, 지원금리 확대)\n   - 2023.05.   2차 금융지원 확대(대출한도 확대, 추가 지원금리 신설 등) \n   - 2024.07.   3차 금융지원 확대(소득기준, 지원금리 확대 등)\n ㅇ 사업 내용\n   - 신혼부부 보증금 이자지원\n   - 청년 보증금 이자지원\n ㅇ 사업비 : 90,071백만원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210628"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250701 ~ 20251231",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210628"
+    }
+  ],
+  "lookup": []
+}

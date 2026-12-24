@@ -1,0 +1,51 @@
+{
+  "id": "bokji_central:WLF00000059",
+  "source_api": "bokji_central",
+  "source_id": "WLF00000059",
+  "duplicate_group_id": null,
+  "title": "희망복지지원단 통합사례관리",
+  "provider_name": "보건복지부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"trgterIndvdlArray\": \"저소득,한부모·조손\", \"intrsThemaArray\": \"신체건강,정신건강,생활지원,주거,일자리,안전·위기,보호·돌봄\"}",
+  "description": "지역주민의 다양한 욕구에 맞춤형 서비스를 연계, 제공함으로써 지역주민의 안정적인 삶을 지원합니다.",
+  "support_content": null,
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000059&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:38:48.473700+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"24546\", \"intrsThemaArray\": \"신체건강,정신건강,생활지원,주거,일자리,안전·위기,보호·돌봄\", \"jurMnofNm\": \"보건복지부\", \"jurOrgNm\": \"지역복지과\", \"onapPsbltYn\": \"N\", \"rprsCtadr\": \"129\", \"servDgst\": \"지역주민의 다양한 욕구에 맞춤형 서비스를 연계, 제공함으로써 지역주민의 안정적인 삶을 지원합니다.\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000059&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00000059\", \"servNm\": \"희망복지지원단 통합사례관리\", \"sprtCycNm\": \"수시\", \"srvPvsnNm\": \"프로그램/서비스(서비스)\", \"svcfrstRegTs\": \"20210903\", \"trgterIndvdlArray\": \"저소득,한부모·조손\"}, \"detail\": {}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "지역주민의 다양한 욕구에 맞춤형 서비스를 연계, 제공함으로써 지역주민의 안정적인 삶을 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000059&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "보건복지부",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000059&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000059&wlfareInfoReldBztpCd=01",
+      "status": "목록 원문 수집, 상세 API 일일 한도 초과(HTTP 429)"
+    }
+  ]
+}

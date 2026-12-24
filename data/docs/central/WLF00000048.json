@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00000048",
+  "source_api": "bokji_central",
+  "source_id": "WLF00000048",
+  "duplicate_group_id": null,
+  "title": "국가유공자등대부지원",
+  "provider_name": "국가보훈부 생활안정과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": "(주택구입(신축)/주택임차) 본인, 배우자 및 주민등록상 동거하는 직계 존/비속(그의 배우자 포함) 모두가 신청일 현재 주택이 없는 가구* 주택구입(신축)의 경우 부부공동명의로 소유권 등기를 한 경우에도 본인의 지분(50%이상)을 담보로 대부지원 가능",
+  "target_condition": "대부 대상자는 다음과 같습니다.\n「독립유공자 예우에 관한 법률」적용대상자\n- 독립유공자\n- 독립유공자의 유족 중 보상금을 받는 자\n- 독립유공자의 유족 중 보상금을 받는 자가 없는 경우에는 법 제5조제1항 각 호의 규정에 의한 선순위자\n* 단, 유족 중 같은 순위자가 2명 이상인 경우는 법 제13조제2항의 규정을 준용\n- 독립유공자의 유족인 자녀 중 법 제14조의5에 따라 생활지원금을 받는 자\n「국가유공자 등 예우 및 지원에 관한 법률」적용대상자\n- 국가유공자\n- 국가유공자의 유족 중 보상금을 받는 자\n- 국가유공자의 유족 중 보상금을 받는 자가 없는 경우에는 법 제5조제1항 각 호의 규정에 의한 선순위자\n* 단, 유족 중 같은 순위자가 2명 이상인 경우는 법 제13조제2항의 규정을 준용- 기타 위 법률에 따라 대부 대상자로 규정된 자\n「5.18민주유공자예우 및 단체설립에 관한 법률」적용대상자\n- 5.18민주유공자\n- 5.18민주유공자의 유족 중 1명. 이 경우 그 대상자는 법 제5조제1항 각 호의 규정에 의한 선순위자\n* 단, 유족 중 같은 순위자가 2명 이상인 경우는 동법시행령 제6조제1항의 규정을 준용- 기타 5.18민주화운동희생자\n「특수임무유공자 예우 및 단체설립에 관한 법률」적용대상자\n- 특수임무유공자\n- 특수임무유공자의 유족 중 1명. 이 경우 그 대상자는 법 제4조제1항 각 호의 규정에 의한 선순위자 * 단, 유족 중 같은 순위자가 2명 이상인 경우는 동법시행령 제6조제2항의 규정을 준용\n「보훈보상대상자 지원에 관한 법률」적용대상자 (‘12.7.1.시행)\n- 재해부상군경 및 재해부상공무원\n- 재해사망군경 및 재해사망공무원의 배우자 - 재해부상군경 및 재해부상공무원이 사망한 경우 그 배우자",
+  "selection_criteria": "대부종류별 지원요건은 다음과 같습니다.\n(주택구입(신축)/주택임차) 본인, 배우자 및 주민등록상 동거하는 직계 존/비속(그의 배우자 포함) 모두가 신청일 현재 주택이 없는 가구* 주택구입(신축)의 경우 부부공동명의로 소유권 등기를 한 경우에도 본인의 지분(50%이상)을 담보로 대부지원 가능\n(아파트분양/아파트임대) 아파트 분양 또는 임대 대상 결정자 중 희망자\n(농토구입) 본인명의(배우자 공동명의 포함) 농토(전/답/과수원) 구입예정자로 본인 및 직계존/비속이 해당지역에서 직접 영농에 종사하는 경우\n- 수권자가 아닌 배우자 또는 직계 존/비속이 농업에 종사하고 있는 경우에도 인정하되, 직계 존/비속의 경우 수권자(그의 배우자)의 주민등록표에 1년 이상 등재되어 있는 경우에만 인정* 국가보훈부에서 지원(위탁대부 포함)하는 대부금으로 취득하는 부동산에 대해서 취득세 감면혜택 부여\n(사업) 소규모 사업을 운영하고 있거나 신규로 사업을 운영하고자 하는 본인 및 배우자(법인사업자는 제외), 신규 또는 기존의 개인택시 사업자의 경우 차량 구입비/차고 시설비 등의 소요자금 지원 가능- 수권자가 아닌 배우자 또는 직계 존/비속이 사업을 운영할 경우에도 인정하되, 직계 존/비속의 경우 수권자(그의 배우자)의 주민등록상 1년이상 등재되고 수권자를 부양하는 경우에 한하여 인정\n(생활안정) 재해복구비, 의료비, 경조비 등으로 긴급가계자금이 필요한 자",
+  "condition_codes_json": "{\"lifeArray\": \"청년, 중장년, 노년\", \"trgterIndvdlArray\": \"보훈대상자\", \"intrsThemaArray\": \"생활지원, 주거, 서민금융\"}",
+  "description": "국가유공자 등의 주거안정과 자립기반 조성을 위하여 장기로 저금리 대출을 실시합니다.",
+  "support_content": "주택 구입(아파트 분양)·임차(아파트 임대)·개량, 농토 구입, 사업 운영 및 생활안정자금을 연이율 3.0~4.0%의 저금리로 대출해 드립니다.\n- (한도액) 대부 종류별로 300만~8,000만 원 - (상환기간) 3~20년",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 보훈(지)청 부실채권양수,위탁:위탁금융기관에서 ‘서비스 신청’\n담당 시/군/구청 또는 보훈(지)청 위탁:위탁금융기관에서 조사 및 심사\n담당 시/군/구청 또는 보훈(지)청 위탁:위탁금융기관에서 보장 결정\n담당 시/군/구청 또는 보훈(지)청 위탁:위탁금융기관에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 보훈(지)청 부실채권양수,위탁:위탁금융기관에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000048&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:20.761240+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00000048</servId><servNm>국가유공자등대부지원</servNm><jurMnofNm>국가보훈부 생활안정과</jurMnofNm><tgtrDtlCn>대부 대상자는 다음과 같습니다.&#13;「독립유공자 예우에 관한 법률」적용대상자&#13;- 독립유공자&#13;- 독립유공자의 유족 중 보상금을 받는 자&#13;- 독립유공자의 유족 중 보상금을 받는 자가 없는 경우에는 법 제5조제1항 각 호의 규정에 의한 선순위자&#13; * 단, 유족 중 같은 순위자가 2명 이상인 경우는 법 제13조제2항의 규정을 준용&#13;- 독립유공자의 유족인 자녀 중 법 제14조의5에 따라 생활지원금을 받는 자&#13;「국가유공자 등 예우 및 지원에 관한 법률」적용대상자&#13;- 국가유공자&#13;- 국가유공자의 유족 중 보상금을 받는 자&#13;- 국가유공자의 유족 중 보상금을 받는 자가 없는 경우에는 법 제5조제1항 각 호의 규정에 의한 선순위자&#13; * 단, 유족 중 같은 순위자가 2명 이상인 경우는 법 제13조제2항의 규정을 준용- 기타 위 법률에 따라 대부 대상자로 규정된 자&#13;「5.18민주유공자예우 및 단체설립에 관한 법률」적용대상자&#13;- 5.18민주유공자&#13;- 5.18민주유공자의 유족 중 1명. 이 경우 그 대상자는 법 제5조제1항 각 호의 규정에 의한 선순위자&#13; * 단, 유족 중 같은 순위자가 2명 이상인 경우는 동법시행령 제6조제1항의 규정을 준용- 기타 5.18민주화운동희생자&#13;「특수임무유공자 예우 및 단체설립에 관한 법률」적용대상자&#13;- 특수임무유공자&#13;- 특수임무유공자의 유족 중 1명. 이 경우 그 대상자는 법 제4조제1항 각 호의 규정에 의한 선순위자 * 단, 유족 중 같은 순위자가 2명 이상인 경우는 동법시행령 제6조제2항의 규정을 준용&#13;「보훈보상대상자 지원에 관한 법률」적용대상자 (&amp;lsquo;12.7.1.시행)&#13;- 재해부상군경 및 재해부상공무원&#13;- 재해사망군경 및 재해사망공무원의 배우자 - 재해부상군경 및 재해부상공무원이 사망한 경우 그 배우자&#13;</tgtrDtlCn><slctCritCn>대부종류별 지원요건은 다음과 같습니다.&#13;(주택구입(신축)/주택임차) 본인, 배우자 및 주민등록상 동거하는 직계 존/비속(그의 배우자 포함) 모두가 신청일 현재 주택이 없는 가구* 주택구입(신축)의 경우 부부공동명의로 소유권 등기를 한 경우에도 본인의 지분(50%이상)을 담보로 대부지원 가능&#13;(아파트분양/아파트임대) 아파트 분양 또는 임대 대상 결정자 중 희망자&#13;(농토구입) 본인명의(배우자 공동명의 포함) 농토(전/답/과수원) 구입예정자로 본인 및 직계존/비속이 해당지역에서 직접 영농에 종사하는 경우&#13;- 수권자가 아닌 배우자 또는 직계 존/비속이 농업에 종사하고 있는 경우에도 인정하되, 직계 존/비속의 경우 수권자(그의 배우자)의 주민등록표에 1년 이상 등재되어 있는 경우에만 인정* 국가보훈부에서 지원(위탁대부 포함)하는 대부금으로 취득하는 부동산에 대해서 취득세 감면혜택 부여&#13;(사업) 소규모 사업을 운영하고 있거나 신규로 사업을 운영하고자 하는 본인 및 배우자(법인사업자는 제외), 신규 또는 기존의 개인택시 사업자의 경우 차량 구입비/차고 시설비 등의 소요자금 지원 가능- 수권자가 아닌 배우자 또는 직계 존/비속이 사업을 운영할 경우에도 인정하되, 직계 존/비속의 경우 수권자(그의 배우자)의 주민등록상 1년이상 등재되고 수권자를 부양하는 경우에 한하여 인정&#13;(생활안정) 재해복구비, 의료비, 경조비 등으로 긴급가계자금이 필요한 자&#13;</slctCritCn><alwServCn>주택 구입(아파트 분양)·임차(아파트 임대)·개량, 농토 구입, 사업 운영 및 생활안정자금을 연이율 3.0~4.0%의 저금리로 대출해 드립니다.&#13; - (한도액) 대부 종류별로 300만~8,000만 원 - (상환기간) 3~20년&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1577-0606</rprsCtadr><wlfareInfoOutlCn>국가유공자 등의 주거안정과 자립기반 조성을 위하여 장기로 저금리 대출을 실시합니다.</wlfareInfoOutlCn><sprtCycNm>1회성</sprtCycNm><srvPvsnNm>현금대여(융자)</srvPvsnNm><lifeArray>청년, 중장년, 노년</lifeArray><trgterIndvdlArray>보훈대상자</trgterIndvdlArray><intrsThemaArray>생활지원, 주거, 서민금융</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 보훈(지)청 부실채권양수,위탁:위탁금융기관에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 보훈(지)청 위탁:위탁금융기관에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 보훈(지)청 위탁:위탁금융기관에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 보훈(지)청 위탁:위탁금융기관에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 보훈(지)청 부실채권양수,위탁:위탁금융기관에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1577-0606</servSeDetailLink><servSeDetailNm>국가보훈부 상담센터</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>https://www.mpva.go.kr</servSeDetailLink><servSeDetailNm>국가보훈부 상담센터</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260325UUWBM0933100182067636&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>★2026년도 보훈업무 시행지침Ⅱ.hwpx</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>특수임무유공자 예우 및 단체설립에 관한 법률</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>국가유공자 등 예우 및 지원에 관한 법률</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>보훈보상대상자 지원에 관한 법률</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>5ㆍ18민주유공자예우 및 단체설립에 관한 법률</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "국가유공자 등의 주거안정과 자립기반 조성을 위하여 장기로 저금리 대출을 실시합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000048&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "대부 대상자는 다음과 같습니다.\n「독립유공자 예우에 관한 법률」적용대상자\n- 독립유공자\n- 독립유공자의 유족 중 보상금을 받는 자\n- 독립유공자의 유족 중 보상금을 받는 자가 없는 경우에는 법 제5조제1항 각 호의 규정에 의한 선순위자\n* 단, 유족 중 같은 순위자가 2명 이상인 경우는 법 제13조제2항의 규정을 준용\n- 독립유공자의 유족인 자녀 중 법 제14조의5에 따라 생활지원금을 받는 자\n「국가유공자 등 예우 및 지원에 관한 법률」적용대상자\n- 국가유공자\n- 국가유공자의 유족 중 보상금을 받는 자\n- 국가유공자의 유족 중 보상금을 받는 자가 없는 경우에는 법 제5조제1항 각 호의 규정에 의한 선순위자\n* 단, 유족 중 같은 순위자가 2명 이상인 경우는 법 제13조제2항의 규정을 준용- 기타 위 법률에 따라 대부 대상자로 규정된 자\n「5.18민주유공자예우 및 단체설립에 관한 법률」적용대상자\n- 5.18민주유공자\n- 5.18민주유공자의 유족 중 1명. 이 경우 그 대상자는 법 제5조제1항 각 호의 규정에 의한 선순위자\n* 단, 유족 중 같은 순위자가 2명 이상인 경우는 동법시행령 제6조제1항의 규정을 준용- 기타 5.18민주화운동희생자\n「특수임무유공자 예우 및 단체설립에 관한 법률」적용대상자\n- 특수임무유공자\n- 특수임무유공자의 유족 중 1명. 이 경우 그 대상자는 법 제4조제1항 각 호의 규정에 의한 선순위자 * 단, 유족 중 같은 순위자가 2명 이상인 경우는 동법시행령 제6조제2항의 규정을 준용\n「보훈보상대상자 지원에 관한 법률」적용대상자 (‘12.7.1.시행)\n- 재해부상군경 및 재해부상공무원\n- 재해사망군경 및 재해사망공무원의 배우자 - 재해부상군경 및 재해부상공무원이 사망한 경우 그 배우자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000048&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "대부종류별 지원요건은 다음과 같습니다.\n(주택구입(신축)/주택임차) 본인, 배우자 및 주민등록상 동거하는 직계 존/비속(그의 배우자 포함) 모두가 신청일 현재 주택이 없는 가구* 주택구입(신축)의 경우 부부공동명의로 소유권 등기를 한 경우에도 본인의 지분(50%이상)을 담보로 대부지원 가능\n(아파트분양/아파트임대) 아파트 분양 또는 임대 대상 결정자 중 희망자\n(농토구입) 본인명의(배우자 공동명의 포함) 농토(전/답/과수원) 구입예정자로 본인 및 직계존/비속이 해당지역에서 직접 영농에 종사하는 경우\n- 수권자가 아닌 배우자 또는 직계 존/비속이 농업에 종사하고 있는 경우에도 인정하되, 직계 존/비속의 경우 수권자(그의 배우자)의 주민등록표에 1년 이상 등재되어 있는 경우에만 인정* 국가보훈부에서 지원(위탁대부 포함)하는 대부금으로 취득하는 부동산에 대해서 취득세 감면혜택 부여\n(사업) 소규모 사업을 운영하고 있거나 신규로 사업을 운영하고자 하는 본인 및 배우자(법인사업자는 제외), 신규 또는 기존의 개인택시 사업자의 경우 차량 구입비/차고 시설비 등의 소요자금 지원 가능- 수권자가 아닌 배우자 또는 직계 존/비속이 사업을 운영할 경우에도 인정하되, 직계 존/비속의 경우 수권자(그의 배우자)의 주민등록상 1년이상 등재되고 수권자를 부양하는 경우에 한하여 인정\n(생활안정) 재해복구비, 의료비, 경조비 등으로 긴급가계자금이 필요한 자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000048&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "주택 구입(아파트 분양)·임차(아파트 임대)·개량, 농토 구입, 사업 운영 및 생활안정자금을 연이율 3.0~4.0%의 저금리로 대출해 드립니다.\n- (한도액) 대부 종류별로 300만~8,000만 원 - (상환기간) 3~20년",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000048&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 보훈(지)청 부실채권양수,위탁:위탁금융기관에서 ‘서비스 신청’\n담당 시/군/구청 또는 보훈(지)청 위탁:위탁금융기관에서 조사 및 심사\n담당 시/군/구청 또는 보훈(지)청 위탁:위탁금융기관에서 보장 결정\n담당 시/군/구청 또는 보훈(지)청 위탁:위탁금융기관에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 보훈(지)청 부실채권양수,위탁:위탁금융기관에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000048&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "국가보훈부 생활안정과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000048&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

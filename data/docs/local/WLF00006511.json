@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00006511",
+  "source_api": "bokji_local",
+  "source_id": "WLF00006511",
+  "duplicate_group_id": null,
+  "title": "미취업 청년 어학 및 국가자격증 응시료 지원사업",
+  "provider_name": "서울특별시 구로구 기획경제국 일자리지원과",
+  "region": "서울특별시",
+  "district": "구로구",
+  "region_code": null,
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": "만 19세~39세 미취업 청년\n나이기준 : 만19세~39세 청년취업기준 : 미취업 및 사업자 미등록자거주기준 : 구로구 거주",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "만 19세~39세 미취업 청년",
+  "selection_criteria": "나이기준 : 만19세~39세 청년취업기준 : 미취업 및 사업자 미등록자거주기준 : 구로구 거주",
+  "condition_codes_json": null,
+  "description": "미취업 청년들의 능력개발 및 구직활동 촉진",
+  "support_content": "1인당 생애 1회 10만원 한도",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "직접 지원(별도 신청사항 없음)",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006511&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260704",
+  "collected_at": "2026-12-24T10:37:26.390997+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00006511</servId><servNm>미취업 청년 어학 및 국가자격증 응시료 지원사업</servNm><enfcBgngYmd>20250401</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 구로구 기획경제국 일자리지원과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>구로구</sggNm><servDgst>미취업 청년들의 능력개발 및 구직활동 촉진</servDgst><lifeNmArray>청년</lifeNmArray><intrsThemaNmArray>일자리, 서민금융</intrsThemaNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><sprtTrgtCn>만 19세~39세 미취업 청년</sprtTrgtCn><slctCritCn>나이기준 : 만19세~39세 청년취업기준 : 미취업 및 사업자 미등록자거주기준 : 구로구 거주</slctCritCn><alwServCn>1인당 생애 1회 10만원 한도</alwServCn><aplyMtdCn>직접 지원(별도 신청사항 없음)</aplyMtdCn><inqNum>2856</inqNum><lastModYmd>20260704</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-860-2081</wlfareInfoReldCn><wlfareInfoReldNm>구로구청 일자리지원과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 구로구 청년 지원 기본 조례</wlfareInfoReldNm></baslawList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "미취업 청년들의 능력개발 및 구직활동 촉진",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006511&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "만 19세~39세 미취업 청년",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006511&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "나이기준 : 만19세~39세 청년취업기준 : 미취업 및 사업자 미등록자거주기준 : 구로구 거주",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006511&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "1인당 생애 1회 10만원 한도",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006511&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "직접 지원(별도 신청사항 없음)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006511&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 구로구 기획경제국 일자리지원과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006511&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006511&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00006014",
+  "source_api": "bokji_local",
+  "source_id": "WLF00006014",
+  "duplicate_group_id": null,
+  "title": "강남구 교통비 지원사업",
+  "provider_name": "서울특별시 강남구 안전교통국 교통행정과",
+  "region": "서울특별시",
+  "district": "강남구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "- 지원대상 : 강남구 거주 어르신(65세 이상), 청년(19~24세), 청소년(13~18세), 어린이(6~12세)- 지원내용 : 시내·마을버스 등 이용요금 실비 지원 ※ 서울 내 이동에 한함(승·하차 정류소 기준), 경기·공항·광역·좌석·시외버스 등 제외- 지원한도 : 年 어르신·청년 24만원, 청소년 16만원, 어린이 8만원- 회원가입 : 홈페이지(greenbus.gangnam.go.kr) 또는 주민센터 방문 신청- 지원방법 : 분기별 교통카드 이용금액 신청, 정산 후 계좌 환급- 활용카드 : 어르신(우대용 교통카드), 어린이·청소년(선후불 교통카드), 청년(기후동행카드, k패스가 아닌 그 외 교통카드)",
+  "selection_criteria": "강남구에 주민등록된 어르신(65세 이상), 어린이(6~12세), 청소년(13~18세), 청년(19~24세)",
+  "condition_codes_json": null,
+  "description": "교통약자인 어르신·어린이·청소년을 대상으로 교통비 부담을 완화하여 교통복지를 실현하고, 버스 이용률 증가로 교통체증 감소 및 대중교통 이용 활성화\n(19~24세 청년은 2025년 10월부터 교통비 지원사업 시행)",
+  "support_content": "분기별 한도(어르신 6만원, 청년 6만원, 청소년 4만원, 어린이 2만원) 내 버스 이용실비 정산 후 계좌로 환급",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "- 회원가입 : 홈페이지(greenbus.gangnam.go.kr) 또는 주민센터 방문 신청- 지원방법 : 분기별(3/6/9/12월) 교통카드 이용금액 신청, 정산 후 계좌 환급- 활용카드 : 어르신(우대용 교통카드), 어린이·청소년(선후불 교통카드), 청년(기후동행카드, k패스가 아닌 그 외 교통카드)",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006014&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260804",
+  "collected_at": "2026-12-24T10:37:24.558159+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00006014</servId><servNm>강남구 교통비 지원사업</servNm><enfcBgngYmd>20240902</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 강남구 안전교통국 교통행정과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>강남구</sggNm><servDgst>교통약자인 어르신·어린이·청소년을 대상으로 교통비 부담을 완화하여 교통복지를 실현하고, 버스 이용률 증가로 교통체증 감소 및 대중교통 이용 활성화\n(19~24세 청년은 2025년 10월부터 교통비 지원사업 시행)</servDgst><lifeNmArray>아동, 청소년, 청년, 노년</lifeNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>분기</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>방문, 인터넷</aplyMtdNm><sprtTrgtCn>- 지원대상 : 강남구 거주 어르신(65세 이상), 청년(19~24세), 청소년(13~18세), 어린이(6~12세)- 지원내용 : 시내·마을버스 등 이용요금 실비 지원 ※ 서울 내 이동에 한함(승·하차 정류소 기준), 경기·공항·광역·좌석·시외버스 등 제외- 지원한도 : 年 어르신·청년 24만원, 청소년 16만원, 어린이 8만원- 회원가입 : 홈페이지(greenbus.gangnam.go.kr) 또는 주민센터 방문 신청- 지원방법 : 분기별 교통카드 이용금액 신청, 정산 후 계좌 환급- 활용카드 : 어르신(우대용 교통카드), 어린이·청소년(선후불 교통카드), 청년(기후동행카드, k패스가 아닌 그 외 교통카드)</sprtTrgtCn><slctCritCn>강남구에 주민등록된 어르신(65세 이상), 어린이(6~12세), 청소년(13~18세), 청년(19~24세)</slctCritCn><alwServCn>분기별 한도(어르신 6만원, 청년 6만원, 청소년 4만원, 어린이 2만원) 내 버스 이용실비 정산 후 계좌로 환급</alwServCn><aplyMtdCn>- 회원가입 : 홈페이지(greenbus.gangnam.go.kr) 또는 주민센터 방문 신청- 지원방법 : 분기별(3/6/9/12월) 교통카드 이용금액 신청, 정산 후 계좌 환급- 활용카드 : 어르신(우대용 교통카드), 어린이·청소년(선후불 교통카드), 청년(기후동행카드, k패스가 아닌 그 외 교통카드)</aplyMtdCn><inqNum>38228</inqNum><lastModYmd>20260804</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>1644-9160</wlfareInfoReldCn><wlfareInfoReldNm>강남구 교통비 지원사업 고객센터</wlfareInfoReldNm></inqplCtadrList><inqplHmpgReldList><wlfareInfoDtlCd>020</wlfareInfoDtlCd><wlfareInfoReldCn>https://greenbus.gangnam.go.kr/</wlfareInfoReldCn><wlfareInfoReldNm>강남구 교통비 지원사업 고객센터</wlfareInfoReldNm></inqplHmpgReldList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>대중교통의 육성 및 이용촉진에 관한 법률 제3조(국가 등의 책무)</wlfareInfoReldNm></baslawList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "교통약자인 어르신·어린이·청소년을 대상으로 교통비 부담을 완화하여 교통복지를 실현하고, 버스 이용률 증가로 교통체증 감소 및 대중교통 이용 활성화\n(19~24세 청년은 2025년 10월부터 교통비 지원사업 시행)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006014&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "- 지원대상 : 강남구 거주 어르신(65세 이상), 청년(19~24세), 청소년(13~18세), 어린이(6~12세)- 지원내용 : 시내·마을버스 등 이용요금 실비 지원 ※ 서울 내 이동에 한함(승·하차 정류소 기준), 경기·공항·광역·좌석·시외버스 등 제외- 지원한도 : 年 어르신·청년 24만원, 청소년 16만원, 어린이 8만원- 회원가입 : 홈페이지(greenbus.gangnam.go.kr) 또는 주민센터 방문 신청- 지원방법 : 분기별 교통카드 이용금액 신청, 정산 후 계좌 환급- 활용카드 : 어르신(우대용 교통카드), 어린이·청소년(선후불 교통카드), 청년(기후동행카드, k패스가 아닌 그 외 교통카드)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006014&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "강남구에 주민등록된 어르신(65세 이상), 어린이(6~12세), 청소년(13~18세), 청년(19~24세)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006014&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "분기별 한도(어르신 6만원, 청년 6만원, 청소년 4만원, 어린이 2만원) 내 버스 이용실비 정산 후 계좌로 환급",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006014&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "- 회원가입 : 홈페이지(greenbus.gangnam.go.kr) 또는 주민센터 방문 신청- 지원방법 : 분기별(3/6/9/12월) 교통카드 이용금액 신청, 정산 후 계좌 환급- 활용카드 : 어르신(우대용 교통카드), 어린이·청소년(선후불 교통카드), 청년(기후동행카드, k패스가 아닌 그 외 교통카드)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006014&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 강남구 안전교통국 교통행정과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006014&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006014&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

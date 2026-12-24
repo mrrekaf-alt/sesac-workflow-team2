@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:B55400900022",
+  "source_api": "gov24_benefit",
+  "source_id": "B55400900022",
+  "duplicate_group_id": null,
+  "title": "스타트업 AI 기술인력 양성",
+  "provider_name": "중소벤처기업진흥공단",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": 39,
+  "employment_condition": "(교육 기간 및 수료 이후 즉시 취업이 불가능한 재학생 및 휴학생, 직장인 등 지원 불가)",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "만 39세 이하의 청년(기본과정은 학력, 전공 무관)\n(교육 기간 및 수료 이후 즉시 취업이 불가능한 재학생 및 휴학생, 직장인 등 지원 불가)",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "혁신 벤처·스타트업이 필요로 하는 인공지능 실무인력 양성 및 취·창업 연계를 통한 청년인재와 스타트업 간 미스매치 해소",
+  "support_content": "○ 교육비: 무료\n○ 교육 인프라: 전용 교육장 및 장비(오프라인 교육생에 한함)\n○ 인공지능 특화교육 및 프로젝트\n- 인공지능 관련 대학 학과의 전공과정을 이수할 수 있는 특화 커리큘럼(기본과정, 심화과정)\n- 산업특화 연계 프로젝트를 통한 실무 경험 제공\n○ 취·창업 연계\n- 취창업프로그램을 통한 교육생과 스타트업간 맞춤 취업 연계\n- 창업 교육, 멘토링, 데모데이 등 창업Track 지원",
+  "application_period_raw": "매년 1월 중 K-Startup 홈페이지를 통해 모집공고 게시",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "○ 온라인 신청\n- www.kosmes.or.kr : 별도 모집 신청관리 홈페이지를 통해 온라인 신청\n* 자세한 내용은 연도별 교육생 모집공고문 참고",
+  "required_documents": "교육 운영에 필요한 필수 서류(주민등록증 및 통장 사본 등)",
+  "application_url": "www.kosmes.or.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002064&bnefType=all&svcId=B55400900022",
+  "last_updated": "2026-06-16",
+  "collected_at": "2026-12-24T10:37:29.537772+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20220715000000\", \"부서명\": \"청년창업사관학교\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002064&bnefType=all&svcId=B55400900022\", \"서비스ID\": \"B55400900022\", \"서비스명\": \"스타트업 AI 기술인력 양성\", \"서비스목적요약\": \"청년에게 인공지능 실무 기술 교육 및 취·창업 지원\", \"서비스분야\": \"보육·교육\", \"선정기준\": null, \"소관기관명\": \"중소벤처기업진흥공단\", \"소관기관유형\": \"공공기관\", \"소관기관코드\": \"B554009\", \"수정일시\": \"20260616104648\", \"신청기한\": \"매년 1월 중 K-Startup 홈페이지를 통해 모집공고 게시\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청\", \"전화문의\": \"청년창업사관학교/02-2130-1464||청년창업사관학교/02-2130-1469\", \"접수기관\": null, \"조회수\": 11834, \"지원내용\": \"○ 교육비: 무료\\r\\n\\r\\n○ 교육 인프라: 전용 교육장 및 장비(오프라인 교육생에 한함)\\r\\n\\r\\n○ 인공지능 특화교육 및 프로젝트\\r\\n - 인공지능 관련 대학 학과의 전공과정을 이수할 수 있는 특화 커리큘럼(기본과정, 심화과정)\\r\\n - 산업특화 연계 프로젝트를 통한 실무 경험 제공\\r\\n\\r\\n○ 취·창업 연계\\r\\n - 취창업프로그램을 통한 교육생과 스타트업간 맞춤 취업 연계\\r\\n - 창업 교육, 멘토링, 데모데이 등 창업Track 지원\", \"지원대상\": \"만 39세 이하의 청년(기본과정은 학력, 전공 무관)\\r\\n(교육 기간 및 수료 이후 즉시 취업이 불가능한 재학생 및 휴학생, 직장인 등 지원 불가)\", \"지원유형\": \"서비스(일자리)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"교육 운영에 필요한 필수 서류(주민등록증 및 통장 사본 등)\", \"문의처\": \"청년창업사관학교/02-2130-1464||청년창업사관학교/02-2130-1469\", \"법령\": \"중소기업진흥에 관한 법률(제74조, 제1항)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"B55400900022\", \"서비스명\": \"스타트업 AI 기술인력 양성\", \"서비스목적\": \"혁신 벤처·스타트업이 필요로 하는 인공지능 실무인력 양성 및 취·창업 연계를 통한 청년인재와 스타트업 간 미스매치 해소\", \"선정기준\": null, \"소관기관명\": \"중소벤처기업진흥공단\", \"수정일시\": \"2026-06-16\", \"신청기한\": \"매년 1월 중 K-Startup 홈페이지를 통해 모집공고 게시\", \"신청기한유형\": null, \"신청방법\": \"○ 온라인 신청\\r\\n - www.kosmes.or.kr : 별도 모집 신청관리 홈페이지를 통해 온라인 신청\\r\\n  * 자세한 내용은 연도별 교육생 모집공고문 참고\", \"온라인신청사이트URL\": \"www.kosmes.or.kr\", \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"○ 교육비: 무료\\r\\n\\r\\n○ 교육 인프라: 전용 교육장 및 장비(오프라인 교육생에 한함)\\r\\n\\r\\n○ 인공지능 특화교육 및 프로젝트\\r\\n - 인공지능 관련 대학 학과의 전공과정을 이수할 수 있는 특화 커리큘럼(기본과정, 심화과정)\\r\\n - 산업특화 연계 프로젝트를 통한 실무 경험 제공\\r\\n\\r\\n○ 취·창업 연계\\r\\n - 취창업프로그램을 통한 교육생과 스타트업간 맞춤 취업 연계\\r\\n - 창업 교육, 멘토링, 데모데이 등 창업Track 지원\", \"지원대상\": \"만 39세 이하의 청년(기본과정은 학력, 전공 무관)\\r\\n(교육 기간 및 수료 이후 즉시 취업이 불가능한 재학생 및 휴학생, 직장인 등 지원 불가)\", \"지원유형\": \"서비스(일자리)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "혁신 벤처·스타트업이 필요로 하는 인공지능 실무인력 양성 및 취·창업 연계를 통한 청년인재와 스타트업 간 미스매치 해소",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002064&bnefType=all&svcId=B55400900022"
+    },
+    {
+      "section": "지원 대상",
+      "text": "만 39세 이하의 청년(기본과정은 학력, 전공 무관)\n(교육 기간 및 수료 이후 즉시 취업이 불가능한 재학생 및 휴학생, 직장인 등 지원 불가)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002064&bnefType=all&svcId=B55400900022"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 교육비: 무료\n○ 교육 인프라: 전용 교육장 및 장비(오프라인 교육생에 한함)\n○ 인공지능 특화교육 및 프로젝트\n- 인공지능 관련 대학 학과의 전공과정을 이수할 수 있는 특화 커리큘럼(기본과정, 심화과정)\n- 산업특화 연계 프로젝트를 통한 실무 경험 제공\n○ 취·창업 연계\n- 취창업프로그램을 통한 교육생과 스타트업간 맞춤 취업 연계\n- 창업 교육, 멘토링, 데모데이 등 창업Track 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002064&bnefType=all&svcId=B55400900022"
+    },
+    {
+      "section": "신청 기간",
+      "text": "매년 1월 중 K-Startup 홈페이지를 통해 모집공고 게시",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002064&bnefType=all&svcId=B55400900022"
+    },
+    {
+      "section": "신청 방법",
+      "text": "○ 온라인 신청\n- www.kosmes.or.kr : 별도 모집 신청관리 홈페이지를 통해 온라인 신청\n* 자세한 내용은 연도별 교육생 모집공고문 참고",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002064&bnefType=all&svcId=B55400900022"
+    },
+    {
+      "section": "제출 서류",
+      "text": "교육 운영에 필요한 필수 서류(주민등록증 및 통장 사본 등)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002064&bnefType=all&svcId=B55400900022"
+    },
+    {
+      "section": "담당 기관",
+      "text": "중소벤처기업진흥공단",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002064&bnefType=all&svcId=B55400900022"
+    }
+  ],
+  "lookup": []
+}

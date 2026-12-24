@@ -1,0 +1,66 @@
+{
+  "id": "bokji_local:WLF00004607",
+  "source_api": "bokji_local",
+  "source_id": "WLF00004607",
+  "duplicate_group_id": null,
+  "title": "자원봉사자 통합 교육",
+  "provider_name": "서울특별시 강서구 행정문화국 자치행정과",
+  "region": "서울특별시",
+  "district": "강서구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "- 강서구 청소년 및 성인 자원봉사자",
+  "selection_criteria": "봉사가능한 청소년 및 성인",
+  "condition_codes_json": null,
+  "description": "- 자원봉사 활동에 참여하는 구민을 대상으로 자원봉사 기본교육 및 보수교육 실시\n- 청소년, 성인등 개인 및 단체별 자원봉사 교육을 진행하여 봉사활동 참여 증대\n- 청소년 자원봉사프로그램 다양화로 누구나 자원봉사 활동에 참여하는 기회 제공",
+  "support_content": "- 자원봉사자 기본 및 심화 교육- 자원봉사 찾아가는 교육- 청소년 자원봉사 방학프로그램",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004607&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260714",
+  "collected_at": "2026-12-24T10:37:21.692186+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00004607</servId><servNm>자원봉사자 통합 교육</servNm><enfcBgngYmd>20160101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 강서구 행정문화국 자치행정과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>강서구</sggNm><servDgst>- 자원봉사 활동에 참여하는 구민을 대상으로 자원봉사 기본교육 및 보수교육 실시\n- 청소년, 성인등 개인 및 단체별 자원봉사 교육을 진행하여 봉사활동 참여 증대\n- 청소년 자원봉사프로그램 다양화로 누구나 자원봉사 활동에 참여하는 기회 제공</servDgst><lifeNmArray>청소년, 청년, 중장년, 노년</lifeNmArray><sprtCycNm>수시</sprtCycNm><srvPvsnNm>자원봉사, 기타</srvPvsnNm><sprtTrgtCn>- 강서구 청소년 및 성인 자원봉사자</sprtTrgtCn><slctCritCn>봉사가능한 청소년 및 성인 </slctCritCn><alwServCn>- 자원봉사자 기본 및 심화 교육- 자원봉사 찾아가는 교육- 청소년 자원봉사 방학프로그램</alwServCn><aplyMtdCn></aplyMtdCn><inqNum>3722</inqNum><lastModYmd>20260714</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2600-5324</wlfareInfoReldCn><wlfareInfoReldNm>강서구청 자치행정과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>자원봉사활동기본법</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=7938GOWF14GOWF147938&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>자원봉사활동 기본법.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "- 자원봉사 활동에 참여하는 구민을 대상으로 자원봉사 기본교육 및 보수교육 실시\n- 청소년, 성인등 개인 및 단체별 자원봉사 교육을 진행하여 봉사활동 참여 증대\n- 청소년 자원봉사프로그램 다양화로 누구나 자원봉사 활동에 참여하는 기회 제공",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004607&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "- 강서구 청소년 및 성인 자원봉사자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004607&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "봉사가능한 청소년 및 성인",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004607&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "- 자원봉사자 기본 및 심화 교육- 자원봉사 찾아가는 교육- 청소년 자원봉사 방학프로그램",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004607&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 강서구 행정문화국 자치행정과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004607&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004607&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

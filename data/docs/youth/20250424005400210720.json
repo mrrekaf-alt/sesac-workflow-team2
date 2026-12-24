@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20250424005400210720",
+  "source_api": "youth_policy",
+  "source_id": "20250424005400210720",
+  "duplicate_group_id": null,
+  "title": "강동구 미취업 청년 어학 및 자격시험 응시료 지원",
+  "provider_name": "강동구",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013003,0013007\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "강동구 미취업 청년들에게 어학 및 자격시험 응시료를 지원하여 취업 준비에 대한 경제적 부담 완화 및 취업역량 강화를 통해 청년들의 적극적인 구직활동 촉진에 기여하고자 함",
+  "support_content": "강동구 거주중인 미취업 청년 대상으로 1인당 최대 10만원 응시료 실비지원(생애1회)",
+  "application_period_raw": "20250501 ~ 20251231",
+  "application_start": "2025-05-01",
+  "application_end": "2025-12-31",
+  "application_method": "공고문 확인 후 신청서 및 서류 준비하여 이메일 접수(exam_fee@gangdong.go.kr) ",
+  "required_documents": "공고 참조",
+  "application_url": "https://www.gangdong.go.kr/web/newportal/notice/01/53129",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250424005400210720",
+  "last_updated": "2025-04-28 09:22:43",
+  "collected_at": "2026-12-24T10:38:06.356781+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250424005400210720\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"001\", \"bscPlanAsmtNo\": \"002\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"강동구 미취업 청년 어학 및 자격시험 응시료 지원\", \"plcyKywdNm\": \"보조금,장기미취업청년\", \"plcyExplnCn\": \"강동구 미취업 청년들에게 어학 및 자격시험 응시료를 지원하여 취업 준비에 대한 경제적 부담 완화 및 취업역량 강화를 통해 청년들의 적극적인 구직활동 촉진에 기여하고자 함\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"취업\", \"plcySprtCn\": \"강동구 거주중인 미취업 청년 대상으로 1인당 최대 10만원 응시료 실비지원(생애1회)\", \"sprvsnInstCd\": \"3240000\", \"sprvsnInstCdNm\": \"강동구\", \"sprvsnInstPicNm\": \"이예진\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250501\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"공고문 확인 후 신청서 및 서류 준비하여 이메일 접수(exam_fee@gangdong.go.kr) \", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://www.gangdong.go.kr/web/newportal/notice/01/53129\", \"sbmsnDcmntCn\": \"공고 참조\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"500\", \"sprtArvlSeqYn\": \"Y\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"1391\", \"rgtrInstCd\": \"3240000\", \"rgtrInstCdNm\": \"서울특별시 강동구\", \"rgtrUpInstCd\": \"6110000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013003,0013007\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20250501 ~ 20251231\", \"frstRegDt\": \"2025-04-24 14:54:09\", \"lastMdfcnDt\": \"2025-04-28 09:22:43\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "강동구 미취업 청년들에게 어학 및 자격시험 응시료를 지원하여 취업 준비에 대한 경제적 부담 완화 및 취업역량 강화를 통해 청년들의 적극적인 구직활동 촉진에 기여하고자 함",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250424005400210720"
+    },
+    {
+      "section": "지원 내용",
+      "text": "강동구 거주중인 미취업 청년 대상으로 1인당 최대 10만원 응시료 실비지원(생애1회)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250424005400210720"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250501 ~ 20251231",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250424005400210720"
+    },
+    {
+      "section": "신청 방법",
+      "text": "공고문 확인 후 신청서 및 서류 준비하여 이메일 접수(exam_fee@gangdong.go.kr) ",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250424005400210720"
+    },
+    {
+      "section": "제출 서류",
+      "text": "공고 참조",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250424005400210720"
+    }
+  ],
+  "lookup": []
+}

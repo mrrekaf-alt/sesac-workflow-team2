@@ -1,0 +1,56 @@
+{
+  "id": "youth_policy:20250316005400210635",
+  "source_api": "youth_policy",
+  "source_id": "20250316005400210635",
+  "duplicate_group_id": null,
+  "title": "서울희망대학진로장학금",
+  "provider_name": "재단법인서울장학재단",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 0,
+  "target_age_max": 0,
+  "employment_condition": null,
+  "income_condition": "기초생활수급자, 차상위계층, 한국장학재단 학자금 지원 4구간 이하",
+  "housing_condition": null,
+  "target_condition": "서울 소재 대학 재학생 또는 서울시민인 비서울 소재 대학교 재학생",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049005\", \"earnCndSeCd\": \"0043003\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014003\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": " ㅇ 저소득 대학생의 생계형 활동 참여시간을 줄이고, 학업과 진로 탐색 개발에 집중할 수 있도록 여건 조성\n ㅇ 자기 주도적이고 창의적으로 진로 역량을 개발하여 학업 성취 및 자기 계발 등 미래를 위한 도약을 준비하는 기회 제공",
+  "support_content": " ㅇ (사업 근거) 서울특별시 장학재단 설립 및 운영에 관한 조례\n\n ㅇ (추진 경과)\n    - 2018년 서울희망 대학 진로 장학금 신설 (서울희망대학장학생 대상)\n    - 2020년 장학생 일반 공모방식 전환을 통한 장학사업 확대\n\n ㅇ (사업 기간) ’18년 ~ 현재\n\n ㅇ (사업 대상) 대학생\n   - (연령 기준) 무관\n   - (소득 기준) 기초생활수급자, 차상위계층, 한국장학재단 학자금 지원 4구간 이하  \n   - (기타 조건) 서울 소재 대학 재학생 또는 서울시민인 비서울 소재 대학교 재학생 \n\n   ㅇ (사업 내용)  \n   - 저소득 가정의 대학생 장학금 지원(학업장려금성 장학금)\n\n ㅇ (사업비) 3,735백만원",
+  "application_period_raw": "20250301 ~ 20250731",
+  "application_start": "2025-03-01",
+  "application_end": "2025-07-31",
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210635",
+  "last_updated": "2026-06-11 15:32:41",
+  "collected_at": "2026-12-24T10:38:06.509856+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250316005400210635\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"003\", \"bscPlanFcsAsmtNo\": \"010\", \"bscPlanAsmtNo\": \"023\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042004\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"서울희망대학진로장학금\", \"plcyKywdNm\": \"교육지원\", \"plcyExplnCn\": \" ㅇ 저소득 대학생의 생계형 활동 참여시간을 줄이고, 학업과 진로 탐색 개발에 집중할 수 있도록 여건 조성\\n ㅇ 자기 주도적이고 창의적으로 진로 역량을 개발하여 학업 성취 및 자기 계발 등 미래를 위한 도약을 준비하는 기회 제공\", \"lclsfNm\": \"교육\", \"mclsfNm\": \"교육비지원\", \"plcySprtCn\": \" ㅇ (사업 근거) 서울특별시 장학재단 설립 및 운영에 관한 조례\\n\\n ㅇ (추진 경과)\\n    - 2018년 서울희망 대학 진로 장학금 신설 (서울희망대학장학생 대상)\\n    - 2020년 장학생 일반 공모방식 전환을 통한 장학사업 확대\\n\\n ㅇ (사업 기간) ’18년 ~ 현재\\n\\n ㅇ (사업 대상) 대학생\\n   - (연령 기준) 무관\\n   - (소득 기준) 기초생활수급자, 차상위계층, 한국장학재단 학자금 지원 4구간 이하  \\n   - (기타 조건) 서울 소재 대학 재학생 또는 서울시민인 비서울 소재 대학교 재학생 \\n\\n   ㅇ (사업 내용)  \\n   - 저소득 가정의 대학생 장학금 지원(학업장려금성 장학금)\\n\\n ㅇ (사업비) 3,735백만원\", \"sprvsnInstCd\": \"B552748\", \"sprvsnInstCdNm\": \"재단법인서울장학재단\", \"sprvsnInstPicNm\": \"사업운영부 박지예\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"1055\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"0\", \"sprtTrgtMaxAge\": \"0\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043003\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"기초생활수급자, 차상위계층, 한국장학재단 학자금 지원 4구간 이하\", \"addAplyQlfcCndCn\": \"서울 소재 대학 재학생 또는 서울시민인 비서울 소재 대학교 재학생\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"334\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049005\", \"aplyYmd\": \"20250301 ~ 20250731\", \"frstRegDt\": \"2025-03-16 16:38:10\", \"lastMdfcnDt\": \"2026-06-11 15:32:41\", \"sbizCd\": \"0014003\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": " ㅇ 저소득 대학생의 생계형 활동 참여시간을 줄이고, 학업과 진로 탐색 개발에 집중할 수 있도록 여건 조성\n ㅇ 자기 주도적이고 창의적으로 진로 역량을 개발하여 학업 성취 및 자기 계발 등 미래를 위한 도약을 준비하는 기회 제공",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210635"
+    },
+    {
+      "section": "지원 내용",
+      "text": " ㅇ (사업 근거) 서울특별시 장학재단 설립 및 운영에 관한 조례\n\n ㅇ (추진 경과)\n    - 2018년 서울희망 대학 진로 장학금 신설 (서울희망대학장학생 대상)\n    - 2020년 장학생 일반 공모방식 전환을 통한 장학사업 확대\n\n ㅇ (사업 기간) ’18년 ~ 현재\n\n ㅇ (사업 대상) 대학생\n   - (연령 기준) 무관\n   - (소득 기준) 기초생활수급자, 차상위계층, 한국장학재단 학자금 지원 4구간 이하  \n   - (기타 조건) 서울 소재 대학 재학생 또는 서울시민인 비서울 소재 대학교 재학생 \n\n   ㅇ (사업 내용)  \n   - 저소득 가정의 대학생 장학금 지원(학업장려금성 장학금)\n\n ㅇ (사업비) 3,735백만원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210635"
+    },
+    {
+      "section": "추가 자격",
+      "text": "서울 소재 대학 재학생 또는 서울시민인 비서울 소재 대학교 재학생",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210635"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250301 ~ 20250731",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210635"
+    }
+  ],
+  "lookup": []
+}

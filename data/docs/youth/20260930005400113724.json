@@ -1,0 +1,56 @@
+{
+  "id": "youth_policy:20260930005400113724",
+  "source_api": "youth_policy",
+  "source_id": "20260930005400113724",
+  "duplicate_group_id": null,
+  "title": "중독관리통합지원센터 지원",
+  "provider_name": "보건복지부",
+  "region": null,
+  "district": null,
+  "region_code": "11320,12240,28245,30110,31110,41271,41273,47190,50110",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014009\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "지역사회 마약류, 알코올, 도박, 인터넷 등 중독문제가 있는 청년층에 상담, 사례관리, 교육 등 지원하기 위한 청년중독특화사업",
+  "support_content": "(사업대상) 15세에서 39세까지 대상으로 중독 문제가 있는 청년층\n\n(지원내용) 중독관리통합지원센터 8개소를 통한 지원",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "해당지역 중독관리통합지원센터 방문",
+  "required_documents": "해당지역 중독관리통합지원센터 방문",
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260930005400113724",
+  "last_updated": "2026-09-30 16:48:10",
+  "collected_at": "2026-12-24T10:38:03.436735+09:00",
+  "raw_payload": "{\"plcyNo\": \"20260930005400113724\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"013\", \"bscPlanAsmtNo\": \"047\", \"pvsnInstGroupCd\": \"0054001\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"중독관리통합지원센터 지원\", \"plcyKywdNm\": \"맞춤형상담서비스\", \"plcyExplnCn\": \"지역사회 마약류, 알코올, 도박, 인터넷 등 중독문제가 있는 청년층에 상담, 사례관리, 교육 등 지원하기 위한 청년중독특화사업\", \"lclsfNm\": \"금융･복지･문화\", \"mclsfNm\": \"건강\", \"plcySprtCn\": \"(사업대상) 15세에서 39세까지 대상으로 중독 문제가 있는 청년층\\n\\n(지원내용) 중독관리통합지원센터 8개소를 통한 지원\", \"sprvsnInstCd\": \"1352000\", \"sprvsnInstCdNm\": \"보건복지부\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057002\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"해당지역 중독관리통합지원센터 방문\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"해당지역 중독관리통합지원센터 방문\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000896\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"15\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"230\", \"rgtrInstCd\": \"1352817\", \"rgtrInstCdNm\": \"보건복지부 인구사회서비스정책실 인구아동정책관\", \"rgtrUpInstCd\": \"1352816\", \"rgtrUpInstCdNm\": \"보건복지부 인구사회서비스정책실\", \"rgtrHghrkInstCd\": \"1352000\", \"rgtrHghrkInstCdNm\": \"보건복지부\", \"zipCd\": \"11320,12240,28245,30110,31110,41271,41273,47190,50110\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2026-09-30 15:38:26\", \"lastMdfcnDt\": \"2026-09-30 16:48:10\", \"sbizCd\": \"0014009\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "지역사회 마약류, 알코올, 도박, 인터넷 등 중독문제가 있는 청년층에 상담, 사례관리, 교육 등 지원하기 위한 청년중독특화사업",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260930005400113724"
+    },
+    {
+      "section": "지원 내용",
+      "text": "(사업대상) 15세에서 39세까지 대상으로 중독 문제가 있는 청년층\n\n(지원내용) 중독관리통합지원센터 8개소를 통한 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260930005400113724"
+    },
+    {
+      "section": "신청 방법",
+      "text": "해당지역 중독관리통합지원센터 방문",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260930005400113724"
+    },
+    {
+      "section": "제출 서류",
+      "text": "해당지역 중독관리통합지원센터 방문",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260930005400113724"
+    }
+  ],
+  "lookup": []
+}

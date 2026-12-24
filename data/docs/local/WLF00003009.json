@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00003009",
+  "source_api": "bokji_local",
+  "source_id": "WLF00003009",
+  "duplicate_group_id": null,
+  "title": "저소득 출산가정 본인부담금 지원",
+  "provider_name": "서울특별시 시민건강국 건강관리과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "저소득 출산가정",
+  "housing_condition": null,
+  "target_condition": "저소득 출산가정",
+  "selection_criteria": "기초생활수급자, 차상위계층",
+  "condition_codes_json": null,
+  "description": "저소득 출산가정의 경제적 부담 완화",
+  "support_content": "서비스 이용 후 본인부담금의 90%",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "서비스 이용 신청시 본인부담금 지원 동시 신청",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003009&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260723",
+  "collected_at": "2026-12-24T10:37:24.446583+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00003009</servId><servNm>저소득 출산가정 본인부담금 지원 </servNm><enfcBgngYmd>20200101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 시민건강국 건강관리과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><servDgst>저소득 출산가정의 경제적 부담 완화 </servDgst><lifeNmArray>청소년, 청년, 임신 · 출산</lifeNmArray><trgterIndvdlNmArray>저소득</trgterIndvdlNmArray><intrsThemaNmArray>임신·출산, 서민금융</intrsThemaNmArray><sprtCycNm>1회성</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>방문</aplyMtdNm><sprtTrgtCn>저소득 출산가정</sprtTrgtCn><slctCritCn>기초생활수급자, 차상위계층 </slctCritCn><alwServCn>서비스 이용 후  본인부담금의 90%</alwServCn><aplyMtdCn>서비스 이용 신청시 본인부담금 지원 동시 신청 </aplyMtdCn><inqNum>3564</inqNum><lastModYmd>20260723</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>2133-9486</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 건강관리과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>모자보건법 제3조, 제15조의18 , 저출산고령화사회기본법 제8조,제9조,제10조,제32조</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=7770GOWF14GOWF147770&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>2020년 저소득 출산가정 본인부담금 지원 안내.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "저소득 출산가정의 경제적 부담 완화",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003009&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "저소득 출산가정",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003009&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "기초생활수급자, 차상위계층",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003009&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "서비스 이용 후 본인부담금의 90%",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003009&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "서비스 이용 신청시 본인부담금 지원 동시 신청",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003009&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 시민건강국 건강관리과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003009&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003009&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

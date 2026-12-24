@@ -1,0 +1,153 @@
+{
+  "id": "youth_policy:20261023005400214275",
+  "source_api": "youth_policy",
+  "source_id": "20261023005400214275",
+  "duplicate_group_id": null,
+  "title": "2026 서울청년문화패스 지원",
+  "provider_name": "서울특별시 문화본부 문화정책과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 21,
+  "target_age_max": 23,
+  "employment_condition": null,
+  "income_condition": "기준 중위소득 150% 이하",
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043003\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "공연(연극/뮤지컬 등) 및 전시를 관람할 수 있는 20만원 상당 문화이용권(카드) 지급",
+  "support_content": "사회에 첫발을 내딛는 청년에게 공연 및 전시를 관람할 수 있는 문화이용권(카드)을 지급하여 청년의 문화권 향상 및 문화예술 활성화 도모",
+  "application_period_raw": "20260101 ~ 20261231",
+  "application_start": "2026-01-01",
+  "application_end": "2026-12-31",
+  "application_method": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/youthConts.do?key=2310200023&sc_pbancSeCd=005&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200005&sc_qnaCtgryCd=&sc_faqCtgryCd=002",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214275",
+  "last_updated": "2026-10-23 13:52:53",
+  "collected_at": "2026-12-24T10:37:24.981721+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261023005400214275\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"014\", \"bscPlanAsmtNo\": \"052\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 서울청년문화패스 지원\", \"plcyKywdNm\": \"바우처\", \"plcyExplnCn\": \"공연(연극/뮤지컬 등) 및 전시를 관람할 수 있는 20만원 상당 문화이용권(카드) 지급\", \"lclsfNm\": \"금융･복지･문화\", \"mclsfNm\": \"예술인지원\", \"plcySprtCn\": \"사회에 첫발을 내딛는 청년에게 공연 및 전시를 관람할 수 있는 문화이용권(카드)을 지급하여 청년의 문화권 향상 및 문화예술 활성화 도모\", \"sprvsnInstCd\": \"6113757\", \"sprvsnInstCdNm\": \"서울특별시 문화본부 문화정책과\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"\", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"청년몽땅정보통(youth.seoul.go.kr) 온라인 신청\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/youthConts.do?key=2310200023&sc_pbancSeCd=005&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200005&sc_qnaCtgryCd=&sc_faqCtgryCd=002\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"https://www.youthcultureseoul.kr\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"21\", \"sprtTrgtMaxAge\": \"23\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043003\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"기준 중위소득 150% 이하\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"603\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260101 ~ 20261231\", \"frstRegDt\": \"2026-10-23 09:18:30\", \"lastMdfcnDt\": \"2026-10-23 13:52:53\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "공연(연극/뮤지컬 등) 및 전시를 관람할 수 있는 20만원 상당 문화이용권(카드) 지급",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214275"
+    },
+    {
+      "section": "지원 내용",
+      "text": "사회에 첫발을 내딛는 청년에게 공연 및 전시를 관람할 수 있는 문화이용권(카드)을 지급하여 청년의 문화권 향상 및 문화예술 활성화 도모",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214275"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260101 ~ 20261231",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214275"
+    },
+    {
+      "section": "신청 방법",
+      "text": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214275"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://youth.seoul.go.kr",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%84%9C%EC%9A%B8%EC%B2%AD%EB%85%84%EB%AC%B8%ED%99%94%ED%8C%A8%EC%8A%A4&pageIndex=1",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2608120007",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/atch/fileDown.do?cnncSn=2608120007&cnncTy=bbs&ordr=1",
+      "status": "첨부 확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2609030008",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2611100005",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/atch/fileDown.do?cnncSn=2611100005&cnncTy=bbs&ordr=1",
+      "status": "첨부 확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/youthConts.do?key=2310200023&sc_pbancSeCd=005&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200005&sc_qnaCtgryCd=&sc_faqCtgryCd=002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%84%9C%EC%9A%B8%EC%B2%AD%EB%85%84%EB%AC%B8%ED%99%94%ED%8C%A8%EC%8A%A4&pageIndex=2",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%84%9C%EC%9A%B8%EC%B2%AD%EB%85%84%EB%AC%B8%ED%99%94%ED%8C%A8%EC%8A%A4&pageIndex=3",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2512190002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2602130004",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2602160001",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2603270003",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2604150003",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2604270004",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2605110004",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2605130003",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2605270001",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2606080005",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2606120001",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2606230003",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607090007",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607140001",
+      "status": "근거 미확인"
+    }
+  ]
+}

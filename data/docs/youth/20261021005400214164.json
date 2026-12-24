@@ -1,0 +1,56 @@
+{
+  "id": "youth_policy:20261021005400214164",
+  "source_api": "youth_policy",
+  "source_id": "20261021005400214164",
+  "duplicate_group_id": null,
+  "title": "2026 캠퍼스타운 혁신 및 청년희망·지역경제 활성화",
+  "provider_name": "서울특별시 행정국 대외협력과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "양적 중심 예비·초기 창업 기업 발굴→유망기업 육성 및 자생력 제고",
+  "support_content": "대학의 인적 물적·자산 등을 활용, 대학 및 청년 창업 활성화",
+  "application_period_raw": "20260101 ~ 20260131",
+  "application_start": "2026-01-01",
+  "application_end": "2026-01-31",
+  "application_method": "공모 선정(대학 제안 → 서울市·RISE 센터 선정 및 지원)",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/content.do?key=2310100023",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214164",
+  "last_updated": "2026-10-21 14:26:27",
+  "collected_at": "2026-12-24T10:37:53.316618+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261021005400214164\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"002\", \"bscPlanAsmtNo\": \"005\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 캠퍼스타운 혁신 및 청년희망·지역경제 활성화\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"양적 중심 예비·초기 창업 기업 발굴→유망기업 육성 및 자생력 제고\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"취업\", \"plcySprtCn\": \"대학의 인적 물적·자산 등을 활용, 대학 및 청년 창업 활성화\", \"sprvsnInstCd\": \"6114210\", \"sprvsnInstCdNm\": \"서울특별시 행정국 대외협력과\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114210\", \"operInstCdNm\": \"서울특별시 행정국 대외협력과\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"공모 선정(대학 제안 → 서울市·RISE 센터 선정 및 지원)\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/content.do?key=2310100023\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"https://campustown.seoul.go.kr\", \"sprtSclCnt\": \"13\", \"sprtArvlSeqYn\": \"\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"21\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260101 ~ 20260131\", \"frstRegDt\": \"2026-10-21 09:20:15\", \"lastMdfcnDt\": \"2026-10-21 14:26:27\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "양적 중심 예비·초기 창업 기업 발굴→유망기업 육성 및 자생력 제고",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214164"
+    },
+    {
+      "section": "지원 내용",
+      "text": "대학의 인적 물적·자산 등을 활용, 대학 및 청년 창업 활성화",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214164"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260101 ~ 20260131",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214164"
+    },
+    {
+      "section": "신청 방법",
+      "text": "공모 선정(대학 제안 → 서울市·RISE 센터 선정 및 지원)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214164"
+    }
+  ],
+  "lookup": []
+}

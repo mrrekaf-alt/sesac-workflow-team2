@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:B55400900023",
+  "source_api": "gov24_benefit",
+  "source_id": "B55400900023",
+  "duplicate_group_id": null,
+  "title": "청년창업사관학교",
+  "provider_name": "중소벤처기업진흥공단",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "39세 이하인 자로서, 창업 후 3년 이내 창업기업의 대표자",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "우수한 창업아이템 및 혁신기술을 보유한 초기창업가를 발굴하고, 창업 全 단계에 패키지방식으로 일괄 지원하여 성공창업 기업 육성",
+  "support_content": "○ 사업화 지원금\n- 최대 1억원 이내(총 사업비의 70%) 이하\n○ 창업 인프라\n- 사업화에 필요한 창업 사무 공간\n- 설계 및 제작, 3D프린팅 및 시제작 장비 등 지원\n○ 교육 및 코칭\n- (교육) 기업가정신, 경영 일반분야 등 창업 교육\n- (코칭) 1:1 사업화 코칭, 분야별 특화코칭 및 단계별 진도관리 등\n○ 판로개척 지원\n- 국내외 전시회 참가 지원 등\n○ 해외진출 지원\n- 글로벌 멘토링, 해외 IR 및 펀딩 등 지원\n○ 후속연계지원\n- 졸업 후 5년간 제품 고도화, 홍보, 마케팅 등 후속연계 지원",
+  "application_period_raw": "매년 1월 중 K-Startup 홈페이지를 통해 모집공고 게시",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "○ 온라인 신청\n- www.k-startup.go.kr 홈페이지를 통해 온라인 신청",
+  "required_documents": "1. 지원사업 신청서\n2. 서류심사 면제 및 가점사항 증빙서류\n3. 개인 및 기업(신용)정보 수집이용제공조회 동의서\n4. 신청관련 자격별 기타 증빙서류(창업기업확인서, 사업자등록증명원, 법인등기사항전부증명서, 총사업자등록내역)\n5. 건강보험자격득실 확인서 등",
+  "application_url": "www.k-startup.go.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002250&bnefType=all&svcId=B55400900023",
+  "last_updated": "2026-06-22",
+  "collected_at": "2026-12-24T10:37:29.584619+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20220715000000\", \"부서명\": \"창업지원처\", \"사용자구분\": \"법인/시설/단체\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002250&bnefType=all&svcId=B55400900023\", \"서비스ID\": \"B55400900023\", \"서비스명\": \"청년창업사관학교\", \"서비스목적요약\": \"39세 이하, 업력 3년 이내 초기 창업자 대상 창업 全단계를 패키지방식으로 일괄 지원\", \"서비스분야\": \"고용·창업\", \"선정기준\": null, \"소관기관명\": \"중소벤처기업진흥공단\", \"소관기관유형\": \"공공기관\", \"소관기관코드\": \"B554009\", \"수정일시\": \"20260622101157\", \"신청기한\": \"매년 1월 중 K-Startup 홈페이지를 통해 모집공고 게시\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청\", \"전화문의\": \"창업지원처/055-751-9241\", \"접수기관\": null, \"조회수\": 5349, \"지원내용\": \"○ 사업화 지원금\\r\\n - 최대 1억원 이내(총 사업비의 70%) 이하\\r\\n\\r\\n○ 창업 인프라\\r\\n - 사업화에 필요한 창업 사무 공간\\r\\n - 설계 및 제작, 3D프린팅 및 시제작 장비 등 지원\\r\\n\\r\\n○ 교육 및 코칭\\r\\n - (교육) 기업가정신, 경영 일반분야 등 창업 교육\\r\\n - (코칭) 1:1 사업화 코칭, 분야별 특화코칭 및 단계별 진도관리 등\\r\\n\\r\\n○ 판로개척 지원\\r\\n - 국내외 전시회 참가 지원 등\\r\\n\\r\\n○ 해외진출 지원\\r\\n - 글로벌 멘토링, 해외 IR 및 펀딩 등 지원\\r\\n\\r\\n○ 후속연계지원\\r\\n - 졸업 후 5년간 제품 고도화, 홍보, 마케팅 등 후속연계 지원\", \"지원대상\": \"39세 이하인 자로서, 창업 후 3년 이내 창업기업의 대표자\", \"지원유형\": \"기술지원||기타||기타(교육)||기타(상담)||시설이용||현금||현물\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"1. 지원사업 신청서\\r\\n2. 서류심사 면제 및 가점사항 증빙서류\\r\\n3. 개인 및 기업(신용)정보 수집이용제공조회 동의서\\r\\n4. 신청관련 자격별 기타 증빙서류(창업기업확인서, 사업자등록증명원, 법인등기사항전부증명서, 총사업자등록내역)\\r\\n5. 건강보험자격득실 확인서 등\", \"문의처\": \"창업지원처/055-751-9241\", \"법령\": \"중소기업진흥에 관한 법률(제74조)||중소기업창업 지원법(제3조)||중소기업창업 지원법(제10조)||중소기업창업 지원법(제11조)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"B55400900023\", \"서비스명\": \"청년창업사관학교\", \"서비스목적\": \"우수한 창업아이템 및 혁신기술을 보유한 초기창업가를 발굴하고, 창업 全 단계에 패키지방식으로 일괄 지원하여 성공창업 기업 육성\", \"선정기준\": null, \"소관기관명\": \"중소벤처기업진흥공단\", \"수정일시\": \"2026-06-22\", \"신청기한\": \"매년 1월 중 K-Startup 홈페이지를 통해 모집공고 게시\", \"신청기한유형\": null, \"신청방법\": \"○ 온라인 신청\\r\\n - www.k-startup.go.kr 홈페이지를 통해 온라인 신청\", \"온라인신청사이트URL\": \"www.k-startup.go.kr\", \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"○ 사업화 지원금\\r\\n - 최대 1억원 이내(총 사업비의 70%) 이하\\r\\n\\r\\n○ 창업 인프라\\r\\n - 사업화에 필요한 창업 사무 공간\\r\\n - 설계 및 제작, 3D프린팅 및 시제작 장비 등 지원\\r\\n\\r\\n○ 교육 및 코칭\\r\\n - (교육) 기업가정신, 경영 일반분야 등 창업 교육\\r\\n - (코칭) 1:1 사업화 코칭, 분야별 특화코칭 및 단계별 진도관리 등\\r\\n\\r\\n○ 판로개척 지원\\r\\n - 국내외 전시회 참가 지원 등\\r\\n\\r\\n○ 해외진출 지원\\r\\n - 글로벌 멘토링, 해외 IR 및 펀딩 등 지원\\r\\n\\r\\n○ 후속연계지원\\r\\n - 졸업 후 5년간 제품 고도화, 홍보, 마케팅 등 후속연계 지원\", \"지원대상\": \"39세 이하인 자로서, 창업 후 3년 이내 창업기업의 대표자\", \"지원유형\": \"기술지원||기타||기타(교육)||기타(상담)||시설이용||현금||현물\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "우수한 창업아이템 및 혁신기술을 보유한 초기창업가를 발굴하고, 창업 全 단계에 패키지방식으로 일괄 지원하여 성공창업 기업 육성",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002250&bnefType=all&svcId=B55400900023"
+    },
+    {
+      "section": "지원 대상",
+      "text": "39세 이하인 자로서, 창업 후 3년 이내 창업기업의 대표자",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002250&bnefType=all&svcId=B55400900023"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 사업화 지원금\n- 최대 1억원 이내(총 사업비의 70%) 이하\n○ 창업 인프라\n- 사업화에 필요한 창업 사무 공간\n- 설계 및 제작, 3D프린팅 및 시제작 장비 등 지원\n○ 교육 및 코칭\n- (교육) 기업가정신, 경영 일반분야 등 창업 교육\n- (코칭) 1:1 사업화 코칭, 분야별 특화코칭 및 단계별 진도관리 등\n○ 판로개척 지원\n- 국내외 전시회 참가 지원 등\n○ 해외진출 지원\n- 글로벌 멘토링, 해외 IR 및 펀딩 등 지원\n○ 후속연계지원\n- 졸업 후 5년간 제품 고도화, 홍보, 마케팅 등 후속연계 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002250&bnefType=all&svcId=B55400900023"
+    },
+    {
+      "section": "신청 기간",
+      "text": "매년 1월 중 K-Startup 홈페이지를 통해 모집공고 게시",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002250&bnefType=all&svcId=B55400900023"
+    },
+    {
+      "section": "신청 방법",
+      "text": "○ 온라인 신청\n- www.k-startup.go.kr 홈페이지를 통해 온라인 신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002250&bnefType=all&svcId=B55400900023"
+    },
+    {
+      "section": "제출 서류",
+      "text": "1. 지원사업 신청서\n2. 서류심사 면제 및 가점사항 증빙서류\n3. 개인 및 기업(신용)정보 수집이용제공조회 동의서\n4. 신청관련 자격별 기타 증빙서류(창업기업확인서, 사업자등록증명원, 법인등기사항전부증명서, 총사업자등록내역)\n5. 건강보험자격득실 확인서 등",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002250&bnefType=all&svcId=B55400900023"
+    },
+    {
+      "section": "담당 기관",
+      "text": "중소벤처기업진흥공단",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002250&bnefType=all&svcId=B55400900023"
+    }
+  ],
+  "lookup": []
+}

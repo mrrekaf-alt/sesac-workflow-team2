@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00005407",
+  "source_api": "bokji_local",
+  "source_id": "WLF00005407",
+  "duplicate_group_id": null,
+  "title": "장애인가족지원센터 긴급돌봄서비스",
+  "provider_name": "서울특별시 복지정책실 복지기획관 장애인자립지원과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "아래의 내용에 모두 해당하는 사람은 주소지 자치구 장애인가족지원센터 상담을 통해 대상자로 선정되면, 긴급돌봄 서비스를 제공 받을 수 있습니다.- 서울시 거주 6-65세 미만 등록 장애인- 돌봄이 필요한 장애인- 일시적으로 기존에 받고 있던 돌봄서비스(활동지원 등) 제공 받기 어려운 경우- 돌봄 제공자인 가족구성원이 부재한(경조사, 병원입원 등) 경우",
+  "selection_criteria": "아래의 내용에 모두 해당하는 사람은 주소지 자치구 장애인가족지원센터 상담을 통해 대상자로 선정되면, 긴급돌봄 서비스를 제공 받을 수 있습니다.- 서울시 거주 6-65세 미만 등록 장애인- 돌봄이 필요한 장애인- 일시적으로 기존에 받고 있던 돌봄서비스(활동지원 등) 제공 받기 어려운 경우- 돌봄 제공자인 가족구성원이 부재한(경조사, 병원입원 등) 경우",
+  "condition_codes_json": null,
+  "description": "서울시 거주 6-65세 미만 돌봄이 필요한 장애인의 주 돌봄 제공자인 가족구성원의 부재 시, 장애당사자에게 일시적으로 돌봄 서비스를 제공합니다.",
+  "support_content": "1인당 연간 최대 74시간(1회 최소 2시간 이상 서비스 이용)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주하고 있는 자치구 장애인가족지원센터 전화 상담→서비스 대상자 여부 결정→서비스 신청→서비스 이용",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005407&wlfareInfoReldBztpCd=02",
+  "last_updated": "20261126",
+  "collected_at": "2026-12-24T10:37:25.996273+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00005407</servId><servNm>장애인가족지원센터 긴급돌봄서비스</servNm><enfcBgngYmd>20230101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 복지정책실 복지기획관 장애인자립지원과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><servDgst>서울시 거주 6-65세 미만 돌봄이 필요한 장애인의 주 돌봄 제공자인 가족구성원의 부재 시, 장애당사자에게 일시적으로 돌봄 서비스를 제공합니다.</servDgst><lifeNmArray>아동, 청소년, 청년, 중장년</lifeNmArray><trgterIndvdlNmArray>장애인</trgterIndvdlNmArray><sprtCycNm>수시</sprtCycNm><srvPvsnNm>프로그램/서비스(서비스)</srvPvsnNm><aplyMtdNm>방문, 전화, 인터넷, E-mail</aplyMtdNm><sprtTrgtCn>아래의 내용에 모두 해당하는 사람은 주소지 자치구 장애인가족지원센터 상담을 통해 대상자로 선정되면, 긴급돌봄 서비스를 제공 받을 수 있습니다.- 서울시 거주 6-65세 미만 등록 장애인- 돌봄이 필요한 장애인- 일시적으로 기존에 받고 있던 돌봄서비스(활동지원 등) 제공 받기 어려운 경우- 돌봄 제공자인 가족구성원이 부재한(경조사, 병원입원 등) 경우</sprtTrgtCn><slctCritCn>아래의 내용에 모두 해당하는 사람은 주소지 자치구 장애인가족지원센터 상담을 통해 대상자로 선정되면, 긴급돌봄 서비스를 제공 받을 수 있습니다.- 서울시 거주 6-65세 미만 등록 장애인- 돌봄이 필요한 장애인- 일시적으로 기존에 받고 있던 돌봄서비스(활동지원 등) 제공 받기 어려운 경우- 돌봄 제공자인 가족구성원이 부재한(경조사, 병원입원 등) 경우</slctCritCn><alwServCn>1인당 연간 최대 74시간(1회 최소 2시간 이상 서비스 이용)</alwServCn><aplyMtdCn>거주하고 있는 자치구 장애인가족지원센터 전화 상담→서비스 대상자 여부 결정→서비스 신청→서비스 이용</aplyMtdCn><inqNum>10574</inqNum><lastModYmd>20261126</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2614-9579</wlfareInfoReldCn><wlfareInfoReldNm>구로장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-597-8339</wlfareInfoReldCn><wlfareInfoReldNm>서초장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-303-3618</wlfareInfoReldCn><wlfareInfoReldNm>마포장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-835-7780</wlfareInfoReldCn><wlfareInfoReldNm>동작구장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2249-1717</wlfareInfoReldCn><wlfareInfoReldNm>동대문장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-907-9633</wlfareInfoReldCn><wlfareInfoReldNm>도봉장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-6956-5179</wlfareInfoReldCn><wlfareInfoReldNm>노원구장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-6949-3133</wlfareInfoReldCn><wlfareInfoReldNm>서울장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2209-0665</wlfareInfoReldCn><wlfareInfoReldNm>중랑장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2279-7680</wlfareInfoReldCn><wlfareInfoReldNm>중구장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-722-7941</wlfareInfoReldCn><wlfareInfoReldNm>종로구장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-456-0708</wlfareInfoReldCn><wlfareInfoReldNm>광진장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-357-3345</wlfareInfoReldCn><wlfareInfoReldNm>은평장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-798-9935</wlfareInfoReldCn><wlfareInfoReldNm>용산구장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2069-0328</wlfareInfoReldCn><wlfareInfoReldNm>영등포구장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-6951-2369</wlfareInfoReldCn><wlfareInfoReldNm>양천구장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-430-9681</wlfareInfoReldCn><wlfareInfoReldNm>송파장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-912-5991</wlfareInfoReldCn><wlfareInfoReldNm>성북장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-6929-2456</wlfareInfoReldCn><wlfareInfoReldNm>성동장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-886-9005</wlfareInfoReldCn><wlfareInfoReldNm>관악구장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-6956-1991</wlfareInfoReldCn><wlfareInfoReldNm>강서장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-6238-8859</wlfareInfoReldCn><wlfareInfoReldNm>강북구장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-6959-4439</wlfareInfoReldCn><wlfareInfoReldNm>강동구장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-802-0502</wlfareInfoReldCn><wlfareInfoReldNm>금천장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-3412-8551</wlfareInfoReldCn><wlfareInfoReldNm>강남장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-394-4430</wlfareInfoReldCn><wlfareInfoReldNm>서대문장애인가족지원센터</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 장애인 가족 지원에 관한 조례</wlfareInfoReldNm></baslawList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "서울시 거주 6-65세 미만 돌봄이 필요한 장애인의 주 돌봄 제공자인 가족구성원의 부재 시, 장애당사자에게 일시적으로 돌봄 서비스를 제공합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005407&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "아래의 내용에 모두 해당하는 사람은 주소지 자치구 장애인가족지원센터 상담을 통해 대상자로 선정되면, 긴급돌봄 서비스를 제공 받을 수 있습니다.- 서울시 거주 6-65세 미만 등록 장애인- 돌봄이 필요한 장애인- 일시적으로 기존에 받고 있던 돌봄서비스(활동지원 등) 제공 받기 어려운 경우- 돌봄 제공자인 가족구성원이 부재한(경조사, 병원입원 등) 경우",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005407&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "아래의 내용에 모두 해당하는 사람은 주소지 자치구 장애인가족지원센터 상담을 통해 대상자로 선정되면, 긴급돌봄 서비스를 제공 받을 수 있습니다.- 서울시 거주 6-65세 미만 등록 장애인- 돌봄이 필요한 장애인- 일시적으로 기존에 받고 있던 돌봄서비스(활동지원 등) 제공 받기 어려운 경우- 돌봄 제공자인 가족구성원이 부재한(경조사, 병원입원 등) 경우",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005407&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "1인당 연간 최대 74시간(1회 최소 2시간 이상 서비스 이용)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005407&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주하고 있는 자치구 장애인가족지원센터 전화 상담→서비스 대상자 여부 결정→서비스 신청→서비스 이용",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005407&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 복지정책실 복지기획관 장애인자립지원과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005407&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005407&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

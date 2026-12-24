@@ -1,0 +1,102 @@
+{
+  "id": "youth_policy:20261021005400214197",
+  "source_api": "youth_policy",
+  "source_id": "20261021005400214197",
+  "duplicate_group_id": null,
+  "title": "2026 서울시 위원회 청년위촉 지정관리",
+  "provider_name": "서울특별시 미래청년기획관 청년정책담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "서울 거주 또는 서울에서 활동하는 청년",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "모든 위원회에 청년을 10% 이상 위촉하도록 관리·감독을 통해 청년 위촉 확대",
+  "support_content": "「서울특별시 청년 기본 조례」정비에 따른 서울시 위원회 청년위원 위촉 확대 추진(청년위원 10% 이상 위촉)을 통해 청년의 시정 참여 강화",
+  "application_period_raw": "20260301 ~ 20261231",
+  "application_start": "2026-03-01",
+  "application_end": "2026-12-31",
+  "application_method": "운영계획 수립→소관부서 의견조정→제외위원회 지정 및 알림",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214197",
+  "last_updated": "2026-10-22 10:18:19",
+  "collected_at": "2026-12-24T10:37:35.680083+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261021005400214197\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"005\", \"bscPlanFcsAsmtNo\": \"015\", \"bscPlanAsmtNo\": \"056\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 서울시 위원회 청년위촉 지정관리\", \"plcyKywdNm\": \"맞춤형상담서비스\", \"plcyExplnCn\": \"모든 위원회에 청년을 10% 이상 위촉하도록 관리·감독을 통해 청년 위촉 확대\", \"lclsfNm\": \"참여･기반\", \"mclsfNm\": \"청년참여\", \"plcySprtCn\": \"「서울특별시 청년 기본 조례」정비에 따른 서울시 위원회 청년위원 위촉 확대 추진(청년위원 10% 이상 위촉)을 통해 청년의 시정 참여 강화\", \"sprvsnInstCd\": \"6114550\", \"sprvsnInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114550\", \"operInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"운영계획 수립→소관부서 의견조정→제외위원회 지정 및 알림\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"207\", \"sprtArvlSeqYn\": \"\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"서울 거주 또는 서울에서 활동하는 청년\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"137\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260301 ~ 20261231\", \"frstRegDt\": \"2026-10-21 15:11:23\", \"lastMdfcnDt\": \"2026-10-22 10:18:19\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "모든 위원회에 청년을 10% 이상 위촉하도록 관리·감독을 통해 청년 위촉 확대",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214197"
+    },
+    {
+      "section": "지원 내용",
+      "text": "「서울특별시 청년 기본 조례」정비에 따른 서울시 위원회 청년위원 위촉 확대 추진(청년위원 10% 이상 위촉)을 통해 청년의 시정 참여 강화",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214197"
+    },
+    {
+      "section": "추가 자격",
+      "text": "서울 거주 또는 서울에서 활동하는 청년",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214197"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260301 ~ 20261231",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214197"
+    },
+    {
+      "section": "신청 방법",
+      "text": "운영계획 수립→소관부서 의견조정→제외위원회 지정 및 알림",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214197"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://youth.seoul.go.kr",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%9C%84%EC%B4%89&pageIndex=1",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%9C%84%EC%B4%89&pageIndex=2",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%9C%84%EC%B4%89&pageIndex=3",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc_bbsCtgrySn=2304110001",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607130006",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607220008",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2609040002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2610220002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2612010003",
+      "status": "URLError"
+    }
+  ]
+}

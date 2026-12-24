@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00005410",
+  "source_api": "bokji_local",
+  "source_id": "WLF00005410",
+  "duplicate_group_id": null,
+  "title": "서울런(Seoul-Learn)",
+  "provider_name": "서울특별시 평생교육국 교육지원정책과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "ㅇ 서울시 거주 소득기준대상 및 자격기준 대상 중 만6세 이상 만24세 이하인 자 - 소득기준대상: 1)중위소득 80% 이하 2)법정한부모가정(중위소득 65% 이하, 단 청소년한부모가정은 중위소득 72% 이하) - 자격기준대상: 1)학교밖청소년, 2)다문화 가족 청소년, 3)북한이탈주민 청소년 및 자녀, 4)국가보훈대상자(본인,배우자,자녀, 손자녀 ※손자녀의 경우 중위소득 100%이하), 5)가족돌봄청년(중위소득120% 이하), 6) 가정폭력피해자 보호시설 아동 및 청소년, 7)교육청 꿀맛무지개교실 입교생, 8)관외아동보호시설 입소 아동 및 청소년, 9)다자녀가구(3자녀 이상 가구, 중위소득 100%이하), 10)지역아동센터 이용자, 11) 한부모가족 복지시설 입소자\nㅇ 서울시 거주 소득기준대상 및 자격기준 대상 중 만6세 이상 만24세 이하인 자 - 소득기준대상: 1)중위소득 80% 이하 2)법정한부모가정(중위소득 65% 이하, 단 청소년한부모가정은 중위소득 72% 이하) - 자격기준대상: 1)학교밖청소년, 2)다문화 가족 청소년, 3)북한이탈주민 청소년 및 자녀, 4)국가보훈대상자(본인,배우자,자녀, 손자녀 ※손자녀의 경우 중위소득 100%이하), 5)가족돌봄청년(중위소득120% 이하), 6) 가정폭력피해자 보호시설 아동 및 청소년, 7)교육청 꿀맛무지개교실 입교생, 8)관외아동보호시설 입소 아동 및 청소년, 9)다자녀가구(3자녀 이상 가구, 중위소득 100%이하), 10)지역아동센터 이용자, 11) 한부모가족 복지시설 입소자",
+  "housing_condition": null,
+  "target_condition": "ㅇ 서울시 거주 소득기준대상 및 자격기준 대상 중 만6세 이상 만24세 이하인 자 - 소득기준대상: 1)중위소득 80% 이하 2)법정한부모가정(중위소득 65% 이하, 단 청소년한부모가정은 중위소득 72% 이하) - 자격기준대상: 1)학교밖청소년, 2)다문화 가족 청소년, 3)북한이탈주민 청소년 및 자녀, 4)국가보훈대상자(본인,배우자,자녀, 손자녀 ※손자녀의 경우 중위소득 100%이하), 5)가족돌봄청년(중위소득120% 이하), 6) 가정폭력피해자 보호시설 아동 및 청소년, 7)교육청 꿀맛무지개교실 입교생, 8)관외아동보호시설 입소 아동 및 청소년, 9)다자녀가구(3자녀 이상 가구, 중위소득 100%이하), 10)지역아동센터 이용자, 11) 한부모가족 복지시설 입소자",
+  "selection_criteria": "ㅇ 서울시 거주 소득기준대상 및 자격기준 대상 중 만6세 이상 만24세 이하인 자 - 소득기준대상: 1)중위소득 80% 이하 2)법정한부모가정(중위소득 65% 이하, 단 청소년한부모가정은 중위소득 72% 이하) - 자격기준대상: 1)학교밖청소년, 2)다문화 가족 청소년, 3)북한이탈주민 청소년 및 자녀, 4)국가보훈대상자(본인,배우자,자녀, 손자녀 ※손자녀의 경우 중위소득 100%이하), 5)가족돌봄청년(중위소득120% 이하), 6) 가정폭력피해자 보호시설 아동 및 청소년, 7)교육청 꿀맛무지개교실 입교생, 8)관외아동보호시설 입소 아동 및 청소년, 9)다자녀가구(3자녀 이상 가구, 중위소득 100%이하), 10)지역아동센터 이용자, 11) 한부모가족 복지시설 입소자",
+  "condition_codes_json": null,
+  "description": "사회경제적 이유로 교육자원에 접근이 어려운 취약계층에게 공적 플랫폼을 통해 다양한 교육 서비스를 지원함으로써 공정한 교육 기회를 제공하기 위한 사업임",
+  "support_content": "ㅇ 온라인 학습 사이트 이용권(최대 8개) 1. 진학 과정(초중고) 중 1개 업체 선택 2. EBS 콘텐츠(초중고) 3. 강남인강(중고) 4. AI 학습도구 콴다 5. 어학,자격증 콘텐츠 중 1개 업체 선택 6. AI, 진로 관련 콘텐츠 중 1개 업체 선택 7. 독서 콘텐츠 콴다 8, 자기계발을 위한 Stud.io(스튜디오)ㅇ 대학생 멘토링 서비스 - 대학생 멘토링, 시니어 멘토링, 실시간 맞춤형 멘토링 등 다양한 멘토링 서비스 제공 ㅇ 이 외에도 AI 진로진학 코치, 진로캠퍼스, 예체능 클래스, 오프라인 입시 설명회, 방학 중 영어캠프 등 다양한 프로그램이 있습니다.ㅇ 자세한 내용은 서울런 홈페이지(https://slearn.seoul.go.kr/)를 참고해주세요.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "행복이음 서비스이용 및 신청방법ㅇ 서울런(slearn.seoul.go.kr) 홈페이지에서 온라인으로 신청합니다. (신청방법 안내: https://slearn.seoul.go.kr/introduction?section=0#join) - 수급권자, 차상위계층,법정 한부모, 독립유공자(본인,배우자,자녀,손자녀),보훈대상자(본인,배우자,자녀) : 서울런(slearn.seoul.go.kr) 홈페이지의 '실시간 온라인 자격검증 서비스'를 통해 상시 가입이 가능합니다. - 중위소득 50~80% 이하 : 소득관련 증빙을 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다. - 학교밖 : 최종학력증명서(정부 24 발급) 또는 기관장 확인서(비인가 대안교육기관 및 학교밖청소년 지원기관)를 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다. - 다문화가족 : 가족관계증명서(정부 24 발급) 또는 기관장 확인서(다문화가족지원센터 등)를 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다. - 북한이탈주민 : 북한이탈주민등록확인서(정부 24 발급) 또는 기관장 확인서(북한이탈주민지원센터)를 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다. ※자녀의 경우 가족관계증명서 추가제출 필요합니다. - 국가보훈대상자 : 서울런(slearn.seoul.go.kr) 홈페이지의 온라인 자격확인 서비스를 통해 상시 가입이 가능합니다. ※손자녀의 경우 가족관계증명서, 소득확인증명서 추가제출 필요합니다. - 가족돌봄청년 : 서울런(slearn.seoul.go.kr) 홈페이지에서 신청후, 서울시복지재단 검증을 통해 담당자가 승인을 하면 가입이 가능합니다. - 가정폭력피해자 보호시설, 꿀맛무지개교실, 아동보호시설, 지역아동센터 이용자, 한부모가족복지시설 입소자: 각 기관장 확인서를 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가능이 가능합니다. - 다자녀가구(3자녀이상 가구, 중위소득 100%이하): 주민등록등본, 가족관계증명서, 소득증빙자료 등을 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다.ㅇ 보다 자세한 내용은 서울런(slearn.seoul.go.kr) 홈페이지에서 확인 부탁드립니다. (신청방법 안내: https://slearn.seoul.go.kr/introduction?section=0#join)",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005410&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260716",
+  "collected_at": "2026-12-24T10:37:26.635094+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00005410</servId><servNm>서울런(Seoul-Learn)</servNm><enfcBgngYmd>20210827</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 평생교육국 교육지원정책과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><servDgst>사회경제적 이유로 교육자원에 접근이 어려운 취약계층에게 공적 플랫폼을 통해 다양한 교육 서비스를 지원함으로써 공정한 교육 기회를 제공하기 위한 사업임</servDgst><lifeNmArray>아동, 청소년</lifeNmArray><trgterIndvdlNmArray>다문화·탈북민, 보훈대상자, 저소득, 한부모·조손</trgterIndvdlNmArray><sprtCycNm>수시</sprtCycNm><srvPvsnNm>프로그램/서비스(서비스)</srvPvsnNm><aplyMtdNm>인터넷</aplyMtdNm><sprtTrgtCn>ㅇ 서울시 거주 소득기준대상 및 자격기준 대상 중 만6세 이상 만24세 이하인 자    - 소득기준대상: 1)중위소득 80% 이하                         2)법정한부모가정(중위소득 65% 이하, 단 청소년한부모가정은 중위소득 72% 이하)   - 자격기준대상: 1)학교밖청소년, 2)다문화 가족 청소년, 3)북한이탈주민 청소년 및 자녀, 4)국가보훈대상자(본인,배우자,자녀, 손자녀 ※손자녀의 경우 중위소득 100%이하),                         5)가족돌봄청년(중위소득120% 이하), 6) 가정폭력피해자 보호시설 아동 및 청소년, 7)교육청 꿀맛무지개교실 입교생,                         8)관외아동보호시설 입소 아동 및 청소년, 9)다자녀가구(3자녀 이상 가구, 중위소득 100%이하), 10)지역아동센터 이용자, 11) 한부모가족 복지시설 입소자</sprtTrgtCn><slctCritCn>ㅇ 서울시 거주 소득기준대상 및 자격기준 대상 중 만6세 이상 만24세 이하인 자    - 소득기준대상: 1)중위소득 80% 이하                         2)법정한부모가정(중위소득 65% 이하, 단 청소년한부모가정은 중위소득 72% 이하)   - 자격기준대상: 1)학교밖청소년, 2)다문화 가족 청소년, 3)북한이탈주민 청소년 및 자녀, 4)국가보훈대상자(본인,배우자,자녀, 손자녀 ※손자녀의 경우 중위소득 100%이하),                         5)가족돌봄청년(중위소득120% 이하), 6) 가정폭력피해자 보호시설 아동 및 청소년, 7)교육청 꿀맛무지개교실 입교생,                         8)관외아동보호시설 입소 아동 및 청소년, 9)다자녀가구(3자녀 이상 가구, 중위소득 100%이하), 10)지역아동센터 이용자, 11) 한부모가족 복지시설 입소자</slctCritCn><alwServCn>ㅇ 온라인 학습 사이트 이용권(최대 8개)   1. 진학 과정(초중고) 중 1개 업체 선택   2. EBS 콘텐츠(초중고)    3. 강남인강(중고)   4. AI 학습도구 콴다   5. 어학,자격증 콘텐츠 중 1개 업체 선택   6. AI, 진로 관련 콘텐츠 중 1개 업체 선택   7. 독서 콘텐츠 콴다   8, 자기계발을 위한 Stud.io(스튜디오)ㅇ 대학생 멘토링 서비스   - 대학생 멘토링, 시니어 멘토링, 실시간 맞춤형 멘토링 등 다양한 멘토링 서비스 제공 ㅇ 이 외에도 AI 진로진학 코치, 진로캠퍼스, 예체능 클래스, 오프라인 입시 설명회, 방학 중 영어캠프 등 다양한 프로그램이 있습니다.ㅇ 자세한 내용은 서울런 홈페이지(https://slearn.seoul.go.kr/)를 참고해주세요.  </alwServCn><aplyMtdCn>행복이음 서비스이용 및 신청방법ㅇ 서울런(slearn.seoul.go.kr) 홈페이지에서 온라인으로 신청합니다. (신청방법 안내: https://slearn.seoul.go.kr/introduction?section=0#join)    - 수급권자, 차상위계층,법정 한부모, 독립유공자(본인,배우자,자녀,손자녀),보훈대상자(본인,배우자,자녀) :       서울런(slearn.seoul.go.kr) 홈페이지의 '실시간 온라인 자격검증 서비스'를 통해 상시 가입이 가능합니다.     - 중위소득 50~80% 이하 : 소득관련 증빙을 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다.    - 학교밖 : 최종학력증명서(정부 24 발급) 또는 기관장 확인서(비인가 대안교육기관 및 학교밖청소년 지원기관)를                    서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다.    - 다문화가족 : 가족관계증명서(정부 24 발급) 또는 기관장 확인서(다문화가족지원센터 등)를                        서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다.    - 북한이탈주민 : 북한이탈주민등록확인서(정부 24 발급) 또는 기관장 확인서(북한이탈주민지원센터)를                            서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다.  ※자녀의 경우 가족관계증명서 추가제출 필요합니다.    - 국가보훈대상자 : 서울런(slearn.seoul.go.kr) 홈페이지의 온라인 자격확인 서비스를 통해 상시 가입이 가능합니다.                              ※손자녀의 경우 가족관계증명서, 소득확인증명서 추가제출 필요합니다.    - 가족돌봄청년 : 서울런(slearn.seoul.go.kr) 홈페이지에서 신청후, 서울시복지재단 검증을 통해 담당자가 승인을 하면 가입이 가능합니다.    - 가정폭력피해자 보호시설, 꿀맛무지개교실, 아동보호시설, 지역아동센터 이용자, 한부모가족복지시설 입소자:        각 기관장 확인서를 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가능이 가능합니다.    - 다자녀가구(3자녀이상 가구, 중위소득 100%이하): 주민등록등본, 가족관계증명서, 소득증빙자료 등을        서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다.ㅇ 보다 자세한 내용은 서울런(slearn.seoul.go.kr) 홈페이지에서 확인 부탁드립니다. (신청방법 안내: https://slearn.seoul.go.kr/introduction?section=0#join)</aplyMtdCn><inqNum>17059</inqNum><lastModYmd>20260716</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>1533-0909</wlfareInfoReldCn><wlfareInfoReldNm>서울런 학습지원센터</wlfareInfoReldNm></inqplCtadrList><inqplHmpgReldList><wlfareInfoDtlCd>020</wlfareInfoDtlCd><wlfareInfoReldCn>slearn.seoul.go.kr</wlfareInfoReldCn><wlfareInfoReldNm>서울런 학습지원센터</wlfareInfoReldNm></inqplHmpgReldList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 온라인 평생교육 운영에 관한 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260616UUWBM1737450197266960&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 온라인 평생교육 운영에 관한 조례(서울특별시조례)(제9452호)(20250103).hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "사회경제적 이유로 교육자원에 접근이 어려운 취약계층에게 공적 플랫폼을 통해 다양한 교육 서비스를 지원함으로써 공정한 교육 기회를 제공하기 위한 사업임",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005410&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "ㅇ 서울시 거주 소득기준대상 및 자격기준 대상 중 만6세 이상 만24세 이하인 자 - 소득기준대상: 1)중위소득 80% 이하 2)법정한부모가정(중위소득 65% 이하, 단 청소년한부모가정은 중위소득 72% 이하) - 자격기준대상: 1)학교밖청소년, 2)다문화 가족 청소년, 3)북한이탈주민 청소년 및 자녀, 4)국가보훈대상자(본인,배우자,자녀, 손자녀 ※손자녀의 경우 중위소득 100%이하), 5)가족돌봄청년(중위소득120% 이하), 6) 가정폭력피해자 보호시설 아동 및 청소년, 7)교육청 꿀맛무지개교실 입교생, 8)관외아동보호시설 입소 아동 및 청소년, 9)다자녀가구(3자녀 이상 가구, 중위소득 100%이하), 10)지역아동센터 이용자, 11) 한부모가족 복지시설 입소자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005410&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "ㅇ 서울시 거주 소득기준대상 및 자격기준 대상 중 만6세 이상 만24세 이하인 자 - 소득기준대상: 1)중위소득 80% 이하 2)법정한부모가정(중위소득 65% 이하, 단 청소년한부모가정은 중위소득 72% 이하) - 자격기준대상: 1)학교밖청소년, 2)다문화 가족 청소년, 3)북한이탈주민 청소년 및 자녀, 4)국가보훈대상자(본인,배우자,자녀, 손자녀 ※손자녀의 경우 중위소득 100%이하), 5)가족돌봄청년(중위소득120% 이하), 6) 가정폭력피해자 보호시설 아동 및 청소년, 7)교육청 꿀맛무지개교실 입교생, 8)관외아동보호시설 입소 아동 및 청소년, 9)다자녀가구(3자녀 이상 가구, 중위소득 100%이하), 10)지역아동센터 이용자, 11) 한부모가족 복지시설 입소자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005410&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "ㅇ 온라인 학습 사이트 이용권(최대 8개) 1. 진학 과정(초중고) 중 1개 업체 선택 2. EBS 콘텐츠(초중고) 3. 강남인강(중고) 4. AI 학습도구 콴다 5. 어학,자격증 콘텐츠 중 1개 업체 선택 6. AI, 진로 관련 콘텐츠 중 1개 업체 선택 7. 독서 콘텐츠 콴다 8, 자기계발을 위한 Stud.io(스튜디오)ㅇ 대학생 멘토링 서비스 - 대학생 멘토링, 시니어 멘토링, 실시간 맞춤형 멘토링 등 다양한 멘토링 서비스 제공 ㅇ 이 외에도 AI 진로진학 코치, 진로캠퍼스, 예체능 클래스, 오프라인 입시 설명회, 방학 중 영어캠프 등 다양한 프로그램이 있습니다.ㅇ 자세한 내용은 서울런 홈페이지(https://slearn.seoul.go.kr/)를 참고해주세요.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005410&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "행복이음 서비스이용 및 신청방법ㅇ 서울런(slearn.seoul.go.kr) 홈페이지에서 온라인으로 신청합니다. (신청방법 안내: https://slearn.seoul.go.kr/introduction?section=0#join) - 수급권자, 차상위계층,법정 한부모, 독립유공자(본인,배우자,자녀,손자녀),보훈대상자(본인,배우자,자녀) : 서울런(slearn.seoul.go.kr) 홈페이지의 '실시간 온라인 자격검증 서비스'를 통해 상시 가입이 가능합니다. - 중위소득 50~80% 이하 : 소득관련 증빙을 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다. - 학교밖 : 최종학력증명서(정부 24 발급) 또는 기관장 확인서(비인가 대안교육기관 및 학교밖청소년 지원기관)를 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다. - 다문화가족 : 가족관계증명서(정부 24 발급) 또는 기관장 확인서(다문화가족지원센터 등)를 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다. - 북한이탈주민 : 북한이탈주민등록확인서(정부 24 발급) 또는 기관장 확인서(북한이탈주민지원센터)를 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다. ※자녀의 경우 가족관계증명서 추가제출 필요합니다. - 국가보훈대상자 : 서울런(slearn.seoul.go.kr) 홈페이지의 온라인 자격확인 서비스를 통해 상시 가입이 가능합니다. ※손자녀의 경우 가족관계증명서, 소득확인증명서 추가제출 필요합니다. - 가족돌봄청년 : 서울런(slearn.seoul.go.kr) 홈페이지에서 신청후, 서울시복지재단 검증을 통해 담당자가 승인을 하면 가입이 가능합니다. - 가정폭력피해자 보호시설, 꿀맛무지개교실, 아동보호시설, 지역아동센터 이용자, 한부모가족복지시설 입소자: 각 기관장 확인서를 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가능이 가능합니다. - 다자녀가구(3자녀이상 가구, 중위소득 100%이하): 주민등록등본, 가족관계증명서, 소득증빙자료 등을 서울런(slearn.seoul.go.kr) 홈페이지에 업로드 후 담당자가 승인을 하면 가입이 가능합니다.ㅇ 보다 자세한 내용은 서울런(slearn.seoul.go.kr) 홈페이지에서 확인 부탁드립니다. (신청방법 안내: https://slearn.seoul.go.kr/introduction?section=0#join)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005410&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 평생교육국 교육지원정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005410&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005410&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

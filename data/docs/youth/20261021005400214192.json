@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20261021005400214192",
+  "source_api": "youth_policy",
+  "source_id": "20261021005400214192",
+  "duplicate_group_id": null,
+  "title": "2026 서울 청년 마음건강 지원사업",
+  "provider_name": "서울특별시 미래청년기획관 청년사업담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 19,
+  "target_age_max": 34,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "정서적 지원이 필요한 서울 거주 청년",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014009\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "2단계 선별검사로 과학적 진단을 통한 맞춤형 상담 지원",
+  "support_content": "우울·불안 등 정서적 어려움을 겪는 청년의 마음건강 회복",
+  "application_period_raw": "20260907 ~ 20260910",
+  "application_start": "2026-09-07",
+  "application_end": "2026-09-10",
+  "application_method": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/youthConts.do?key=2310100076&sc_pbancSeCd=009&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200008&sc_qnaCtgryCd=&sc_faqCtgryCd=010&sc_hwStngSn=2501030001&sc_hwCtgrySn=0",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214192",
+  "last_updated": "2026-10-23 13:34:06",
+  "collected_at": "2026-12-24T10:37:41.889379+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261021005400214192\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"013\", \"bscPlanAsmtNo\": \"046\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 서울 청년 마음건강 지원사업\", \"plcyKywdNm\": \"맞춤형상담서비스\", \"plcyExplnCn\": \"2단계 선별검사로 과학적 진단을 통한 맞춤형 상담 지원\", \"lclsfNm\": \"금융･복지･문화\", \"mclsfNm\": \"건강\", \"plcySprtCn\": \"우울·불안 등 정서적 어려움을 겪는 청년의 마음건강 회복\", \"sprvsnInstCd\": \"6114551\", \"sprvsnInstCdNm\": \"서울특별시 미래청년기획관 청년사업담당관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114551\", \"operInstCdNm\": \"서울특별시 미래청년기획관 청년사업담당관\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20261001\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"청년몽땅정보통(youth.seoul.go.kr) 온라인 신청\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/youthConts.do?key=2310100076&sc_pbancSeCd=009&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200008&sc_qnaCtgryCd=&sc_faqCtgryCd=010&sc_hwStngSn=2501030001&sc_hwCtgrySn=0\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"10000\", \"sprtArvlSeqYn\": \"\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"34\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"정서적 지원이 필요한 서울 거주 청년\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"49\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260907 ~ 20260910\", \"frstRegDt\": \"2026-10-21 15:09:02\", \"lastMdfcnDt\": \"2026-10-23 13:34:06\", \"sbizCd\": \"0014009\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "2단계 선별검사로 과학적 진단을 통한 맞춤형 상담 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214192"
+    },
+    {
+      "section": "지원 내용",
+      "text": "우울·불안 등 정서적 어려움을 겪는 청년의 마음건강 회복",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214192"
+    },
+    {
+      "section": "추가 자격",
+      "text": "정서적 지원이 필요한 서울 거주 청년",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214192"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260907 ~ 20260910",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214192"
+    },
+    {
+      "section": "신청 방법",
+      "text": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214192"
+    }
+  ],
+  "lookup": []
+}

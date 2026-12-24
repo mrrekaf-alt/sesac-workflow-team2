@@ -1,0 +1,51 @@
+{
+  "id": "bokji_central:WLF00006235",
+  "source_api": "bokji_central",
+  "source_id": "WLF00006235",
+  "duplicate_group_id": null,
+  "title": "현장실습 기업현장 교육지원",
+  "provider_name": "교육부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"lifeArray\": \"청년,중장년\", \"intrsThemaArray\": \"서민금융\"}",
+  "description": "직업계고 현장실습생을 지도·관리하는 기업현장교사에게 지도 수당을 지급하여 학생들의 권익 보호 강화 및 산업현장에서 요구하는 기술 습득 등 내실 있는 현장교육이 이루어질 수 있도록 지원합니다.",
+  "support_content": null,
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006235&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:38:48.222631+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"3142\", \"intrsThemaArray\": \"서민금융\", \"jurMnofNm\": \"교육부\", \"jurOrgNm\": \"직업교육정책과\", \"lifeArray\": \"청년,중장년\", \"onapPsbltYn\": \"N\", \"rprsCtadr\": \"1599-2000\", \"servDgst\": \"직업계고 현장실습생을 지도·관리하는 기업현장교사에게 지도 수당을 지급하여 학생들의 권익 보호 강화 및 산업현장에서 요구하는 기술 습득 등 내실 있는 현장교육이 이루어질 수 있도록 지원합니다.\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006235&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00006235\", \"servNm\": \"현장실습 기업현장 교육지원\", \"sprtCycNm\": \"수시\", \"srvPvsnNm\": \"현금지급\", \"svcfrstRegTs\": \"20260401\"}, \"detail\": {}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "직업계고 현장실습생을 지도·관리하는 기업현장교사에게 지도 수당을 지급하여 학생들의 권익 보호 강화 및 산업현장에서 요구하는 기술 습득 등 내실 있는 현장교육이 이루어질 수 있도록 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006235&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "교육부",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006235&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006235&wlfareInfoReldBztpCd=01",
+      "status": "목록 원문 수집, 상세 API 일일 한도 초과(HTTP 429)"
+    }
+  ]
+}

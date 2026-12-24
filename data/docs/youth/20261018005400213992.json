@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20261018005400213992",
+  "source_api": "youth_policy",
+  "source_id": "20261018005400213992",
+  "duplicate_group_id": null,
+  "title": "2026 서울 매력일자리",
+  "provider_name": "서울특별시 경제실 경제일자리기획관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049001,0049002,0049003,0049004,0049007,0049008,0049009\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "직무교육, 일 경험 제공, 취·창업 지원 등",
+  "support_content": "어려운 고용여건에 있는 실업시민이 안정된 생활기반 위에서 직업역량을 배양하고 체계적인 취·창업 지원을 통해 안정적 일자리 진입 지원",
+  "application_period_raw": "20260101 ~ 20260131",
+  "application_start": "2026-01-01",
+  "application_end": "2026-01-31",
+  "application_method": "참여자 모집·선발→사전직무교육→일 경험 제공→전문기관 상담, 매력매니저 취업 상담 등",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/api/jobNewDealBiz/list.do?key=2309240002",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213992",
+  "last_updated": "2026-10-20 09:55:32",
+  "collected_at": "2026-12-24T10:37:53.623496+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261018005400213992\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"001\", \"bscPlanAsmtNo\": \"001\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 서울 매력일자리\", \"plcyKywdNm\": \"인턴,교육지원\", \"plcyExplnCn\": \"직무교육, 일 경험 제공, 취·창업 지원 등\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"취업\", \"plcySprtCn\": \"어려운 고용여건에 있는 실업시민이 안정된 생활기반 위에서 직업역량을 배양하고 체계적인 취·창업 지원을 통해 안정적 일자리 진입 지원\", \"sprvsnInstCd\": \"6114553\", \"sprvsnInstCdNm\": \"서울특별시 경제실 경제일자리기획관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114553\", \"operInstCdNm\": \"서울특별시 경제실 경제일자리기획관\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"참여자 모집·선발→사전직무교육→일 경험 제공→전문기관 상담, 매력매니저 취업 상담 등\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/api/jobNewDealBiz/list.do?key=2309240002\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"https://job.seoul.go.kr\", \"sprtSclCnt\": \"3600\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"18\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"서울시민이 아닌 자, 만18세 미만자, 취업상태인 자, 매력일자리 참여경력이 총합 18개월을 초과한 자, 대학 또는 대학원에 재학 중인 자 등\", \"inqCnt\": \"35\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049001,0049002,0049003,0049004,0049007,0049008,0049009\", \"aplyYmd\": \"20260101 ~ 20260131\", \"frstRegDt\": \"2026-10-18 18:28:49\", \"lastMdfcnDt\": \"2026-10-20 09:55:32\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "직무교육, 일 경험 제공, 취·창업 지원 등",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213992"
+    },
+    {
+      "section": "지원 내용",
+      "text": "어려운 고용여건에 있는 실업시민이 안정된 생활기반 위에서 직업역량을 배양하고 체계적인 취·창업 지원을 통해 안정적 일자리 진입 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213992"
+    },
+    {
+      "section": "참여 제한",
+      "text": "서울시민이 아닌 자, 만18세 미만자, 취업상태인 자, 매력일자리 참여경력이 총합 18개월을 초과한 자, 대학 또는 대학원에 재학 중인 자 등",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213992"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260101 ~ 20260131",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213992"
+    },
+    {
+      "section": "신청 방법",
+      "text": "참여자 모집·선발→사전직무교육→일 경험 제공→전문기관 상담, 매력매니저 취업 상담 등",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213992"
+    }
+  ],
+  "lookup": []
+}

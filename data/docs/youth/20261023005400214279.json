@@ -1,0 +1,109 @@
+{
+  "id": "youth_policy:20261023005400214279",
+  "source_api": "youth_policy",
+  "source_id": "20261023005400214279",
+  "duplicate_group_id": null,
+  "title": "2026 7979 서울 러닝크루",
+  "provider_name": "서울특별시 관광체육국 체육진흥과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "1회 1권역당 40~60명 참여",
+  "support_content": "목요일 저녁 7시부터 9시까지 도심 속 야간 코스를 함께 뛰며 친구(79)가 될 수 있는 ‘7979 서울 러닝크루’를 통해 서울시 청년들의 건강한 생활체육 경험 확대",
+  "application_period_raw": "20260101 ~ 20261231",
+  "application_start": "2026-01-01",
+  "application_end": "2026-12-31",
+  "application_method": "회차별 참가자 모집, 온라인접수+현장접수",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/index.do",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214279",
+  "last_updated": "2026-10-23 14:03:06",
+  "collected_at": "2026-12-24T10:37:21.603756+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261023005400214279\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"013\", \"bscPlanAsmtNo\": \"049\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 7979 서울 러닝크루\", \"plcyKywdNm\": \"맞춤형상담서비스\", \"plcyExplnCn\": \"1회 1권역당 40~60명 참여\", \"lclsfNm\": \"금융･복지･문화\", \"mclsfNm\": \"건강\", \"plcySprtCn\": \"목요일 저녁 7시부터 9시까지 도심 속 야간 코스를 함께 뛰며 친구(79)가 될 수 있는 ‘7979 서울 러닝크루’를 통해 서울시 청년들의 건강한 생활체육 경험 확대\", \"sprvsnInstCd\": \"6113644\", \"sprvsnInstCdNm\": \"서울특별시 관광체육국 체육진흥과\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"\", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"회차별 참가자 모집, 온라인접수+현장접수\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/index.do\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260415162403373083\", \"refUrlAddr2\": \"https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260415170002708750\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"0\", \"sprtTrgtMaxAge\": \"0\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"170\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260101 ~ 20261231\", \"frstRegDt\": \"2026-10-23 09:20:04\", \"lastMdfcnDt\": \"2026-10-23 14:03:06\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "1회 1권역당 40~60명 참여",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214279"
+    },
+    {
+      "section": "지원 내용",
+      "text": "목요일 저녁 7시부터 9시까지 도심 속 야간 코스를 함께 뛰며 친구(79)가 될 수 있는 ‘7979 서울 러닝크루’를 통해 서울시 청년들의 건강한 생활체육 경험 확대",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214279"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260101 ~ 20261231",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214279"
+    },
+    {
+      "section": "신청 방법",
+      "text": "회차별 참가자 모집, 온라인접수+현장접수",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214279"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260415162403373083",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260415170002708750",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EB%9F%AC%EB%8B%9D%ED%81%AC%EB%A3%A8&pageIndex=1",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/index.do",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EB%9F%AC%EB%8B%9D%ED%81%AC%EB%A3%A8&pageIndex=2",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EB%9F%AC%EB%8B%9D%ED%81%AC%EB%A3%A8&pageIndex=3",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://yeyak.seoul.go.kr/web/bbs/selectPageListBbs.do?bbs_code=A1002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc_bbsCtgrySn=2304110001",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607130006",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607220008",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2609040002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2610220002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2612010003",
+      "status": "근거 미확인"
+    }
+  ]
+}
