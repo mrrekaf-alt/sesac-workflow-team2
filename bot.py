@@ -46,7 +46,8 @@ from schema import (
 )
 
 SESSION_TTL = 30 * 60
-REQUEST_TIMEOUT = 30
+# 외부 검색·모델 응답이 늦어도 첫 체험을 30초에 중단하지 않도록 여유를 둔다.
+REQUEST_TIMEOUT = 60
 SESSION_EXPIRED = "세션이 만료되었거나 결과가 바뀌었어요. 다시 질문하거나 추천을 받아 주세요."
 SessionKey = tuple[int | None, int]
 
