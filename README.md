@@ -1,3 +1,5 @@
+**발표 자료:** [웹에서 발표 자료 보기](https://sesac-workflow-team2-presentation.vercel.app/) · [PPTX 원본](<presentation/청년 맞춤 지원정보 Discord 봇.pptx>)
+
 # 청년봇 · 청년 맞춤 지원정보 Discord 챗봇
 
 <img src="activity/public/youthbot.png" width="112" alt="청년봇 아이콘">

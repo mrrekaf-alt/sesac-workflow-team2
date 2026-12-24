@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1d1e28">
+    <meta name="description" content="SeSAC 2팀의 청년 맞춤 지원정보 Discord 봇 발표 자료입니다. 원본 슬라이드 6장을 웹에서 확인할 수 있습니다.">
+    <title>청년 맞춤 지원정보 Discord 봇 | SeSAC 2팀 발표</title>
+    <link rel="icon" href="./youthbot.png" type="image/png">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./viewer.js" type="module"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#viewer">발표 슬라이드로 이동</a>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">SeSAC · 2팀</p>
+        <h1>청년 맞춤 지원정보 Discord 봇</h1>
+      </div>
+      <a class="download" href="./청년%20맞춤%20지원정보%20Discord%20봇.pptx" download>PPTX 원본 다운로드 <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main class="viewer" id="viewer" tabindex="-1" aria-label="발표 자료 뷰어">
+      <figure class="slide-frame" id="slide_frame">
+        <img id="slide_image" src="./slides/01.png" width="1920" height="1080" alt="슬라이드 1: 청년 맞춤 지원정보 Discord 봇" fetchpriority="high" draggable="false">
+        <figcaption class="sr-only" id="slide_caption">슬라이드 1 / 6</figcaption>
+      </figure>
+      <p class="error" id="load_error" role="alert" hidden>슬라이드를 불러오지 못했습니다. 페이지를 새로 고치거나 위의 PPTX 원본을 내려받아 주세요.</p>
+      <div class="controls" aria-label="슬라이드 조작">
+        <button id="previous" type="button" aria-label="이전 슬라이드" title="이전 슬라이드 (←)" disabled>←</button>
+        <label class="page-control">
+          <span class="sr-only">슬라이드 선택</span>
+          <select id="slide_select" aria-label="슬라이드 선택"><option value="0">01 / 06</option></select>
+        </label>
+        <button id="next" type="button" aria-label="다음 슬라이드" title="다음 슬라이드 (→)">→</button>
+        <span class="current-title" id="current_title" aria-live="polite" aria-atomic="true">청년 맞춤 지원정보 Discord 봇</span>
+        <button class="fullscreen" id="fullscreen" type="button" aria-label="전체 화면으로 발표" title="전체 화면 (F)">전체 화면 <span aria-hidden="true">⛶</span></button>
+      </div>
+      <input class="progress" id="progress" type="range" min="1" max="6" value="1" aria-label="슬라이드 이동" aria-valuetext="1 / 6">
+    </main>
+
+    <nav class="thumbnails" aria-label="전체 슬라이드">
+      <ol id="thumbnail_list"></ol>
+    </nav>
+    <footer><span>원본 슬라이드 6장</span><span>← → 이동 <span aria-hidden="true">·</span> F 전체 화면 <span aria-hidden="true">·</span> Home / End 처음과 끝</span></footer>
+    <noscript><p class="noscript">슬라이드를 넘기려면 JavaScript가 필요합니다. 위의 PPTX 원본을 다운로드해 확인할 수 있습니다.</p></noscript>
+  </body>
+</html>
