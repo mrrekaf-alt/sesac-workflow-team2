@@ -1,6 +1,12 @@
 # Discord Activity 실행
 
-채널의 `청년 지원 챗봇 열기` 버튼은 Activity를 바로 실행합니다. Activity가 열리면 나이, 거주 지역, 취업 상태, 관심 분야를 입력하고 정책 추천과 상세 질문을 할 수 있습니다. 요청은 `activity_server.py`가 Discord OAuth 코드를 서버에서 교환하고, 로그인 사용자를 확인한 뒤 `bot.py`의 공통 응답 변환과 정책 그래프에 전달합니다.
+채널의 `청년 지원 챗봇 열기` 버튼은 본인만 볼 수 있는 조건 입력창을 엽니다. 나이, 거주 지역, 취업 상태, 관심 분야를 입력하면 실제 정책 그래프로 추천하고, 서버의 본인 전용 응답과 DM에서 후속 질문을 이어갑니다.
+
+다른 계정의 실제 시험에서 Discord는 Activity 실행을 지역 제한 오류 `403 / 20060`으로 거절한 뒤 해당 클릭 요청까지 폐기했습니다. 이어서 모달을 보내도 `404 / 10062`가 발생하므로, 공개용 버튼은 처음부터 비공개 조건 입력으로 응답합니다. 이 변경은 Activity 지역 제한 자체를 해제하는 기능이 아닙니다. Discord의 지역별 이용 가능 여부는 [공식 앱 이용 안내](https://support-apps.discord.com/hc/en-us/articles/26593412574359-How-to-Use-Apps)를 참고합니다.
+
+Activity용 웹 화면과 API는 유지합니다. Discord에서 Activity 실행이 허용된 계정은 앱 실행기로 해당 화면을 열 수 있으며, `activity_server.py`가 OAuth 코드를 교환하고 로그인 사용자를 확인한 뒤 동일한 정책 그래프에 요청합니다. 앱 전체 공개 인증과 별개로, 지역 제한이 있는 계정의 Activity 실행은 보장하지 않습니다.
+
+조건·질문 입력창을 제출하면 검색을 시작하기 전에 접수 메시지를 보내 입력창을 닫고, 같은 비공개 메시지를 최종 결과로 갱신합니다. 검색이 오래 걸려도 재제출할 필요가 없습니다.
 
 성공한 추천과 답변 아래에는 실제 정책에 값이 있는 항목으로 만든 후속 질문을 최대 3개 표시합니다. `1번`, `2번`, `3번` 버튼이나 채팅의 번호 입력으로 선택할 수 있고, 각 질문은 해당 정책 ID와 연결됩니다. 새 질문을 보내면 이전 선택지는 비활성화됩니다. 같은 질문 목록과 번호 선택은 기존 Discord DM 및 서버 비공개 응답에서도 제공됩니다.
 
@@ -39,13 +45,13 @@ ACTIVITY_HOST=0.0.0.0
 ACTIVITY_PORT=8765
 ```
 
-Activity 서버와 실제 정책 그래프를 함께 시작하고, 지정한 안내 채널에 실행 버튼을 게시합니다.
+Activity 서버와 실제 정책 그래프를 함께 시작하고, 지정한 안내 채널에 챗봇 시작 버튼을 게시합니다.
 
 ```powershell
 uv run python bot.py --backend graph --activity --launcher-channel 채널_ID --post-launcher
 ```
 
-Discord Developer Portal의 URL Mapping이 가리키는 주소에서 8765 포트의 Activity 서버를 HTTPS로 접근할 수 있어야 합니다. 서버가 시작된 뒤 Discord 채널에 게시된 버튼을 눌러 Activity를 엽니다. 중단은 `Ctrl+C`입니다.
+Discord Developer Portal의 URL Mapping이 가리키는 주소에서 8765 포트의 Activity 서버를 HTTPS로 접근할 수 있어야 합니다. 서버가 시작된 뒤 채널 버튼을 누르면 비공개 조건 입력창이 열립니다. Activity 화면은 실행이 허용된 계정의 Discord 앱 실행기에서 확인합니다. 중단은 `Ctrl+C`입니다.
 
 `--backend graph` 대신 `--backend mock`을 쓰면 임시 정책으로 화면 흐름을 확인합니다. 실제 공개 서버에서 쓰려면 URL Mapping이 계속 접근 가능한 HTTPS 호스트를 가리키도록 별도 배포가 필요합니다.
 
