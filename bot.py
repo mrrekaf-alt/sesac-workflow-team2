@@ -24,7 +24,7 @@ import time
 from dataclasses import dataclass, field
 from functools import partial
 from pathlib import Path
-from typing import Protocol, get_args
+from typing import Any, Protocol, get_args
 from uuid import uuid4
 
 import discord
@@ -46,7 +46,8 @@ from schema import (
 )
 
 SESSION_TTL = 30 * 60
-REQUEST_TIMEOUT = 30
+# 외부 검색·모델 응답이 늦어도 첫 체험을 30초에 중단하지 않도록 여유를 둔다.
+REQUEST_TIMEOUT = 60
 SESSION_EXPIRED = "세션이 만료되었거나 결과가 바뀌었어요. 다시 질문하거나 추천을 받아 주세요."
 SessionKey = tuple[int | None, int]
 
@@ -205,6 +206,16 @@ async def get_answer(backend: Backend, request: BotRequest) -> BotResponse:
         return BotResponse(status="error", answer="정책 정보를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.")
 
 
+async def update_answer(
+    event: discord.Interaction, reply: discord.WebhookMessage | None = None, **fields: Any,
+) -> None:
+    """모달의 후속 비공개 메시지와 일반 상호작용의 응답을 각각 갱신한다."""
+    if reply is not None:
+        await reply.edit(**fields)
+    else:
+        await event.edit_original_response(**fields)
+
+
 def session_key(interaction: discord.Interaction, *, private_chat: bool = False) -> SessionKey:
     """채널에서 시작한 1:1 대화는 본인의 DM과 같은 조건을 사용한다."""
     return (None if private_chat else interaction.guild_id), interaction.user.id
@@ -266,6 +277,33 @@ def render(response: BotResponse, *, demo: bool, detail: bool) -> discord.Embed:
     if trace:
         card.set_footer(text=clip("\n".join(trace), 450))
     return card
+
+
+def render_recommendation(response: BotResponse, *, demo: bool) -> list[discord.Embed]:
+    """맞춤 추천을 안내·정책 목록·후속 질문의 세 카드로 나눈다."""
+    original = render(response, demo=demo, detail=False)
+    summary = discord.Embed(
+        title=("[시연용] " if demo else "") + "1. 나에게 맞는 지원정책",
+        description=original.description, colour=0x08776D,
+    )
+    policies = discord.Embed(
+        title=f"2. 추천 정책 {len(response.policies)}가지", colour=0x5865F2,
+    )
+    for item in original.fields[:len(response.policies)]:
+        policies.add_field(name=clip(item.name, 256), value=item.value, inline=False)
+    questions = discord.Embed(
+        title="3. 이어서 궁금한 질문을 선택해 주세요",
+        description="\n".join(
+            f"**{number}번.** {choice.question}" for number, choice in enumerate(response.followups, 1)
+        ) or "정책을 선택하면 확인 가능한 상세 내용을 보여 드려요.",
+        colour=0xD49A36,
+    )
+    if original.footer.text:
+        questions.set_footer(text=original.footer.text)
+    # 여러 카드도 한 메시지의 6,000자 제한을 공유하므로 정책 출처와 질문을 남기고 안내를 줄인다.
+    available = max(0, 6000 - len(policies) - len(questions) - len(summary.title or ""))
+    summary.description = clip(summary.description or "", available) if available else None
+    return [summary, policies, questions]
 
 
 class ModalSelect(ui.Select):
@@ -569,7 +607,7 @@ class ChannelLauncher(ui.View):
 
 
 class ActivityLauncher(ui.View):
-    """고정된 채널 버튼에서 Discord Activity 대화 화면을 연다."""
+    """Activity 서버와 함께 제공하는 공개용 비공개 대화 시작 버튼이다."""
 
     def __init__(self, bot: "YouthBot") -> None:
         """재시작 뒤에도 Activity 시작 버튼을 처리한다."""
@@ -583,13 +621,14 @@ class ActivityLauncher(ui.View):
         self.add_item(self.start)
 
     async def launch(self, interaction: discord.Interaction) -> None:
-        """지정 서버의 버튼 클릭을 Activity 실행으로 응답한다."""
+        """Activity의 지역별 허용 여부에 의존하지 않고 본인용 조건 입력을 연다."""
         if (not interaction.guild_id or interaction.user.bot
                 or (self.bot.guild_id is not None and interaction.guild_id != self.bot.guild_id)
                 or (self.bot.launcher_channel is not None and interaction.channel_id != self.bot.launcher_channel)):
             await interaction.response.send_message("지정된 서버 채널에서 이용해 주세요.", ephemeral=True)
             return
-        await interaction.response.launch_activity()
+        # Activity 실행이 20060으로 거절되면 클릭 요청까지 폐기되어 입력창으로 재응답할 수 없다.
+        await self.bot.private_profile(interaction)
 
 
 class YouthBot(discord.Client):
@@ -664,7 +703,8 @@ class YouthBot(discord.Client):
         if self.activity_enabled:
             card.description = (
                 "**나에게 맞는 지원을 찾아보세요.**\n"
-                "아래 버튼을 누르면 Discord 안에서 청년봇 화면이 열려요.\n\n"
+                "아래 버튼을 누르면 본인만 볼 수 있는 조건 입력창이 열려요.\n"
+                "조건 입력 후 비공개 응답과 개인 DM에서 대화할 수 있어요.\n\n"
                 "나이·거주 지역·취업 상태·관심 분야를 입력하고, "
                 "정책 추천과 신청 방법을 확인하세요. 입력한 조건과 답변은 본인의 화면에 표시돼요."
             )
@@ -789,22 +829,25 @@ class YouthBot(discord.Client):
 
 
     async def send_private_answer(
-        self, event: discord.Interaction, card: discord.Embed, view: ui.View | None, session: Session,
+        self, event: discord.Interaction, card: discord.Embed | list[discord.Embed],
+        view: ui.View | None, session: Session,
+        reply: discord.WebhookMessage | None = None,
     ) -> None:
         """제출한 사용자에게만 같은 답을 보여 주고 DM 수신이 막혀도 대화를 유지한다."""
         private_menu = PrivateMenu(
             self, session if isinstance(view, ResultView) else None,
             session=session, followups=getattr(view, "followups", []),
         )
+        cards = {"embeds": card} if isinstance(card, list) else {"embed": card}
         try:
             room = await event.user.create_dm()
-            await room.send(embed=card, view=view or DirectMenu(self))
+            await room.send(**cards, view=view or DirectMenu(self))
         except discord.HTTPException:
             note = "DM을 보낼 수 없어요. 이곳에서 비공개로 계속 질문할 수 있어요."
         else:
             self.opened_dms.add(event.user.id)
             note = "개인 DM에서도 대화를 이어갈 수 있어요."
-        await event.edit_original_response(content=note, embed=card, view=private_menu)
+        await update_answer(event, reply, content=note, **cards, view=private_menu)
 
     async def ask(
         self, event: discord.Interaction | discord.Message, action: Action, question: str, policy: Policy | None = None,
@@ -825,19 +868,28 @@ class YouthBot(discord.Client):
             policy_id=context.policy_id if context else None,
             source=context.source if context else None,
         )
+        reply = None
         if isinstance(event, discord.Interaction):
-            await event.response.defer(ephemeral=event.guild_id is not None, thinking=True)
+            if event.type is discord.InteractionType.modal_submit:
+                # 모달 제출을 먼저 완료하고, 공개 시작 메시지와 별개의 비공개 응답만 갱신한다.
+                await event.response.defer(thinking=False)
+                reply = await event.followup.send(
+                    "입력을 접수했어요. 정책 정보를 확인하고 있어요.",
+                    ephemeral=event.guild_id is not None, wait=True,
+                )
+            else:
+                await event.response.defer(ephemeral=event.guild_id is not None, thinking=True)
         response = await get_answer(self.backend, request)
         if self.sessions.find(key) is not session or request_no != session.request_no:
             if isinstance(event, discord.Interaction):
-                await event.edit_original_response(content=SESSION_EXPIRED)
+                await update_answer(event, reply, content=SESSION_EXPIRED)
             return
         session.followups = response.followups
         if response.status == "out_of_scope":
             if isinstance(event, discord.Message):
                 await event.channel.send(OUT_OF_SCOPE)
             else:
-                await event.edit_original_response(content=OUT_OF_SCOPE)
+                await update_answer(event, reply, content=OUT_OF_SCOPE)
                 if private_chat:
                     try:
                         room = await event.user.create_dm()
@@ -857,19 +909,23 @@ class YouthBot(discord.Client):
                 session.results = response.policies
                 session.revision = uuid4().hex
                 view = ResultView(self, session, response.followups)
-        if key[0] is None and self.demo and detail and response.status == "success":
+        card: discord.Embed | list[discord.Embed]
+        if recommendation and response.status == "success" and response.policies:
+            card = render_recommendation(response, demo=self.demo)
+        elif key[0] is None and self.demo and detail and response.status == "success":
             card = demo_detail(response.policies[0], question)
             append_followups(card, response.followups)
         else:
             card = render(response, demo=self.demo, detail=detail)
         if key[0] is None and response.status in {"need_input", "empty"}:
             view = DirectMenu(self)
+        cards = {"embeds": card} if isinstance(card, list) else {"embed": card}
         if isinstance(event, discord.Message):
-            await event.channel.send(embed=card, view=view)
+            await event.channel.send(**cards, view=view)
         elif private_chat:
-            await self.send_private_answer(event, card, view, session)
+            await self.send_private_answer(event, card, view, session, reply)
         else:
-            await event.edit_original_response(embed=card, view=view)
+            await update_answer(event, reply, content=None, **cards, view=view)
 
 
 async def demo() -> None:

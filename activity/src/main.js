@@ -3,6 +3,7 @@ import "./style.css";
 
 const app = document.querySelector("#app");
 const clientId = document.querySelector('meta[name="discord-client-id"]').content;
+const LEGAL_DOCUMENTS = "https://github.com/mrrekaf-alt/sesac-workflow-team2/blob/833d820d2f50718eba7a0d39253faf77571657b2/docs/";
 let sdk;
 let accessToken = "";
 let profile = null;
@@ -74,7 +75,7 @@ function showProfile() {
   card.append(profileBrand);
   card.append(node("span", "YOUTH SUPPORT · 맞춤 정보", "eyebrow"));
   card.append(node("h1", "나에게 맞는 지원을 찾아볼까요?"));
-  card.append(node("p", "추천에 필요한 조건만 입력해 주세요. 입력값은 이 화면 안에서만 사용해요.", "intro"));
+  card.append(node("p", "추천에 필요한 조건만 입력해 주세요. 입력한 조건과 질문은 정책 검색·답변을 위해 서버와 AI 서비스로 전송돼요.", "intro"));
   const form = node("form", undefined, "profile-form");
   const age = field("만 나이", "age", "number", "예: 26");
   age.input.min = "0";
@@ -104,6 +105,28 @@ function showProfile() {
   });
   card.append(form);
   card.append(node("p", "개인 식별 정보나 민감한 정보를 입력하지 마세요.", "privacy"));
+  const legal = node("p", undefined, "privacy");
+  const legalStatus = node("span");
+  legalStatus.setAttribute("role", "status");
+  for (const [label, file] of [["이용약관", "terms.md"], ["개인정보처리방침", "privacy.md"]]) {
+    const link = node("a", label);
+    link.href = `${LEGAL_DOCUMENTS}${file}`;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.addEventListener("click", async (event) => {
+      if (!sdk) return;
+      event.preventDefault();
+      legalStatus.textContent = "";
+      try {
+        await sdk.commands.openExternalLink({ url: link.href });
+      } catch {
+        legalStatus.textContent = "문서를 열지 못했어요. Discord 앱 프로필의 약관·처리방침 링크에서 확인해 주세요.";
+      }
+    });
+    legal.append(link, " ");
+  }
+  legal.append(legalStatus);
+  card.append(legal);
   app.append(card);
 }
 
