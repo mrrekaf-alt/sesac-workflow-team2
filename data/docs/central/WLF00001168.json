@@ -1,0 +1,51 @@
+{
+  "id": "bokji_central:WLF00001168",
+  "source_api": "bokji_central",
+  "source_id": "WLF00001168",
+  "duplicate_group_id": null,
+  "title": "(북한이탈주민)자립자활지원",
+  "provider_name": "통일부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"trgterIndvdlArray\": \"다문화·탈북민\", \"intrsThemaArray\": \"일자리\"}",
+  "description": "북한이탈주민의 자립과 자활을 위해 취업과 창업을 돕고, 영농활동으로 정착할 수 있도록 지원합니다.",
+  "support_content": null,
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001168&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:38:48.491245+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"5616\", \"intrsThemaArray\": \"일자리\", \"jurMnofNm\": \"통일부\", \"jurOrgNm\": \"자립지원과\", \"onapPsbltYn\": \"N\", \"rprsCtadr\": \"02-3215-5776,5885\", \"servDgst\": \"북한이탈주민의 자립과 자활을 위해  취업과 창업을 돕고, 영농활동으로 정착할 수 있도록 지원합니다.\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001168&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00001168\", \"servNm\": \"(북한이탈주민)자립자활지원\", \"sprtCycNm\": \"수시\", \"srvPvsnNm\": \"프로그램/서비스(서비스)\", \"svcfrstRegTs\": \"20210903\", \"trgterIndvdlArray\": \"다문화·탈북민\"}, \"detail\": {}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "북한이탈주민의 자립과 자활을 위해 취업과 창업을 돕고, 영농활동으로 정착할 수 있도록 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001168&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "통일부",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001168&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001168&wlfareInfoReldBztpCd=01",
+      "status": "목록 원문 수집, 상세 API 일일 한도 초과(HTTP 429)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "youth_policy:20250519005400210859",
+  "source_api": "youth_policy",
+  "source_id": "20250519005400210859",
+  "duplicate_group_id": null,
+  "title": "서울시 고립·은둔청년 지원사업",
+  "provider_name": "청년사업담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "ㅇ 청년정책 사각지대에 놓인 고립·은둔청년에 대한 발굴과 맞춤 지원을 통해 청년의 사회성, 대인관계 능력 향상지원 및 사회진입 촉진",
+  "support_content": "ㅇ (사업 근거)\n   - 청년기본법 제21조(청년 복지증진)\n   - 서울특별시 청년기본조례 제12조(청년의 고용확대 등), 제15조(청년의 생활안정), 제18조(청년의 건강증진)\n   - 서울특별시 사회적 고립청년 지원에 관한 조례\n\n ㅇ (추진 경과)\n   - 2019년 : 고립청년 밀착지원 사업(시범사업) 추진\n   - 2020년~ : 서울시 고립청년 사회적 자립 지원사업\n   - 2021년 : 서울시 사회적 고립청년 지원에 관한 조례 제정\n   - 2022년 : 서울시 고립·은둔청년 실태조사 실시\n   - 2023년 : 서울시 고립·은둔청년 종합지원 계획 수립\n   - 2024년 : 고립‧은둔청년 전담기관 ’서울청년기지개센터‘ 개관\n\n ㅇ (사업 기간) ‘20년~\n\n ㅇ (사업 대상) 서울시 거주 19~39세 고립·은둔 청년\n   - (연령 기준) 19~39세\n   - (소득 기준) 없음\n\n ㅇ (사업 내용) 고립·은둔청년과 가족에 대한 종합적·체계적 맞춤지원\n   - (원스톱 지원) 발굴→진단→지원→사회진입→사후관리까지 통합 지원·관리\n   - (주변인 지원) 부모 등 주변인 대상 실전형 교육, 상담 및 자조모임 지원\n   - (생태계 조성) 민·관 다양한 자원 발굴, 연계로 자기주도 회복 지원\n\n ㅇ (사업비) 4,329백만원 (지방비 4,329백만원)",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210859",
+  "last_updated": "2026-01-01 00:00:00",
+  "collected_at": "2026-12-24T10:38:06.096290+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250519005400210859\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"014\", \"bscPlanAsmtNo\": \"035\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"서울시 고립·은둔청년 지원사업\", \"plcyKywdNm\": \"맞춤형상담서비스\", \"plcyExplnCn\": \"ㅇ 청년정책 사각지대에 놓인 고립·은둔청년에 대한 발굴과 맞춤 지원을 통해 청년의 사회성, 대인관계 능력 향상지원 및 사회진입 촉진\", \"lclsfNm\": \"복지문화\", \"mclsfNm\": \"취약계층 및 금융지원\", \"plcySprtCn\": \"ㅇ (사업 근거)\\n   - 청년기본법 제21조(청년 복지증진)\\n   - 서울특별시 청년기본조례 제12조(청년의 고용확대 등), 제15조(청년의 생활안정), 제18조(청년의 건강증진)\\n   - 서울특별시 사회적 고립청년 지원에 관한 조례\\n\\n ㅇ (추진 경과)\\n   - 2019년 : 고립청년 밀착지원 사업(시범사업) 추진\\n   - 2020년~ : 서울시 고립청년 사회적 자립 지원사업\\n   - 2021년 : 서울시 사회적 고립청년 지원에 관한 조례 제정\\n   - 2022년 : 서울시 고립·은둔청년 실태조사 실시\\n   - 2023년 : 서울시 고립·은둔청년 종합지원 계획 수립\\n   - 2024년 : 고립‧은둔청년 전담기관 ’서울청년기지개센터‘ 개관\\n\\n ㅇ (사업 기간) ‘20년~\\n\\n ㅇ (사업 대상) 서울시 거주 19~39세 고립·은둔 청년\\n   - (연령 기준) 19~39세\\n   - (소득 기준) 없음\\n\\n ㅇ (사업 내용) 고립·은둔청년과 가족에 대한 종합적·체계적 맞춤지원\\n   - (원스톱 지원) 발굴→진단→지원→사회진입→사후관리까지 통합 지원·관리\\n   - (주변인 지원) 부모 등 주변인 대상 실전형 교육, 상담 및 자조모임 지원\\n   - (생태계 조성) 민·관 다양한 자원 발굴, 연계로 자기주도 회복 지원\\n\\n ㅇ (사업비) 4,329백만원 (지방비 4,329백만원)\", \"sprvsnInstCd\": \"6114551\", \"sprvsnInstCdNm\": \"청년사업담당관\", \"sprvsnInstPicNm\": \"박세희\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057003\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"2993\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2025-05-19 21:06:43\", \"lastMdfcnDt\": \"2026-01-01 00:00:00\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "ㅇ 청년정책 사각지대에 놓인 고립·은둔청년에 대한 발굴과 맞춤 지원을 통해 청년의 사회성, 대인관계 능력 향상지원 및 사회진입 촉진",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210859"
+    },
+    {
+      "section": "지원 내용",
+      "text": "ㅇ (사업 근거)\n   - 청년기본법 제21조(청년 복지증진)\n   - 서울특별시 청년기본조례 제12조(청년의 고용확대 등), 제15조(청년의 생활안정), 제18조(청년의 건강증진)\n   - 서울특별시 사회적 고립청년 지원에 관한 조례\n\n ㅇ (추진 경과)\n   - 2019년 : 고립청년 밀착지원 사업(시범사업) 추진\n   - 2020년~ : 서울시 고립청년 사회적 자립 지원사업\n   - 2021년 : 서울시 사회적 고립청년 지원에 관한 조례 제정\n   - 2022년 : 서울시 고립·은둔청년 실태조사 실시\n   - 2023년 : 서울시 고립·은둔청년 종합지원 계획 수립\n   - 2024년 : 고립‧은둔청년 전담기관 ’서울청년기지개센터‘ 개관\n\n ㅇ (사업 기간) ‘20년~\n\n ㅇ (사업 대상) 서울시 거주 19~39세 고립·은둔 청년\n   - (연령 기준) 19~39세\n   - (소득 기준) 없음\n\n ㅇ (사업 내용) 고립·은둔청년과 가족에 대한 종합적·체계적 맞춤지원\n   - (원스톱 지원) 발굴→진단→지원→사회진입→사후관리까지 통합 지원·관리\n   - (주변인 지원) 부모 등 주변인 대상 실전형 교육, 상담 및 자조모임 지원\n   - (생태계 조성) 민·관 다양한 자원 발굴, 연계로 자기주도 회복 지원\n\n ㅇ (사업비) 4,329백만원 (지방비 4,329백만원)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210859"
+    }
+  ],
+  "lookup": []
+}

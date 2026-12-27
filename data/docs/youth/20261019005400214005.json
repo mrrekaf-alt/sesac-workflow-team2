@@ -1,0 +1,51 @@
+{
+  "id": "youth_policy:20261019005400214005",
+  "source_api": "youth_policy",
+  "source_id": "20261019005400214005",
+  "duplicate_group_id": null,
+  "title": "2026 기후동행카드(청년할인 서비스)",
+  "provider_name": "서울특별시 교통실 교통기획관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 0,
+  "target_age_max": 0,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "사회생활을 시작하는 청년들의 교통비 부담을 완화",
+  "support_content": "기후동행카드 일반권 권종 대비 7천원 할인 제공",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "티머니카드&페이 웹사이트에서 청년인증 후 할인권 충전",
+  "required_documents": null,
+  "application_url": "https://pay.tmoney.co.kr/",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261019005400214005",
+  "last_updated": "2026-12-16 13:39:00",
+  "collected_at": "2026-12-24T10:37:53.364633+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261019005400214005\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"014\", \"bscPlanAsmtNo\": \"055\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042013\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 기후동행카드(청년할인 서비스)\", \"plcyKywdNm\": \"바우처\", \"plcyExplnCn\": \"사회생활을 시작하는 청년들의 교통비 부담을 완화\", \"lclsfNm\": \"금융･복지･문화\", \"mclsfNm\": \"문화활동 및 생활지원\", \"plcySprtCn\": \"기후동행카드 일반권 권종 대비 7천원 할인 제공\", \"sprvsnInstCd\": \"\", \"sprvsnInstCdNm\": \"서울특별시 교통실 교통기획관\", \"sprvsnInstPicNm\": \"김홍장\", \"operInstCd\": \"\", \"operInstCdNm\": \"㈜티머니\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057002\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"티머니카드&페이 웹사이트에서 청년인증 후 할인권 충전\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://pay.tmoney.co.kr/\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://news.seoul.go.kr/traffic/archives/515047\", \"refUrlAddr2\": \"https://pay.tmoney.co.kr/ncs/pct/cardrgt/ReadClmtAcmpCardYthDscd.dev\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"0\", \"sprtTrgtMaxAge\": \"0\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"384\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2026-10-19 10:10:16\", \"lastMdfcnDt\": \"2026-12-16 13:39:00\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "사회생활을 시작하는 청년들의 교통비 부담을 완화",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261019005400214005"
+    },
+    {
+      "section": "지원 내용",
+      "text": "기후동행카드 일반권 권종 대비 7천원 할인 제공",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261019005400214005"
+    },
+    {
+      "section": "신청 방법",
+      "text": "티머니카드&페이 웹사이트에서 청년인증 후 할인권 충전",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261019005400214005"
+    }
+  ],
+  "lookup": []
+}

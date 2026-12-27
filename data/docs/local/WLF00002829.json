@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00002829",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002829",
+  "duplicate_group_id": null,
+  "title": "장애인활동지원 구비추가지원 사업",
+  "provider_name": "서울특별시 강북구 복지생활국 어르신·장애인과",
+  "region": "서울특별시",
+  "district": "강북구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "1. 장애인활동지원(국비) 이용자 중 19세 이상으로 종합조사 X1(기능제한)영역 합산점수가 360점 이상인 독거 또는 취약가구2. 장애인활동지원(국비) 이용자 중 19세 이상 발달장애인(부장애 포함)으로 종합조사 X1(기능제한)영역 중 인지행동특성(환각망상, 조울상태 제외) 점수가 70점 이상인 자 - 활동지원 시비추가지원 대상자 제외",
+  "selection_criteria": "종합조사 X1(기능제한)영역 점수※ 구비지원 종합점수 기준 선정 방식 ○ 중증장애인: X1(기능제한)영역의 합산점수가 360점 이상인 최중증 수급자 ○ 발달장애인: 일상생활동작, 수단적 일상생활동작, 인지행동특성으로 구성된 X1(기능제한)영역 중 인지행동특성 8개 영역에서 발달장애 영역인 ①주의력 ②위험인식 및 대처 ③문제행동 ④공격행동 ⑤자해행동 ⑥집단생활부적응 항목 합산 최고점수 86점 중 70점 이상인 자",
+  "condition_codes_json": null,
+  "description": "장애인활동지원 구비추가지원을 통하여 기존 장애인활동지원 제도에 대한 보충적 역할의 강화와 24시간 돌봄체계 토대 구축 및 확대하여 장애인의 자립생활 및 사회참여 기회의 증진과 장애인가족의 부담을 경감하고자 함",
+  "support_content": "월 30시간 지원 -> 월 40시간 지원 변경 (23년도 10월부터)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "동주민센터 신청, 지원기준 충족여부 판단 후 결정",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002829&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260804",
+  "collected_at": "2026-12-24T10:37:24.326566+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002829</servId><servNm>장애인활동지원 구비추가지원 사업</servNm><enfcBgngYmd>20180101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 강북구 복지생활국 어르신·장애인과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>강북구</sggNm><servDgst>장애인활동지원 구비추가지원을 통하여 기존 장애인활동지원 제도에 대한 보충적 역할의 강화와 24시간 돌봄체계 토대 구축 및 확대하여 장애인의 자립생활 및 사회참여 기회의 증진과 장애인가족의 부담을 경감하고자 함</servDgst><lifeNmArray>청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>장애인</trgterIndvdlNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>전자바우처(바우처)</srvPvsnNm><aplyMtdNm>방문</aplyMtdNm><sprtTrgtCn>1. 장애인활동지원(국비) 이용자 중 19세 이상으로 종합조사 X1(기능제한)영역 합산점수가 360점 이상인 독거 또는 취약가구2. 장애인활동지원(국비) 이용자 중 19세 이상 발달장애인(부장애 포함)으로 종합조사 X1(기능제한)영역 중 인지행동특성(환각망상, 조울상태 제외) 점수가 70점 이상인 자 - 활동지원 시비추가지원 대상자 제외</sprtTrgtCn><slctCritCn>종합조사 X1(기능제한)영역 점수※ 구비지원 종합점수 기준 선정 방식 ○ 중증장애인: X1(기능제한)영역의 합산점수가 360점 이상인 최중증 수급자 ○ 발달장애인: 일상생활동작, 수단적 일상생활동작, 인지행동특성으로 구성된 X1(기능제한)영역 중 인지행동특성 8개 영역에서 발달장애 영역인 ①주의력 ②위험인식 및 대처 ③문제행동 ④공격행동 ⑤자해행동 ⑥집단생활부적응 항목 합산 최고점수 86점 중 70점 이상인 자</slctCritCn><alwServCn>월 30시간 지원 -&gt; 월 40시간 지원 변경 (23년도 10월부터)</alwServCn><aplyMtdCn>동주민센터 신청, 지원기준 충족여부 판단 후 결정</aplyMtdCn><inqNum>4107</inqNum><lastModYmd>20260804</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-901-6673</wlfareInfoReldCn><wlfareInfoReldNm>강북구청 어르신장애인과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>장애인활동지원에 관한 법률 </wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20230608UUWBM1031250038257759&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>(행복이음용)장애인활동지원 구비추가사업 안내문.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "장애인활동지원 구비추가지원을 통하여 기존 장애인활동지원 제도에 대한 보충적 역할의 강화와 24시간 돌봄체계 토대 구축 및 확대하여 장애인의 자립생활 및 사회참여 기회의 증진과 장애인가족의 부담을 경감하고자 함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002829&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "1. 장애인활동지원(국비) 이용자 중 19세 이상으로 종합조사 X1(기능제한)영역 합산점수가 360점 이상인 독거 또는 취약가구2. 장애인활동지원(국비) 이용자 중 19세 이상 발달장애인(부장애 포함)으로 종합조사 X1(기능제한)영역 중 인지행동특성(환각망상, 조울상태 제외) 점수가 70점 이상인 자 - 활동지원 시비추가지원 대상자 제외",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002829&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "종합조사 X1(기능제한)영역 점수※ 구비지원 종합점수 기준 선정 방식 ○ 중증장애인: X1(기능제한)영역의 합산점수가 360점 이상인 최중증 수급자 ○ 발달장애인: 일상생활동작, 수단적 일상생활동작, 인지행동특성으로 구성된 X1(기능제한)영역 중 인지행동특성 8개 영역에서 발달장애 영역인 ①주의력 ②위험인식 및 대처 ③문제행동 ④공격행동 ⑤자해행동 ⑥집단생활부적응 항목 합산 최고점수 86점 중 70점 이상인 자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002829&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "월 30시간 지원 -> 월 40시간 지원 변경 (23년도 10월부터)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002829&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "동주민센터 신청, 지원기준 충족여부 판단 후 결정",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002829&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 강북구 복지생활국 어르신·장애인과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002829&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002829&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

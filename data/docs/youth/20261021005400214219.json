@@ -1,0 +1,153 @@
+{
+  "id": "youth_policy:20261021005400214219",
+  "source_api": "youth_policy",
+  "source_id": "20261021005400214219",
+  "duplicate_group_id": null,
+  "title": "2026 청년안심주택 공급(매입)",
+  "provider_name": "서울특별시 주택실 주택정책관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": null,
+  "income_condition": "도시근로자 월평균소득 100% ~120% 이하",
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043003\", \"mrgSttsCd\": \"0055001\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "대중교통 중심지역 민간 건설 임대주택 일부를 청년안심주택으로 매입, 청년ㆍ신혼부부에게 공급",
+  "support_content": "대중교통 중심지역(역세권+간선도로변)의 민간소유 토지를 체계적으로 개발(민간 주도+공공 지원)하여 쾌적하고 저렴한 주택을 공급함으로써 청년층의 주거안정을 도모하고 지역경제를 활성화하고자 함",
+  "application_period_raw": "20260101 ~ 20261231",
+  "application_start": "2026-01-01",
+  "application_end": "2026-12-31",
+  "application_method": "사업제안 및 입안→통합심의위원회 사전자문→사업계획 접수→주민열람 공고 및 관계부서 협의→통합심의위원회 심의→승인 및 고시→착공→준공 및 소유권 이전",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/content.do?key=2310100037",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214219",
+  "last_updated": "2026-10-22 11:02:24",
+  "collected_at": "2026-12-24T10:37:29.921159+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261021005400214219\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"003\", \"bscPlanFcsAsmtNo\": \"008\", \"bscPlanAsmtNo\": \"028\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042001\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 청년안심주택 공급(매입)\", \"plcyKywdNm\": \"주거지원\", \"plcyExplnCn\": \"대중교통 중심지역 민간 건설 임대주택 일부를 청년안심주택으로 매입, 청년ㆍ신혼부부에게 공급\", \"lclsfNm\": \"주거\", \"mclsfNm\": \"기숙사\", \"plcySprtCn\": \"대중교통 중심지역(역세권+간선도로변)의 민간소유 토지를 체계적으로 개발(민간 주도+공공 지원)하여 쾌적하고 저렴한 주택을 공급함으로써 청년층의 주거안정을 도모하고 지역경제를 활성화하고자 함\", \"sprvsnInstCd\": \"6114630\", \"sprvsnInstCdNm\": \"서울특별시 주택실 주택정책관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114630\", \"operInstCdNm\": \"서울특별시 주택실 주택정책관\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"사업제안 및 입안→통합심의위원회 사전자문→사업계획 접수→주민열람 공고 및 관계부서 협의→통합심의위원회 심의→승인 및 고시→착공→준공 및 소유권 이전\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/content.do?key=2310100037\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"https://www.i-sh.co.kr\", \"sprtSclCnt\": \"8179\", \"sprtArvlSeqYn\": \"\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055001\", \"earnCndSeCd\": \"0043003\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"도시근로자 월평균소득 100% ~120% 이하\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"616\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260101 ~ 20261231\", \"frstRegDt\": \"2026-10-21 15:21:48\", \"lastMdfcnDt\": \"2026-10-22 11:02:24\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "대중교통 중심지역 민간 건설 임대주택 일부를 청년안심주택으로 매입, 청년ㆍ신혼부부에게 공급",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214219"
+    },
+    {
+      "section": "지원 내용",
+      "text": "대중교통 중심지역(역세권+간선도로변)의 민간소유 토지를 체계적으로 개발(민간 주도+공공 지원)하여 쾌적하고 저렴한 주택을 공급함으로써 청년층의 주거안정을 도모하고 지역경제를 활성화하고자 함",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214219"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260101 ~ 20261231",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214219"
+    },
+    {
+      "section": "신청 방법",
+      "text": "사업제안 및 입안→통합심의위원회 사전자문→사업계획 접수→주민열람 공고 및 관계부서 협의→통합심의위원회 심의→승인 및 고시→착공→준공 및 소유권 이전",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214219"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://youth.seoul.go.kr",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%95%88%EC%8B%AC%EC%A3%BC%ED%83%9D&pageIndex=1",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/content.do?key=2310100037",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%95%88%EC%8B%AC%EC%A3%BC%ED%83%9D&pageIndex=2",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%95%88%EC%8B%AC%EC%A3%BC%ED%83%9D&pageIndex=3",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/content.do?key=2310100033",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00013/list.do?menuNo=400018",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00013/view.do?boardId=6723&menuNo=400018&pageIndex=1&searchCondition=&searchKeyword=",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/list.do?menuNo=400008",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/main/main.do",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00013/view.do?boardId=6723&menuNo=400018",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00013/view.do?boardId=6025&menuNo=400018&pageIndex=1&searchCondition=&searchKeyword=",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00013/view.do?boardId=6323&menuNo=400018&pageIndex=1&searchCondition=&searchKeyword=",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00013/view.do?boardId=6480&menuNo=400018&pageIndex=1&searchCondition=&searchKeyword=",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00013/view.do?boardId=6635&menuNo=400018",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00013/view.do?boardId=6635&menuNo=400018&pageIndex=1&searchCondition=&searchKeyword=",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00013/view.do?boardId=6919&menuNo=400018",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00013/view.do?boardId=6919&menuNo=400018&pageIndex=1&searchCondition=&searchKeyword=",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://soco.seoul.go.kr/youth/main/contents.do?menuNo=400012",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc_bbsCtgrySn=2304110001",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607130006",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607220008",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2609040002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2610220002",
+      "status": "근거 미확인"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00000821",
+  "source_api": "bokji_local",
+  "source_id": "WLF00000821",
+  "duplicate_group_id": null,
+  "title": "송파구 국가보훈대상자에 대한 보훈수당 지원",
+  "provider_name": "서울특별시 송파구 주민복지국 복지돌봄과",
+  "region": "서울특별시",
+  "district": "송파구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "국가보훈대상자가 지급기준일 현재 구에 주민등록을 두고 거주한 경우",
+  "selection_criteria": "서울시 조례에 따른 수당(참전명예수당,생활보조수당, 보훈예우수당, 독립유공생활지원수당 등) 수급자 포함",
+  "condition_codes_json": null,
+  "description": "국가보훈대상자에 대한 예우 및 복지 향상",
+  "support_content": "보훈수당 월 10만원 지급",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "동 주민센터에서 신청",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000821&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260716",
+  "collected_at": "2026-12-24T10:37:23.031869+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00000821</servId><servNm>송파구 국가보훈대상자에 대한 보훈수당 지원</servNm><enfcBgngYmd>20180101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 송파구 주민복지국 복지돌봄과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>송파구</sggNm><servDgst>국가보훈대상자에 대한 예우 및 복지 향상</servDgst><lifeNmArray>청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>보훈대상자</trgterIndvdlNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>방문</aplyMtdNm><sprtTrgtCn>국가보훈대상자가 지급기준일 현재 구에 주민등록을 두고 거주한 경우</sprtTrgtCn><slctCritCn>서울시 조례에 따른 수당(참전명예수당,생활보조수당, 보훈예우수당, 독립유공생활지원수당 등) 수급자 포함</slctCritCn><alwServCn>보훈수당 월 10만원 지급</alwServCn><aplyMtdCn>동 주민센터에서 신청</aplyMtdCn><inqNum>5374</inqNum><lastModYmd>20260716</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2147-2680</wlfareInfoReldCn><wlfareInfoReldNm>송파구청 복지돌봄과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 송파구 국가보훈대상자 예우 및 지원에 관한 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20240703UUWBM1638010092426998&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>2024년 송파구 국가보훈대상자 보훈수당 지원계획.hwp</wlfareInfoReldNm></basfrmList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20240703UUWBM1636490092426713&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>보훈수당 신청서 및 관련서식.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "국가보훈대상자에 대한 예우 및 복지 향상",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000821&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "국가보훈대상자가 지급기준일 현재 구에 주민등록을 두고 거주한 경우",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000821&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "서울시 조례에 따른 수당(참전명예수당,생활보조수당, 보훈예우수당, 독립유공생활지원수당 등) 수급자 포함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000821&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "보훈수당 월 10만원 지급",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000821&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "동 주민센터에서 신청",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000821&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 송파구 주민복지국 복지돌봄과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000821&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000821&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

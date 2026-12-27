@@ -1,0 +1,66 @@
+{
+  "id": "bokji_local:WLF00002112",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002112",
+  "duplicate_group_id": null,
+  "title": "저소득주민 국민건강보험료 지원",
+  "provider_name": "서울특별시 은평구 돌봄복지국 통합돌봄과",
+  "region": "서울특별시",
+  "district": "은평구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "보험료 지원대상은 국민건강보험공단 서울특별시 은평구 지역가입자로서 보험료 부과금액이 「국민건강보험법」제69조 및 같은 법 시행령 제32조에 따라 보건복지부 장관이 고시하는 최저보험료 이하인 저소득주민 중 다음 각 호에 해당하는 가구로 한다. 다만, 다른 법률에 의하여 지원받는 세대는 제외한다.(개정 2020.1.1)1. 주민등록상 만65세 이상 노인가구 세대2.「장애인복지법」에 따라 등록한 장애인이 있는 세대3. 한부모가족지원법에 따른 한부모가족 4.국민기초생활보장법에 따른 수급자 및 차상위계층 5.만성질환자가 있는 가구6. 국가유공자 가구7. 그 밖에 보험료 지원이 필요하다고 서울특별시은평구청장(이하 “구청장” 이라 한다)이 인정한 가구\n차상위계층 등 저소득주민에 해당하는 자 중 보험료 부과금액이 최저보험료 이하인 세대",
+  "housing_condition": null,
+  "target_condition": "보험료 지원대상은 국민건강보험공단 서울특별시 은평구 지역가입자로서 보험료 부과금액이 「국민건강보험법」제69조 및 같은 법 시행령 제32조에 따라 보건복지부 장관이 고시하는 최저보험료 이하인 저소득주민 중 다음 각 호에 해당하는 가구로 한다. 다만, 다른 법률에 의하여 지원받는 세대는 제외한다.(개정 2020.1.1)1. 주민등록상 만65세 이상 노인가구 세대2.「장애인복지법」에 따라 등록한 장애인이 있는 세대3. 한부모가족지원법에 따른 한부모가족 4.국민기초생활보장법에 따른 수급자 및 차상위계층 5.만성질환자가 있는 가구6. 국가유공자 가구7. 그 밖에 보험료 지원이 필요하다고 서울특별시은평구청장(이하 “구청장” 이라 한다)이 인정한 가구",
+  "selection_criteria": "차상위계층 등 저소득주민에 해당하는 자 중 보험료 부과금액이 최저보험료 이하인 세대",
+  "condition_codes_json": null,
+  "description": "생활에 어려움을 겪고 있으나, 수급권자에 해당되지 않는 저소득 주민에게 건강보험료를 지원함으로써 건강증진과 사회복지 향상을 목적으로 함.",
+  "support_content": "해당하는 자의 명단을 국민건강보험공단에서 통보받아 적정성 여부를 검토하여 지원대상자의 선정기준에 해당되는지 여부를 확인하여 지원대상자를 선정한다.지원시기 및 방법 -보험료 지원은 연중 실시하되, 월별 보험료 산정에 따라 매월 납부 마감일 전에 지원한다 -선정된 지원대상자의 보험료는 국민건강보험공단 은평지사장의 청구에 따라 당해 계좌로 일괄지급한다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002112&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260703",
+  "collected_at": "2026-12-24T10:37:22.401074+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002112</servId><servNm>저소득주민 국민건강보험료 지원</servNm><enfcBgngYmd>20090101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 은평구 돌봄복지국 통합돌봄과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>은평구</sggNm><servDgst>생활에 어려움을 겪고 있으나, 수급권자에 해당되지 않는 저소득 주민에게 건강보험료를 지원함으로써 건강증진과 사회복지 향상을 목적으로 함.</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>보훈대상자, 장애인, 한부모·조손</trgterIndvdlNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><sprtTrgtCn> 보험료 지원대상은 국민건강보험공단 서울특별시 은평구 지역가입자로서 보험료 부과금액이 「국민건강보험법」제69조 및 같은 법 시행령 제32조에 따라 보건복지부 장관이 고시하는 최저보험료 이하인 저소득주민 중 다음 각 호에 해당하는 가구로 한다. 다만, 다른 법률에 의하여 지원받는 세대는 제외한다.(개정 2020.1.1)1. 주민등록상 만65세 이상 노인가구 세대2.「장애인복지법」에 따라 등록한 장애인이 있는 세대3. 한부모가족지원법에 따른 한부모가족 4.국민기초생활보장법에 따른 수급자 및 차상위계층 5.만성질환자가 있는 가구6. 국가유공자 가구7. 그 밖에 보험료 지원이 필요하다고 서울특별시은평구청장(이하 “구청장” 이라 한다)이 인정한 가구</sprtTrgtCn><slctCritCn>차상위계층 등 저소득주민에 해당하는 자 중 보험료 부과금액이 최저보험료 이하인 세대</slctCritCn><alwServCn> 해당하는 자의 명단을 국민건강보험공단에서 통보받아 적정성 여부를 검토하여 지원대상자의 선정기준에 해당되는지 여부를 확인하여 지원대상자를 선정한다.지원시기 및 방법   -보험료 지원은 연중 실시하되, 월별 보험료 산정에 따라 매월 납부 마감일 전에 지원한다   -선정된 지원대상자의 보험료는 국민건강보험공단 은평지사장의 청구에 따라 당해 계좌로 일괄지급한다.</alwServCn><aplyMtdCn></aplyMtdCn><inqNum>3582</inqNum><lastModYmd>20260703</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>1577-1000</wlfareInfoReldCn><wlfareInfoReldNm>국민건강보험공단</wlfareInfoReldNm></inqplCtadrList><inqplHmpgReldList><wlfareInfoDtlCd>020</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.nhis.or.kr/nhis/healthin/retrieveDapsHltFdrHsptSearch.do</wlfareInfoReldCn><wlfareInfoReldNm>국민건강보험공단</wlfareInfoReldNm></inqplHmpgReldList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 은평구 저소득주민 국민건강보험료 및 노인장기요양보험료 지원에 관한 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=2972GOWF15GOWF152972&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 은평구 저소득주민 국민건강보험료 및 노인장기요양보험료 지원에 관한 조례.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "생활에 어려움을 겪고 있으나, 수급권자에 해당되지 않는 저소득 주민에게 건강보험료를 지원함으로써 건강증진과 사회복지 향상을 목적으로 함.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002112&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "보험료 지원대상은 국민건강보험공단 서울특별시 은평구 지역가입자로서 보험료 부과금액이 「국민건강보험법」제69조 및 같은 법 시행령 제32조에 따라 보건복지부 장관이 고시하는 최저보험료 이하인 저소득주민 중 다음 각 호에 해당하는 가구로 한다. 다만, 다른 법률에 의하여 지원받는 세대는 제외한다.(개정 2020.1.1)1. 주민등록상 만65세 이상 노인가구 세대2.「장애인복지법」에 따라 등록한 장애인이 있는 세대3. 한부모가족지원법에 따른 한부모가족 4.국민기초생활보장법에 따른 수급자 및 차상위계층 5.만성질환자가 있는 가구6. 국가유공자 가구7. 그 밖에 보험료 지원이 필요하다고 서울특별시은평구청장(이하 “구청장” 이라 한다)이 인정한 가구",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002112&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "차상위계층 등 저소득주민에 해당하는 자 중 보험료 부과금액이 최저보험료 이하인 세대",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002112&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "해당하는 자의 명단을 국민건강보험공단에서 통보받아 적정성 여부를 검토하여 지원대상자의 선정기준에 해당되는지 여부를 확인하여 지원대상자를 선정한다.지원시기 및 방법 -보험료 지원은 연중 실시하되, 월별 보험료 산정에 따라 매월 납부 마감일 전에 지원한다 -선정된 지원대상자의 보험료는 국민건강보험공단 은평지사장의 청구에 따라 당해 계좌로 일괄지급한다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002112&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 은평구 돌봄복지국 통합돌봄과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002112&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002112&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

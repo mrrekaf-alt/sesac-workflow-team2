@@ -1,0 +1,76 @@
+{
+  "id": "gov24_benefit:149200000147",
+  "source_api": "gov24_benefit",
+  "source_id": "149200000147",
+  "duplicate_group_id": null,
+  "title": "구직자 취업역량강화 프로그램",
+  "provider_name": "고용노동부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "○ 직업선택을 고민하고 있거나 취업의욕 고취 및 구직기술 향상이 필요한 구직자\n○ 직업선택을 고민하고 있거나 취업의욕 고취 및 구직기술 향상이 필요한 구직자 중 프로그램 참여를 신청한 자",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "○ 직업선택을 고민하고 있거나 취업의욕 고취 및 구직기술 향상이 필요한 구직자",
+  "selection_criteria": "○ 직업선택을 고민하고 있거나 취업의욕 고취 및 구직기술 향상이 필요한 구직자 중 프로그램 참여를 신청한 자\n○ 다만, 청년층 직업지도프로그램(CAP@) 등과 같이 대상자 특성을 고려하여 맞춤형으로 개발된 프로그램의 경우에는 연령 등 참여요건을 일부 제한할 수 있음",
+  "condition_codes_json": null,
+  "description": "청년층 등에게 취업 의욕·역량을 향상시켜 노동시장에서 이탈하지 않고 미래를 준비할 수 있도록 밀착 지원",
+  "support_content": "직업탐색, 구직기술 향상 등을 집중 지원하는 집단상담, 취업특강 등의 다양한 취업역량강화 프로그램 운영",
+  "application_period_raw": "접수기관 별 상이",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "고용센터의 집단상담 등 프로그램 담당자에게 일정 등 문의 후 참여신청서를 작성하여 제출",
+  "required_documents": "프로그램 참여신청서",
+  "application_url": "http://www.work24.go.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999016&bnefType=all&svcId=149200000147",
+  "last_updated": "2026-10-30",
+  "collected_at": "2026-12-24T10:37:22.510624+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20201217142613\", \"부서명\": \"고용서비스정책과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999016&bnefType=all&svcId=149200000147\", \"서비스ID\": \"149200000147\", \"서비스명\": \"구직자 취업역량강화 프로그램\", \"서비스목적요약\": \"집단상담, 취업특강 등 구직자 취업역량강화프로그램 운영\", \"서비스분야\": \"고용·창업\", \"선정기준\": \"○ 직업선택을 고민하고 있거나 취업의욕 고취 및 구직기술 향상이 필요한 구직자 중 프로그램 참여를 신청한 자\\r\\n○ 다만, 청년층 직업지도프로그램(CAP@) 등과 같이 대상자 특성을 고려하여 맞춤형으로 개발된 프로그램의 경우에는 연령 등 참여요건을 일부 제한할 수 있음\", \"소관기관명\": \"고용노동부\", \"소관기관유형\": \"중앙행정기관\", \"소관기관코드\": \"1492000\", \"수정일시\": \"20261030163133\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청||방문신청\", \"전화문의\": \"고용노동부 고객상담센터/1350\", \"접수기관\": \"고용센터\", \"조회수\": 53335, \"지원내용\": \"직업탐색, 구직기술 향상 등을 집중 지원하는 집단상담, 취업특강 등의 다양한 취업역량강화 프로그램 운영\", \"지원대상\": \"○ 직업선택을 고민하고 있거나 취업의욕 고취 및 구직기술 향상이 필요한 구직자\", \"지원유형\": \"서비스(일자리)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"프로그램 참여신청서\", \"문의처\": \"고용노동부 고객상담센터/1350\", \"법령\": \"고용정책 기본법(제6조, 제1항)||고용정책 기본법(제12조)||고용정책 기본법(제26조)||직업안정법(제3조)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"149200000147\", \"서비스명\": \"구직자 취업역량강화 프로그램\", \"서비스목적\": \"청년층 등에게 취업 의욕·역량을 향상시켜 노동시장에서 이탈하지 않고 미래를 준비할 수 있도록 밀착 지원\", \"선정기준\": \"○ 직업선택을 고민하고 있거나 취업의욕 고취 및 구직기술 향상이 필요한 구직자 중 프로그램 참여를 신청한 자\\r\\n○ 다만, 청년층 직업지도프로그램(CAP@) 등과 같이 대상자 특성을 고려하여 맞춤형으로 개발된 프로그램의 경우에는 연령 등 참여요건을 일부 제한할 수 있음\", \"소관기관명\": \"고용노동부\", \"수정일시\": \"2026-10-30\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"고용센터의 집단상담 등 프로그램 담당자에게 일정 등 문의 후 참여신청서를 작성하여 제출\", \"온라인신청사이트URL\": \"http://www.work24.go.kr\", \"자치법규\": null, \"접수기관명\": \"고용센터\", \"지원내용\": \"직업탐색, 구직기술 향상 등을 집중 지원하는 집단상담, 취업특강 등의 다양한 취업역량강화 프로그램 운영\", \"지원대상\": \"○ 직업선택을 고민하고 있거나 취업의욕 고취 및 구직기술 향상이 필요한 구직자\", \"지원유형\": \"서비스(일자리)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년층 등에게 취업 의욕·역량을 향상시켜 노동시장에서 이탈하지 않고 미래를 준비할 수 있도록 밀착 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999016&bnefType=all&svcId=149200000147"
+    },
+    {
+      "section": "지원 대상",
+      "text": "○ 직업선택을 고민하고 있거나 취업의욕 고취 및 구직기술 향상이 필요한 구직자",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999016&bnefType=all&svcId=149200000147"
+    },
+    {
+      "section": "선정 기준",
+      "text": "○ 직업선택을 고민하고 있거나 취업의욕 고취 및 구직기술 향상이 필요한 구직자 중 프로그램 참여를 신청한 자\n○ 다만, 청년층 직업지도프로그램(CAP@) 등과 같이 대상자 특성을 고려하여 맞춤형으로 개발된 프로그램의 경우에는 연령 등 참여요건을 일부 제한할 수 있음",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999016&bnefType=all&svcId=149200000147"
+    },
+    {
+      "section": "지원 내용",
+      "text": "직업탐색, 구직기술 향상 등을 집중 지원하는 집단상담, 취업특강 등의 다양한 취업역량강화 프로그램 운영",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999016&bnefType=all&svcId=149200000147"
+    },
+    {
+      "section": "신청 기간",
+      "text": "접수기관 별 상이",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999016&bnefType=all&svcId=149200000147"
+    },
+    {
+      "section": "신청 방법",
+      "text": "고용센터의 집단상담 등 프로그램 담당자에게 일정 등 문의 후 참여신청서를 작성하여 제출",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999016&bnefType=all&svcId=149200000147"
+    },
+    {
+      "section": "제출 서류",
+      "text": "프로그램 참여신청서",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999016&bnefType=all&svcId=149200000147"
+    },
+    {
+      "section": "담당 기관",
+      "text": "고용노동부",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999016&bnefType=all&svcId=149200000147"
+    }
+  ],
+  "lookup": []
+}

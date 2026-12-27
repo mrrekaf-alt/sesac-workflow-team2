@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:304000000232",
+  "source_api": "gov24_benefit",
+  "source_id": "304000000232",
+  "duplicate_group_id": null,
+  "title": "광진구 장학금 지원",
+  "provider_name": "서울특별시 광진구",
+  "region": "서울특별시",
+  "district": "광진구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "(이 중에서 성적, 가구 재산, 가구 소득, 광진구 거주기간 등을 확인하여 심의 선발함)",
+  "housing_condition": null,
+  "target_condition": "광진구 관내에 계속하여 1년 이상 주민등록상 주소지를 두고 있는 학생\n(이 중에서 성적, 가구 재산, 가구 소득, 광진구 거주기간 등을 확인하여 심의 선발함)",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "광진구에 거주하는 학생 중 우수한 인재를 발굴·육성하고 경제적인 이유로 학업이 곤란한 청소년을 지원하여 교육의 기회균등 및 학력신장 도모",
+  "support_content": "○ 초·중·고등학생 및 대학생 1인당 장학금 연 1,000~5,000천원 지원\n- 초 ·중·고등학생(수상내역이 있는 특기생) 연 2,000천원 지원\n- 고등학생 연 1,000천원 지원\n- 대학생 연 5,000천원 지원\nㆍ각 신청자는 학교장, 동장의 추천을 받아 장학위원회 소위원회 심의를 거쳐 장학생 최종 선정",
+  "application_period_raw": "공고 시(2027년 중)",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "신청인 주소지 동주민센터 방문 신청",
+  "required_documents": "*2026년 기준(2027년 공고 시 변경될 수 있음)\n장학생 신청서\n재학증명서\n직전학기 성적증명서\n재산 및 소득 관련 증빙서류 등",
+  "application_url": null,
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130716&bnefType=all&svcId=304000000232",
+  "last_updated": "2026-11-02",
+  "collected_at": "2026-12-24T10:37:24.505554+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20250120133019\", \"부서명\": \"교육지원과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130716&bnefType=all&svcId=304000000232\", \"서비스ID\": \"304000000232\", \"서비스명\": \"광진구 장학금 지원\", \"서비스목적요약\": \"초·중·고등학생 및 대학생 1인당 장학금(학업장려금) 연 2,000~5,000천원 지원\", \"서비스분야\": \"보육·교육\", \"선정기준\": null, \"소관기관명\": \"서울특별시 광진구\", \"소관기관유형\": \"시군구\", \"소관기관코드\": \"3040000\", \"수정일시\": \"20261102100419\", \"신청기한\": \"공고 시(2027년 중)\", \"신청기한유형\": null, \"신청방법\": \"방문신청\", \"전화문의\": \"광진구 교육지원과/024507168\", \"접수기관\": null, \"조회수\": 358, \"지원내용\": \"○ 초·중·고등학생 및 대학생 1인당 장학금 연 1,000~5,000천원 지원\\r\\n- 초 ·중·고등학생(수상내역이 있는 특기생) 연 2,000천원 지원\\r\\n- 고등학생 연 1,000천원 지원\\r\\n- 대학생 연 5,000천원 지원\\r\\n\\r\\nㆍ각 신청자는 학교장, 동장의 추천을 받아 장학위원회 소위원회 심의를 거쳐 장학생 최종 선정\", \"지원대상\": \"광진구 관내에 계속하여 1년 이상 주민등록상 주소지를 두고 있는 학생\\r\\n(이 중에서 성적, 가구 재산, 가구 소득, 광진구 거주기간 등을 확인하여 심의 선발함)\", \"지원유형\": \"현금\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"*2026년 기준(2027년 공고 시 변경될 수 있음)\\r\\n장학생 신청서\\r\\n재학증명서\\r\\n직전학기 성적증명서\\r\\n재산 및 소득 관련 증빙서류 등\", \"문의처\": \"광진구 교육지원과/024507168\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"304000000232\", \"서비스명\": \"광진구 장학금 지원\", \"서비스목적\": \"광진구에 거주하는 학생 중 우수한 인재를 발굴·육성하고 경제적인 이유로 학업이 곤란한 청소년을 지원하여 교육의 기회균등 및 학력신장 도모\", \"선정기준\": null, \"소관기관명\": \"서울특별시 광진구\", \"수정일시\": \"2026-11-02\", \"신청기한\": \"공고 시(2027년 중)\", \"신청기한유형\": null, \"신청방법\": \"신청인 주소지 동주민센터 방문 신청\", \"온라인신청사이트URL\": null, \"자치법규\": \"서울특별시 광진구 장학기금 관리 조례\", \"접수기관명\": null, \"지원내용\": \"○ 초·중·고등학생 및 대학생 1인당 장학금 연 1,000~5,000천원 지원\\r\\n- 초 ·중·고등학생(수상내역이 있는 특기생) 연 2,000천원 지원\\r\\n- 고등학생 연 1,000천원 지원\\r\\n- 대학생 연 5,000천원 지원\\r\\n\\r\\nㆍ각 신청자는 학교장, 동장의 추천을 받아 장학위원회 소위원회 심의를 거쳐 장학생 최종 선정\", \"지원대상\": \"광진구 관내에 계속하여 1년 이상 주민등록상 주소지를 두고 있는 학생\\r\\n(이 중에서 성적, 가구 재산, 가구 소득, 광진구 거주기간 등을 확인하여 심의 선발함)\", \"지원유형\": \"현금\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "광진구에 거주하는 학생 중 우수한 인재를 발굴·육성하고 경제적인 이유로 학업이 곤란한 청소년을 지원하여 교육의 기회균등 및 학력신장 도모",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130716&bnefType=all&svcId=304000000232"
+    },
+    {
+      "section": "지원 대상",
+      "text": "광진구 관내에 계속하여 1년 이상 주민등록상 주소지를 두고 있는 학생\n(이 중에서 성적, 가구 재산, 가구 소득, 광진구 거주기간 등을 확인하여 심의 선발함)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130716&bnefType=all&svcId=304000000232"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 초·중·고등학생 및 대학생 1인당 장학금 연 1,000~5,000천원 지원\n- 초 ·중·고등학생(수상내역이 있는 특기생) 연 2,000천원 지원\n- 고등학생 연 1,000천원 지원\n- 대학생 연 5,000천원 지원\nㆍ각 신청자는 학교장, 동장의 추천을 받아 장학위원회 소위원회 심의를 거쳐 장학생 최종 선정",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130716&bnefType=all&svcId=304000000232"
+    },
+    {
+      "section": "신청 기간",
+      "text": "공고 시(2027년 중)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130716&bnefType=all&svcId=304000000232"
+    },
+    {
+      "section": "신청 방법",
+      "text": "신청인 주소지 동주민센터 방문 신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130716&bnefType=all&svcId=304000000232"
+    },
+    {
+      "section": "제출 서류",
+      "text": "*2026년 기준(2027년 공고 시 변경될 수 있음)\n장학생 신청서\n재학증명서\n직전학기 성적증명서\n재산 및 소득 관련 증빙서류 등",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130716&bnefType=all&svcId=304000000232"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 광진구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130716&bnefType=all&svcId=304000000232"
+    }
+  ],
+  "lookup": []
+}

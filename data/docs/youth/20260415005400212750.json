@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20260415005400212750",
+  "source_api": "youth_policy",
+  "source_id": "20260415005400212750",
+  "duplicate_group_id": null,
+  "title": "2026년 미취업청년 자격증 응시료 지원사업(중랑구)",
+  "provider_name": "서울특별시 중랑구",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11260",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013003\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": " 미취업 청년의 자격증 취득 비용을 지원하여 경제적 부담을 완화하고 취업역량을 강화하여 청년들의 구직활동을 촉진하고자 함",
+  "support_content": " □ 신청기간 : 2026. 1. ~ 12. ※ 예산 소진시 조기 마감\n □ 대    상 : 주민등록상 중랑구 거주 19 ~ 39세(1987.1.1.~2007.12.31.출생자) 미취업 청년\n □ 지원내용 : 자격증 응시료 실비 (1인 생애 10만원 이내) \n □ 대상 시험종류\n   - 어학(토익, 토스, 토플, 오픽, 아이엘츠, 텝스, 지텔프, HSK, JPT, JLPT 등)\n   - 한국사능력검정시험\n   - 국기기술자격증, 국가전문자격증(Q-NET에서 확인가능)\n   - 국가공인 민간 자격증(한국직업능력연구원 민간자격정보서비스에서 확인가능)  \n  ※ 경찰청 주관 자동차운전면허 제외\n  ※ 합격 여부와는 무관하며, 자격시험 접수 후 미응시자는 지원 제외\n\n○ 신청자 제출서류 \n ① (필수)응시료 지원 신청서 ※ 서명란에 자필 서명\n ② (필수)개인정보 수집･이용 및 행정정보공동 이용에 관한 동의서 ※ 서명란에 자필 서명\n ③ (필수)응시 사실 확인 증빙(응시확인서 또는 성적표 중 택1) ※ 접수증 불가 \n ④ (필수)응시료 결제 영수증(실제 결제금액 표기) ※ 매출전표 제출 원칙\n ⑤ (필수)통장 사본(신청자 본인 명의) \n ⑥ (선택)근로계약서\n  ※ 근로계약서 : 근로계약 3개월 이하 또는 주 26시간 이하 단기근로자, 동행일자리 등 \n     정부일자리 근로자일 경우 제출\n  ※ 근로계약서가 없을 경우 계약기간 및 근로시간, 정부일자리 참여를 증명할 수 있는 증명서 제출\n\n○ 기관 조회서류 ※ 단, 행정정보공동이용 미동의 시 신청자가 제출\n ① (필수)주민등록 초본 ※ 출생년도, 중랑구 거주유무 확인\n ② (필수)고용보험 피보험 자격이력내역서 ※ 미취업유무 확인\n\n",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "신청방법 : 이메일(jnyouth2274@jn.go.kr) 또는 방문(중랑구청 지역경제과) 신청\n",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212750",
+  "last_updated": "2026-09-30 15:35:52",
+  "collected_at": "2026-12-24T10:38:04.555831+09:00",
+  "raw_payload": "{\"plcyNo\": \"20260415005400212750\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"001\", \"bscPlanAsmtNo\": \"003\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026년 미취업청년 자격증 응시료 지원사업(중랑구)\", \"plcyKywdNm\": \"장기미취업청년\", \"plcyExplnCn\": \" 미취업 청년의 자격증 취득 비용을 지원하여 경제적 부담을 완화하고 취업역량을 강화하여 청년들의 구직활동을 촉진하고자 함\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"취업\", \"plcySprtCn\": \" □ 신청기간 : 2026. 1. ~ 12. ※ 예산 소진시 조기 마감\\n □ 대    상 : 주민등록상 중랑구 거주 19 ~ 39세(1987.1.1.~2007.12.31.출생자) 미취업 청년\\n □ 지원내용 : 자격증 응시료 실비 (1인 생애 10만원 이내) \\n □ 대상 시험종류\\n   - 어학(토익, 토스, 토플, 오픽, 아이엘츠, 텝스, 지텔프, HSK, JPT, JLPT 등)\\n   - 한국사능력검정시험\\n   - 국기기술자격증, 국가전문자격증(Q-NET에서 확인가능)\\n   - 국가공인 민간 자격증(한국직업능력연구원 민간자격정보서비스에서 확인가능)  \\n  ※ 경찰청 주관 자동차운전면허 제외\\n  ※ 합격 여부와는 무관하며, 자격시험 접수 후 미응시자는 지원 제외\\n\\n○ 신청자 제출서류 \\n ① (필수)응시료 지원 신청서 ※ 서명란에 자필 서명\\n ② (필수)개인정보 수집･이용 및 행정정보공동 이용에 관한 동의서 ※ 서명란에 자필 서명\\n ③ (필수)응시 사실 확인 증빙(응시확인서 또는 성적표 중 택1) ※ 접수증 불가 \\n ④ (필수)응시료 결제 영수증(실제 결제금액 표기) ※ 매출전표 제출 원칙\\n ⑤ (필수)통장 사본(신청자 본인 명의) \\n ⑥ (선택)근로계약서\\n  ※ 근로계약서 : 근로계약 3개월 이하 또는 주 26시간 이하 단기근로자, 동행일자리 등 \\n     정부일자리 근로자일 경우 제출\\n  ※ 근로계약서가 없을 경우 계약기간 및 근로시간, 정부일자리 참여를 증명할 수 있는 증명서 제출\\n\\n○ 기관 조회서류 ※ 단, 행정정보공동이용 미동의 시 신청자가 제출\\n ① (필수)주민등록 초본 ※ 출생년도, 중랑구 거주유무 확인\\n ② (필수)고용보험 피보험 자격이력내역서 ※ 미취업유무 확인\\n\\n\", \"sprvsnInstCd\": \"3060000\", \"sprvsnInstCdNm\": \"서울특별시 중랑구\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057003\", \"bizPrdSeCd\": \"0056002\", \"bizPrdBgngYmd\": \"        \", \"bizPrdEndYmd\": \"        \", \"bizPrdEtcCn\": \"2026. 2. 2. ~ 예산 소진 시 조기 마감 예정\", \"plcyAplyMthdCn\": \"신청방법 : 이메일(jnyouth2274@jn.go.kr) 또는 방문(중랑구청 지역경제과) 신청\\n\", \"srngMthdCn\": \"신청/발표 : 매월 20일까지 신청(12월은 10일까지) 분 월말 선정 통보, 익월 10일까 지원금 지급\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"2026년 사업 접수 종료(마감 되었습니다)\", \"refUrlAddr1\": \"https://www.jungnang.go.kr/health/bbs/view/B0000117/164097?menuNo=400493\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"300\", \"sprtArvlSeqYn\": \"Y\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"- 현재까지 생애 10만원 이상 지원받은 자는 지원 제외(1인 생애 10만원 까지 지원가능)\\n- 2026년 서울 청년수당, 국민취업지원제도(1,2유형) 참여자는 지원 제외\\n- 2026년 타자치구 유사사업(자격증 응시료 지원사업 등) 참여자 지원 제외\", \"inqCnt\": \"2482\", \"rgtrInstCd\": \"3060000\", \"rgtrInstCdNm\": \"서울특별시 중랑구\", \"rgtrUpInstCd\": \"6110000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11260\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013003\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2026-04-15 15:52:31\", \"lastMdfcnDt\": \"2026-09-30 15:35:52\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": " 미취업 청년의 자격증 취득 비용을 지원하여 경제적 부담을 완화하고 취업역량을 강화하여 청년들의 구직활동을 촉진하고자 함",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212750"
+    },
+    {
+      "section": "지원 내용",
+      "text": " □ 신청기간 : 2026. 1. ~ 12. ※ 예산 소진시 조기 마감\n □ 대    상 : 주민등록상 중랑구 거주 19 ~ 39세(1987.1.1.~2007.12.31.출생자) 미취업 청년\n □ 지원내용 : 자격증 응시료 실비 (1인 생애 10만원 이내) \n □ 대상 시험종류\n   - 어학(토익, 토스, 토플, 오픽, 아이엘츠, 텝스, 지텔프, HSK, JPT, JLPT 등)\n   - 한국사능력검정시험\n   - 국기기술자격증, 국가전문자격증(Q-NET에서 확인가능)\n   - 국가공인 민간 자격증(한국직업능력연구원 민간자격정보서비스에서 확인가능)  \n  ※ 경찰청 주관 자동차운전면허 제외\n  ※ 합격 여부와는 무관하며, 자격시험 접수 후 미응시자는 지원 제외\n\n○ 신청자 제출서류 \n ① (필수)응시료 지원 신청서 ※ 서명란에 자필 서명\n ② (필수)개인정보 수집･이용 및 행정정보공동 이용에 관한 동의서 ※ 서명란에 자필 서명\n ③ (필수)응시 사실 확인 증빙(응시확인서 또는 성적표 중 택1) ※ 접수증 불가 \n ④ (필수)응시료 결제 영수증(실제 결제금액 표기) ※ 매출전표 제출 원칙\n ⑤ (필수)통장 사본(신청자 본인 명의) \n ⑥ (선택)근로계약서\n  ※ 근로계약서 : 근로계약 3개월 이하 또는 주 26시간 이하 단기근로자, 동행일자리 등 \n     정부일자리 근로자일 경우 제출\n  ※ 근로계약서가 없을 경우 계약기간 및 근로시간, 정부일자리 참여를 증명할 수 있는 증명서 제출\n\n○ 기관 조회서류 ※ 단, 행정정보공동이용 미동의 시 신청자가 제출\n ① (필수)주민등록 초본 ※ 출생년도, 중랑구 거주유무 확인\n ② (필수)고용보험 피보험 자격이력내역서 ※ 미취업유무 확인\n\n",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212750"
+    },
+    {
+      "section": "참여 제한",
+      "text": "- 현재까지 생애 10만원 이상 지원받은 자는 지원 제외(1인 생애 10만원 까지 지원가능)\n- 2026년 서울 청년수당, 국민취업지원제도(1,2유형) 참여자는 지원 제외\n- 2026년 타자치구 유사사업(자격증 응시료 지원사업 등) 참여자 지원 제외",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212750"
+    },
+    {
+      "section": "신청 방법",
+      "text": "신청방법 : 이메일(jnyouth2274@jn.go.kr) 또는 방문(중랑구청 지역경제과) 신청\n",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212750"
+    },
+    {
+      "section": "기타 안내",
+      "text": "2026년 사업 접수 종료(마감 되었습니다)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212750"
+    }
+  ],
+  "lookup": []
+}

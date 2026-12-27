@@ -1,0 +1,51 @@
+{
+  "id": "bokji_central:WLF00006252",
+  "source_api": "bokji_central",
+  "source_id": "WLF00006252",
+  "duplicate_group_id": null,
+  "title": "근로지원인 지원",
+  "provider_name": "고용노동부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"lifeArray\": \"청년,중장년\", \"trgterIndvdlArray\": \"장애인\", \"intrsThemaArray\": \"서민금융\"}",
+  "description": "업무에 필요한 핵심 업무 수행능력을 보유하고 있으나, 장애로 부수적인 업무를 수행하는데 어려움을 겪고 있는 중증장애인 근로자에게 근로지원인을 배치하여 안정적·지속적인 직업생활을 지원합니다.",
+  "support_content": null,
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006252&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:38:48.355151+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"6117\", \"intrsThemaArray\": \"서민금융\", \"jurMnofNm\": \"고용노동부\", \"jurOrgNm\": \"장애인고용과\", \"lifeArray\": \"청년,중장년\", \"onapPsbltYn\": \"N\", \"rprsCtadr\": \"1588-1519\", \"servDgst\": \"업무에 필요한 핵심 업무 수행능력을 보유하고 있으나, 장애로 부수적인 업무를 수행하는데 어려움을 겪고 있는 중증장애인 근로자에게 근로지원인을 배치하여 안정적·지속적인 직업생활을 지원합니다.\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006252&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00006252\", \"servNm\": \"근로지원인 지원\", \"sprtCycNm\": \"월\", \"srvPvsnNm\": \"현금지급,프로그램/서비스(서비스)\", \"svcfrstRegTs\": \"20260413\", \"trgterIndvdlArray\": \"장애인\"}, \"detail\": {}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "업무에 필요한 핵심 업무 수행능력을 보유하고 있으나, 장애로 부수적인 업무를 수행하는데 어려움을 겪고 있는 중증장애인 근로자에게 근로지원인을 배치하여 안정적·지속적인 직업생활을 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006252&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "고용노동부",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006252&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006252&wlfareInfoReldBztpCd=01",
+      "status": "목록 원문 수집, 상세 API 일일 한도 초과(HTTP 429)"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "bokji_local:WLF00002157",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002157",
+  "duplicate_group_id": null,
+  "title": "저소득 한부모가족 지원(명절격려금, 학습참고서비)",
+  "provider_name": "서울특별시 성동구 복지국 성평등가족과",
+  "region": "서울특별시",
+  "district": "성동구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "1) 지원대상 - 저소득 한부모가족 (모자가족, 부자가족, 조손가족, 청소년한부모가족) - 첫째자녀의 연령이 18세를 초과(미취학의 경우)하더라도 첫째자녀를 제외한 나머지 가족구성원은 보장 가능 2) 선정기준 소득인정액이 기준중위소득 65%이하인 가족으로서 만18세 미만(취학 시 만22세 미만)의 자녀를 양육하는 가구\n기준중위소득 65%이하인 가족으로서 만18세 미만(취학 시 만22세 미만)의 자녀를 양육하는 가구",
+  "housing_condition": null,
+  "target_condition": "1) 지원대상 - 저소득 한부모가족 (모자가족, 부자가족, 조손가족, 청소년한부모가족) - 첫째자녀의 연령이 18세를 초과(미취학의 경우)하더라도 첫째자녀를 제외한 나머지 가족구성원은 보장 가능 2) 선정기준 소득인정액이 기준중위소득 65%이하인 가족으로서 만18세 미만(취학 시 만22세 미만)의 자녀를 양육하는 가구",
+  "selection_criteria": "기준중위소득 65%이하인 가족으로서 만18세 미만(취학 시 만22세 미만)의 자녀를 양육하는 가구",
+  "condition_codes_json": null,
+  "description": "저소득 한부모가족 명절격려금 및 학습참고서비를 지원하여 자녀양육 환경을 개선하고 가족기능 유지와 생활안정에 기여하고자 함",
+  "support_content": "1) 지급금액 - 초, 중, 고등학생 자녀 학습참고서비 : 1인당 40,000원 / 연 2회 반기 별 - 한부모가족 명절 위문금 : 한부모가족 세대당 30,000원 / 연 2회 (설, 추석)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002157&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260725",
+  "collected_at": "2026-12-24T10:37:21.044265+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002157</servId><servNm>저소득 한부모가족 지원(명절격려금, 학습참고서비)</servNm><enfcBgngYmd>20150101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 성동구 복지국 성평등가족과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>성동구</sggNm><servDgst>저소득 한부모가족 명절격려금 및 학습참고서비를 지원하여 자녀양육 환경을 개선하고 가족기능 유지와 생활안정에 기여하고자 함</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년</lifeNmArray><trgterIndvdlNmArray>한부모·조손</trgterIndvdlNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>반기</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><sprtTrgtCn>1) 지원대상 -  저소득 한부모가족 (모자가족, 부자가족, 조손가족, 청소년한부모가족)  -  첫째자녀의 연령이 18세를 초과(미취학의 경우)하더라도 첫째자녀를 제외한 나머지 가족구성원은 보장 가능     2) 선정기준   소득인정액이 기준중위소득 65%이하인 가족으로서 만18세 미만(취학 시 만22세 미만)의 자녀를 양육하는 가구 </sprtTrgtCn><slctCritCn>기준중위소득 65%이하인 가족으로서 만18세 미만(취학 시 만22세 미만)의 자녀를 양육하는 가구 </slctCritCn><alwServCn>1) 지급금액  - 초, 중, 고등학생 자녀 학습참고서비 : 1인당 40,000원 / 연 2회 반기 별 - 한부모가족 명절 위문금 : 한부모가족 세대당 30,000원 / 연 2회 (설, 추석)</alwServCn><aplyMtdCn></aplyMtdCn><inqNum>3426</inqNum><lastModYmd>20260725</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2286-6840</wlfareInfoReldCn><wlfareInfoReldNm>성동구청 여성가족과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>-한부모가족지원법 제2조(국가 등의 책임), 서울특별시 성동구 저소득주민의 생활안정 지원에 관한 조례 제3조</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=9884GOWF14GOWF149884&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 성동구 저소득주민의 생활안정지원에 관한 조례.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "저소득 한부모가족 명절격려금 및 학습참고서비를 지원하여 자녀양육 환경을 개선하고 가족기능 유지와 생활안정에 기여하고자 함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002157&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "1) 지원대상 - 저소득 한부모가족 (모자가족, 부자가족, 조손가족, 청소년한부모가족) - 첫째자녀의 연령이 18세를 초과(미취학의 경우)하더라도 첫째자녀를 제외한 나머지 가족구성원은 보장 가능 2) 선정기준 소득인정액이 기준중위소득 65%이하인 가족으로서 만18세 미만(취학 시 만22세 미만)의 자녀를 양육하는 가구",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002157&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "기준중위소득 65%이하인 가족으로서 만18세 미만(취학 시 만22세 미만)의 자녀를 양육하는 가구",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002157&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "1) 지급금액 - 초, 중, 고등학생 자녀 학습참고서비 : 1인당 40,000원 / 연 2회 반기 별 - 한부모가족 명절 위문금 : 한부모가족 세대당 30,000원 / 연 2회 (설, 추석)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002157&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 성동구 복지국 성평등가족과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002157&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002157&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

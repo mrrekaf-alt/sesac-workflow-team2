@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00002109",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002109",
+  "duplicate_group_id": null,
+  "title": "서울시 저소득 중증장애인 전세주택 제공사업",
+  "provider_name": "서울특별시 은평구 주민복지국 장애인복지과",
+  "region": "서울특별시",
+  "district": "은평구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "아래 요건을 모두 충족하는자 - 장애등급 : 세대주가 장애의 정도가 심한 장애인인 가구 (장애의 정도가 심한 미성년 자녀를 둔 한부모가구 지원 가능)- 소득기준 : 국민기초생활보장법에 의한 수급권자 및 차상위 계층※ 신청자 중 선정기준표에 의해 높은 점수를 얻은 가구를 선정\n소득수준, 신청자연령, 세대원 중 장애인 유무, 세대원 구성, 세대원 중 65세 이상 직계존속 유무, 서울시 계속 거주기간",
+  "housing_condition": null,
+  "target_condition": "아래 요건을 모두 충족하는자 - 장애등급 : 세대주가 장애의 정도가 심한 장애인인 가구 (장애의 정도가 심한 미성년 자녀를 둔 한부모가구 지원 가능)- 소득기준 : 국민기초생활보장법에 의한 수급권자 및 차상위 계층※ 신청자 중 선정기준표에 의해 높은 점수를 얻은 가구를 선정",
+  "selection_criteria": "소득수준, 신청자연령, 세대원 중 장애인 유무, 세대원 구성, 세대원 중 65세 이상 직계존속 유무, 서울시 계속 거주기간",
+  "condition_codes_json": null,
+  "description": "저소득 중증장애인이 월세 부담에서 벗어나 전세주택에 입주할 수 있도록 최장 6년간 무상으로 전세보증금을 지원하여 주거환경 개선 및 지역사회 자립기반 마련에 도움을 주고자 함",
+  "support_content": "은평구청장이 집주인과 계약하고 장애인을 입주자로 지정하여 입주- 지원금액 : 전세보증금 1가구당 190백만원 ~ 200백만원- 지원기간 : 2년 원칙, 부득이한 경우 2회한 연장(최장 6년)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "연초 거주지 동 주민센터에 방문신청",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002109&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260822",
+  "collected_at": "2026-12-24T10:37:22.307513+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002109</servId><servNm>서울시 저소득 중증장애인 전세주택 제공사업</servNm><enfcBgngYmd>20130101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 은평구 주민복지국 장애인복지과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>은평구</sggNm><servDgst>저소득 중증장애인이 월세 부담에서 벗어나 전세주택에 입주할 수 있도록  최장 6년간 무상으로 전세보증금을 지원하여 주거환경 개선 및 지역사회 자립기반 마련에 도움을 주고자 함</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>장애인</trgterIndvdlNmArray><sprtCycNm>1회성</sprtCycNm><srvPvsnNm>현금대여(융자)</srvPvsnNm><aplyMtdNm>방문</aplyMtdNm><sprtTrgtCn>아래 요건을 모두 충족하는자 - 장애등급 : 세대주가 장애의 정도가 심한 장애인인 가구  (장애의 정도가 심한 미성년 자녀를 둔 한부모가구 지원 가능)- 소득기준 : 국민기초생활보장법에 의한 수급권자 및 차상위 계층※ 신청자 중 선정기준표에 의해 높은 점수를 얻은 가구를 선정</sprtTrgtCn><slctCritCn>소득수준, 신청자연령, 세대원 중 장애인 유무, 세대원 구성, 세대원 중 65세 이상 직계존속 유무, 서울시 계속 거주기간</slctCritCn><alwServCn>은평구청장이 집주인과 계약하고 장애인을 입주자로 지정하여 입주- 지원금액 : 전세보증금 1가구당 190백만원 ~ 200백만원- 지원기간 : 2년 원칙, 부득이한 경우 2회한 연장(최장 6년)</alwServCn><aplyMtdCn>연초 거주지 동 주민센터에 방문신청</aplyMtdCn><inqNum>5140</inqNum><lastModYmd>20260822</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-351-7313</wlfareInfoReldCn><wlfareInfoReldNm>은평구청 장애인복지과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>장애인복지법 제27조 제2항</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=3196GOWF15GOWF153196&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>저소득 중증장애인 전세주택 제공사업 개선계획.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "저소득 중증장애인이 월세 부담에서 벗어나 전세주택에 입주할 수 있도록 최장 6년간 무상으로 전세보증금을 지원하여 주거환경 개선 및 지역사회 자립기반 마련에 도움을 주고자 함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002109&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "아래 요건을 모두 충족하는자 - 장애등급 : 세대주가 장애의 정도가 심한 장애인인 가구 (장애의 정도가 심한 미성년 자녀를 둔 한부모가구 지원 가능)- 소득기준 : 국민기초생활보장법에 의한 수급권자 및 차상위 계층※ 신청자 중 선정기준표에 의해 높은 점수를 얻은 가구를 선정",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002109&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "소득수준, 신청자연령, 세대원 중 장애인 유무, 세대원 구성, 세대원 중 65세 이상 직계존속 유무, 서울시 계속 거주기간",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002109&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "은평구청장이 집주인과 계약하고 장애인을 입주자로 지정하여 입주- 지원금액 : 전세보증금 1가구당 190백만원 ~ 200백만원- 지원기간 : 2년 원칙, 부득이한 경우 2회한 연장(최장 6년)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002109&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "연초 거주지 동 주민센터에 방문신청",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002109&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 은평구 주민복지국 장애인복지과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002109&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002109&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

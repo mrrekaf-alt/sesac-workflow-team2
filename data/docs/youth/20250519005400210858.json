@@ -1,0 +1,51 @@
+{
+  "id": "youth_policy:20250519005400210858",
+  "source_api": "youth_policy",
+  "source_id": "20250519005400210858",
+  "duplicate_group_id": null,
+  "title": "가족돌봄청년을 위한 사회서비스 지원",
+  "provider_name": "복지기획관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "중위소득 150%이하",
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043003\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014009\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "ㅇ 가족돌봄이라는 막중한 책임을 지고 있는 가족돌봄청년들의 돌봄부담을 경감하고 본인의 미래를 준비할 수 있도록 지원",
+  "support_content": " ㅇ 사업 근거\n   -「서울특별시 가족돌봄청년 지원에 관한 조례」\n ㅇ 추진 경과\n   - 서울시 가족돌봄청년 실태조사 추진계획 수립 (’22.7)\n   - 서울시 가족돌봄청년 실태조사 실시 (’22.10.~’23.3.)\n   - 서울시 가족돌봄청년 시범사업 자문단 운영 (’22.11.~’23.7.)\n   - 서울시 가족돌봄청년 지원계획 수립 (’23.8.)\n   - 서울시 가족돌봄청년 지원 전담기구 운영 (서울시복지재단, ’23.8.~)\n   - 공공·민간기관* 가족돌봄청년 후원·연계 협약 (’23.8.~)\n     * 한국토지주택공사, 주식회사 365mc, 초록우산, 희망친구기아대책, 효림의료재단, KMI 의료재단, 서울특별시사회복지협의회\n   - 자치구 협력체계 구축을 통한 가족돌봄청년 발굴 추진 (’24.5.~)\n \nㅇ 사업 기간 : 2025. 1. ~ \n \nㅇ 사업 대상 : 가족돌봄청년        ※ 소득 무관하며, 그 외 조건 없음\n   - 서울시에 거주하며 장애, 신체 및 정신의 질병 등으로 도움이 필요한 가족을 돌보고 있는 9세~34세 이하의 가족돌봄청년\n\n ㅇ 사업 내용\n   - 장애, 신체·정신의 질병 등으로 도움이 필요한 가족을 돌보고 있는 가족돌봄청년들에게 맞춤형 상담 실시, 정책정보 제공 및 서비스 연계 \n\n ㅇ 사 업 비 : 해당없음",
+  "application_period_raw": "20250401 ~ 20250430",
+  "application_start": "2025-04-01",
+  "application_end": "2025-04-30",
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210858",
+  "last_updated": "2025-06-26 14:02:28",
+  "collected_at": "2026-12-24T10:38:06.373773+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250519005400210858\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"014\", \"bscPlanAsmtNo\": \"035\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"가족돌봄청년을 위한 사회서비스 지원\", \"plcyKywdNm\": \"청년가장\", \"plcyExplnCn\": \"ㅇ 가족돌봄이라는 막중한 책임을 지고 있는 가족돌봄청년들의 돌봄부담을 경감하고 본인의 미래를 준비할 수 있도록 지원\", \"lclsfNm\": \"복지문화\", \"mclsfNm\": \"취약계층 및 금융지원\", \"plcySprtCn\": \" ㅇ 사업 근거\\n   -「서울특별시 가족돌봄청년 지원에 관한 조례」\\n ㅇ 추진 경과\\n   - 서울시 가족돌봄청년 실태조사 추진계획 수립 (’22.7)\\n   - 서울시 가족돌봄청년 실태조사 실시 (’22.10.~’23.3.)\\n   - 서울시 가족돌봄청년 시범사업 자문단 운영 (’22.11.~’23.7.)\\n   - 서울시 가족돌봄청년 지원계획 수립 (’23.8.)\\n   - 서울시 가족돌봄청년 지원 전담기구 운영 (서울시복지재단, ’23.8.~)\\n   - 공공·민간기관* 가족돌봄청년 후원·연계 협약 (’23.8.~)\\n     * 한국토지주택공사, 주식회사 365mc, 초록우산, 희망친구기아대책, 효림의료재단, KMI 의료재단, 서울특별시사회복지협의회\\n   - 자치구 협력체계 구축을 통한 가족돌봄청년 발굴 추진 (’24.5.~)\\n \\nㅇ 사업 기간 : 2025. 1. ~ \\n \\nㅇ 사업 대상 : 가족돌봄청년        ※ 소득 무관하며, 그 외 조건 없음\\n   - 서울시에 거주하며 장애, 신체 및 정신의 질병 등으로 도움이 필요한 가족을 돌보고 있는 9세~34세 이하의 가족돌봄청년\\n\\n ㅇ 사업 내용\\n   - 장애, 신체·정신의 질병 등으로 도움이 필요한 가족을 돌보고 있는 가족돌봄청년들에게 맞춤형 상담 실시, 정책정보 제공 및 서비스 연계 \\n\\n ㅇ 사 업 비 : 해당없음\", \"sprvsnInstCd\": \"6114565\", \"sprvsnInstCdNm\": \"복지기획관\", \"sprvsnInstPicNm\": \"복지정책과 이지응\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"9\", \"sprtTrgtMaxAge\": \"34\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043003\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"중위소득 150%이하\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"378\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20250401 ~ 20250430\", \"frstRegDt\": \"2025-04-19 21:01:49\", \"lastMdfcnDt\": \"2025-06-26 14:02:28\", \"sbizCd\": \"0014009\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "ㅇ 가족돌봄이라는 막중한 책임을 지고 있는 가족돌봄청년들의 돌봄부담을 경감하고 본인의 미래를 준비할 수 있도록 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210858"
+    },
+    {
+      "section": "지원 내용",
+      "text": " ㅇ 사업 근거\n   -「서울특별시 가족돌봄청년 지원에 관한 조례」\n ㅇ 추진 경과\n   - 서울시 가족돌봄청년 실태조사 추진계획 수립 (’22.7)\n   - 서울시 가족돌봄청년 실태조사 실시 (’22.10.~’23.3.)\n   - 서울시 가족돌봄청년 시범사업 자문단 운영 (’22.11.~’23.7.)\n   - 서울시 가족돌봄청년 지원계획 수립 (’23.8.)\n   - 서울시 가족돌봄청년 지원 전담기구 운영 (서울시복지재단, ’23.8.~)\n   - 공공·민간기관* 가족돌봄청년 후원·연계 협약 (’23.8.~)\n     * 한국토지주택공사, 주식회사 365mc, 초록우산, 희망친구기아대책, 효림의료재단, KMI 의료재단, 서울특별시사회복지협의회\n   - 자치구 협력체계 구축을 통한 가족돌봄청년 발굴 추진 (’24.5.~)\n \nㅇ 사업 기간 : 2025. 1. ~ \n \nㅇ 사업 대상 : 가족돌봄청년        ※ 소득 무관하며, 그 외 조건 없음\n   - 서울시에 거주하며 장애, 신체 및 정신의 질병 등으로 도움이 필요한 가족을 돌보고 있는 9세~34세 이하의 가족돌봄청년\n\n ㅇ 사업 내용\n   - 장애, 신체·정신의 질병 등으로 도움이 필요한 가족을 돌보고 있는 가족돌봄청년들에게 맞춤형 상담 실시, 정책정보 제공 및 서비스 연계 \n\n ㅇ 사 업 비 : 해당없음",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210858"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250401 ~ 20250430",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210858"
+    }
+  ],
+  "lookup": []
+}

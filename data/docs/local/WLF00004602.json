@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00004602",
+  "source_api": "bokji_local",
+  "source_id": "WLF00004602",
+  "duplicate_group_id": null,
+  "title": "1인가구 생활불편해소 서비스",
+  "provider_name": "서울특별시 서초구 밝은미래국 아동청년과",
+  "region": "서울특별시",
+  "district": "서초구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "서비스별 상이, 서초1인가구지원센터 홈페이지 참고 : http://www.seochosingle.net",
+  "selection_criteria": "서비스별 상이, 홈페이지 참고",
+  "condition_codes_json": null,
+  "description": "서초구에 혼자 거주하고 있는 이들의 생활 속 불편함과 어려움을 해소하고 여가, 문화, 커뮤니티를 지원",
+  "support_content": "서비스별 상이, 홈페이지 참고",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "건강·안전·생활·관계·특화사업서초1인가구지원센터 홈페이지 참고 : http://www.seochosingle.net",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004602&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260812",
+  "collected_at": "2026-12-24T10:37:23.358498+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00004602</servId><servNm>1인가구 생활불편해소 서비스 </servNm><enfcBgngYmd>20190401</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 서초구 밝은미래국 아동청년과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>서초구</sggNm><servDgst>서초구에 혼자 거주하고 있는 이들의 생활 속 불편함과 어려움을 해소하고 여가, 문화, 커뮤니티를 지원</servDgst><lifeNmArray>청년, 중장년, 노년</lifeNmArray><sprtCycNm>수시</sprtCycNm><srvPvsnNm>기타</srvPvsnNm><aplyMtdNm>방문, 인터넷</aplyMtdNm><sprtTrgtCn>서비스별 상이, 서초1인가구지원센터 홈페이지 참고 : http://www.seochosingle.net</sprtTrgtCn><slctCritCn>서비스별 상이, 홈페이지 참고</slctCritCn><alwServCn> 서비스별 상이, 홈페이지 참고</alwServCn><aplyMtdCn>건강·안전·생활·관계·특화사업서초1인가구지원센터 홈페이지 참고 : http://www.seochosingle.net</aplyMtdCn><inqNum>4715</inqNum><lastModYmd>20260812</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2155-8281</wlfareInfoReldCn><wlfareInfoReldNm>서초1인가구지원센터</wlfareInfoReldNm></inqplCtadrList><inqplHmpgReldList><wlfareInfoDtlCd>020</wlfareInfoDtlCd><wlfareInfoReldCn>http://seochosingle.net</wlfareInfoReldCn><wlfareInfoReldNm>서초1인가구지원센터</wlfareInfoReldNm></inqplHmpgReldList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서초구 1인가구 지원 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=7123GOWF15GOWF157123&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 서초구 1인가구 지원 조례.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "서초구에 혼자 거주하고 있는 이들의 생활 속 불편함과 어려움을 해소하고 여가, 문화, 커뮤니티를 지원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004602&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "서비스별 상이, 서초1인가구지원센터 홈페이지 참고 : http://www.seochosingle.net",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004602&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "서비스별 상이, 홈페이지 참고",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004602&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "서비스별 상이, 홈페이지 참고",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004602&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "건강·안전·생활·관계·특화사업서초1인가구지원센터 홈페이지 참고 : http://www.seochosingle.net",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004602&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 서초구 밝은미래국 아동청년과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004602&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004602&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

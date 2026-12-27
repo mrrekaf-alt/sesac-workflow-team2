@@ -1,0 +1,51 @@
+{
+  "id": "bokji_central:WLF00005856",
+  "source_api": "bokji_central",
+  "source_id": "WLF00005856",
+  "duplicate_group_id": null,
+  "title": "양육비 선지급",
+  "provider_name": "성평등가족부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"lifeArray\": \"영유아,아동,청소년,청년\", \"trgterIndvdlArray\": \"한부모·조손\", \"intrsThemaArray\": \"보육,보호·돌봄,서민금융\"}",
+  "description": "한부모가족 등의 안정적인 자녀 양육환경 조성을 위해 국가가 먼저 양육비를 지급하고, 추후 양육비 채무자에게 회수하는 사업입니다.",
+  "support_content": null,
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005856&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:38:48.209638+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"35448\", \"intrsThemaArray\": \"보육,보호·돌봄,서민금융\", \"jurMnofNm\": \"성평등가족부\", \"jurOrgNm\": \"가족지원과\", \"lifeArray\": \"영유아,아동,청소년,청년\", \"onapPsbltYn\": \"N\", \"rprsCtadr\": \"1644-6621\", \"servDgst\": \"한부모가족 등의 안정적인 자녀 양육환경 조성을 위해 국가가 먼저 양육비를 지급하고, 추후 양육비 채무자에게 회수하는 사업입니다.\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005856&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00005856\", \"servNm\": \"양육비 선지급\", \"sprtCycNm\": \"월\", \"srvPvsnNm\": \"현금지급\", \"svcfrstRegTs\": \"20250415\", \"trgterIndvdlArray\": \"한부모·조손\"}, \"detail\": {}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "한부모가족 등의 안정적인 자녀 양육환경 조성을 위해 국가가 먼저 양육비를 지급하고, 추후 양육비 채무자에게 회수하는 사업입니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005856&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "성평등가족부",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005856&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005856&wlfareInfoReldBztpCd=01",
+      "status": "목록 원문 수집, 상세 API 일일 한도 초과(HTTP 429)"
+    }
+  ]
+}

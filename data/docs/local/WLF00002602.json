@@ -1,0 +1,66 @@
+{
+  "id": "bokji_local:WLF00002602",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002602",
+  "duplicate_group_id": null,
+  "title": "저소득 한부모가족 명절위문금 지원",
+  "provider_name": "서울특별시 서대문구 복지문화체육국 가족정책과",
+  "region": "서울특별시",
+  "district": "서대문구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "1) 지원대상 - 저소득 한부모가족, 조손가족, 청소년 한부모가족으로서 가구선정 기준 및 소득인정액 기준을 충족한 가구2) 선정기준 O 가구선정기준 - 한부모가족 및 청소년한부모가족의 모 또는 부와 만18세 미만의 자녀로 구성된 가구 - 조손가족의 경우 (외)조부 또는 (외)조모와 만18세 미만의 손자녀로 구성된 가구 O 소득인정액기준 - 한부모 및 조손가족 : 2026년 기준 중위소득 65%이하 - 청소년 한부모가족 : 2026년 기준 중위소득 65%이하 ※ 기초생활수급자 및 시설수급자는 지원대상자에서 제외\n* 설, 추석 명절 전일 기준 저소득 한부모가족 - 기준중위소득 65%이내 한부모가구 (청소년한부모가족 기준중위소득 65% 이내) - 기초생계급여, 의료급여수급자 제외",
+  "housing_condition": null,
+  "target_condition": "1) 지원대상 - 저소득 한부모가족, 조손가족, 청소년 한부모가족으로서 가구선정 기준 및 소득인정액 기준을 충족한 가구2) 선정기준 O 가구선정기준 - 한부모가족 및 청소년한부모가족의 모 또는 부와 만18세 미만의 자녀로 구성된 가구 - 조손가족의 경우 (외)조부 또는 (외)조모와 만18세 미만의 손자녀로 구성된 가구 O 소득인정액기준 - 한부모 및 조손가족 : 2026년 기준 중위소득 65%이하 - 청소년 한부모가족 : 2026년 기준 중위소득 65%이하 ※ 기초생활수급자 및 시설수급자는 지원대상자에서 제외",
+  "selection_criteria": "* 설, 추석 명절 전일 기준 저소득 한부모가족 - 기준중위소득 65%이내 한부모가구 (청소년한부모가족 기준중위소득 65% 이내) - 기초생계급여, 의료급여수급자 제외",
+  "condition_codes_json": null,
+  "description": "저소득 한부모가족의 최저생활 수준 충족을 위해 법정급여 외 명절(설, 추석)위문금 지급",
+  "support_content": "지급금액 : 설, 추석 명절에 가구당 5만원 지급(연 2회 지원)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002602&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260715",
+  "collected_at": "2026-12-24T10:37:23.695281+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002602</servId><servNm>저소득 한부모가족 명절위문금 지원</servNm><enfcBgngYmd>20130101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 서대문구 복지문화체육국 가족정책과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>서대문구</sggNm><servDgst>저소득 한부모가족의 최저생활 수준 충족을 위해 법정급여 외 명절(설, 추석)위문금 지급</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>한부모·조손</trgterIndvdlNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>년</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><sprtTrgtCn>1) 지원대상  - 저소득 한부모가족, 조손가족, 청소년 한부모가족으로서 가구선정 기준 및 소득인정액 기준을     충족한 가구2) 선정기준  O 가구선정기준   - 한부모가족 및 청소년한부모가족의 모 또는 부와 만18세 미만의 자녀로 구성된 가구   - 조손가족의 경우 (외)조부 또는 (외)조모와 만18세 미만의 손자녀로 구성된 가구   O 소득인정액기준    - 한부모 및 조손가족 : 2026년 기준 중위소득 65%이하   - 청소년 한부모가족 : 2026년 기준 중위소득 65%이하  ※ 기초생활수급자 및 시설수급자는 지원대상자에서 제외</sprtTrgtCn><slctCritCn>* 설, 추석 명절 전일 기준 저소득 한부모가족 - 기준중위소득 65%이내 한부모가구 (청소년한부모가족 기준중위소득 65% 이내) - 기초생계급여, 의료급여수급자 제외</slctCritCn><alwServCn>지급금액 : 설, 추석 명절에 가구당 5만원 지급(연 2회 지원)</alwServCn><aplyMtdCn></aplyMtdCn><inqNum>14442</inqNum><lastModYmd>20260715</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-330-1388</wlfareInfoReldCn><wlfareInfoReldNm>서대문구 가족정책과 양성평등정책팀</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서대문구 저소득 주민등의 복지증진에 관한 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=7745GOWF14GOWF147745&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>저소득 주민 등의 복지증진에 관한 조례.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "저소득 한부모가족의 최저생활 수준 충족을 위해 법정급여 외 명절(설, 추석)위문금 지급",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002602&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "1) 지원대상 - 저소득 한부모가족, 조손가족, 청소년 한부모가족으로서 가구선정 기준 및 소득인정액 기준을 충족한 가구2) 선정기준 O 가구선정기준 - 한부모가족 및 청소년한부모가족의 모 또는 부와 만18세 미만의 자녀로 구성된 가구 - 조손가족의 경우 (외)조부 또는 (외)조모와 만18세 미만의 손자녀로 구성된 가구 O 소득인정액기준 - 한부모 및 조손가족 : 2026년 기준 중위소득 65%이하 - 청소년 한부모가족 : 2026년 기준 중위소득 65%이하 ※ 기초생활수급자 및 시설수급자는 지원대상자에서 제외",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002602&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "* 설, 추석 명절 전일 기준 저소득 한부모가족 - 기준중위소득 65%이내 한부모가구 (청소년한부모가족 기준중위소득 65% 이내) - 기초생계급여, 의료급여수급자 제외",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002602&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "지급금액 : 설, 추석 명절에 가구당 5만원 지급(연 2회 지원)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002602&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 서대문구 복지문화체육국 가족정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002602&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002602&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

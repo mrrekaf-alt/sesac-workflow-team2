@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:B55271100003",
+  "source_api": "gov24_benefit",
+  "source_id": "B55271100003",
+  "duplicate_group_id": null,
+  "title": "건설노동자 대부금 지원",
+  "provider_name": "건설근로자공제회",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": "* 본인 또는 자녀 결혼자금, 대학생 자녀 학자금, 본인 또는 가족의 입원·수술비, 본인 또는 배우자 명의 주택구입 및 전·월세 보증금, 파산선고(최근 5년 내), 개인회생절차개시 결정(최근5년 내) 또는 신용회복위원회의 채무조정(개인워크아웃 등)을 받은 경우, 재해(태풍·호우·침수·강풍·지진·폭설·화재 등)로 인하여 생계 곤란 또는 피해를 입은 경우(최근1년 내)",
+  "target_condition": "퇴직공제 적립일수 252일 이상인 건설노동자가 공제회가 정한 대부금 신청사유(7가지)*에 해당하는 경우\n* 본인 또는 자녀 결혼자금, 대학생 자녀 학자금, 본인 또는 가족의 입원·수술비, 본인 또는 배우자 명의 주택구입 및 전·월세 보증금, 파산선고(최근 5년 내), 개인회생절차개시 결정(최근5년 내) 또는 신용회복위원회의 채무조정(개인워크아웃 등)을 받은 경우, 재해(태풍·호우·침수·강풍·지진·폭설·화재 등)로 인하여 생계 곤란 또는 피해를 입은 경우(최근1년 내)",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "건설노동자의 생활 안정 대부금 지원",
+  "support_content": "○ 퇴직공제 적립일수가 252일 이상이고 공제회에서 정한 7가지 신청사유에 해당사항이 있는 경우, 적립된 공제부금의 50%까지 대부금 신청 가능",
+  "application_period_raw": "상시신청",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "○ 온라인 : eum.cw.or.kr\n○ 방문 : 전국 공제회 지사 및 센터\n○ 모바일 : '건설e음' 앱 다운로드",
+  "required_documents": "1. 공통서류 : 신청서 및 신분증\n2. 신청사유별 구비서류 : '건설e음-대부금 신청' 메뉴에서 확인 가능",
+  "application_url": "eum.cw.or.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000917&bnefType=all&svcId=B55271100003",
+  "last_updated": "2026-08-07",
+  "collected_at": "2026-12-24T10:37:28.768390+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20220715000000\", \"부서명\": \"복지사업부\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000917&bnefType=all&svcId=B55271100003\", \"서비스ID\": \"B55271100003\", \"서비스명\": \"건설노동자 대부금 지원\", \"서비스목적요약\": \"건설노동자의 생활안정 대부금 지원(공제부금의 50% 범위 내)\", \"서비스분야\": \"생활안정\", \"선정기준\": null, \"소관기관명\": \"건설근로자공제회\", \"소관기관유형\": \"공공기관\", \"소관기관코드\": \"B552711\", \"수정일시\": \"20260807111222\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청||방문신청||직접입력\", \"전화문의\": \"고객상담센터/1666-1122\", \"접수기관\": null, \"조회수\": 22484, \"지원내용\": \"○ 퇴직공제 적립일수가 252일 이상이고 공제회에서 정한 7가지 신청사유에 해당사항이 있는 경우, 적립된 공제부금의 50%까지 대부금 신청 가능\", \"지원대상\": \"퇴직공제 적립일수 252일 이상인 건설노동자가 공제회가 정한 대부금 신청사유(7가지)*에 해당하는 경우\\r\\n * 본인 또는 자녀 결혼자금, 대학생 자녀 학자금, 본인 또는 가족의 입원·수술비, 본인 또는 배우자 명의 주택구입 및 전·월세 보증금, 파산선고(최근 5년 내), 개인회생절차개시 결정(최근5년 내) 또는 신용회복위원회의 채무조정(개인워크아웃 등)을 받은 경우, 재해(태풍·호우·침수·강풍·지진·폭설·화재 등)로 인하여 생계 곤란 또는 피해를 입은 경우(최근1년 내)\", \"지원유형\": \"현금(융자)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"1. 공통서류 : 신청서 및 신분증\\r\\n2. 신청사유별 구비서류 : '건설e음-대부금 신청' 메뉴에서 확인 가능\", \"문의처\": \"고객상담센터/1666-1122\", \"법령\": \"건설근로자의 고용개선 등에 관한 법률(제9조의2, 제4항)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"B55271100003\", \"서비스명\": \"건설노동자 대부금 지원\", \"서비스목적\": \"건설노동자의 생활 안정 대부금 지원\", \"선정기준\": null, \"소관기관명\": \"건설근로자공제회\", \"수정일시\": \"2026-08-07\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"○  온라인 : eum.cw.or.kr\\r\\n○  방문 : 전국 공제회 지사 및 센터\\r\\n○  모바일 : '건설e음' 앱 다운로드\", \"온라인신청사이트URL\": \"eum.cw.or.kr\", \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"○ 퇴직공제 적립일수가 252일 이상이고 공제회에서 정한 7가지 신청사유에 해당사항이 있는 경우, 적립된 공제부금의 50%까지 대부금 신청 가능\", \"지원대상\": \"퇴직공제 적립일수 252일 이상인 건설노동자가 공제회가 정한 대부금 신청사유(7가지)*에 해당하는 경우\\r\\n * 본인 또는 자녀 결혼자금, 대학생 자녀 학자금, 본인 또는 가족의 입원·수술비, 본인 또는 배우자 명의 주택구입 및 전·월세 보증금, 파산선고(최근 5년 내), 개인회생절차개시 결정(최근5년 내) 또는 신용회복위원회의 채무조정(개인워크아웃 등)을 받은 경우, 재해(태풍·호우·침수·강풍·지진·폭설·화재 등)로 인하여 생계 곤란 또는 피해를 입은 경우(최근1년 내)\", \"지원유형\": \"현금(융자)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "건설노동자의 생활 안정 대부금 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000917&bnefType=all&svcId=B55271100003"
+    },
+    {
+      "section": "지원 대상",
+      "text": "퇴직공제 적립일수 252일 이상인 건설노동자가 공제회가 정한 대부금 신청사유(7가지)*에 해당하는 경우\n* 본인 또는 자녀 결혼자금, 대학생 자녀 학자금, 본인 또는 가족의 입원·수술비, 본인 또는 배우자 명의 주택구입 및 전·월세 보증금, 파산선고(최근 5년 내), 개인회생절차개시 결정(최근5년 내) 또는 신용회복위원회의 채무조정(개인워크아웃 등)을 받은 경우, 재해(태풍·호우·침수·강풍·지진·폭설·화재 등)로 인하여 생계 곤란 또는 피해를 입은 경우(최근1년 내)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000917&bnefType=all&svcId=B55271100003"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 퇴직공제 적립일수가 252일 이상이고 공제회에서 정한 7가지 신청사유에 해당사항이 있는 경우, 적립된 공제부금의 50%까지 대부금 신청 가능",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000917&bnefType=all&svcId=B55271100003"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000917&bnefType=all&svcId=B55271100003"
+    },
+    {
+      "section": "신청 방법",
+      "text": "○ 온라인 : eum.cw.or.kr\n○ 방문 : 전국 공제회 지사 및 센터\n○ 모바일 : '건설e음' 앱 다운로드",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000917&bnefType=all&svcId=B55271100003"
+    },
+    {
+      "section": "제출 서류",
+      "text": "1. 공통서류 : 신청서 및 신분증\n2. 신청사유별 구비서류 : '건설e음-대부금 신청' 메뉴에서 확인 가능",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000917&bnefType=all&svcId=B55271100003"
+    },
+    {
+      "section": "담당 기관",
+      "text": "건설근로자공제회",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000917&bnefType=all&svcId=B55271100003"
+    }
+  ],
+  "lookup": []
+}

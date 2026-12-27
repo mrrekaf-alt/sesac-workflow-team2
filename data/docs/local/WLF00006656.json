@@ -1,0 +1,76 @@
+{
+  "id": "bokji_local:WLF00006656",
+  "source_api": "bokji_local",
+  "source_id": "WLF00006656",
+  "duplicate_group_id": null,
+  "title": "관악구 한의약 난임치료 지원 사업",
+  "provider_name": "서울특별시 관악구 보건소 지역보건과",
+  "region": "서울특별시",
+  "district": "관악구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "- 원인불명의 난임을 진단받은 부부(사실혼 부부 포함)- 여성 나이 기준 없음- 부부 공동치료, 단독치료 가능- 신청일 기준 부부 한 명 이상이 대한민국 국적이면서 주민등록상 관악구민- 소득, 재산 기준 없음\n- 원인불명의 난임 진단자 (N979)- 여성 나이 기준 없음- 신청일 기준 부부 한 명 이상이 대한민국 국적이면서 주민등록상 관악구민- 소득, 재산 기준 없음",
+  "housing_condition": null,
+  "target_condition": "- 원인불명의 난임을 진단받은 부부(사실혼 부부 포함)- 여성 나이 기준 없음- 부부 공동치료, 단독치료 가능- 신청일 기준 부부 한 명 이상이 대한민국 국적이면서 주민등록상 관악구민- 소득, 재산 기준 없음",
+  "selection_criteria": "- 원인불명의 난임 진단자 (N979)- 여성 나이 기준 없음- 신청일 기준 부부 한 명 이상이 대한민국 국적이면서 주민등록상 관악구민- 소득, 재산 기준 없음",
+  "condition_codes_json": null,
+  "description": "자연임신을 원하는 원인불명의 난임부부를 위한 첩약 치료비용 지원",
+  "support_content": "지정한의원 첩약 치료비용의 본인부담금 10% 직접 결제90%(120만원)는 지정한의원에서 보건소로 의료비 청구",
+  "application_period_raw": "상시 접수",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "- 집중 치료 최소 1개월 이상, 최대 3개월 한약 비용의 90% 지원(1인 120만원), 10% 본인 부담 ※ 기초생활수급자 및 차상위 계층 100% 전액 지원- 치료기간: 3개월(집중 치료)+2개월(관찰 기간)- 지원횟수: 신청일 기준 1인 연 1회(생애 2회)- 관악구 한의약 난임치료 지정한의원 이용 가능- 관악구보건소 방문신청(사전 연락 필수)- 신청기간: 예산 소진까지 상시 접수",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006656&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260723",
+  "collected_at": "2026-12-24T10:37:25.775943+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00006656</servId><servNm>관악구 한의약 난임치료 지원 사업</servNm><enfcBgngYmd>20260101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 관악구 보건소 지역보건과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>관악구</sggNm><servDgst>자연임신을 원하는 원인불명의 난임부부를 위한 첩약 치료비용 지원</servDgst><lifeNmArray>청년</lifeNmArray><sprtCycNm>1회성</sprtCycNm><srvPvsnNm>기타</srvPvsnNm><aplyMtdNm>방문</aplyMtdNm><sprtTrgtCn>- 원인불명의 난임을 진단받은 부부(사실혼 부부 포함)- 여성 나이 기준 없음- 부부 공동치료, 단독치료 가능- 신청일 기준 부부 한 명 이상이 대한민국 국적이면서 주민등록상 관악구민- 소득, 재산 기준 없음</sprtTrgtCn><slctCritCn>- 원인불명의 난임 진단자 (N979)- 여성 나이 기준 없음- 신청일 기준 부부 한 명 이상이 대한민국 국적이면서 주민등록상 관악구민- 소득, 재산 기준 없음</slctCritCn><alwServCn>지정한의원 첩약 치료비용의 본인부담금 10% 직접 결제90%(120만원)는 지정한의원에서 보건소로 의료비 청구</alwServCn><aplyMtdCn>- 집중 치료 최소 1개월 이상, 최대 3개월 한약 비용의 90% 지원(1인 120만원), 10% 본인 부담 ※ 기초생활수급자 및 차상위 계층 100% 전액 지원- 치료기간: 3개월(집중 치료)+2개월(관찰 기간)- 지원횟수: 신청일 기준 1인 연 1회(생애 2회)- 관악구 한의약 난임치료 지정한의원 이용 가능- 관악구보건소 방문신청(사전 연락 필수)- 신청기간: 예산 소진까지 상시 접수</aplyMtdCn><inqNum>1707</inqNum><lastModYmd>20260723</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-879-7153</wlfareInfoReldCn><wlfareInfoReldNm>관악구보건소</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울시 관악구 한방난임치료 지원에 관한 조례 제 1472호</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260721UUWBM0937590201821904&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>관악형 한의약 난임치료 지원 신청서 및 개인정보동의서.hwpx</wlfareInfoReldNm></basfrmList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260721UUWBM0940250201822196&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>한의약 난임치료 동의서(사실혼관계).hwpx</wlfareInfoReldNm></basfrmList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260721UUWBM0932500201821120&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 관악구 한방난임치료 지원에 관한 조례.pdf</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "자연임신을 원하는 원인불명의 난임부부를 위한 첩약 치료비용 지원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006656&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "- 원인불명의 난임을 진단받은 부부(사실혼 부부 포함)- 여성 나이 기준 없음- 부부 공동치료, 단독치료 가능- 신청일 기준 부부 한 명 이상이 대한민국 국적이면서 주민등록상 관악구민- 소득, 재산 기준 없음",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006656&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "- 원인불명의 난임 진단자 (N979)- 여성 나이 기준 없음- 신청일 기준 부부 한 명 이상이 대한민국 국적이면서 주민등록상 관악구민- 소득, 재산 기준 없음",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006656&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "지정한의원 첩약 치료비용의 본인부담금 10% 직접 결제90%(120만원)는 지정한의원에서 보건소로 의료비 청구",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006656&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "- 집중 치료 최소 1개월 이상, 최대 3개월 한약 비용의 90% 지원(1인 120만원), 10% 본인 부담 ※ 기초생활수급자 및 차상위 계층 100% 전액 지원- 치료기간: 3개월(집중 치료)+2개월(관찰 기간)- 지원횟수: 신청일 기준 1인 연 1회(생애 2회)- 관악구 한의약 난임치료 지정한의원 이용 가능- 관악구보건소 방문신청(사전 연락 필수)- 신청기간: 예산 소진까지 상시 접수",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006656&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 관악구 보건소 지역보건과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006656&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006656&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시 접수",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006656&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

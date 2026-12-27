@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:310000000107",
+  "source_api": "gov24_benefit",
+  "source_id": "310000000107",
+  "duplicate_group_id": null,
+  "title": "청년일경험 지원",
+  "provider_name": "서울특별시 노원구",
+  "region": "서울특별시",
+  "district": "노원구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "○ 노원구 거주 만 18세~39세 미취업 청년 40명\n- 미취업청년, 취업취약청년, 고립은둔 청년, 1인가구 청년 중 희망자",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "○ 노원구 거주 만 18세~39세 미취업 청년 40명\n○ 선정기준\n- 미취업청년, 취업취약청년, 고립은둔 청년, 1인가구 청년 중 희망자",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "미취업 청년의 일경험 지원을 통한 사회진출 능력 향상",
+  "support_content": "○ 지역내 일터와 청년을 매칭하여 청년에게 일경험 제공\n○ 월 44시간 일경험(2개월 간), 월 44만원 교육비 지급, 상해보험 가입",
+  "application_period_raw": "접수기관 별 상이",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "○ 온라인 신청\n- 노원청년일삶센터 : www.13center.kr\n○ 방문 신청\n- 노원청년일삶센터 : 노원구 동일로192길 74 (공릉동) 우은빌딩 8층",
+  "required_documents": "홈페이지 참조(사업별 상이)",
+  "application_url": "http://www.13center.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001523&bnefType=all&svcId=310000000107",
+  "last_updated": "2026-10-28",
+  "collected_at": "2026-12-24T10:37:25.056672+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20210923123456\", \"부서명\": \"청년정책과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001523&bnefType=all&svcId=310000000107\", \"서비스ID\": \"310000000107\", \"서비스명\": \"청년일경험 지원\", \"서비스목적요약\": \"미취업 청년에게 일경험 제공 및 교육비, 상해보험 가입 지원\", \"서비스분야\": \"고용·창업\", \"선정기준\": null, \"소관기관명\": \"서울특별시 노원구\", \"소관기관유형\": \"시군구\", \"소관기관코드\": \"3100000\", \"수정일시\": \"20261028163011\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청||방문신청\", \"전화문의\": \"청년정책과/02-2116-7123\", \"접수기관\": null, \"조회수\": 2149, \"지원내용\": \"○ 지역내 일터와 청년을 매칭하여 청년에게 일경험 제공\\r\\n○ 월 44시간 일경험(2개월 간), 월 44만원 교육비 지급, 상해보험 가입\", \"지원대상\": \"○ 노원구 거주 만 18세~39세 미취업 청년 40명\\r\\n○ 선정기준\\r\\n   - 미취업청년, 취업취약청년, 고립은둔 청년, 1인가구 청년 중 희망자\", \"지원유형\": \"현금\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"홈페이지 참조(사업별 상이)\", \"문의처\": \"청년정책과/02-2116-7123\", \"법령\": \"청년고용촉진 특별법(제8조)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"310000000107\", \"서비스명\": \"청년일경험 지원\", \"서비스목적\": \"미취업 청년의 일경험 지원을 통한 사회진출 능력 향상\", \"선정기준\": null, \"소관기관명\": \"서울특별시 노원구\", \"수정일시\": \"2026-10-28\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"○ 온라인 신청\\r\\n - 노원청년일삶센터 : www.13center.kr\\r\\n○ 방문 신청\\r\\n - 노원청년일삶센터 : 노원구 동일로192길 74 (공릉동) 우은빌딩 8층\", \"온라인신청사이트URL\": \"http://www.13center.kr\", \"자치법규\": \"서울특별시 노원구 청년 기본 조례(제17조)\", \"접수기관명\": null, \"지원내용\": \"○ 지역내 일터와 청년을 매칭하여 청년에게 일경험 제공\\r\\n○ 월 44시간 일경험(2개월 간), 월 44만원 교육비 지급, 상해보험 가입\", \"지원대상\": \"○ 노원구 거주 만 18세~39세 미취업 청년 40명\\r\\n○ 선정기준\\r\\n   - 미취업청년, 취업취약청년, 고립은둔 청년, 1인가구 청년 중 희망자\", \"지원유형\": \"현금\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "미취업 청년의 일경험 지원을 통한 사회진출 능력 향상",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001523&bnefType=all&svcId=310000000107"
+    },
+    {
+      "section": "지원 대상",
+      "text": "○ 노원구 거주 만 18세~39세 미취업 청년 40명\n○ 선정기준\n- 미취업청년, 취업취약청년, 고립은둔 청년, 1인가구 청년 중 희망자",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001523&bnefType=all&svcId=310000000107"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 지역내 일터와 청년을 매칭하여 청년에게 일경험 제공\n○ 월 44시간 일경험(2개월 간), 월 44만원 교육비 지급, 상해보험 가입",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001523&bnefType=all&svcId=310000000107"
+    },
+    {
+      "section": "신청 기간",
+      "text": "접수기관 별 상이",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001523&bnefType=all&svcId=310000000107"
+    },
+    {
+      "section": "신청 방법",
+      "text": "○ 온라인 신청\n- 노원청년일삶센터 : www.13center.kr\n○ 방문 신청\n- 노원청년일삶센터 : 노원구 동일로192길 74 (공릉동) 우은빌딩 8층",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001523&bnefType=all&svcId=310000000107"
+    },
+    {
+      "section": "제출 서류",
+      "text": "홈페이지 참조(사업별 상이)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001523&bnefType=all&svcId=310000000107"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 노원구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001523&bnefType=all&svcId=310000000107"
+    }
+  ],
+  "lookup": []
+}

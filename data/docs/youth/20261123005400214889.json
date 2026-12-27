@@ -1,0 +1,66 @@
+{
+  "id": "youth_policy:20261123005400214889",
+  "source_api": "youth_policy",
+  "source_id": "20261123005400214889",
+  "duplicate_group_id": null,
+  "title": "청년 주거급여 분리지급",
+  "provider_name": "도시건축과",
+  "region": null,
+  "district": null,
+  "region_code": "44790",
+  "target_age_min": 0,
+  "target_age_max": 0,
+  "employment_condition": null,
+  "income_condition": "주거급여(소득인정액이 기준중위소득 48% 이하)를 지급받는 수급자의 자녀",
+  "housing_condition": null,
+  "target_condition": "해당 없음",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043003\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "부모와 떨어져 주거지를 달리하는 미혼 청년의 주거비 부담 완화를 위해 청년 주거급여 분리지급",
+  "support_content": "청년이 거주하는 지역별 기준임대료를 상한으로 임차료 지원",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "해당 읍·면 방문신청 또는 온라인(복지로)  신청",
+  "required_documents": "청년 명의의 임대차계약, 청년 분리지급 신청서",
+  "application_url": "www.bokjiro.go.kr",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261123005400214889",
+  "last_updated": "2026-12-03 17:57:01",
+  "collected_at": "2026-12-23T14:27:59.693576+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261123005400214889\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"003\", \"bscPlanFcsAsmtNo\": \"009\", \"bscPlanAsmtNo\": \"030\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"청년 주거급여 분리지급\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"부모와 떨어져 주거지를 달리하는 미혼 청년의 주거비 부담 완화를 위해 청년 주거급여 분리지급\", \"lclsfNm\": \"주거\", \"mclsfNm\": \"전월세 및 주거급여 지원\", \"plcySprtCn\": \"청년이 거주하는 지역별 기준임대료를 상한으로 임차료 지원\", \"sprvsnInstCd\": \"4590116\", \"sprvsnInstCdNm\": \"도시건축과\", \"sprvsnInstPicNm\": \"순병갑 주무관\", \"operInstCd\": \"4590116\", \"operInstCdNm\": \"도시건축과\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057002\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"해당 읍·면 방문신청 또는 온라인(복지로)  신청\", \"srngMthdCn\": \"소득 및 재산 조사, 주택조사 등 자격 심사 후 보장 결정\", \"aplyUrlAddr\": \"www.bokjiro.go.kr\", \"sbmsnDcmntCn\": \"청년 명의의 임대차계약, 청년 분리지급 신청서\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003201\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"0\", \"sprtTrgtMaxAge\": \"0\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043003\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"주거급여(소득인정액이 기준중위소득 48% 이하)를 지급받는 수급자의 자녀\", \"addAplyQlfcCndCn\": \"해당 없음\", \"ptcpPrpTrgtCn\": \"부모가구 주거유형이 사용대차(급여미지급)인 경우 제외됨\", \"inqCnt\": \"1843\", \"rgtrInstCd\": \"6441553\", \"rgtrInstCdNm\": \"청년정책과\", \"rgtrUpInstCd\": \"6441552\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"6440000\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"44790\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2026-11-23 10:42:47\", \"lastMdfcnDt\": \"2026-12-03 17:57:01\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "부모와 떨어져 주거지를 달리하는 미혼 청년의 주거비 부담 완화를 위해 청년 주거급여 분리지급",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261123005400214889"
+    },
+    {
+      "section": "지원 내용",
+      "text": "청년이 거주하는 지역별 기준임대료를 상한으로 임차료 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261123005400214889"
+    },
+    {
+      "section": "추가 자격",
+      "text": "해당 없음",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261123005400214889"
+    },
+    {
+      "section": "참여 제한",
+      "text": "부모가구 주거유형이 사용대차(급여미지급)인 경우 제외됨",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261123005400214889"
+    },
+    {
+      "section": "신청 방법",
+      "text": "해당 읍·면 방문신청 또는 온라인(복지로)  신청",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261123005400214889"
+    },
+    {
+      "section": "제출 서류",
+      "text": "청년 명의의 임대차계약, 청년 분리지급 신청서",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261123005400214889"
+    }
+  ],
+  "lookup": []
+}

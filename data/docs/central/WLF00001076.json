@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00001076",
+  "source_api": "bokji_central",
+  "source_id": "WLF00001076",
+  "duplicate_group_id": null,
+  "title": "서민금융 활성화 지원(햇살론youth 보증사업)",
+  "provider_name": "금융위원회 서민금융과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": 19,
+  "target_age_max": 34,
+  "employment_condition": "만 34세 이하의 취업준비생(대학(원)생, 학점은행제, 미취업청년) 또는 사회초년생(중소기업 1년 이하 재직자) 또는 개인사업자(창업 1년 인내인 자)를 대상으로 지원합니다.",
+  "income_condition": "만 19세 이상 ~ 34세 이하이면서 연소득 3,500만원 이하인 대학생, 청년에게 지원합니다.",
+  "housing_condition": null,
+  "target_condition": "만 19세 이상 ~ 34세 이하이면서 연소득 3,500만원 이하인 대학생, 청년에게 지원합니다.\n※ 개인회생, 개인워크아웃, 새출발기금, 서금원 자체 채무조정 성실상환자의 경우 6개월 이상 성실 상환 시 공공정보 등재 시에도 신청가능",
+  "selection_criteria": "만 34세 이하의 취업준비생(대학(원)생, 학점은행제, 미취업청년) 또는 사회초년생(중소기업 1년 이하 재직자) 또는 개인사업자(창업 1년 인내인 자)를 대상으로 지원합니다.",
+  "condition_codes_json": "{\"lifeArray\": \"청년\", \"intrsThemaArray\": \"생활지원, 서민금융\"}",
+  "description": "금융취약계층인 대학생, 청년의 금융애로를 해소하여 학업 및 취업에 전념, 향후 제도권 금융으로 안착할 수 있도록 지원합니다.",
+  "support_content": "1인당 최대 1,200만원 한도 내 보증을 지원합니다.\n용도별 한도\n- 일반생활자금 : 1회 300만원(연간 600만원) 한도로 보증- 특정용도자금(주거비, 의료비, 학업비, 사업운용자금) : 1회 및 연간 900만원 한도로 보증",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 ‘서비스 신청’\n담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 조사 및 심사\n담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 보장 결정\n담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001076&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:21.463251+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00001076</servId><servNm>서민금융 활성화 지원(햇살론youth 보증사업)</servNm><jurMnofNm>금융위원회 서민금융과</jurMnofNm><tgtrDtlCn> &#13; &#13; &#13; &#13;만 19세 이상 ~ 34세 이하이면서 연소득 3,500만원 이하인 대학생, 청년에게 지원합니다. &#13;※ 개인회생, 개인워크아웃, 새출발기금, 서금원 자체 채무조정 성실상환자의 경우 6개월 이상 성실 상환 시 공공정보 등재 시에도 신청가능 &#13; &#13;</tgtrDtlCn><slctCritCn>만 34세 이하의 취업준비생(대학(원)생, 학점은행제, 미취업청년) 또는 사회초년생(중소기업 1년 이하 재직자) 또는 개인사업자(창업 1년 인내인 자)를 대상으로 지원합니다.&#13;</slctCritCn><alwServCn>1인당 최대 1,200만원 한도 내 보증을 지원합니다. &#13;용도별 한도&#13;- 일반생활자금 : 1회 300만원(연간 600만원) 한도로 보증- 특정용도자금(주거비, 의료비, 학업비, 사업운용자금) : 1회 및 연간 900만원 한도로 보증&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1397</rprsCtadr><wlfareInfoOutlCn>금융취약계층인 대학생, 청년의 금융애로를 해소하여 학업 및 취업에 전념, 향후 제도권 금융으로 안착할 수 있도록 지원합니다.</wlfareInfoOutlCn><sprtCycNm>1회성</sprtCycNm><srvPvsnNm>현금대여(융자)</srvPvsnNm><lifeArray>청년</lifeArray><intrsThemaArray>생활지원, 서민금융</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1397</servSeDetailLink><servSeDetailNm>서민금융콜센터</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1588-4477</servSeDetailLink><servSeDetailNm>전북은행 고객 센터</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1588-0079</servSeDetailLink><servSeDetailNm>제주은행 고객 센터</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1599-8000</servSeDetailLink><servSeDetailNm>신한은행 고객센터</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1599-1111</servSeDetailLink><servSeDetailNm>하나은행 고객센터</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1566-2566</servSeDetailLink><servSeDetailNm>기업은행 고객센터</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1611-7654</servSeDetailLink><servSeDetailNm>토스뱅크</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1600-4000</servSeDetailLink><servSeDetailNm>광주은행 고객센터</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>www.kinfa.or.kr</servSeDetailLink><servSeDetailNm>서민금융콜센터</servSeDetailNm></inqplHmpgReldList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>서민의 금융생활 지원에 관한 법률</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "금융취약계층인 대학생, 청년의 금융애로를 해소하여 학업 및 취업에 전념, 향후 제도권 금융으로 안착할 수 있도록 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001076&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "만 19세 이상 ~ 34세 이하이면서 연소득 3,500만원 이하인 대학생, 청년에게 지원합니다.\n※ 개인회생, 개인워크아웃, 새출발기금, 서금원 자체 채무조정 성실상환자의 경우 6개월 이상 성실 상환 시 공공정보 등재 시에도 신청가능",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001076&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "만 34세 이하의 취업준비생(대학(원)생, 학점은행제, 미취업청년) 또는 사회초년생(중소기업 1년 이하 재직자) 또는 개인사업자(창업 1년 인내인 자)를 대상으로 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001076&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "1인당 최대 1,200만원 한도 내 보증을 지원합니다.\n용도별 한도\n- 일반생활자금 : 1회 300만원(연간 600만원) 한도로 보증- 특정용도자금(주거비, 의료비, 학업비, 사업운용자금) : 1회 및 연간 900만원 한도로 보증",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001076&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 ‘서비스 신청’\n담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 조사 및 심사\n담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 보장 결정\n담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001076&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "금융위원회 서민금융과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001076&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

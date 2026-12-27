@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20261018005400213995",
+  "source_api": "youth_policy",
+  "source_id": "20261018005400213995",
+  "duplicate_group_id": null,
+  "title": "2026 상상비즈아카데미 조성 및 운영",
+  "provider_name": "서울특별시 경제실 창조산업기획관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "※ 서울시 소재 학교 졸업(예정) 및 서울시 소재 콘텐츠기업 취업 희망자 포함",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "※ 서울시 소재 학교 졸업(예정) 및 서울시 소재 콘텐츠기업 취업 희망자 포함",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "웹툰·웹소설·애니메이션 교육과정 운영 및 후속지원",
+  "support_content": "웹툰·웹소설·애니메이션 분야 인재 양성 및 IP 발굴·육성",
+  "application_period_raw": "20260101 ~ 20260331",
+  "application_start": "2026-01-01",
+  "application_end": "2026-03-31",
+  "application_method": "교육생 모집, 교육과정 운영, 후속지원",
+  "required_documents": null,
+  "application_url": "https://news.seoul.go.kr/economy/archives/572585",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213995",
+  "last_updated": "2026-10-20 09:35:35",
+  "collected_at": "2026-12-24T10:37:53.382632+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261018005400213995\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"001\", \"bscPlanAsmtNo\": \"001\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 상상비즈아카데미 조성 및 운영\", \"plcyKywdNm\": \"교육지원\", \"plcyExplnCn\": \"웹툰·웹소설·애니메이션 교육과정 운영 및 후속지원\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"취업\", \"plcySprtCn\": \"웹툰·웹소설·애니메이션 분야 인재 양성 및 IP 발굴·육성\", \"sprvsnInstCd\": \"6114559\", \"sprvsnInstCdNm\": \"서울특별시 경제실 창조산업기획관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"B554894\", \"operInstCdNm\": \"재단법인서울경제진흥원\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"교육생 모집, 교육과정 운영, 후속지원\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://news.seoul.go.kr/economy/archives/572585\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://news.seoul.go.kr/economy/archives/572585\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"160\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"※ 서울시 소재 학교 졸업(예정) 및 서울시 소재 콘텐츠기업 취업 희망자 포함\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"27\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260101 ~ 20260331\", \"frstRegDt\": \"2026-10-18 20:56:02\", \"lastMdfcnDt\": \"2026-10-20 09:35:35\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "웹툰·웹소설·애니메이션 교육과정 운영 및 후속지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213995"
+    },
+    {
+      "section": "지원 내용",
+      "text": "웹툰·웹소설·애니메이션 분야 인재 양성 및 IP 발굴·육성",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213995"
+    },
+    {
+      "section": "추가 자격",
+      "text": "※ 서울시 소재 학교 졸업(예정) 및 서울시 소재 콘텐츠기업 취업 희망자 포함",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213995"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260101 ~ 20260331",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213995"
+    },
+    {
+      "section": "신청 방법",
+      "text": "교육생 모집, 교육과정 운영, 후속지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213995"
+    }
+  ],
+  "lookup": []
+}

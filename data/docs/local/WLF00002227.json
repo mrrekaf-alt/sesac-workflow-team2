@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00002227",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002227",
+  "duplicate_group_id": null,
+  "title": "장애인 휠체어 보장구 수리비 지원",
+  "provider_name": "서울특별시 강남구 복지생활국 장애인복지과",
+  "region": "서울특별시",
+  "district": "강남구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "- 강남구 거주 등록장애인 중 휠체어 사용자",
+  "selection_criteria": "등록장애인",
+  "condition_codes_json": null,
+  "description": "등록 장애인의 휠체어 수리 비용을 지원하여 지속적이고 안정적으로 휠체어를 사용할 수 있는 환경을 조성함으로써 장애인의 기본적인 이동권과 사회활동 참여 증진.",
+  "support_content": "- 수급자 또는 차상위계층 : 30만원- 일반장애인 : 20만원 ※ 현금지급이 아니고 위 비용 만큼의 수리비를 수리지정업체에 지원해 주는 현물급여의 일종임",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "1) 신청인은 강남구 휠체어 수리지정업체 4개소(엠코리아홈케어스,케어존,휠로피아,액티피아) 중 수리를 의뢰할 곳을 선택하여 동주민센터에 신청2) 신청에 의거 동주민센터에서 지정업체에 수리의뢰3) 지정업체에서 수리 후 매월 구청으로 수리비 청구4) 구청에서는 월별 수리비지급 및 정산",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002227&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260714",
+  "collected_at": "2026-12-24T10:37:22.496614+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002227</servId><servNm>장애인 휠체어 보장구 수리비 지원</servNm><enfcBgngYmd>20090901</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 강남구 복지생활국 장애인복지과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>강남구</sggNm><servDgst>등록 장애인의 휠체어 수리 비용을 지원하여 지속적이고 안정적으로 휠체어를 사용할 수 있는 환경을 조성함으로써 장애인의 기본적인 이동권과 사회활동 참여 증진.\n\n</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>장애인</trgterIndvdlNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>년</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>방문</aplyMtdNm><sprtTrgtCn>- 강남구 거주 등록장애인 중 휠체어 사용자</sprtTrgtCn><slctCritCn>등록장애인</slctCritCn><alwServCn>- 수급자 또는 차상위계층 : 30만원- 일반장애인 : 20만원   ※ 현금지급이 아니고 위 비용 만큼의 수리비를 수리지정업체에 지원해 주는 현물급여의 일종임</alwServCn><aplyMtdCn>1) 신청인은 강남구 휠체어 수리지정업체 4개소(엠코리아홈케어스,케어존,휠로피아,액티피아)    중 수리를 의뢰할 곳을 선택하여 동주민센터에 신청2) 신청에 의거 동주민센터에서 지정업체에 수리의뢰3) 지정업체에서 수리 후 매월 구청으로 수리비 청구4) 구청에서는 월별 수리비지급 및 정산</aplyMtdCn><inqNum>4278</inqNum><lastModYmd>20260714</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-3423-5891</wlfareInfoReldCn><wlfareInfoReldNm>강남구청 장애인복지과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 강남구 장애인 휠체어 수리 지원에 관한 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=7301GOWF14GOWF147301&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 강남구 장애인 휠체어 수리 지원에 관한 조례.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "등록 장애인의 휠체어 수리 비용을 지원하여 지속적이고 안정적으로 휠체어를 사용할 수 있는 환경을 조성함으로써 장애인의 기본적인 이동권과 사회활동 참여 증진.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002227&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "- 강남구 거주 등록장애인 중 휠체어 사용자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002227&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "등록장애인",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002227&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "- 수급자 또는 차상위계층 : 30만원- 일반장애인 : 20만원 ※ 현금지급이 아니고 위 비용 만큼의 수리비를 수리지정업체에 지원해 주는 현물급여의 일종임",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002227&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "1) 신청인은 강남구 휠체어 수리지정업체 4개소(엠코리아홈케어스,케어존,휠로피아,액티피아) 중 수리를 의뢰할 곳을 선택하여 동주민센터에 신청2) 신청에 의거 동주민센터에서 지정업체에 수리의뢰3) 지정업체에서 수리 후 매월 구청으로 수리비 청구4) 구청에서는 월별 수리비지급 및 정산",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002227&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 강남구 복지생활국 장애인복지과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002227&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002227&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

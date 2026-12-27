@@ -1,0 +1,66 @@
+{
+  "id": "bokji_local:WLF00002335",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002335",
+  "duplicate_group_id": null,
+  "title": "저소득 한부모 가족 지원",
+  "provider_name": "서울특별시 송파구 주민복지국 여성보육과",
+  "region": "서울특별시",
+  "district": "송파구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "세대주인 모 또는 부와 그에 의하여 양육되는 18세 미만의 자녀(취학시 만22세)로 이루어진 가족으로서 소득인정액이 기준 중위소득 63%이하를 충족한 가구(청소년 한부모가족은 기준 중위소득 65%이하)\n소득인정액 기준 중위소득 63% 이하(청소년 한부모가족은 기준 중위소득 65%이하)",
+  "housing_condition": null,
+  "target_condition": "세대주인 모 또는 부와 그에 의하여 양육되는 18세 미만의 자녀(취학시 만22세)로 이루어진 가족으로서 소득인정액이 기준 중위소득 63%이하를 충족한 가구(청소년 한부모가족은 기준 중위소득 65%이하)",
+  "selection_criteria": "소득인정액 기준 중위소득 63% 이하(청소년 한부모가족은 기준 중위소득 65%이하)",
+  "condition_codes_json": null,
+  "description": "저소득 한부모가족에게 경제적·심리적 안정을 주고 건강한 사회구성원으로 자립할 수 있도록 지원",
+  "support_content": "1. 저소득 한부모가족 세대에게 설,추석 명절격려금 지급\n2. 저소득 한부모가족 김장김치 나눔",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002335&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260723",
+  "collected_at": "2026-12-24T10:37:21.276317+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002335</servId><servNm>저소득 한부모 가족 지원</servNm><enfcBgngYmd>20180101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 송파구 주민복지국 여성보육과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>송파구</sggNm><servDgst>저소득 한부모가족에게 경제적·심리적 안정을 주고 건강한 사회구성원으로 자립할 수 있도록 지원</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>한부모·조손</trgterIndvdlNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>반기</sprtCycNm><srvPvsnNm>현금지급, 현물지급</srvPvsnNm><sprtTrgtCn>세대주인 모 또는 부와 그에 의하여 양육되는 18세 미만의 자녀(취학시 만22세)로 이루어진 가족으로서 소득인정액이 기준 중위소득 63%이하를 충족한 가구(청소년 한부모가족은 기준 중위소득 65%이하)</sprtTrgtCn><slctCritCn>소득인정액 기준 중위소득 63% 이하(청소년 한부모가족은 기준 중위소득 65%이하)</slctCritCn><alwServCn>1. 저소득 한부모가족 세대에게 설,추석 명절격려금 지급&#13;2. 저소득 한부모가족 김장김치 나눔</alwServCn><aplyMtdCn></aplyMtdCn><inqNum>6181</inqNum><lastModYmd>20260723</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2147-2788</wlfareInfoReldCn><wlfareInfoReldNm>송파구청 여성보육과 가족지원팀</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>송파구저소득주민의생활안정지원에관한조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=2812GOWF15GOWF152812&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>송파구저소득주민의생활안정지원에관한조례.txt</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "저소득 한부모가족에게 경제적·심리적 안정을 주고 건강한 사회구성원으로 자립할 수 있도록 지원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002335&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "세대주인 모 또는 부와 그에 의하여 양육되는 18세 미만의 자녀(취학시 만22세)로 이루어진 가족으로서 소득인정액이 기준 중위소득 63%이하를 충족한 가구(청소년 한부모가족은 기준 중위소득 65%이하)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002335&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "소득인정액 기준 중위소득 63% 이하(청소년 한부모가족은 기준 중위소득 65%이하)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002335&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "1. 저소득 한부모가족 세대에게 설,추석 명절격려금 지급\n2. 저소득 한부모가족 김장김치 나눔",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002335&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 송파구 주민복지국 여성보육과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002335&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002335&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

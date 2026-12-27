@@ -1,0 +1,102 @@
+{
+  "id": "youth_policy:20261021005400214223",
+  "source_api": "youth_policy",
+  "source_id": "20261021005400214223",
+  "duplicate_group_id": null,
+  "title": "2026 청년 미래든든 연금",
+  "provider_name": "서울특별시 미래청년기획관 청년정책담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 19,
+  "target_age_max": 34,
+  "employment_condition": null,
+  "income_condition": "기본중위소득 150% 이내",
+  "housing_condition": null,
+  "target_condition": "지역, 임의가입자 (기가입자 중 1년 이상 납부유예자 포함), 市 취창업교육 및 일자리프로그램 참여 시 우선선발",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013004,0013005,0013009\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043003\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "본인부담 국민연금보험료 50% 지원",
+  "support_content": "프리랜서, 플랫폼노동자 등 소득은 있지만 국민연금 가입 사각지대에 놓인 ’일하는 청년‘의 안정적 노후설계 지원",
+  "application_period_raw": "20270101 ~ 20271231",
+  "application_start": "2027-01-01",
+  "application_end": "2027-12-31",
+  "application_method": "대상자 모집·선정→국민연금 가입·납부→소득 활동 및 보험료 납부내역 증빙→매월 매칭 지원",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214223",
+  "last_updated": "2026-10-22 15:55:26",
+  "collected_at": "2026-12-24T10:37:26.778318+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261021005400214223\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"011\", \"bscPlanAsmtNo\": \"036\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 청년 미래든든 연금\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"본인부담 국민연금보험료 50% 지원\", \"lclsfNm\": \"금융･복지･문화\", \"mclsfNm\": \"취약계층 및 금융지원\", \"plcySprtCn\": \"프리랜서, 플랫폼노동자 등 소득은 있지만 국민연금 가입 사각지대에 놓인 ’일하는 청년‘의 안정적 노후설계 지원\", \"sprvsnInstCd\": \"6114550\", \"sprvsnInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114550\", \"operInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20270101\", \"bizPrdEndYmd\": \"20271231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"대상자 모집·선정→국민연금 가입·납부→소득 활동 및 보험료 납부내역 증빙→매월 매칭 지원\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"24\", \"sprtArvlSeqYn\": \"\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"34\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043003\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"기본중위소득 150% 이내\", \"addAplyQlfcCndCn\": \"지역, 임의가입자 (기가입자 중 1년 이상 납부유예자 포함), 市 취창업교육 및 일자리프로그램 참여 시 우선선발\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"286\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013004,0013005,0013009\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20270101 ~ 20271231\", \"frstRegDt\": \"2026-10-21 15:24:17\", \"lastMdfcnDt\": \"2026-10-22 15:55:26\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "본인부담 국민연금보험료 50% 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214223"
+    },
+    {
+      "section": "지원 내용",
+      "text": "프리랜서, 플랫폼노동자 등 소득은 있지만 국민연금 가입 사각지대에 놓인 ’일하는 청년‘의 안정적 노후설계 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214223"
+    },
+    {
+      "section": "추가 자격",
+      "text": "지역, 임의가입자 (기가입자 중 1년 이상 납부유예자 포함), 市 취창업교육 및 일자리프로그램 참여 시 우선선발",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214223"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20270101 ~ 20271231",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214223"
+    },
+    {
+      "section": "신청 방법",
+      "text": "대상자 모집·선정→국민연금 가입·납부→소득 활동 및 보험료 납부내역 증빙→매월 매칭 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214223"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://youth.seoul.go.kr",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EB%AF%B8%EB%9E%98%EB%93%A0%EB%93%A0&pageIndex=1",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EB%AF%B8%EB%9E%98%EB%93%A0%EB%93%A0&pageIndex=2",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EB%AF%B8%EB%9E%98%EB%93%A0%EB%93%A0&pageIndex=3",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc_bbsCtgrySn=2304110001",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607130006",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607220008",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2609040002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2610220002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2612010003",
+      "status": "근거 미확인"
+    }
+  ]
+}

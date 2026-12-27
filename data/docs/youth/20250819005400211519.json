@@ -1,0 +1,71 @@
+{
+  "id": "youth_policy:20250819005400211519",
+  "source_api": "youth_policy",
+  "source_id": "20250819005400211519",
+  "duplicate_group_id": null,
+  "title": "2025. 「은평 청년 버스킹 페스타」 청년판정단 모집 ",
+  "provider_name": "은평구",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11380",
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "19~39세 은평구 거주 및 활동하는 청년",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "지역의 청년모임을 대상으로한 버스킹 경연을 통하여 청년들의 지역활동 참여 및 재능발현의 장을 마련하고, 지역 상권을 이용하는 주민들에게 공연을 제공하여 청년과 지역사회간의 연대감을 강화",
+  "support_content": "춤, 노래, 연주, 악기연주 등 청년 버스킹 공연 무대 심사\n  - 활동일시 : 25. 9. 6.(토) 15:00~20:00",
+  "application_period_raw": "20250814 ~ 20250901",
+  "application_start": "2025-08-14",
+  "application_end": "2025-09-01",
+  "application_method": "1365 자원봉사 포털을 통한 모집",
+  "required_documents": "1365 자원봉사 포털 신청",
+  "application_url": "https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3334395",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250819005400211519",
+  "last_updated": "2025-08-20 09:42:31",
+  "collected_at": "2026-12-24T10:38:05.496398+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250819005400211519\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"016\", \"bscPlanAsmtNo\": \"042\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2025. 「은평 청년 버스킹 페스타」 청년판정단 모집 \", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"지역의 청년모임을 대상으로한 버스킹 경연을 통하여 청년들의 지역활동 참여 및 재능발현의 장을 마련하고, 지역 상권을 이용하는 주민들에게 공연을 제공하여 청년과 지역사회간의 연대감을 강화\", \"lclsfNm\": \"복지문화\", \"mclsfNm\": \"문화활동\", \"plcySprtCn\": \"춤, 노래, 연주, 악기연주 등 청년 버스킹 공연 무대 심사\\n  - 활동일시 : 25. 9. 6.(토) 15:00~20:00\", \"sprvsnInstCd\": \"3110000\", \"sprvsnInstCdNm\": \"은평구\", \"sprvsnInstPicNm\": \"박소정\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250906\", \"bizPrdEndYmd\": \"20250906\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"1365 자원봉사 포털을 통한 모집\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://www.1365.go.kr/vols/1572247904127/partcptn/timeCptn.do?type=show&progrmRegistNo=3334395\", \"sbmsnDcmntCn\": \"1365 자원봉사 포털 신청\", \"etcMttrCn\": \"2025. 은평 청년 버스킹 페스타 행사 개요\\n□ 일 시 : 2025. 9. 6.(토) 17:00~20:00\\n□ 장 소 : GTX연신849(구 물빛공원)\\n□ 대 상 : 19세~39세 청년, 청년 모임 및 동아리\\n□ 내 용 : 춤, 노래, 연주, 악기연주 등 청년 버스킹 경연\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"60\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"19~39세 은평구 거주 및 활동하는 청년\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"334\", \"rgtrInstCd\": \"3110000\", \"rgtrInstCdNm\": \"서울특별시 은평구\", \"rgtrUpInstCd\": \"6110000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11380\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20250814 ~ 20250901\", \"frstRegDt\": \"2025-08-19 14:31:47\", \"lastMdfcnDt\": \"2025-08-20 09:42:31\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "지역의 청년모임을 대상으로한 버스킹 경연을 통하여 청년들의 지역활동 참여 및 재능발현의 장을 마련하고, 지역 상권을 이용하는 주민들에게 공연을 제공하여 청년과 지역사회간의 연대감을 강화",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250819005400211519"
+    },
+    {
+      "section": "지원 내용",
+      "text": "춤, 노래, 연주, 악기연주 등 청년 버스킹 공연 무대 심사\n  - 활동일시 : 25. 9. 6.(토) 15:00~20:00",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250819005400211519"
+    },
+    {
+      "section": "추가 자격",
+      "text": "19~39세 은평구 거주 및 활동하는 청년",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250819005400211519"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250814 ~ 20250901",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250819005400211519"
+    },
+    {
+      "section": "신청 방법",
+      "text": "1365 자원봉사 포털을 통한 모집",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250819005400211519"
+    },
+    {
+      "section": "제출 서류",
+      "text": "1365 자원봉사 포털 신청",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250819005400211519"
+    },
+    {
+      "section": "기타 안내",
+      "text": "2025. 은평 청년 버스킹 페스타 행사 개요\n□ 일 시 : 2025. 9. 6.(토) 17:00~20:00\n□ 장 소 : GTX연신849(구 물빛공원)\n□ 대 상 : 19세~39세 청년, 청년 모임 및 동아리\n□ 내 용 : 춤, 노래, 연주, 악기연주 등 청년 버스킹 경연",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250819005400211519"
+    }
+  ],
+  "lookup": []
+}

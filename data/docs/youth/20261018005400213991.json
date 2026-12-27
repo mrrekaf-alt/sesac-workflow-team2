@@ -1,0 +1,101 @@
+{
+  "id": "youth_policy:20261018005400213991",
+  "source_api": "youth_policy",
+  "source_id": "20261018005400213991",
+  "duplicate_group_id": null,
+  "title": "2026 서울형 청년인턴 직무캠프",
+  "provider_name": "서울특별시 미래청년기획관 청년정책담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "사전직무교육 ✚ 인턴십(4개월) 및 직장적응교육 ➔ 취업연계",
+  "support_content": "실무중심 직무교육과 인턴십 과정의 접목으로 청년 구직자에게 일경험 및 취업역량 강화 지원",
+  "application_period_raw": "20260301 ~ 20261231",
+  "application_start": "2026-03-01",
+  "application_end": "2026-12-31",
+  "application_method": "참여기업 모집·선정 후 참여자 모집·선발\n",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/content.do?key=2310100012",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213991",
+  "last_updated": "2026-10-20 09:55:14",
+  "collected_at": "2026-12-24T10:37:53.633426+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261018005400213991\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"001\", \"bscPlanAsmtNo\": \"001\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 서울형 청년인턴 직무캠프\", \"plcyKywdNm\": \"인턴,교육지원\", \"plcyExplnCn\": \"사전직무교육 ✚ 인턴십(4개월) 및 직장적응교육 ➔ 취업연계\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"취업\", \"plcySprtCn\": \"실무중심 직무교육과 인턴십 과정의 접목으로 청년 구직자에게 일경험 및 취업역량 강화 지원\", \"sprvsnInstCd\": \"6114550\", \"sprvsnInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"B554894\", \"operInstCdNm\": \"재단법인서울경제진흥원\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"참여기업 모집·선정 후 참여자 모집·선발\\n\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/content.do?key=2310100012\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"270\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"18\", \"sprtTrgtMaxAge\": \"34\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"483\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260301 ~ 20261231\", \"frstRegDt\": \"2026-10-18 17:56:15\", \"lastMdfcnDt\": \"2026-10-20 09:55:14\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "사전직무교육 ✚ 인턴십(4개월) 및 직장적응교육 ➔ 취업연계",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213991"
+    },
+    {
+      "section": "지원 내용",
+      "text": "실무중심 직무교육과 인턴십 과정의 접목으로 청년 구직자에게 일경험 및 취업역량 강화 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213991"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260301 ~ 20261231",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213991"
+    },
+    {
+      "section": "신청 방법",
+      "text": "참여기업 모집·선정 후 참여자 모집·선발\n",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213991"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://youth.seoul.go.kr",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%9D%B8%ED%84%B4&pageIndex=1",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/content.do?key=2310100012",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%9D%B8%ED%84%B4&pageIndex=2",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%9D%B8%ED%84%B4&pageIndex=3",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc_bbsCtgrySn=2304110001",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607130006",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607220008",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2609040002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2610220002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2612010003",
+      "status": "근거 미확인"
+    }
+  ]
+}

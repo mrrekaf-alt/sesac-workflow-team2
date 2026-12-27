@@ -1,0 +1,66 @@
+{
+  "id": "bokji_local:WLF00000796",
+  "source_api": "bokji_local",
+  "source_id": "WLF00000796",
+  "duplicate_group_id": null,
+  "title": "부랑인 노숙인 관리지원",
+  "provider_name": "서울특별시 서초구 주민생활국 사회복지과",
+  "region": "서울특별시",
+  "district": "서초구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "노숙인",
+  "selection_criteria": "가. 상당한 기간 동안 일정한 주거 없이 생활하는 사람\n나. 노숙인시설을 이용하거나 상당한 기간 동안 노숙인시설에서 생활하는 사람\n다. 상당한 기간 동안 주거로서의 적절성이 현저히 낮은 곳에서 생활하는 사람",
+  "condition_codes_json": null,
+  "description": "- 부랑인 및 노숙인에 대한 생활안정 및 자립기반 조성으로 부랑인 귀향 및 조속한 사회복귀 지원",
+  "support_content": "시설입소 및 급식지원",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000796&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260820",
+  "collected_at": "2026-12-24T10:37:22.961013+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00000796</servId><servNm>부랑인 노숙인 관리지원</servNm><enfcBgngYmd>20130101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 서초구 주민생활국 사회복지과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>서초구</sggNm><servDgst>- 부랑인 및 노숙인에 대한 생활안정 및 자립기반 조성으로 부랑인 귀향 및 조속한 사회복귀 지원</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년, 노년</lifeNmArray><sprtCycNm>1회성</sprtCycNm><srvPvsnNm>기타</srvPvsnNm><sprtTrgtCn>노숙인</sprtTrgtCn><slctCritCn>가. 상당한 기간 동안 일정한 주거 없이 생활하는 사람&#13;나. 노숙인시설을 이용하거나 상당한 기간 동안 노숙인시설에서 생활하는 사람&#13;다. 상당한 기간 동안 주거로서의 적절성이 현저히 낮은 곳에서 생활하는 사람</slctCritCn><alwServCn>시설입소 및 급식지원</alwServCn><aplyMtdCn></aplyMtdCn><inqNum>2540</inqNum><lastModYmd>20260820</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2155-6668</wlfareInfoReldCn><wlfareInfoReldNm>서초구청 사회복지과 주거복지팀</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>노숙인등의 복지 및 자립지원에 관한 법률</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=3837GOWF15GOWF153837&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>2020년 여름철 노숙인 특별보호 계획.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "- 부랑인 및 노숙인에 대한 생활안정 및 자립기반 조성으로 부랑인 귀향 및 조속한 사회복귀 지원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000796&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "노숙인",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000796&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "가. 상당한 기간 동안 일정한 주거 없이 생활하는 사람\n나. 노숙인시설을 이용하거나 상당한 기간 동안 노숙인시설에서 생활하는 사람\n다. 상당한 기간 동안 주거로서의 적절성이 현저히 낮은 곳에서 생활하는 사람",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000796&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "시설입소 및 급식지원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000796&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 서초구 주민생활국 사회복지과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000796&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000796&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

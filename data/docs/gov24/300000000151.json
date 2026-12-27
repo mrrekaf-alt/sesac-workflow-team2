@@ -1,0 +1,66 @@
+{
+  "id": "gov24_benefit:300000000151",
+  "source_api": "gov24_benefit",
+  "source_id": "300000000151",
+  "duplicate_group_id": null,
+  "title": "멘토링 지원",
+  "provider_name": "서울특별시 종로구",
+  "region": "서울특별시",
+  "district": "종로구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "- 멘토 : 종로구 및 서울 내 대학 재학생\n- 멘티 : 종로관내 청소년(14~19세)",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "청년-청소년 1:1 멘토링",
+  "support_content": "청년-청소년 1:1 기본교과학습법 및 자기주도학습법 코칭, 정서지원 등 멘토링 운영\n- 운영방법 : 대면/비대면 병행, 주 1회, 회당 1시간",
+  "application_period_raw": "모집기간별 상이",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "종로모던멘토링 홈페이지 회원가입 > 로그인 > 프로그램 신청 > 신청 > 적격여부 검토 후 승인",
+  "required_documents": "○ 신청인 제출서류 : 없음",
+  "application_url": "https://www.jongnomtr.kr/",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100713&bnefType=all&svcId=300000000151",
+  "last_updated": "2026-10-22",
+  "collected_at": "2026-12-24T10:37:24.220064+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20221028110515\", \"부서명\": \"아동청소년교육과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100713&bnefType=all&svcId=300000000151\", \"서비스ID\": \"300000000151\", \"서비스명\": \"멘토링 지원\", \"서비스목적요약\": \"청년-청소년 1:1 멘토링\", \"서비스분야\": \"보육·교육\", \"선정기준\": null, \"소관기관명\": \"서울특별시 종로구\", \"소관기관유형\": \"시군구\", \"소관기관코드\": \"3000000\", \"수정일시\": \"20261022133637\", \"신청기한\": \"모집기간별 상이\", \"신청기한유형\": null, \"신청방법\": \"정부24온라인신청||기타 온라인신청\", \"전화문의\": \"종로구 아동청소년교육과/02-2148-2006\", \"접수기관\": null, \"조회수\": 1111, \"지원내용\": \"청년-청소년 1:1 기본교과학습법 및 자기주도학습법 코칭, 정서지원 등 멘토링 운영\\r\\n- 운영방법 :  대면/비대면 병행, 주 1회, 회당 1시간\", \"지원대상\": \"- 멘토 : 종로구 및 서울 내 대학 재학생\\r\\n- 멘티 : 종로관내 청소년(14~19세)\", \"지원유형\": \"서비스(일자리)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"○ 신청인 제출서류 : 없음\", \"문의처\": \"종로구 아동청소년교육과/02-2148-2006\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"300000000151\", \"서비스명\": \"멘토링 지원\", \"서비스목적\": null, \"선정기준\": null, \"소관기관명\": \"서울특별시 종로구\", \"수정일시\": \"2026-10-22\", \"신청기한\": \"모집기간별 상이\", \"신청기한유형\": null, \"신청방법\": \"종로모던멘토링 홈페이지 회원가입 > 로그인 > 프로그램 신청 > 신청 > 적격여부 검토 후 승인\", \"온라인신청사이트URL\": \"https://www.jongnomtr.kr/\", \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"청년-청소년 1:1 기본교과학습법 및 자기주도학습법 코칭, 정서지원 등 멘토링 운영\\r\\n- 운영방법 :  대면/비대면 병행, 주 1회, 회당 1시간\", \"지원대상\": \"- 멘토 : 종로구 및 서울 내 대학 재학생\\r\\n- 멘티 : 종로관내 청소년(14~19세)\", \"지원유형\": \"서비스(일자리)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "지원 대상",
+      "text": "- 멘토 : 종로구 및 서울 내 대학 재학생\n- 멘티 : 종로관내 청소년(14~19세)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100713&bnefType=all&svcId=300000000151"
+    },
+    {
+      "section": "지원 내용",
+      "text": "청년-청소년 1:1 기본교과학습법 및 자기주도학습법 코칭, 정서지원 등 멘토링 운영\n- 운영방법 : 대면/비대면 병행, 주 1회, 회당 1시간",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100713&bnefType=all&svcId=300000000151"
+    },
+    {
+      "section": "신청 기간",
+      "text": "모집기간별 상이",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100713&bnefType=all&svcId=300000000151"
+    },
+    {
+      "section": "신청 방법",
+      "text": "종로모던멘토링 홈페이지 회원가입 > 로그인 > 프로그램 신청 > 신청 > 적격여부 검토 후 승인",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100713&bnefType=all&svcId=300000000151"
+    },
+    {
+      "section": "제출 서류",
+      "text": "○ 신청인 제출서류 : 없음",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100713&bnefType=all&svcId=300000000151"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 종로구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100713&bnefType=all&svcId=300000000151"
+    }
+  ],
+  "lookup": []
+}

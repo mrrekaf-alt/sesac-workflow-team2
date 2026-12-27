@@ -1,0 +1,66 @@
+{
+  "id": "gov24_benefit:B50000400011",
+  "source_api": "gov24_benefit",
+  "source_id": "B50000400011",
+  "duplicate_group_id": null,
+  "title": "고속도로 졸음쉼터 푸드트럭 창업 지원",
+  "provider_name": "한국도로공사",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": 20,
+  "target_age_max": 65,
+  "employment_condition": null,
+  "income_condition": "- 취약계층 가점부여(저소득층, 장애인, 여성가장, 북한이탈주민, 국가유공자, 보호종결청년, 경력단절여성)",
+  "housing_condition": null,
+  "target_condition": "○ 만 20세~65세 대한민국 국민\n- 취약계층 가점부여(저소득층, 장애인, 여성가장, 북한이탈주민, 국가유공자, 보호종결청년, 경력단절여성)",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "취업 취약계층이 휴게시설 이용 창업시 임대료 및 수수료율 감면",
+  "support_content": "○ 취업취약 계층이 휴게시설을 활용한 창업을 통해 자립할 수 있도록 지원\n- 임대료 및 수수료율 감면",
+  "application_period_raw": "접수기관 별 상이",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "○ E-mail(스캔본), 등기우편(원본), 방문신청\n- 공사 홈페이지(https://www.ex.co.kr) 창업공고를 참고하여 기재된 해당 지역본부를 통하여 신청",
+  "required_documents": "1.공모 지원서 및 사업계획서\n2. 기타 증빙서류 홈페이지 공고문 참고",
+  "application_url": null,
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002152&bnefType=all&svcId=B50000400011",
+  "last_updated": "2026-10-23",
+  "collected_at": "2026-12-24T10:37:27.640060+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20220715000000\", \"부서명\": \"한국도로공사\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002152&bnefType=all&svcId=B50000400011\", \"서비스ID\": \"B50000400011\", \"서비스명\": \"고속도로 졸음쉼터 푸드트럭 창업 지원\", \"서비스목적요약\": \"취업 취약계층이 휴게시설 이용 창업시 임대료 및 수수료율 감면\", \"서비스분야\": \"고용·창업\", \"선정기준\": null, \"소관기관명\": \"한국도로공사\", \"소관기관유형\": \"공공기관\", \"소관기관코드\": \"B500004\", \"수정일시\": \"20261023110256\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"방문신청||직접입력\", \"전화문의\": \"휴게시설처/054-811-2337||휴게시설처/054-811-2336\", \"접수기관\": null, \"조회수\": 12320, \"지원내용\": \"○ 취업취약 계층이 휴게시설을 활용한 창업을 통해 자립할 수 있도록 지원 \\r\\n - 임대료 및 수수료율 감면\", \"지원대상\": \"○ 만 20세~65세 대한민국 국민\\r\\n - 취약계층 가점부여(저소득층, 장애인, 여성가장, 북한이탈주민, 국가유공자, 보호종결청년, 경력단절여성)\", \"지원유형\": \"서비스(일자리)||시설이용||현금(감면)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"1.공모 지원서 및 사업계획서\\r\\n2. 기타 증빙서류 홈페이지 공고문 참고\", \"문의처\": \"휴게시설처/054-811-2337||휴게시설처/054-811-2336\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"B50000400011\", \"서비스명\": \"고속도로 졸음쉼터 푸드트럭 창업 지원\", \"서비스목적\": null, \"선정기준\": null, \"소관기관명\": \"한국도로공사\", \"수정일시\": \"2026-10-23\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"○  E-mail(스캔본), 등기우편(원본), 방문신청\\r\\n- 공사 홈페이지(https://www.ex.co.kr) 창업공고를 참고하여 기재된 해당 지역본부를 통하여 신청\", \"온라인신청사이트URL\": null, \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"○ 취업취약 계층이 휴게시설을 활용한 창업을 통해 자립할 수 있도록 지원 \\r\\n - 임대료 및 수수료율 감면\", \"지원대상\": \"○ 만 20세~65세 대한민국 국민\\r\\n - 취약계층 가점부여(저소득층, 장애인, 여성가장, 북한이탈주민, 국가유공자, 보호종결청년, 경력단절여성)\", \"지원유형\": \"서비스(일자리)||시설이용||현금(감면)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "지원 대상",
+      "text": "○ 만 20세~65세 대한민국 국민\n- 취약계층 가점부여(저소득층, 장애인, 여성가장, 북한이탈주민, 국가유공자, 보호종결청년, 경력단절여성)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002152&bnefType=all&svcId=B50000400011"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 취업취약 계층이 휴게시설을 활용한 창업을 통해 자립할 수 있도록 지원\n- 임대료 및 수수료율 감면",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002152&bnefType=all&svcId=B50000400011"
+    },
+    {
+      "section": "신청 기간",
+      "text": "접수기관 별 상이",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002152&bnefType=all&svcId=B50000400011"
+    },
+    {
+      "section": "신청 방법",
+      "text": "○ E-mail(스캔본), 등기우편(원본), 방문신청\n- 공사 홈페이지(https://www.ex.co.kr) 창업공고를 참고하여 기재된 해당 지역본부를 통하여 신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002152&bnefType=all&svcId=B50000400011"
+    },
+    {
+      "section": "제출 서류",
+      "text": "1.공모 지원서 및 사업계획서\n2. 기타 증빙서류 홈페이지 공고문 참고",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002152&bnefType=all&svcId=B50000400011"
+    },
+    {
+      "section": "담당 기관",
+      "text": "한국도로공사",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002152&bnefType=all&svcId=B50000400011"
+    }
+  ],
+  "lookup": []
+}

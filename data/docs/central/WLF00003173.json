@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00003173",
+  "source_api": "bokji_central",
+  "source_id": "WLF00003173",
+  "duplicate_group_id": null,
+  "title": "장애인스포츠강좌이용권 지원",
+  "provider_name": "문화체육관광부 장애인체육과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": 5,
+  "target_age_max": 69,
+  "employment_condition": null,
+  "income_condition": "5세~69세 저소득층 장애인을 지원하며, 소득무관이나 저소득 및 유/청소년을 우선 선정합니다.",
+  "housing_condition": null,
+  "target_condition": "5세~69세 등록 장애인을 지원합니다. * 단, 스포츠강좌이용권과 중복 지원하지 않습니다.",
+  "selection_criteria": "5세~69세 저소득층 장애인을 지원하며, 소득무관이나 저소득 및 유/청소년을 우선 선정합니다.",
+  "condition_codes_json": "{\"lifeArray\": \"아동, 청소년, 청년, 중장년, 노년\", \"trgterIndvdlArray\": \"장애인, 저소득\", \"intrsThemaArray\": \"문화·여가\"}",
+  "description": "장애인 대상 스포츠 참여 기회를 제공하여 삶의 질 향상, 사회적 소외감을 해소하여 사회통합에 기여합니다.",
+  "support_content": "1인당 매월 11만원 범위 내의 스포츠강좌 수강료를 12개월간 지원합니다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 국민체육진흥공단(온라인신청) 및 시군구 주민센터(방문신청)에서 ‘서비스 신청’\n담당 시/군/구청 또는 기초 자치단체에서 조사 및 심사\n담당 시/군/구청 또는 기초 자치단체에서 보장 결정\n이의가 있을 경우, 담당 시/군/구청 또는 기초 자치단체에 이의 신청 접수\n담당 시/군/구청 또는 국민체육진흥공단에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 시도 자치단체에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003173&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:25.533512+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00003173</servId><servNm>장애인스포츠강좌이용권 지원</servNm><jurMnofNm>문화체육관광부 장애인체육과</jurMnofNm><tgtrDtlCn>5세~69세 등록 장애인을 지원합니다. * 단, 스포츠강좌이용권과 중복 지원하지 않습니다.&#13;</tgtrDtlCn><slctCritCn>5세~69세 저소득층 장애인을 지원하며, 소득무관이나 저소득 및 유/청소년을 우선 선정합니다.&#13;</slctCritCn><alwServCn>1인당 매월 11만원 범위 내의 스포츠강좌 수강료를 12개월간 지원합니다.&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1551-0078</rprsCtadr><wlfareInfoOutlCn>장애인 대상 스포츠 참여 기회를 제공하여 삶의 질 향상, 사회적 소외감을 해소하여 사회통합에 기여합니다.</wlfareInfoOutlCn><sprtCycNm>월</sprtCycNm><srvPvsnNm>실물바우처, 전자바우처(바우처)</srvPvsnNm><lifeArray>아동, 청소년, 청년, 중장년, 노년</lifeArray><trgterIndvdlArray>장애인, 저소득</trgterIndvdlArray><intrsThemaArray>문화·여가</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 국민체육진흥공단(온라인신청) 및 시군구 주민센터(방문신청)에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 기초 자치단체에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 기초 자치단체에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>이의가 있을 경우, 담당 시/군/구청 또는 기초 자치단체에 이의 신청 접수</servSeDetailLink><servSeDetailNm>이의신청접수기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 국민체육진흥공단에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 시도 자치단체에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1551-0078</servSeDetailLink><servSeDetailNm>장애인스포츠강좌이용권 상담 문의(국민체육진흥공단)</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>http://dvoucher.kspo.or.kr</servSeDetailLink><servSeDetailNm>장애인스포츠강좌이용권 홈페이지(국민체육진흥공단)</servSeDetailNm></inqplHmpgReldList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>국민체육진흥법</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "장애인 대상 스포츠 참여 기회를 제공하여 삶의 질 향상, 사회적 소외감을 해소하여 사회통합에 기여합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003173&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "5세~69세 등록 장애인을 지원합니다. * 단, 스포츠강좌이용권과 중복 지원하지 않습니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003173&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "5세~69세 저소득층 장애인을 지원하며, 소득무관이나 저소득 및 유/청소년을 우선 선정합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003173&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "1인당 매월 11만원 범위 내의 스포츠강좌 수강료를 12개월간 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003173&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 국민체육진흥공단(온라인신청) 및 시군구 주민센터(방문신청)에서 ‘서비스 신청’\n담당 시/군/구청 또는 기초 자치단체에서 조사 및 심사\n담당 시/군/구청 또는 기초 자치단체에서 보장 결정\n이의가 있을 경우, 담당 시/군/구청 또는 기초 자치단체에 이의 신청 접수\n담당 시/군/구청 또는 국민체육진흥공단에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 시도 자치단체에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003173&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "문화체육관광부 장애인체육과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003173&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

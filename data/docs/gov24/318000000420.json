@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:318000000420",
+  "source_api": "gov24_benefit",
+  "source_id": "318000000420",
+  "duplicate_group_id": null,
+  "title": "중장년 어르신 국가자격시험 응시료 지원",
+  "provider_name": "서울특별시 영등포구",
+  "region": "서울특별시",
+  "district": "영등포구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "근로이력: 신청일 현재 미취업자 및 사업자등록 사실이 없는 자",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "연령: 40세 이상\n거주기간: 신청일 기준 영등포구에 1개월 이상 주민등록을 하고 있는 자\n근로이력: 신청일 현재 미취업자 및 사업자등록 사실이 없는 자\n응시기준: 당해연도 실시한 시험에 응시한 자",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "중장년 어르신 직업능력 개발 촉진",
+  "support_content": "당해연도 응시한 국가기술, 국가전문, 국가공인민간자격 등 900여종 응시료 지원\n- 응시료의 90% 지원(1인당 연간 최대 10만원)",
+  "application_period_raw": "매년 1월 1일 ~ 12월 10일",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "- 온라인(영등포구청 홈페이지 - 분야별정보 - 복지 - 국가자격응시료지원 - 중장년,어르신)\n- 이메일(ydpjob@ydp.go.kr)\n- 방문(영등포구청 별관 1층 일자리경제과)",
+  "required_documents": "- 신청서\n- 개인정보제공동의서 및 행정정보공동이용 사전동의서\n- 응시확인서 또는 성적표\n- 응시료 결제영수증 또는 이체확인서\n- 사업자등록여부 사실증명",
+  "application_url": "https://www.ydp.go.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167652&bnefType=all&svcId=318000000420",
+  "last_updated": "2026-10-27",
+  "collected_at": "2026-12-24T10:37:25.912436+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20251127093603\", \"부서명\": \"일자리경제과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167652&bnefType=all&svcId=318000000420\", \"서비스ID\": \"318000000420\", \"서비스명\": \"중장년 어르신 국가자격시험 응시료 지원\", \"서비스목적요약\": \"국가기술, 국가전문, 국가공인민간자격 등 900여종 응시료 지원\", \"서비스분야\": \"고용·창업\", \"선정기준\": null, \"소관기관명\": \"서울특별시 영등포구\", \"소관기관유형\": \"시군구\", \"소관기관코드\": \"3180000\", \"수정일시\": \"20261027132857\", \"신청기한\": \"매년 1월 1일 ~ 12월 10일\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청||방문신청||직접입력\", \"전화문의\": \"일자리경제과/02-2670-4104\", \"접수기관\": null, \"조회수\": 419, \"지원내용\": \"당해연도 응시한 국가기술, 국가전문, 국가공인민간자격 등 900여종 응시료 지원\\r\\n  - 응시료의 90% 지원(1인당 연간 최대 10만원)\", \"지원대상\": \"연령: 40세 이상\\r\\n거주기간: 신청일 기준 영등포구에 1개월 이상 주민등록을 하고 있는 자\\r\\n근로이력: 신청일 현재 미취업자 및 사업자등록 사실이 없는 자\\r\\n응시기준: 당해연도 실시한 시험에 응시한 자\", \"지원유형\": \"현금\"}, \"detail\": {\"공무원확인구비서류\": \"- 주민등록초본, 건강보험자격득실확인서\", \"구비서류\": \"- 신청서\\r\\n- 개인정보제공동의서 및 행정정보공동이용 사전동의서\\r\\n- 응시확인서 또는 성적표\\r\\n- 응시료 결제영수증 또는 이체확인서\\r\\n- 사업자등록여부 사실증명\", \"문의처\": \"일자리경제과/02-2670-4104\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"318000000420\", \"서비스명\": \"중장년 어르신 국가자격시험 응시료 지원\", \"서비스목적\": \"중장년 어르신  직업능력 개발 촉진\", \"선정기준\": null, \"소관기관명\": \"서울특별시 영등포구\", \"수정일시\": \"2026-10-27\", \"신청기한\": \"매년 1월 1일 ~ 12월 10일\", \"신청기한유형\": null, \"신청방법\": \"- 온라인(영등포구청 홈페이지 - 분야별정보 - 복지 - 국가자격응시료지원 - 중장년,어르신)\\r\\n- 이메일(ydpjob@ydp.go.kr)\\r\\n- 방문(영등포구청 별관 1층 일자리경제과)\", \"온라인신청사이트URL\": \"https://www.ydp.go.kr\", \"자치법규\": \"서울특별시 영등포구 일자리 정책 기본 조례\", \"접수기관명\": null, \"지원내용\": \"당해연도 응시한 국가기술, 국가전문, 국가공인민간자격 등 900여종 응시료 지원\\r\\n  - 응시료의 90% 지원(1인당 연간 최대 10만원)\", \"지원대상\": \"연령: 40세 이상\\r\\n거주기간: 신청일 기준 영등포구에 1개월 이상 주민등록을 하고 있는 자\\r\\n근로이력: 신청일 현재 미취업자 및 사업자등록 사실이 없는 자\\r\\n응시기준: 당해연도 실시한 시험에 응시한 자\", \"지원유형\": \"현금\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "중장년 어르신 직업능력 개발 촉진",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167652&bnefType=all&svcId=318000000420"
+    },
+    {
+      "section": "지원 대상",
+      "text": "연령: 40세 이상\n거주기간: 신청일 기준 영등포구에 1개월 이상 주민등록을 하고 있는 자\n근로이력: 신청일 현재 미취업자 및 사업자등록 사실이 없는 자\n응시기준: 당해연도 실시한 시험에 응시한 자",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167652&bnefType=all&svcId=318000000420"
+    },
+    {
+      "section": "지원 내용",
+      "text": "당해연도 응시한 국가기술, 국가전문, 국가공인민간자격 등 900여종 응시료 지원\n- 응시료의 90% 지원(1인당 연간 최대 10만원)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167652&bnefType=all&svcId=318000000420"
+    },
+    {
+      "section": "신청 기간",
+      "text": "매년 1월 1일 ~ 12월 10일",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167652&bnefType=all&svcId=318000000420"
+    },
+    {
+      "section": "신청 방법",
+      "text": "- 온라인(영등포구청 홈페이지 - 분야별정보 - 복지 - 국가자격응시료지원 - 중장년,어르신)\n- 이메일(ydpjob@ydp.go.kr)\n- 방문(영등포구청 별관 1층 일자리경제과)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167652&bnefType=all&svcId=318000000420"
+    },
+    {
+      "section": "제출 서류",
+      "text": "- 신청서\n- 개인정보제공동의서 및 행정정보공동이용 사전동의서\n- 응시확인서 또는 성적표\n- 응시료 결제영수증 또는 이체확인서\n- 사업자등록여부 사실증명",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167652&bnefType=all&svcId=318000000420"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 영등포구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167652&bnefType=all&svcId=318000000420"
+    }
+  ],
+  "lookup": []
+}

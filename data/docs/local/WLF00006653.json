@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00006653",
+  "source_api": "bokji_local",
+  "source_id": "WLF00006653",
+  "duplicate_group_id": null,
+  "title": "서울형 안심 산후조리원 운영 시범사업",
+  "provider_name": "서울특별시 시민건강국 건강관리과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "서울시 1년 이상 거주 임산부",
+  "selection_criteria": "서울시 거주 1년 이상 거주 임산부 중 이용순위에 따라 대상 선정 - 1순위 : 기초생활수급자, 차상위계층 - 2순위 : 5·18민주유공자 및 그 유족 산모, 국가유공자 및 그 유족 산모, 북한이탈주민 보호대상 산모, 다문화 가족의 산모 장애인 산모, 한부모 가족의 산모, 삼둥이 이상 출산모, 셋째아 이상 출산모 - 3순위 : 쌍둥이 출산모, 둘째 출산모 - 4순위 : 1~3순위 외 산모",
+  "condition_codes_json": null,
+  "description": "일정 조건을 충족하는 민간산후조리원에 사업비 및 이용료 보전 등 지원을 통해 합리적 가격으로 양질의 산후조리 서비스 제공",
+  "support_content": "서울형 안심 산후조리원 2주 이용 시 표준이용금액 390만원 - 이용순위별 본인부담금(이용대상에 따라 감면 혜택 적용) 1순위 : 무료 2순위 : 125만원 3,4순위 : 250만원",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "1. 출산 예정월 6개월 전 서울특별시 공공서비스 예약 사이트에서 1차 사전 예약 신청 2. 온라인 신청자 대상 1~4순위자 순, 동일 순위내 접수시간 순으로 1차 예약 배정 3. 1차 예약 배정자 대상 산후조리원으로 순차적으로 개별 연락 및 방문 상담 후 최종 예약 확정",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006653&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260723",
+  "collected_at": "2026-12-24T10:37:25.690401+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00006653</servId><servNm>서울형 안심 산후조리원 운영 시범사업 </servNm><enfcBgngYmd>20260608</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 시민건강국 건강관리과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><servDgst>일정 조건을 충족하는 민간산후조리원에 사업비 및 이용료 보전 등 지원을 통해 합리적 가격으로 양질의 산후조리 서비스 제공 </servDgst><lifeNmArray>청년</lifeNmArray><trgterIndvdlNmArray>다문화·탈북민, 다자녀, 보훈대상자, 장애인, 저소득, 한부모·조손</trgterIndvdlNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>감면</srvPvsnNm><aplyMtdNm>인터넷</aplyMtdNm><sprtTrgtCn>서울시 1년 이상 거주 임산부 </sprtTrgtCn><slctCritCn>서울시 거주 1년 이상 거주 임산부 중 이용순위에 따라 대상 선정  - 1순위 : 기초생활수급자, 차상위계층  - 2순위 : 5·18민주유공자 및 그 유족 산모, 국가유공자 및 그 유족 산모, 북한이탈주민 보호대상 산모, 다문화 가족의 산모              장애인 산모, 한부모 가족의 산모, 삼둥이 이상 출산모, 셋째아 이상 출산모  - 3순위 :  쌍둥이 출산모, 둘째 출산모  - 4순위 : 1~3순위 외 산모 </slctCritCn><alwServCn>서울형 안심 산후조리원 2주 이용 시 표준이용금액 390만원 - 이용순위별 본인부담금(이용대상에 따라 감면 혜택 적용)    1순위 : 무료    2순위 : 125만원    3,4순위 : 250만원 </alwServCn><aplyMtdCn>1. 출산 예정월 6개월 전 서울특별시 공공서비스 예약 사이트에서 1차 사전 예약 신청 2. 온라인 신청자 대상 1~4순위자 순, 동일 순위내 접수시간 순으로 1차 예약 배정 3. 1차 예약 배정자 대상 산후조리원으로 순차적으로 개별 연락 및 방문 상담 후 최종 예약 확정 </aplyMtdCn><inqNum>8432</inqNum><lastModYmd>20260723</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>2133-9486</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 건강관리과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>보건의료기본법 제44조(보건의료 시범사업)</wlfareInfoReldNm></baslawList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "일정 조건을 충족하는 민간산후조리원에 사업비 및 이용료 보전 등 지원을 통해 합리적 가격으로 양질의 산후조리 서비스 제공",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006653&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "서울시 1년 이상 거주 임산부",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006653&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "서울시 거주 1년 이상 거주 임산부 중 이용순위에 따라 대상 선정 - 1순위 : 기초생활수급자, 차상위계층 - 2순위 : 5·18민주유공자 및 그 유족 산모, 국가유공자 및 그 유족 산모, 북한이탈주민 보호대상 산모, 다문화 가족의 산모 장애인 산모, 한부모 가족의 산모, 삼둥이 이상 출산모, 셋째아 이상 출산모 - 3순위 : 쌍둥이 출산모, 둘째 출산모 - 4순위 : 1~3순위 외 산모",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006653&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "서울형 안심 산후조리원 2주 이용 시 표준이용금액 390만원 - 이용순위별 본인부담금(이용대상에 따라 감면 혜택 적용) 1순위 : 무료 2순위 : 125만원 3,4순위 : 250만원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006653&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "1. 출산 예정월 6개월 전 서울특별시 공공서비스 예약 사이트에서 1차 사전 예약 신청 2. 온라인 신청자 대상 1~4순위자 순, 동일 순위내 접수시간 순으로 1차 예약 배정 3. 1차 예약 배정자 대상 산후조리원으로 순차적으로 개별 연락 및 방문 상담 후 최종 예약 확정",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006653&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 시민건강국 건강관리과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006653&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006653&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

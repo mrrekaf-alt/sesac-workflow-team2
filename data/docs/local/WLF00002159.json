@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00002159",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002159",
+  "duplicate_group_id": null,
+  "title": "저소득주민 명절 위문 (기초수급자)",
+  "provider_name": "서울특별시 성동구 복지국 기초복지과",
+  "region": "서울특별시",
+  "district": "성동구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "기초생활수급자 중 생계,의료급여 수급 가구 (중위소득 40% 이하)",
+  "housing_condition": null,
+  "target_condition": "1) 지원대상 국민기초수급자 (생계·의료급여 수급자) 2) 선정기준 - 지급일 현재 성동구 관내 거주하는 국민기초수급자 (생계·의료급여 수급자)",
+  "selection_criteria": "기초생활수급자 중 생계,의료급여 수급 가구 (중위소득 40% 이하)",
+  "condition_codes_json": null,
+  "description": "민족 고유의 명절을 맞이하여 기초생활보장수급자 세대에게 명절위문금을 전달하여 훈훈한 명절을 보낼 수 있도록 지원하고자 함",
+  "support_content": "1) 지급금액 - 국민기초수급자(생계·의료급여 수급자) : 가구당 20,000원 지급(시비 30,000원 별도 지급)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "직접 지원(별도 신청사항 없음)",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002159&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260619",
+  "collected_at": "2026-12-24T10:37:21.017336+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002159</servId><servNm>저소득주민 명절 위문 (기초수급자)</servNm><enfcBgngYmd>20050101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 성동구 복지국 기초복지과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>성동구</sggNm><servDgst>  민족 고유의 명절을 맞이하여 기초생활보장수급자 세대에게  명절위문금을 전달하여 훈훈한 명절을 보낼 수 있도록 지원하고자 함\n</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>장애인, 저소득</trgterIndvdlNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>1회성</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><sprtTrgtCn>1) 지원대상  국민기초수급자 (생계·의료급여 수급자) 2) 선정기준  - 지급일 현재 성동구 관내 거주하는 국민기초수급자 (생계·의료급여 수급자)</sprtTrgtCn><slctCritCn>기초생활수급자 중 생계,의료급여 수급 가구 (중위소득 40% 이하)</slctCritCn><alwServCn>1) 지급금액  - 국민기초수급자(생계·의료급여 수급자) : 가구당 20,000원 지급(시비 30,000원 별도 지급)</alwServCn><aplyMtdCn>직접 지원(별도 신청사항 없음)</aplyMtdCn><inqNum>3517</inqNum><lastModYmd>20260619</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2286-6703</wlfareInfoReldCn><wlfareInfoReldNm>성동구청 기초복지과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 성동구 저소득주민의 생활안정지원에 관한 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=2891GOWF15GOWF152891&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 성동구 저소득주민의 생활안정지원에 관한 조례.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "민족 고유의 명절을 맞이하여 기초생활보장수급자 세대에게 명절위문금을 전달하여 훈훈한 명절을 보낼 수 있도록 지원하고자 함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002159&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "1) 지원대상 국민기초수급자 (생계·의료급여 수급자) 2) 선정기준 - 지급일 현재 성동구 관내 거주하는 국민기초수급자 (생계·의료급여 수급자)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002159&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "기초생활수급자 중 생계,의료급여 수급 가구 (중위소득 40% 이하)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002159&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "1) 지급금액 - 국민기초수급자(생계·의료급여 수급자) : 가구당 20,000원 지급(시비 30,000원 별도 지급)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002159&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "직접 지원(별도 신청사항 없음)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002159&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 성동구 복지국 기초복지과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002159&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002159&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

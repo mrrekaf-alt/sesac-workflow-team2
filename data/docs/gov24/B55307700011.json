@@ -1,0 +1,66 @@
+{
+  "id": "gov24_benefit:B55307700011",
+  "source_api": "gov24_benefit",
+  "source_id": "B55307700011",
+  "duplicate_group_id": null,
+  "title": "청년고용연계자금",
+  "provider_name": "소상공인시장진흥공단",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "② 상시근로자 중 과반수 이상이 청년 근로자(만39세 이하)인 소상공인\n③ 최근 1년 이내 청년 근로자 1인 이상 고용하고 유지 중인 소상공인",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "다음 각 호 중 1개 이상의 요건을 충족하는 소상공인\n① 업력 3년 미만의 청년 소상공인(만39세 이하)\n② 상시근로자 중 과반수 이상이 청년 근로자(만39세 이하)인 소상공인\n③ 최근 1년 이내 청년 근로자 1인 이상 고용하고 유지 중인 소상공인",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "청년 소상공인의 경영활성화 및 청년 일자리를 창출한 소상공인 지원",
+  "support_content": "□ 융자범위\n◦ 운전자금 : 제품생산 비용 및 기업경영에 필요한 자금\n□ 융자조건\n◦ 대출금리(변동금리) : 정책자금 기준금리\n◦ 대출기간 : 5년 이내(거치기간 2년 포함)\n◦ 대출한도 : 7천만원(청년고용연계자금 대출잔액 합산)\n◦ 융자방식 : 금융기관을 통한 대리대출",
+  "application_period_raw": "소상공인정책자금 사이트 별도 안내",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "- (온라인) 소상공인 정책자금 사이트(ols.semas.or.kr)에서 온라인 접수\n* 필요시 취급은행 등을 통한 신청서류 접수 대행 가능\n** 고령층 등 디지털 소외 소상공인의 경우 공단 관할 지역센터 방문 접수 가능\n- (본인접수) 대출신청 접수는 본인만 가능함",
+  "required_documents": "소상공인정책자금 사이트(ols.semas.or.kr) 내 공지사항에서 별도 안내",
+  "application_url": "https://ols.semas.or.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001073&bnefType=all&svcId=B55307700011",
+  "last_updated": "2026-11-09",
+  "collected_at": "2026-12-24T10:37:29.011085+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20220715000000\", \"부서명\": \"대출지원팀\", \"사용자구분\": \"소상공인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001073&bnefType=all&svcId=B55307700011\", \"서비스ID\": \"B55307700011\", \"서비스명\": \"청년고용연계자금\", \"서비스목적요약\": \"청년 소상공인의 경영활성화 및 청년 일자리를 창출한 소상공인 지원\", \"서비스분야\": \"고용·창업\", \"선정기준\": null, \"소관기관명\": \"소상공인시장진흥공단\", \"소관기관유형\": \"공공기관\", \"소관기관코드\": \"B553077\", \"수정일시\": \"20261109112047\", \"신청기한\": \"소상공인정책자금 사이트 별도 안내\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청\", \"전화문의\": \"중소기업통합콜센터/1357||소상공인시장진흥공단 통합콜센터/1533-0100\", \"접수기관\": null, \"조회수\": 21611, \"지원내용\": \"□ 융자범위\\r\\n◦ 운전자금 : 제품생산 비용 및 기업경영에 필요한 자금\\r\\n\\r\\n□ 융자조건\\r\\n◦ 대출금리(변동금리) : 정책자금 기준금리\\r\\n◦ 대출기간 : 5년 이내(거치기간 2년 포함)\\r\\n◦ 대출한도 : 7천만원(청년고용연계자금 대출잔액 합산)\\r\\n◦ 융자방식 : 금융기관을 통한 대리대출\", \"지원대상\": \"다음 각 호 중 1개 이상의 요건을 충족하는 소상공인\\r\\n① 업력 3년 미만의 청년 소상공인(만39세 이하)\\r\\n② 상시근로자 중 과반수 이상이 청년 근로자(만39세 이하)인 소상공인\\r\\n③ 최근 1년 이내 청년 근로자 1인 이상 고용하고 유지 중인 소상공인\", \"지원유형\": \"현금(융자)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"소상공인정책자금 사이트(ols.semas.or.kr) 내 공지사항에서 별도 안내\", \"문의처\": \"중소기업통합콜센터/1357||소상공인시장진흥공단 통합콜센터/1533-0100\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"B55307700011\", \"서비스명\": \"청년고용연계자금\", \"서비스목적\": null, \"선정기준\": null, \"소관기관명\": \"소상공인시장진흥공단\", \"수정일시\": \"2026-11-09\", \"신청기한\": \"소상공인정책자금 사이트 별도 안내\", \"신청기한유형\": null, \"신청방법\": \"- (온라인) 소상공인 정책자금 사이트(ols.semas.or.kr)에서 온라인 접수\\r\\n      * 필요시 취급은행 등을 통한 신청서류 접수 대행 가능\\r\\n    ** 고령층 등 디지털 소외 소상공인의 경우 공단 관할 지역센터 방문 접수 가능\\r\\n\\r\\n- (본인접수) 대출신청 접수는 본인만 가능함\", \"온라인신청사이트URL\": \"https://ols.semas.or.kr\", \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"□ 융자범위\\r\\n◦ 운전자금 : 제품생산 비용 및 기업경영에 필요한 자금\\r\\n\\r\\n□ 융자조건\\r\\n◦ 대출금리(변동금리) : 정책자금 기준금리\\r\\n◦ 대출기간 : 5년 이내(거치기간 2년 포함)\\r\\n◦ 대출한도 : 7천만원(청년고용연계자금 대출잔액 합산)\\r\\n◦ 융자방식 : 금융기관을 통한 대리대출\", \"지원대상\": \"다음 각 호 중 1개 이상의 요건을 충족하는 소상공인\\r\\n① 업력 3년 미만의 청년 소상공인(만39세 이하)\\r\\n② 상시근로자 중 과반수 이상이 청년 근로자(만39세 이하)인 소상공인\\r\\n③ 최근 1년 이내 청년 근로자 1인 이상 고용하고 유지 중인 소상공인\", \"지원유형\": \"현금(융자)\", \"행정규칙\": \"소상공인 융자사업 운영규정\"}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "지원 대상",
+      "text": "다음 각 호 중 1개 이상의 요건을 충족하는 소상공인\n① 업력 3년 미만의 청년 소상공인(만39세 이하)\n② 상시근로자 중 과반수 이상이 청년 근로자(만39세 이하)인 소상공인\n③ 최근 1년 이내 청년 근로자 1인 이상 고용하고 유지 중인 소상공인",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001073&bnefType=all&svcId=B55307700011"
+    },
+    {
+      "section": "지원 내용",
+      "text": "□ 융자범위\n◦ 운전자금 : 제품생산 비용 및 기업경영에 필요한 자금\n□ 융자조건\n◦ 대출금리(변동금리) : 정책자금 기준금리\n◦ 대출기간 : 5년 이내(거치기간 2년 포함)\n◦ 대출한도 : 7천만원(청년고용연계자금 대출잔액 합산)\n◦ 융자방식 : 금융기관을 통한 대리대출",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001073&bnefType=all&svcId=B55307700011"
+    },
+    {
+      "section": "신청 기간",
+      "text": "소상공인정책자금 사이트 별도 안내",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001073&bnefType=all&svcId=B55307700011"
+    },
+    {
+      "section": "신청 방법",
+      "text": "- (온라인) 소상공인 정책자금 사이트(ols.semas.or.kr)에서 온라인 접수\n* 필요시 취급은행 등을 통한 신청서류 접수 대행 가능\n** 고령층 등 디지털 소외 소상공인의 경우 공단 관할 지역센터 방문 접수 가능\n- (본인접수) 대출신청 접수는 본인만 가능함",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001073&bnefType=all&svcId=B55307700011"
+    },
+    {
+      "section": "제출 서류",
+      "text": "소상공인정책자금 사이트(ols.semas.or.kr) 내 공지사항에서 별도 안내",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001073&bnefType=all&svcId=B55307700011"
+    },
+    {
+      "section": "담당 기관",
+      "text": "소상공인시장진흥공단",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001073&bnefType=all&svcId=B55307700011"
+    }
+  ],
+  "lookup": []
+}

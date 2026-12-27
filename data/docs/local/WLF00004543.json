@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00004543",
+  "source_api": "bokji_local",
+  "source_id": "WLF00004543",
+  "duplicate_group_id": null,
+  "title": "정신건강증진사업",
+  "provider_name": "서울특별시 동작구 보건소 감염병관리과",
+  "region": "서울특별시",
+  "district": "동작구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "아동, 청소년(만18세 이하)청년(만19세~ 34세)중장년(35세~64세)노년(65세 이상)",
+  "selection_criteria": "세부사업 지원기준별 상이하여 담당자 확인 요망",
+  "condition_codes_json": null,
+  "description": "지역주민,정신질환자 및 가족등을 대상으로 정신건강증진 및 조기발견,상담,재활,사회복귀를 도모하고자 함",
+  "support_content": "아동청소년 정신건강증진을 위한 지원",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "직접신청, 병의원이 보건소로 직접청구",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004543&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260728",
+  "collected_at": "2026-12-24T10:37:26.586707+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00004543</servId><servNm>정신건강증진사업 </servNm><enfcBgngYmd>20110101</enfcBgngYmd><enfcEndYmd>20601231</enfcEndYmd><bizChrDeptNm>서울특별시 동작구 보건소 감염병관리과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>동작구</sggNm><servDgst>지역주민,정신질환자 및 가족등을 대상으로 정신건강증진 및 조기발견,상담,재활,사회복귀를 도모하고자 함</servDgst><lifeNmArray>아동, 청소년</lifeNmArray><trgterIndvdlNmArray>장애인, 저소득</trgterIndvdlNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>수시</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>방문, 우편, 인터넷</aplyMtdNm><sprtTrgtCn>아동, 청소년(만18세 이하)청년(만19세~ 34세)중장년(35세~64세)노년(65세 이상)</sprtTrgtCn><slctCritCn>세부사업 지원기준별 상이하여 담당자 확인 요망</slctCritCn><alwServCn>아동청소년 정신건강증진을 위한 지원 </alwServCn><aplyMtdCn> 직접신청, 병의원이 보건소로 직접청구 </aplyMtdCn><inqNum>4962</inqNum><lastModYmd>20260728</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldNm>시도 및 시군구 정신건강복지센터 담당부서 </wlfareInfoReldNm></inqplCtadrList><inqplHmpgReldList><wlfareInfoDtlCd>020</wlfareInfoDtlCd><wlfareInfoReldCn>각 지자체 사이트</wlfareInfoReldCn><wlfareInfoReldNm>시도 및 시군구 정신건강복지센터 담당부서 </wlfareInfoReldNm></inqplHmpgReldList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>정신건강증진 및 정신질환자 사회복지서비스 지원에 관한 법률   </wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260724UUWBM1353170202354431&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>정신건강증진사업 추진근거(2026.07).hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "지역주민,정신질환자 및 가족등을 대상으로 정신건강증진 및 조기발견,상담,재활,사회복귀를 도모하고자 함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004543&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "아동, 청소년(만18세 이하)청년(만19세~ 34세)중장년(35세~64세)노년(65세 이상)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004543&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "세부사업 지원기준별 상이하여 담당자 확인 요망",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004543&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "아동청소년 정신건강증진을 위한 지원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004543&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "직접신청, 병의원이 보건소로 직접청구",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004543&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 동작구 보건소 감염병관리과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004543&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004543&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

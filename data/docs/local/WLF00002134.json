@@ -1,0 +1,66 @@
+{
+  "id": "bokji_local:WLF00002134",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002134",
+  "duplicate_group_id": null,
+  "title": "저소득 한부모 가정지원",
+  "provider_name": "서울특별시 강동구 복지가족국 가족정책과",
+  "region": "서울특별시",
+  "district": "강동구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "기준중위소득 65%이하",
+  "housing_condition": null,
+  "target_condition": "한부모가족의 모 또는 부와 만 18세(취학 시 만 22세) 미만의 자녀",
+  "selection_criteria": "기준중위소득 65%이하",
+  "condition_codes_json": null,
+  "description": "저소득 한부모 가족에게 복지서비스를 지원하여 생활안정 도모",
+  "support_content": "설명절 위문금, 월동대책비 등",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002134&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260723",
+  "collected_at": "2026-12-24T10:37:20.929788+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002134</servId><servNm>저소득 한부모 가정지원</servNm><enfcBgngYmd>20180101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 강동구 복지가족국 가족정책과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>강동구</sggNm><servDgst>저소득 한부모 가족에게 복지서비스를 지원하여 생활안정 도모</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>한부모·조손</trgterIndvdlNmArray><intrsThemaNmArray>입양·위탁, 서민금융</intrsThemaNmArray><sprtCycNm>년</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><sprtTrgtCn>한부모가족의 모 또는 부와 만 18세(취학 시 만 22세) 미만의 자녀</sprtTrgtCn><slctCritCn>기준중위소득 65%이하</slctCritCn><alwServCn>설명절 위문금, 월동대책비 등</alwServCn><aplyMtdCn></aplyMtdCn><inqNum>7710</inqNum><lastModYmd>20260723</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-3425-5766</wlfareInfoReldCn><wlfareInfoReldNm>강동구청 가족정책과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 강동구 한부모가족 지원 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260721UUWBM2000000201968938&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>2026년 저소득 한부모 가족 등 지원사업 추진계획.hwpx</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "저소득 한부모 가족에게 복지서비스를 지원하여 생활안정 도모",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002134&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "한부모가족의 모 또는 부와 만 18세(취학 시 만 22세) 미만의 자녀",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002134&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "기준중위소득 65%이하",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002134&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "설명절 위문금, 월동대책비 등",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002134&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 강동구 복지가족국 가족정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002134&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002134&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

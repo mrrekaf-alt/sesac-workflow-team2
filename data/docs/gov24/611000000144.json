@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:611000000144",
+  "source_api": "gov24_benefit",
+  "source_id": "611000000144",
+  "duplicate_group_id": null,
+  "title": "취업날개 서비스",
+  "provider_name": "서울특별시",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "서울시 거주 청년(고교졸업예정자 ~ 39세 이하)\n※ 주민등록지가 서울인 청년 및 추가증빙을 통하여 서울에 거소를 두고 있음이 확인된 청년",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "서울시 거주 청년(고교졸업예정자 ~ 39세 이하)에게 면접정장 무료대여 서비스를 제공하여 구직 활동의 경제적 부담 경감 지원",
+  "support_content": "- 1회에 3박 4일간, 1인당 연 10회까지 대여 가능\n- 운영기관 : 12개 대여업체(15개소)\n마이스윗인터뷰(신촌홍대), 열린옷장(건대성수), 체인지레이디(왕십리, 강남), 슈트갤러리(회기), 야베스컬렉션(이수), 드림윙즈(신촌홍대), 달콤정장(성북, 태릉), 스완제이서북(노원, 신림), 종로신사(종로), 강동원정장(천호), 정장명가(송파), 가온핏정장(영등포)",
+  "application_period_raw": "상시신청",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "서울시 홈페이지(www.seoul.go.kr)에서 통합회원 가입 후 서울일자리포털(job.seoul.go.kr)에서 취업날개 서비스 온라인 신청",
+  "required_documents": "예약신청 시 면접사실 증빙자료 첨부 필수\n대여업체 방문 시 서울시 거주 증빙 필수",
+  "application_url": "http://job.seoul.go.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004930&bnefType=all&svcId=611000000144",
+  "last_updated": "2026-03-30",
+  "collected_at": "2026-12-24T10:37:26.228410+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20210923123456\", \"부서명\": \"일자리정책과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004930&bnefType=all&svcId=611000000144\", \"서비스ID\": \"611000000144\", \"서비스명\": \"취업날개 서비스\", \"서비스목적요약\": \"서울시 거주 청년에게 면접정장 무료대여 지원\", \"서비스분야\": \"고용·창업\", \"선정기준\": null, \"소관기관명\": \"서울특별시\", \"소관기관유형\": \"광역시도\", \"소관기관코드\": \"6110000\", \"수정일시\": \"20260330171553\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청\", \"전화문의\": \"일자리정책과/02-2133-5459\", \"접수기관\": null, \"조회수\": 10078, \"지원내용\": \"- 1회에 3박 4일간, 1인당 연 10회까지 대여 가능\\r\\n\\r\\n- 운영기관 : 12개 대여업체(15개소)\\r\\n마이스윗인터뷰(신촌홍대), 열린옷장(건대성수), 체인지레이디(왕십리, 강남), 슈트갤러리(회기), 야베스컬렉션(이수), 드림윙즈(신촌홍대),  달콤정장(성북, 태릉), 스완제이서북(노원, 신림), 종로신사(종로), 강동원정장(천호), 정장명가(송파), 가온핏정장(영등포)\", \"지원대상\": \"서울시 거주 청년(고교졸업예정자 ~ 39세 이하) \\r\\n※ 주민등록지가 서울인 청년 및 추가증빙을 통하여 서울에 거소를 두고 있음이 확인된 청년\", \"지원유형\": \"현물\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"예약신청 시 면접사실 증빙자료 첨부 필수\\r\\n대여업체 방문 시 서울시 거주 증빙 필수\", \"문의처\": \"일자리정책과/02-2133-5459\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"611000000144\", \"서비스명\": \"취업날개 서비스\", \"서비스목적\": \"서울시 거주 청년(고교졸업예정자 ~ 39세 이하)에게 면접정장 무료대여 서비스를 제공하여 구직 활동의 경제적 부담 경감 지원\", \"선정기준\": null, \"소관기관명\": \"서울특별시\", \"수정일시\": \"2026-03-30\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"서울시 홈페이지(www.seoul.go.kr)에서 통합회원 가입 후 서울일자리포털(job.seoul.go.kr)에서 취업날개 서비스 온라인 신청\", \"온라인신청사이트URL\": \"http://job.seoul.go.kr\", \"자치법규\": \"서울특별시 청년일자리 기본 조례(제12조)\", \"접수기관명\": null, \"지원내용\": \"- 1회에 3박 4일간, 1인당 연 10회까지 대여 가능\\r\\n\\r\\n- 운영기관 : 12개 대여업체(15개소)\\r\\n마이스윗인터뷰(신촌홍대), 열린옷장(건대성수), 체인지레이디(왕십리, 강남), 슈트갤러리(회기), 야베스컬렉션(이수), 드림윙즈(신촌홍대),  달콤정장(성북, 태릉), 스완제이서북(노원, 신림), 종로신사(종로), 강동원정장(천호), 정장명가(송파), 가온핏정장(영등포)\", \"지원대상\": \"서울시 거주 청년(고교졸업예정자 ~ 39세 이하) \\r\\n※ 주민등록지가 서울인 청년 및 추가증빙을 통하여 서울에 거소를 두고 있음이 확인된 청년\", \"지원유형\": \"현물\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "서울시 거주 청년(고교졸업예정자 ~ 39세 이하)에게 면접정장 무료대여 서비스를 제공하여 구직 활동의 경제적 부담 경감 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004930&bnefType=all&svcId=611000000144"
+    },
+    {
+      "section": "지원 대상",
+      "text": "서울시 거주 청년(고교졸업예정자 ~ 39세 이하)\n※ 주민등록지가 서울인 청년 및 추가증빙을 통하여 서울에 거소를 두고 있음이 확인된 청년",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004930&bnefType=all&svcId=611000000144"
+    },
+    {
+      "section": "지원 내용",
+      "text": "- 1회에 3박 4일간, 1인당 연 10회까지 대여 가능\n- 운영기관 : 12개 대여업체(15개소)\n마이스윗인터뷰(신촌홍대), 열린옷장(건대성수), 체인지레이디(왕십리, 강남), 슈트갤러리(회기), 야베스컬렉션(이수), 드림윙즈(신촌홍대), 달콤정장(성북, 태릉), 스완제이서북(노원, 신림), 종로신사(종로), 강동원정장(천호), 정장명가(송파), 가온핏정장(영등포)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004930&bnefType=all&svcId=611000000144"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004930&bnefType=all&svcId=611000000144"
+    },
+    {
+      "section": "신청 방법",
+      "text": "서울시 홈페이지(www.seoul.go.kr)에서 통합회원 가입 후 서울일자리포털(job.seoul.go.kr)에서 취업날개 서비스 온라인 신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004930&bnefType=all&svcId=611000000144"
+    },
+    {
+      "section": "제출 서류",
+      "text": "예약신청 시 면접사실 증빙자료 첨부 필수\n대여업체 방문 시 서울시 거주 증빙 필수",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004930&bnefType=all&svcId=611000000144"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004930&bnefType=all&svcId=611000000144"
+    }
+  ],
+  "lookup": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "youth_policy:20250519005400210851",
+  "source_api": "youth_policy",
+  "source_id": "20250519005400210851",
+  "duplicate_group_id": null,
+  "title": "서울 영테크",
+  "provider_name": "청년사업담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": " ㅇ 재무상담 : 신청일자 기준으로 서울시에 주소지가 등록되어 있는 만 19~39세 청년\n* 영테크 홈페이지에서 별도의 제출서류 없이 신청 가능합니다.\n ㅇ 금융교육 : 서울시에서 생활하는 청년(만19~39세)\n* 금융교육 강좌별로 영테크 홈페이지 영테크 클래스 페이지에서 선착순으로 신청 가능합니다.",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "청년 금융교육 및 재무상담을 통한 경제적 자립 지원",
+  "support_content": "무료 재무상담(대면, 비대면) 및 금융교육, 커뮤니티 운영\nㅇ (재무상담) 재무진단, 소득지출관리, 투자관리, 신용관리 등 맞춤형 재무설계 지원\n  - 상담범위 : 재무진단, 소득지출관리, 투자상담, 금융상품분석, 신용부채관리 등\n  - 상담방법 : (혼합상담) 대면상담과 화상, 전화 등 비대면상담을 혼합하여 진행 / (비대면상담) 화상, 전화, 이메일 등 비대면으로만 상담 진행\n  - 상담종류 : (신규상담) 영테크 상담을 처음 받는 청년 (최대 3회 상담) / (연차상담) 영테크 상담을 이미 받은 청년 (최대 2회 상담)\n※위 사항은 협의에 의해 변경 될 수 있음\n\nㅇ (금융교육) 경제상식, 금융투자, 부동산, 신용관리 등 분야별 강의 진행\n\nㅇ (사업홍보) 영테크 홍보단 운영, 온라인 커뮤니티 및 사회관계망 서비스 등 활용\n\nㅇ 문의처 : 02-1644-7747",
+  "application_period_raw": "20250301 ~ 20251130",
+  "application_start": "2025-03-01",
+  "application_end": "2025-11-30",
+  "application_method": null,
+  "required_documents": "정보제공 동의(주민등록등본 정보 제공 : 서울시 거주 여부) 하신 경우 별도의 신청 서류는 없음",
+  "application_url": "https://youth.seoul.go.kr/youngtech/main",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210851",
+  "last_updated": "2025-05-21 13:31:16",
+  "collected_at": "2026-12-24T10:38:06.104294+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250519005400210851\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"013\", \"bscPlanAsmtNo\": \"032\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"서울 영테크\", \"plcyKywdNm\": \"맞춤형상담서비스\", \"plcyExplnCn\": \"청년 금융교육 및 재무상담을 통한 경제적 자립 지원\", \"lclsfNm\": \"복지문화\", \"mclsfNm\": \"취약계층 및 금융지원\", \"plcySprtCn\": \"무료 재무상담(대면, 비대면) 및 금융교육, 커뮤니티 운영\\nㅇ (재무상담) 재무진단, 소득지출관리, 투자관리, 신용관리 등 맞춤형 재무설계 지원\\n  - 상담범위 : 재무진단, 소득지출관리, 투자상담, 금융상품분석, 신용부채관리 등\\n  - 상담방법 : (혼합상담) 대면상담과 화상, 전화 등 비대면상담을 혼합하여 진행 / (비대면상담) 화상, 전화, 이메일 등 비대면으로만 상담 진행\\n  - 상담종류 : (신규상담) 영테크 상담을 처음 받는 청년 (최대 3회 상담) / (연차상담) 영테크 상담을 이미 받은 청년 (최대 2회 상담)\\n※위 사항은 협의에 의해 변경 될 수 있음\\n\\nㅇ (금융교육) 경제상식, 금융투자, 부동산, 신용관리 등 분야별 강의 진행\\n\\nㅇ (사업홍보) 영테크 홍보단 운영, 온라인 커뮤니티 및 사회관계망 서비스 등 활용\\n\\nㅇ 문의처 : 02-1644-7747\", \"sprvsnInstCd\": \"6114551\", \"sprvsnInstCdNm\": \"청년사업담당관\", \"sprvsnInstPicNm\": \"이지원\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/youngtech/main\", \"sbmsnDcmntCn\": \"정보제공 동의(주민등록등본 정보 제공 : 서울시 거주 여부) 하신 경우 별도의 신청 서류는 없음\", \"etcMttrCn\": \"ㅇ 사업 근거\\n   - 청년기본법 제22조(청년 금융생활 지원)\\n   - 서울시 청년 기본 조례 제14조(청년의 금융 생활 지원 등)\\n\\n ㅇ 추진 경과\\n   - 서울시장 공약사항 발표 : ’21. 4. 7(국회 기자회견, ’21. 2월)\\n   - 추진 방향 및 세부 운영 방안 위한 자문회의(5회) : ’21. 8~10월\\n   - 서울 영테크(청년 재테크 컨설팅 플랫폼) 추진계획 수립(’21. 8월)\\n   - 서울 영테크 사업 개시 : 비대면 상담(’21. 11월), 대면 상담(’22. 2월)\\n   - 서울 영테크 재무정보 시스템 운영 개시(’24. 4월~)\\n   - 서울 영테크 2.0 추진계획 수립(’24. 10월)\\n\\n ㅇ 사업 기간 : ’21. 11. ~ (계속)\\n\\n ㅇ (사업비) 2,950백만원 (지방비 2,950)\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \" ㅇ 재무상담 : 신청일자 기준으로 서울시에 주소지가 등록되어 있는 만 19~39세 청년\\n* 영테크 홈페이지에서 별도의 제출서류 없이 신청 가능합니다.\\n ㅇ 금융교육 : 서울시에서 생활하는 청년(만19~39세)\\n* 금융교육 강좌별로 영테크 홈페이지 영테크 클래스 페이지에서 선착순으로 신청 가능합니다.\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"1700\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20250301 ~ 20251130\", \"frstRegDt\": \"2025-05-19 20:05:34\", \"lastMdfcnDt\": \"2025-05-21 13:31:16\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년 금융교육 및 재무상담을 통한 경제적 자립 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210851"
+    },
+    {
+      "section": "지원 내용",
+      "text": "무료 재무상담(대면, 비대면) 및 금융교육, 커뮤니티 운영\nㅇ (재무상담) 재무진단, 소득지출관리, 투자관리, 신용관리 등 맞춤형 재무설계 지원\n  - 상담범위 : 재무진단, 소득지출관리, 투자상담, 금융상품분석, 신용부채관리 등\n  - 상담방법 : (혼합상담) 대면상담과 화상, 전화 등 비대면상담을 혼합하여 진행 / (비대면상담) 화상, 전화, 이메일 등 비대면으로만 상담 진행\n  - 상담종류 : (신규상담) 영테크 상담을 처음 받는 청년 (최대 3회 상담) / (연차상담) 영테크 상담을 이미 받은 청년 (최대 2회 상담)\n※위 사항은 협의에 의해 변경 될 수 있음\n\nㅇ (금융교육) 경제상식, 금융투자, 부동산, 신용관리 등 분야별 강의 진행\n\nㅇ (사업홍보) 영테크 홍보단 운영, 온라인 커뮤니티 및 사회관계망 서비스 등 활용\n\nㅇ 문의처 : 02-1644-7747",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210851"
+    },
+    {
+      "section": "추가 자격",
+      "text": " ㅇ 재무상담 : 신청일자 기준으로 서울시에 주소지가 등록되어 있는 만 19~39세 청년\n* 영테크 홈페이지에서 별도의 제출서류 없이 신청 가능합니다.\n ㅇ 금융교육 : 서울시에서 생활하는 청년(만19~39세)\n* 금융교육 강좌별로 영테크 홈페이지 영테크 클래스 페이지에서 선착순으로 신청 가능합니다.",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210851"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250301 ~ 20251130",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210851"
+    },
+    {
+      "section": "제출 서류",
+      "text": "정보제공 동의(주민등록등본 정보 제공 : 서울시 거주 여부) 하신 경우 별도의 신청 서류는 없음",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210851"
+    },
+    {
+      "section": "기타 안내",
+      "text": "ㅇ 사업 근거\n   - 청년기본법 제22조(청년 금융생활 지원)\n   - 서울시 청년 기본 조례 제14조(청년의 금융 생활 지원 등)\n\n ㅇ 추진 경과\n   - 서울시장 공약사항 발표 : ’21. 4. 7(국회 기자회견, ’21. 2월)\n   - 추진 방향 및 세부 운영 방안 위한 자문회의(5회) : ’21. 8~10월\n   - 서울 영테크(청년 재테크 컨설팅 플랫폼) 추진계획 수립(’21. 8월)\n   - 서울 영테크 사업 개시 : 비대면 상담(’21. 11월), 대면 상담(’22. 2월)\n   - 서울 영테크 재무정보 시스템 운영 개시(’24. 4월~)\n   - 서울 영테크 2.0 추진계획 수립(’24. 10월)\n\n ㅇ 사업 기간 : ’21. 11. ~ (계속)\n\n ㅇ (사업비) 2,950백만원 (지방비 2,950)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250519005400210851"
+    }
+  ],
+  "lookup": []
+}

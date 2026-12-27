@@ -1,0 +1,51 @@
+{
+  "id": "bokji_central:WLF00006245",
+  "source_api": "bokji_central",
+  "source_id": "WLF00006245",
+  "duplicate_group_id": null,
+  "title": "어업활동지원",
+  "provider_name": "해양수산부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"lifeArray\": \"청년,중장년,노년,임신 · 출산\", \"trgterIndvdlArray\": \"다자녀\", \"intrsThemaArray\": \"생활지원,안전·위기\"}",
+  "description": "사고·질병, 교육, 임신 등으로 어업활동이 곤란한 어업인에게 영어활동을 유지할 수 있도록 어업을 대신할 인력 채용에 필요한 비용을 지원합니다.",
+  "support_content": null,
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006245&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:38:48.338150+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"3757\", \"intrsThemaArray\": \"생활지원,안전·위기\", \"jurMnofNm\": \"해양수산부\", \"jurOrgNm\": \"소득복지과\", \"lifeArray\": \"청년,중장년,노년,임신 · 출산\", \"onapPsbltYn\": \"N\", \"rprsCtadr\": \"110\", \"servDgst\": \"사고·질병, 교육, 임신 등으로 어업활동이 곤란한 어업인에게 영어활동을 유지할 수 있도록 어업을 대신할 인력 채용에 필요한 비용을 지원합니다.\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006245&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00006245\", \"servNm\": \"어업활동지원\", \"sprtCycNm\": \"수시\", \"srvPvsnNm\": \"프로그램/서비스(서비스)\", \"svcfrstRegTs\": \"20260410\", \"trgterIndvdlArray\": \"다자녀\"}, \"detail\": {}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "사고·질병, 교육, 임신 등으로 어업활동이 곤란한 어업인에게 영어활동을 유지할 수 있도록 어업을 대신할 인력 채용에 필요한 비용을 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006245&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "해양수산부",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006245&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006245&wlfareInfoReldBztpCd=01",
+      "status": "목록 원문 수집, 상세 API 일일 한도 초과(HTTP 429)"
+    }
+  ]
+}

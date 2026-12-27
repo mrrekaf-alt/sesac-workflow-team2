@@ -1,0 +1,16 @@
+# 실행 코드와 Activity 원본만 전달하고 로컬 키·로그·의존성은 제외한다.
+**
+!Dockerfile
+!*.py
+!pyproject.toml
+!uv.lock
+!prompts/
+!prompts/*.md
+!activity/
+!activity/package.json
+!activity/package-lock.json
+!activity/index.html
+!activity/src/
+!activity/src/**
+!activity/public/
+!activity/public/**

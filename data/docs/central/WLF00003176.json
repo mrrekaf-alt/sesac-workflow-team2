@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00003176",
+  "source_api": "bokji_central",
+  "source_id": "WLF00003176",
+  "duplicate_group_id": null,
+  "title": "농식품바우처",
+  "provider_name": "농림축산식품부 식생활소비정책과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "생계급여 수급가구(기준중위소득 32%이하) 중 임산부, 영유아, 아동, 청년이 포함된 가구",
+  "housing_condition": null,
+  "target_condition": "생계급여 수급가구(기준중위소득 32%이하) 중 임산부, 영유아, 아동, 청년이 포함된 가구\n생계급여 수급가구 중 임산부 또는 34세 이하 인지를 포함하고 있는 가구\n외국인과 난민도 자격 기준에 맞으면 지원 가능\n보장시설 수급가구 수급자 및 보건복지부 영양플러스 사업 이용자는 가구원 수 산출에서 제외",
+  "selection_criteria": "지원대상의 내용을 참고해주시기 바랍니다.",
+  "condition_codes_json": "{\"lifeArray\": \"영유아, 아동, 청소년, 청년, 임신 · 출산\", \"trgterIndvdlArray\": \"저소득\", \"intrsThemaArray\": \"생활지원, 임신·출산\"}",
+  "description": "취약계층의 식품 접근성 강화 및 지속가능한 농식품 소비 체계 구축을 위해 국내산 농산물(과일류, 채소류, 흰우유, 신선알류, 육류, 잡곡류, 두부류, 임산물)를 구매할 수 있는 바우처를 지원합니다.",
+  "support_content": "신선 농산물을 구매할 수 있는 이용권(농식품 바우처 전자카드)를 월단위로 지원합니다.\n농협하나로마트 등의 공급처에서 국내산 과일류, 채소류, 흰우유, 신선알류, 육류, 잡곡류, 두부류, 임산물을 구매할 수 있는 농식품바우처 전자카드를 제공합니다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 읍면동주민센터에서 ‘서비스 신청’\n담당 시/군/구청 또는 읍면동주민센터에서 조사 및 심사\n담당 시/군/구청 또는 시군구에서 보장 결정\n담당 시/군/구청 또는 시군구에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003176&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:25.607261+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00003176</servId><servNm>농식품바우처</servNm><jurMnofNm>농림축산식품부 식생활소비정책과</jurMnofNm><tgtrDtlCn>생계급여 수급가구(기준중위소득 32%이하) 중 임산부, 영유아, 아동, 청년이 포함된 가구&#13;생계급여 수급가구 중 임산부 또는 34세 이하 인지를 포함하고 있는 가구&#13;외국인과 난민도 자격 기준에 맞으면 지원 가능&#13;보장시설 수급가구 수급자 및 보건복지부 영양플러스 사업 이용자는 가구원 수 산출에서 제외&#13;</tgtrDtlCn><slctCritCn>지원대상의 내용을 참고해주시기 바랍니다.&#13;</slctCritCn><alwServCn>신선 농산물을 구매할 수 있는 이용권(농식품 바우처 전자카드)를 월단위로 지원합니다.&#13;농협하나로마트 등의 공급처에서 국내산 과일류, 채소류, 흰우유, 신선알류, 육류, 잡곡류, 두부류, 임산물을 구매할 수 있는 농식품바우처 전자카드를 제공합니다.&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1551-0857</rprsCtadr><wlfareInfoOutlCn>취약계층의 식품 접근성 강화 및 지속가능한 농식품 소비 체계 구축을 위해 국내산 농산물(과일류, 채소류, 흰우유, 신선알류, 육류, 잡곡류, 두부류, 임산물)를 구매할 수 있는 바우처를 지원합니다.</wlfareInfoOutlCn><sprtCycNm>월</sprtCycNm><srvPvsnNm>전자바우처(바우처)</srvPvsnNm><lifeArray>영유아, 아동, 청소년, 청년, 임신 · 출산</lifeArray><trgterIndvdlArray>저소득</trgterIndvdlArray><intrsThemaArray>생활지원, 임신·출산</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 읍면동주민센터에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 읍면동주민센터에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 시군구에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 시군구에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 시군구에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1551-0857</servSeDetailLink><servSeDetailNm>농식품바우처 콜센터</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>https://www.foodvoucher.go.kr</servSeDetailLink><servSeDetailNm>농식품바우처 누리집</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260317UUWBM1544280180914120&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>2026년 농식품 바우처 신청(변경)서.hwpx</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>농업·농촌 및 식품산업 기본법</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "취약계층의 식품 접근성 강화 및 지속가능한 농식품 소비 체계 구축을 위해 국내산 농산물(과일류, 채소류, 흰우유, 신선알류, 육류, 잡곡류, 두부류, 임산물)를 구매할 수 있는 바우처를 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003176&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "생계급여 수급가구(기준중위소득 32%이하) 중 임산부, 영유아, 아동, 청년이 포함된 가구\n생계급여 수급가구 중 임산부 또는 34세 이하 인지를 포함하고 있는 가구\n외국인과 난민도 자격 기준에 맞으면 지원 가능\n보장시설 수급가구 수급자 및 보건복지부 영양플러스 사업 이용자는 가구원 수 산출에서 제외",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003176&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "지원대상의 내용을 참고해주시기 바랍니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003176&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "신선 농산물을 구매할 수 있는 이용권(농식품 바우처 전자카드)를 월단위로 지원합니다.\n농협하나로마트 등의 공급처에서 국내산 과일류, 채소류, 흰우유, 신선알류, 육류, 잡곡류, 두부류, 임산물을 구매할 수 있는 농식품바우처 전자카드를 제공합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003176&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 읍면동주민센터에서 ‘서비스 신청’\n담당 시/군/구청 또는 읍면동주민센터에서 조사 및 심사\n담당 시/군/구청 또는 시군구에서 보장 결정\n담당 시/군/구청 또는 시군구에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003176&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "농림축산식품부 식생활소비정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003176&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

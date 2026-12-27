@@ -1,0 +1,56 @@
+{
+  "id": "youth_policy:20261023005400214282",
+  "source_api": "youth_policy",
+  "source_id": "20261023005400214282",
+  "duplicate_group_id": null,
+  "title": "2026 청년1인가구 소셜다이닝 건강한 밥상",
+  "provider_name": "서울특별시 복지실 돌봄고독정책관 1인가구지원과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11140,11200,11230,11350,11380,11410,11545,11560,11590,11620,11650,11680",
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "요리교실 등을 통해 청년1인가구의 건강한 식생활 및 사회적 관계망 형성",
+  "support_content": "식재료비 등 요리교실 필수경비 및 소통프로그램 운영비 지원",
+  "application_period_raw": "20260301 ~ 20261130",
+  "application_start": "2026-03-01",
+  "application_end": "2026-11-30",
+  "application_method": "씽글벙글 서울(서울 1인가구 포털) 온라인 신청",
+  "required_documents": null,
+  "application_url": "https://1in.seoul.go.kr/front/user/main.do",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214282",
+  "last_updated": "2026-10-23 14:06:07",
+  "collected_at": "2026-12-24T10:37:21.590305+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261023005400214282\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"014\", \"bscPlanAsmtNo\": \"053\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042013\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 청년1인가구 소셜다이닝 건강한 밥상\", \"plcyKywdNm\": \"교육지원\", \"plcyExplnCn\": \"요리교실 등을 통해 청년1인가구의 건강한 식생활 및 사회적 관계망 형성\", \"lclsfNm\": \"금융･복지･문화\", \"mclsfNm\": \"문화활동 및 생활지원\", \"plcySprtCn\": \"식재료비 등 요리교실 필수경비 및 소통프로그램 운영비 지원\", \"sprvsnInstCd\": \"6114683\", \"sprvsnInstCdNm\": \"서울특별시 복지실 돌봄고독정책관 1인가구지원과\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114683\", \"operInstCdNm\": \"서울특별시 복지실 돌봄고독정책관 1인가구지원과\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260301\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"씽글벙글 서울(서울 1인가구 포털) 온라인 신청\", \"srngMthdCn\": \"자치구에서 선정후 안내\", \"aplyUrlAddr\": \"https://1in.seoul.go.kr/front/user/main.do\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://www.nongupez.go.kr\", \"refUrlAddr2\": \"https://agro.seoul.go.kr/archives/56290\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"320\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11140,11200,11230,11350,11380,11410,11545,11560,11590,11620,11650,11680\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260301 ~ 20261130\", \"frstRegDt\": \"2026-10-23 09:21:47\", \"lastMdfcnDt\": \"2026-10-23 14:06:07\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "요리교실 등을 통해 청년1인가구의 건강한 식생활 및 사회적 관계망 형성",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214282"
+    },
+    {
+      "section": "지원 내용",
+      "text": "식재료비 등 요리교실 필수경비 및 소통프로그램 운영비 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214282"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260301 ~ 20261130",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214282"
+    },
+    {
+      "section": "신청 방법",
+      "text": "씽글벙글 서울(서울 1인가구 포털) 온라인 신청",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214282"
+    }
+  ],
+  "lookup": []
+}

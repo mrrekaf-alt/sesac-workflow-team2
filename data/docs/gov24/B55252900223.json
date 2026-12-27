@@ -1,0 +1,66 @@
+{
+  "id": "gov24_benefit:B55252900223",
+  "source_api": "gov24_benefit",
+  "source_id": "B55252900223",
+  "duplicate_group_id": null,
+  "title": "분할상환약정 조건변경 제도",
+  "provider_name": "한국장학재단",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "□ 아래 조건을 모두 충족하는 채무자\n○ 신청일 기준 분할상환약정을 체결한 채무자 중 미납액이 없는 자\n○ 6개월 이상 장기연체 등 학자금대출 구상채권 또는 기한이익상실채권 등을 보유한 자\n○ 조건변경 이용가능 잔여횟수 있어야 함(대출상품별 분할상환약정 건당 2회로 제한)",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "재단과 분할상환약정을 체결하여 상환하고 있는 채무자 중,  납입금액 및 납입일 변경 ",
+  "support_content": "□ 분할상환약정 조건변경 제도\n○ 재단과 분할상환약정을 체결하여 상환하고 있는 채무자 중, 경제적 사정으로 월납입금액 또는 납입일 변경이 필요한 경우, 해당 조건을 변경할 수 있는 제도\n□ 조건 변경 대상\n○ 납입금액 변경\n- 상환능력 변동에 맞게 매월 납입금 증액(감액)을 통한 상환기간 단축(연장)\n○ 납입일 변경\n- 급여일 변경 등에 따라 매월 납입일 변경",
+  "application_period_raw": "상시신청",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "온라인 신청: 한국장학재단 홈페이지(www.kosaf.go.kr), 공인인증서",
+  "required_documents": "별도 제출서류 없음",
+  "application_url": "https://www.kosaf.go.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105510&bnefType=all&svcId=B55252900223",
+  "last_updated": "2026-10-29",
+  "collected_at": "2026-12-24T10:41:47.629064+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20230316172418\", \"부서명\": \"신용지원부\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105510&bnefType=all&svcId=B55252900223\", \"서비스ID\": \"B55252900223\", \"서비스명\": \"분할상환약정 조건변경 제도\", \"서비스목적요약\": \"재단과 분할상환약정을 체결하여 상환하고 있는 채무자 중,  납입금액 및 납입일 변경 \", \"서비스분야\": \"생활안정\", \"선정기준\": null, \"소관기관명\": \"한국장학재단\", \"소관기관유형\": \"공공기관\", \"소관기관코드\": \"B552529\", \"수정일시\": \"20261029140411\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청\", \"전화문의\": \"한국장학재단/1599-2000\", \"접수기관\": null, \"조회수\": 3388, \"지원내용\": \"□ 분할상환약정 조건변경 제도\\r\\n ○ 재단과 분할상환약정을 체결하여 상환하고 있는 채무자 중, 경제적 사정으로 월납입금액 또는 납입일 변경이 필요한 경우, 해당 조건을 변경할 수 있는 제도\\r\\n\\r\\n□ 조건 변경 대상\\r\\n ○ 납입금액 변경\\r\\n   - 상환능력 변동에 맞게 매월 납입금 증액(감액)을 통한 상환기간 단축(연장)\\r\\n ○ 납입일 변경\\r\\n   - 급여일 변경 등에 따라 매월 납입일 변경\", \"지원대상\": \"□ 아래 조건을 모두 충족하는 채무자\\r\\n  ○ 신청일 기준 분할상환약정을 체결한 채무자 중 미납액이 없는 자\\r\\n  ○ 6개월 이상 장기연체 등 학자금대출 구상채권 또는 기한이익상실채권 등을 보유한 자\\r\\n  ○ 조건변경 이용가능 잔여횟수 있어야 함(대출상품별 분할상환약정 건당 2회로 제한)\", \"지원유형\": \"현금(융자)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"별도 제출서류 없음\", \"문의처\": \"한국장학재단/1599-2000\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"B55252900223\", \"서비스명\": \"분할상환약정 조건변경 제도\", \"서비스목적\": null, \"선정기준\": null, \"소관기관명\": \"한국장학재단\", \"수정일시\": \"2026-10-29\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"온라인 신청: 한국장학재단 홈페이지(www.kosaf.go.kr), 공인인증서\", \"온라인신청사이트URL\": \"https://www.kosaf.go.kr\", \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"□ 분할상환약정 조건변경 제도\\r\\n ○ 재단과 분할상환약정을 체결하여 상환하고 있는 채무자 중, 경제적 사정으로 월납입금액 또는 납입일 변경이 필요한 경우, 해당 조건을 변경할 수 있는 제도\\r\\n\\r\\n□ 조건 변경 대상\\r\\n ○ 납입금액 변경\\r\\n   - 상환능력 변동에 맞게 매월 납입금 증액(감액)을 통한 상환기간 단축(연장)\\r\\n ○ 납입일 변경\\r\\n   - 급여일 변경 등에 따라 매월 납입일 변경\", \"지원대상\": \"□ 아래 조건을 모두 충족하는 채무자\\r\\n  ○ 신청일 기준 분할상환약정을 체결한 채무자 중 미납액이 없는 자\\r\\n  ○ 6개월 이상 장기연체 등 학자금대출 구상채권 또는 기한이익상실채권 등을 보유한 자\\r\\n  ○ 조건변경 이용가능 잔여횟수 있어야 함(대출상품별 분할상환약정 건당 2회로 제한)\", \"지원유형\": \"현금(융자)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "지원 대상",
+      "text": "□ 아래 조건을 모두 충족하는 채무자\n○ 신청일 기준 분할상환약정을 체결한 채무자 중 미납액이 없는 자\n○ 6개월 이상 장기연체 등 학자금대출 구상채권 또는 기한이익상실채권 등을 보유한 자\n○ 조건변경 이용가능 잔여횟수 있어야 함(대출상품별 분할상환약정 건당 2회로 제한)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105510&bnefType=all&svcId=B55252900223"
+    },
+    {
+      "section": "지원 내용",
+      "text": "□ 분할상환약정 조건변경 제도\n○ 재단과 분할상환약정을 체결하여 상환하고 있는 채무자 중, 경제적 사정으로 월납입금액 또는 납입일 변경이 필요한 경우, 해당 조건을 변경할 수 있는 제도\n□ 조건 변경 대상\n○ 납입금액 변경\n- 상환능력 변동에 맞게 매월 납입금 증액(감액)을 통한 상환기간 단축(연장)\n○ 납입일 변경\n- 급여일 변경 등에 따라 매월 납입일 변경",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105510&bnefType=all&svcId=B55252900223"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105510&bnefType=all&svcId=B55252900223"
+    },
+    {
+      "section": "신청 방법",
+      "text": "온라인 신청: 한국장학재단 홈페이지(www.kosaf.go.kr), 공인인증서",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105510&bnefType=all&svcId=B55252900223"
+    },
+    {
+      "section": "제출 서류",
+      "text": "별도 제출서류 없음",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105510&bnefType=all&svcId=B55252900223"
+    },
+    {
+      "section": "담당 기관",
+      "text": "한국장학재단",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2105510&bnefType=all&svcId=B55252900223"
+    }
+  ],
+  "lookup": []
+}

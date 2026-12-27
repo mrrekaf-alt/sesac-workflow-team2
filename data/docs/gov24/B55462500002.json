@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:B55462500002",
+  "source_api": "gov24_benefit",
+  "source_id": "B55462500002",
+  "duplicate_group_id": null,
+  "title": "온라인 진로심리검사(진로정보망 커리어넷)",
+  "provider_name": "한국직업능력연구원",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "초등학생, 중학생, 고등학생 및 동일 연령의 청소년, 대학생 및 동일 연령의 성인이 이용가능합니다.",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "온라인 상시 심리검사 서비스를 통해 청소년과 대학생의 자기주도적 진로탐색 및 진로설계 지원\n급변하는 직업 세계 속에서 진로탐색 및 진로설계에 어려움을 겪는 청소년과 대학생을 대상으로\n시·공간의 제약 없이 언제든지 이용 가능한 온라인 진로심리검사를 제공하여, 객관적인 자기이해를 바탕으로 한 자기주도적 진로 설계 역량 강화",
+  "support_content": "진로교육정보망 통합회원 가입후 진로정보망 커리어넷에서\n진로와 관련된 다양한 심리검사를 실시하고 검사 결과를 확인할 수 있는 무료 서비스 입니다.\n직업적성검사, 직업흥미검사, 직업가치관검사, 진로성숙도 검사등 다양한 검사를 이용할 수 있습니다.",
+  "application_period_raw": "상시신청",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "○ 온라인 신청\n- www.career.go.kr 접속하여 커리어 원패스 회원가입\n- 커리어넷 웹사이트에서 직접 이용\n- 커리어넷-진로심리검사-원하는 심리검사 선택\n- 초등학생의 경우 : 커리어넷-주니어커리어넷- 나를 알아보아요에서 원하는 심리검사 선택",
+  "required_documents": "해당없음",
+  "application_url": "www.career.go.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000945&bnefType=all&svcId=B55462500002",
+  "last_updated": "2026-10-29",
+  "collected_at": "2026-12-24T10:37:29.806533+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20220715000000\", \"부서명\": \"한국직업능력연구원\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000945&bnefType=all&svcId=B55462500002\", \"서비스ID\": \"B55462500002\", \"서비스명\": \"온라인 진로심리검사(진로정보망 커리어넷)\", \"서비스목적요약\": \"진로정보망 커리어넷을 통한 진로 심리검사 서비스 제공\", \"서비스분야\": \"보육·교육\", \"선정기준\": null, \"소관기관명\": \"한국직업능력연구원\", \"소관기관유형\": \"공공기관\", \"소관기관코드\": \"B554625\", \"수정일시\": \"20261029132503\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청\", \"전화문의\": \"국가진로교육연구센터/044-415-5325\", \"접수기관\": null, \"조회수\": 4899, \"지원내용\": \"진로교육정보망 통합회원 가입후 진로정보망 커리어넷에서\\r\\n진로와 관련된 다양한 심리검사를 실시하고 검사 결과를 확인할 수 있는 무료 서비스 입니다.\\r\\n직업적성검사, 직업흥미검사, 직업가치관검사, 진로성숙도 검사등 다양한 검사를 이용할 수 있습니다.\", \"지원대상\": \"초등학생, 중학생, 고등학생 및 동일 연령의 청소년, 대학생 및 동일 연령의 성인이 이용가능합니다.\", \"지원유형\": \"기타\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"해당없음\", \"문의처\": \"국가진로교육연구센터/044-415-5325\", \"법령\": \"진로교육법(제10조)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"B55462500002\", \"서비스명\": \"온라인 진로심리검사(진로정보망 커리어넷)\", \"서비스목적\": \"온라인 상시 심리검사 서비스를 통해 청소년과 대학생의 자기주도적 진로탐색 및 진로설계 지원\\r\\n급변하는 직업 세계 속에서 진로탐색 및 진로설계에 어려움을 겪는 청소년과 대학생을 대상으로\\r\\n시·공간의 제약 없이 언제든지 이용 가능한 온라인 진로심리검사를 제공하여, 객관적인 자기이해를 바탕으로 한 자기주도적 진로 설계 역량 강화\", \"선정기준\": null, \"소관기관명\": \"한국직업능력연구원\", \"수정일시\": \"2026-10-29\", \"신청기한\": \"상시신청\", \"신청기한유형\": null, \"신청방법\": \"○ 온라인 신청\\r\\n - www.career.go.kr 접속하여 커리어 원패스 회원가입\\r\\n - 커리어넷 웹사이트에서 직접 이용\\r\\n - 커리어넷-진로심리검사-원하는 심리검사 선택\\r\\n - 초등학생의 경우 : 커리어넷-주니어커리어넷- 나를 알아보아요에서 원하는 심리검사 선택\", \"온라인신청사이트URL\": \"www.career.go.kr\", \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"진로교육정보망 통합회원 가입후 진로정보망 커리어넷에서\\r\\n진로와 관련된 다양한 심리검사를 실시하고 검사 결과를 확인할 수 있는 무료 서비스 입니다.\\r\\n직업적성검사, 직업흥미검사, 직업가치관검사, 진로성숙도 검사등 다양한 검사를 이용할 수 있습니다.\", \"지원대상\": \"초등학생, 중학생, 고등학생 및 동일 연령의 청소년, 대학생 및 동일 연령의 성인이 이용가능합니다.\", \"지원유형\": \"기타\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "온라인 상시 심리검사 서비스를 통해 청소년과 대학생의 자기주도적 진로탐색 및 진로설계 지원\n급변하는 직업 세계 속에서 진로탐색 및 진로설계에 어려움을 겪는 청소년과 대학생을 대상으로\n시·공간의 제약 없이 언제든지 이용 가능한 온라인 진로심리검사를 제공하여, 객관적인 자기이해를 바탕으로 한 자기주도적 진로 설계 역량 강화",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000945&bnefType=all&svcId=B55462500002"
+    },
+    {
+      "section": "지원 대상",
+      "text": "초등학생, 중학생, 고등학생 및 동일 연령의 청소년, 대학생 및 동일 연령의 성인이 이용가능합니다.",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000945&bnefType=all&svcId=B55462500002"
+    },
+    {
+      "section": "지원 내용",
+      "text": "진로교육정보망 통합회원 가입후 진로정보망 커리어넷에서\n진로와 관련된 다양한 심리검사를 실시하고 검사 결과를 확인할 수 있는 무료 서비스 입니다.\n직업적성검사, 직업흥미검사, 직업가치관검사, 진로성숙도 검사등 다양한 검사를 이용할 수 있습니다.",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000945&bnefType=all&svcId=B55462500002"
+    },
+    {
+      "section": "신청 기간",
+      "text": "상시신청",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000945&bnefType=all&svcId=B55462500002"
+    },
+    {
+      "section": "신청 방법",
+      "text": "○ 온라인 신청\n- www.career.go.kr 접속하여 커리어 원패스 회원가입\n- 커리어넷 웹사이트에서 직접 이용\n- 커리어넷-진로심리검사-원하는 심리검사 선택\n- 초등학생의 경우 : 커리어넷-주니어커리어넷- 나를 알아보아요에서 원하는 심리검사 선택",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000945&bnefType=all&svcId=B55462500002"
+    },
+    {
+      "section": "제출 서류",
+      "text": "해당없음",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000945&bnefType=all&svcId=B55462500002"
+    },
+    {
+      "section": "담당 기관",
+      "text": "한국직업능력연구원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000945&bnefType=all&svcId=B55462500002"
+    }
+  ],
+  "lookup": []
+}

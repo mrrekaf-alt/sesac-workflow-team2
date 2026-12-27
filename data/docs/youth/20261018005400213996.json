@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20261018005400213996",
+  "source_api": "youth_policy",
+  "source_id": "20261018005400213996",
+  "duplicate_group_id": null,
+  "title": "2026 청년 인생설계학교 운영",
+  "provider_name": "서울특별시 미래청년기획관 청년정책담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "국민기초생활수급권자, 차상위계층, 기준중위소득 100% 이하 가구 등 취약 청년 우선선정(반 별 정원 50%이내)",
+  "housing_condition": null,
+  "target_condition": "국민기초생활수급권자, 차상위계층, 기준중위소득 100% 이하 가구 등 취약 청년 우선선정(반 별 정원 50%이내)",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "진로모색 단계 및 고민유형별 맞춤형 프로그램 운영",
+  "support_content": "인생전환기 청년들에게 주체적인 인생설계 기회 제공",
+  "application_period_raw": "20260907 ~ 20260928",
+  "application_start": "2026-09-07",
+  "application_end": "2026-09-28",
+  "application_method": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/youthConts.do?key=2310200020&sc_pbancSeCd=013&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200012&sc_qnaCtgryCd=&sc_faqCtgryCd=008",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213996",
+  "last_updated": "2026-10-20 09:35:11",
+  "collected_at": "2026-12-24T10:37:53.375633+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261018005400213996\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"001\", \"bscPlanAsmtNo\": \"003\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 청년 인생설계학교 운영\", \"plcyKywdNm\": \"맞춤형상담서비스\", \"plcyExplnCn\": \"진로모색 단계 및 고민유형별 맞춤형 프로그램 운영\", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"취업\", \"plcySprtCn\": \"인생전환기 청년들에게 주체적인 인생설계 기회 제공\", \"sprvsnInstCd\": \"6114550\", \"sprvsnInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"6114550\", \"operInstCdNm\": \"서울특별시 미래청년기획관 청년정책담당관\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"청년몽땅정보통(youth.seoul.go.kr) 온라인 신청\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/youthConts.do?key=2310200020&sc_pbancSeCd=013&sc_bbsStngSn=2212200001&sc_bbsCtgrySn=2310200012&sc_qnaCtgryCd=&sc_faqCtgryCd=008\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"1500\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"9\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"국민기초생활수급권자, 차상위계층, 기준중위소득 100% 이하 가구 등 취약 청년 우선선정(반 별 정원 50%이내)\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"22\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260907 ~ 20260928\", \"frstRegDt\": \"2026-10-18 21:11:59\", \"lastMdfcnDt\": \"2026-10-20 09:35:11\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "진로모색 단계 및 고민유형별 맞춤형 프로그램 운영",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213996"
+    },
+    {
+      "section": "지원 내용",
+      "text": "인생전환기 청년들에게 주체적인 인생설계 기회 제공",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213996"
+    },
+    {
+      "section": "추가 자격",
+      "text": "국민기초생활수급권자, 차상위계층, 기준중위소득 100% 이하 가구 등 취약 청년 우선선정(반 별 정원 50%이내)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213996"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260907 ~ 20260928",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213996"
+    },
+    {
+      "section": "신청 방법",
+      "text": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261018005400213996"
+    }
+  ],
+  "lookup": []
+}

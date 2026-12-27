@@ -1,0 +1,76 @@
+{
+  "id": "gov24_benefit:B49000700017",
+  "source_api": "gov24_benefit",
+  "source_id": "B49000700017",
+  "duplicate_group_id": null,
+  "title": "해외취업정착지원금",
+  "provider_name": "고용노동부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": 34,
+  "employment_condition": "○ 만 34세 이하 청년으로 해외취업한 자\n- 취업일 기준 본인 및 부모(미혼), 본인 및 배우자, 자녀(기혼)의 합산 소득이 일정수준 이하\n- 월드잡플러스 내 사전구직등록자\n- 취업비자, 연봉 1,700만원 이상으로 근로계약서를 작성한 자(단순노무직종 제외)\n○ 사업 취업인정기준 부합 여부 검토 후 승인",
+  "income_condition": "- 취업일 기준 본인 및 부모(미혼), 본인 및 배우자, 자녀(기혼)의 합산 소득이 일정수준 이하",
+  "housing_condition": null,
+  "target_condition": "○ 만 34세 이하 청년으로 해외취업한 자\n- 취업일 기준 본인 및 부모(미혼), 본인 및 배우자, 자녀(기혼)의 합산 소득이 일정수준 이하\n- 월드잡플러스 내 사전구직등록자\n- 취업비자, 연봉 1,700만원 이상으로 근로계약서를 작성한 자(단순노무직종 제외)\n○ 자세한 사항은 월드잡플러스 공고내용 참조",
+  "selection_criteria": "○ 사업 취업인정기준 부합 여부 검토 후 승인",
+  "condition_codes_json": null,
+  "description": "해외취업에 성공 시 해외에서의 초기 정착 및 장기 근속을 유인하기 위해 지원금 지급",
+  "support_content": "○ 지원규모: 3,900명\n○ 지원금액: 1인당 최대 500만원\n- 취업 후 1개월 후 250만원(1차), 6개월 후 100만원(2차), 12개월 후 150만원(3차)",
+  "application_period_raw": "접수기관 별 상이",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "월드잡플러스 회원가입 및 구직등록 – 취업성공 – 1차 지원금 신청(증빙서류 제출) – 2차 지원금 신청(증빙서류 제출) -3차 지원금 신청(증빙서류 제출)",
+  "required_documents": "○ 취업비자, 근로계약서, 재직증명서, 본인 통장사본, 가족관계증명서(본인기준), 개인정보이용에 관한 동의서(본인 및 부모/배우자)\n- 자세한 구비서류는 월드잡플러스 사이트(www.worldjob.or.kr) 참고",
+  "application_url": "http://www.worldjob.or.kr",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999043&bnefType=all&svcId=B49000700017",
+  "last_updated": "2026-10-30",
+  "collected_at": "2026-12-24T10:37:27.501276+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20201217142613\", \"부서명\": \"청년고용기획과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999043&bnefType=all&svcId=B49000700017\", \"서비스ID\": \"B49000700017\", \"서비스명\": \"해외취업정착지원금\", \"서비스목적요약\": \"해외취업에 성공 시 해외에서의 초기 정착 및 장기 근속을 유인하기 위한 비용 지원\\r\\n\", \"서비스분야\": \"고용·창업\", \"선정기준\": \"○ 사업 취업인정기준 부합 여부 검토 후 승인\", \"소관기관명\": \"고용노동부\", \"소관기관유형\": \"중앙행정기관\", \"소관기관코드\": \"1492000\", \"수정일시\": \"20261030164211\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청\", \"전화문의\": \"한국산업인력공단 해외취업지원부/1644-8000\", \"접수기관\": \"한국산업인력공단\", \"조회수\": 13219, \"지원내용\": \"○ 지원규모: 3,900명\\r\\n\\r\\n○ 지원금액: 1인당 최대 500만원  \\r\\n - 취업 후 1개월 후 250만원(1차), 6개월 후 100만원(2차), 12개월 후 150만원(3차)\", \"지원대상\": \"○ 만 34세 이하 청년으로 해외취업한 자\\r\\n  - 취업일 기준 본인 및 부모(미혼), 본인 및 배우자, 자녀(기혼)의 합산 소득이 일정수준 이하 \\r\\n  - 월드잡플러스 내 사전구직등록자\\r\\n  - 취업비자, 연봉 1,700만원 이상으로 근로계약서를 작성한 자(단순노무직종 제외) \\r\\n\\r\\n○ 자세한 사항은 월드잡플러스 공고내용 참조\", \"지원유형\": \"서비스(일자리)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"○ 취업비자, 근로계약서, 재직증명서, 본인 통장사본, 가족관계증명서(본인기준), 개인정보이용에 관한 동의서(본인 및 부모/배우자) \\r\\n - 자세한 구비서류는 월드잡플러스 사이트(www.worldjob.or.kr) 참고\", \"문의처\": \"한국산업인력공단 해외취업지원부/1644-8000\", \"법령\": \"청년고용촉진 특별법(제12조의0, 제0항)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"B49000700017\", \"서비스명\": \"해외취업정착지원금\", \"서비스목적\": \"해외취업에 성공 시 해외에서의 초기 정착 및 장기 근속을 유인하기 위해 지원금 지급\", \"선정기준\": \"○ 사업 취업인정기준 부합 여부 검토 후 승인\", \"소관기관명\": \"고용노동부\", \"수정일시\": \"2026-10-30\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"월드잡플러스 회원가입 및 구직등록 – 취업성공 – 1차 지원금 신청(증빙서류 제출) – 2차 지원금 신청(증빙서류 제출) -3차 지원금 신청(증빙서류 제출)\", \"온라인신청사이트URL\": \"http://www.worldjob.or.kr\", \"자치법규\": null, \"접수기관명\": \"한국산업인력공단\", \"지원내용\": \"○ 지원규모: 3,900명\\r\\n\\r\\n○ 지원금액: 1인당 최대 500만원  \\r\\n - 취업 후 1개월 후 250만원(1차), 6개월 후 100만원(2차), 12개월 후 150만원(3차)\", \"지원대상\": \"○ 만 34세 이하 청년으로 해외취업한 자\\r\\n  - 취업일 기준 본인 및 부모(미혼), 본인 및 배우자, 자녀(기혼)의 합산 소득이 일정수준 이하 \\r\\n  - 월드잡플러스 내 사전구직등록자\\r\\n  - 취업비자, 연봉 1,700만원 이상으로 근로계약서를 작성한 자(단순노무직종 제외) \\r\\n\\r\\n○ 자세한 사항은 월드잡플러스 공고내용 참조\", \"지원유형\": \"서비스(일자리)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "해외취업에 성공 시 해외에서의 초기 정착 및 장기 근속을 유인하기 위해 지원금 지급",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999043&bnefType=all&svcId=B49000700017"
+    },
+    {
+      "section": "지원 대상",
+      "text": "○ 만 34세 이하 청년으로 해외취업한 자\n- 취업일 기준 본인 및 부모(미혼), 본인 및 배우자, 자녀(기혼)의 합산 소득이 일정수준 이하\n- 월드잡플러스 내 사전구직등록자\n- 취업비자, 연봉 1,700만원 이상으로 근로계약서를 작성한 자(단순노무직종 제외)\n○ 자세한 사항은 월드잡플러스 공고내용 참조",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999043&bnefType=all&svcId=B49000700017"
+    },
+    {
+      "section": "선정 기준",
+      "text": "○ 사업 취업인정기준 부합 여부 검토 후 승인",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999043&bnefType=all&svcId=B49000700017"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 지원규모: 3,900명\n○ 지원금액: 1인당 최대 500만원\n- 취업 후 1개월 후 250만원(1차), 6개월 후 100만원(2차), 12개월 후 150만원(3차)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999043&bnefType=all&svcId=B49000700017"
+    },
+    {
+      "section": "신청 기간",
+      "text": "접수기관 별 상이",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999043&bnefType=all&svcId=B49000700017"
+    },
+    {
+      "section": "신청 방법",
+      "text": "월드잡플러스 회원가입 및 구직등록 – 취업성공 – 1차 지원금 신청(증빙서류 제출) – 2차 지원금 신청(증빙서류 제출) -3차 지원금 신청(증빙서류 제출)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999043&bnefType=all&svcId=B49000700017"
+    },
+    {
+      "section": "제출 서류",
+      "text": "○ 취업비자, 근로계약서, 재직증명서, 본인 통장사본, 가족관계증명서(본인기준), 개인정보이용에 관한 동의서(본인 및 부모/배우자)\n- 자세한 구비서류는 월드잡플러스 사이트(www.worldjob.or.kr) 참고",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999043&bnefType=all&svcId=B49000700017"
+    },
+    {
+      "section": "담당 기관",
+      "text": "고용노동부",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999043&bnefType=all&svcId=B49000700017"
+    }
+  ],
+  "lookup": []
+}

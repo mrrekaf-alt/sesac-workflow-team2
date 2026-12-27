@@ -1,0 +1,66 @@
+{
+  "id": "gov24_benefit:O00084500001",
+  "source_api": "gov24_benefit",
+  "source_id": "O00084500001",
+  "duplicate_group_id": null,
+  "title": "인재육성 및 구로장학생등",
+  "provider_name": "구로구장학회",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "- 구로구관내 6개월거주자로 중.고.대학생, 특기생으로 기준중위소득150%이내로 학교장이 추천한 자",
+  "housing_condition": null,
+  "target_condition": "1. 인재육성 장학생 :\n- 신규 ; 구로구 6개월거주자로 중학교졸업 평균성적3%로 학교장이 추천한 자로 관내 고등학교입학, 기존대상인 2·3학년은 평균성적11%이내, 학교장이 추천한 자\n2. 구로장학생 :\n- 구로구관내 6개월거주자로 중.고.대학생, 특기생으로 기준중위소득150%이내로 학교장이 추천한 자",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "구로구관내 6개월 거주자로서 구로구관내 소재 중,고등학생  \r\n",
+  "support_content": "○ 구로구 중학교 졸업생으로 평균성적3%이내로 구로구 관내 고등학교 입학예정자로서 학교장이 추천한 자\n○ 구로구 관내 6개월 거주자로서 중위소득 150%이내, 학교장이 추천한 자\n- 기부금과 이자소득으로 운영",
+  "application_period_raw": "접수기관 별 상이",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "○ 개인 고등학생 : 각 고등학교에서 추천, 대학생: 선발공고\n- 구청 교육지원과에서 각 고등학교로 공문발송 후 각 학교에서 교육지원과에서 공문접수한 후 구로구장학회에서 선발\n- 구로구장학회 또는 구로구청 홈페이지을 통해 대학생 선발공고",
+  "required_documents": "해당없음",
+  "application_url": null,
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000361&bnefType=all&svcId=O00084500001",
+  "last_updated": "2026-11-11",
+  "collected_at": "2026-12-24T10:37:30.177352+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20220715000000\", \"부서명\": \"서비스 관리부서\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000361&bnefType=all&svcId=O00084500001\", \"서비스ID\": \"O00084500001\", \"서비스명\": \"인재육성 및 구로장학생등\", \"서비스목적요약\": \"구로구관내 6개월 거주자로서 구로구관내 소재 중,고등학생  \\r\\n\", \"서비스분야\": \"보육·교육\", \"선정기준\": null, \"소관기관명\": \"구로구장학회\", \"소관기관유형\": \"지방출자_출연기관\", \"소관기관코드\": \"3160000\", \"수정일시\": \"20261111115649\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"방문신청\", \"전화문의\": \"장학회사무국/02-860-2276||장학회사무국/02-860-2277\", \"접수기관\": null, \"조회수\": 1035, \"지원내용\": \"○ 구로구 중학교 졸업생으로 평균성적3%이내로 구로구 관내 고등학교 입학예정자로서 학교장이 추천한 자\\r\\n○ 구로구 관내 6개월 거주자로서 중위소득 150%이내, 학교장이 추천한 자 \\r\\n - 기부금과 이자소득으로 운영\", \"지원대상\": \"1. 인재육성 장학생 :  \\r\\n   - 신규 ; 구로구  6개월거주자로   중학교졸업 평균성적3%로 학교장이 추천한 자로 관내 고등학교입학,  기존대상인  2·3학년은 평균성적11%이내, 학교장이 추천한 자\\r\\n2. 구로장학생 : \\r\\n   - 구로구관내 6개월거주자로 중.고.대학생, 특기생으로  기준중위소득150%이내로 학교장이 추천한 자\", \"지원유형\": \"현금(장학금)\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"해당없음\", \"문의처\": \"장학회사무국/02-860-2276||장학회사무국/02-860-2277\", \"법령\": null, \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"O00084500001\", \"서비스명\": \"인재육성 및 구로장학생등\", \"서비스목적\": null, \"선정기준\": null, \"소관기관명\": \"구로구장학회\", \"수정일시\": \"2026-11-11\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"○ 개인  고등학생 : 각 고등학교에서 추천, 대학생: 선발공고\\r\\n - 구청 교육지원과에서 각 고등학교로 공문발송 후 각 학교에서 교육지원과에서 공문접수한 후 구로구장학회에서 선발\\r\\n - 구로구장학회 또는 구로구청 홈페이지을 통해  대학생 선발공고\", \"온라인신청사이트URL\": null, \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"○ 구로구 중학교 졸업생으로 평균성적3%이내로 구로구 관내 고등학교 입학예정자로서 학교장이 추천한 자\\r\\n○ 구로구 관내 6개월 거주자로서 중위소득 150%이내, 학교장이 추천한 자 \\r\\n - 기부금과 이자소득으로 운영\", \"지원대상\": \"1. 인재육성 장학생 :  \\r\\n   - 신규 ; 구로구  6개월거주자로   중학교졸업 평균성적3%로 학교장이 추천한 자로 관내 고등학교입학,  기존대상인  2·3학년은 평균성적11%이내, 학교장이 추천한 자\\r\\n2. 구로장학생 : \\r\\n   - 구로구관내 6개월거주자로 중.고.대학생, 특기생으로  기준중위소득150%이내로 학교장이 추천한 자\", \"지원유형\": \"현금(장학금)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "지원 대상",
+      "text": "1. 인재육성 장학생 :\n- 신규 ; 구로구 6개월거주자로 중학교졸업 평균성적3%로 학교장이 추천한 자로 관내 고등학교입학, 기존대상인 2·3학년은 평균성적11%이내, 학교장이 추천한 자\n2. 구로장학생 :\n- 구로구관내 6개월거주자로 중.고.대학생, 특기생으로 기준중위소득150%이내로 학교장이 추천한 자",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000361&bnefType=all&svcId=O00084500001"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 구로구 중학교 졸업생으로 평균성적3%이내로 구로구 관내 고등학교 입학예정자로서 학교장이 추천한 자\n○ 구로구 관내 6개월 거주자로서 중위소득 150%이내, 학교장이 추천한 자\n- 기부금과 이자소득으로 운영",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000361&bnefType=all&svcId=O00084500001"
+    },
+    {
+      "section": "신청 기간",
+      "text": "접수기관 별 상이",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000361&bnefType=all&svcId=O00084500001"
+    },
+    {
+      "section": "신청 방법",
+      "text": "○ 개인 고등학생 : 각 고등학교에서 추천, 대학생: 선발공고\n- 구청 교육지원과에서 각 고등학교로 공문발송 후 각 학교에서 교육지원과에서 공문접수한 후 구로구장학회에서 선발\n- 구로구장학회 또는 구로구청 홈페이지을 통해 대학생 선발공고",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000361&bnefType=all&svcId=O00084500001"
+    },
+    {
+      "section": "제출 서류",
+      "text": "해당없음",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000361&bnefType=all&svcId=O00084500001"
+    },
+    {
+      "section": "담당 기관",
+      "text": "구로구장학회",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000361&bnefType=all&svcId=O00084500001"
+    }
+  ],
+  "lookup": []
+}

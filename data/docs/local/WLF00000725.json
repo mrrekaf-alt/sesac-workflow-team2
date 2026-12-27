@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00000725",
+  "source_api": "bokji_local",
+  "source_id": "WLF00000725",
+  "duplicate_group_id": null,
+  "title": "장애인활동지원 구비추가",
+  "provider_name": "서울특별시 양천구 주민복지국 통합돌봄과",
+  "region": "서울특별시",
+  "district": "양천구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "최중증 독거장애인, 저소득 발달장애인, 성년 발달장애인, 독거 발달장애인, 중증장애아동\n- 최중증 독거장애인 : X1점수 300점 이상 와상 또는 사지마비 시비추가 지원자- 저소득 발달장애인 : 기초생활수급자 및 차상위계층 발달장애인- 성년 발달장애인 : X1점수 200점 이상 성년 발달장애인- 독거 발달장애인 : 주민등록상 독거 발달장애인- 중증장애아동 : X1점수 280점 이상인 만6세 이상 ~만19세 미만 장애인",
+  "housing_condition": null,
+  "target_condition": "최중증 독거장애인, 저소득 발달장애인, 성년 발달장애인, 독거 발달장애인, 중증장애아동",
+  "selection_criteria": "- 최중증 독거장애인 : X1점수 300점 이상 와상 또는 사지마비 시비추가 지원자- 저소득 발달장애인 : 기초생활수급자 및 차상위계층 발달장애인- 성년 발달장애인 : X1점수 200점 이상 성년 발달장애인- 독거 발달장애인 : 주민등록상 독거 발달장애인- 중증장애아동 : X1점수 280점 이상인 만6세 이상 ~만19세 미만 장애인",
+  "condition_codes_json": null,
+  "description": "최중증 독거 및 저소득, 성년 및 아동, 독거 발달장애인의 자립생활 지원 및 삶의 질 향상 도모",
+  "support_content": "국고보조 및 시비추가로 제공되는 활동보조 지원 영역에 대한 부족 시간분 지원",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "동주민센터에 신청 후 익월 부터 사용 가능(국비보조 및 시비추가로 제공되는 활동보조 시간을 모두 소진한 후 사용)",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000725&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260825",
+  "collected_at": "2026-12-24T10:37:20.818685+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00000725</servId><servNm>장애인활동지원 구비추가</servNm><enfcBgngYmd>20120201</enfcBgngYmd><enfcEndYmd>20471231</enfcEndYmd><bizChrDeptNm>서울특별시 양천구 주민복지국 통합돌봄과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>양천구</sggNm><servDgst>최중증 독거 및 저소득, 성년 및 아동, 독거 발달장애인의 자립생활 지원 및 삶의 질 향상 도모</servDgst><lifeNmArray>아동, 청소년, 청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>장애인</trgterIndvdlNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>전자바우처(바우처)</srvPvsnNm><aplyMtdNm>방문</aplyMtdNm><sprtTrgtCn>최중증 독거장애인, 저소득 발달장애인, 성년 발달장애인, 독거 발달장애인, 중증장애아동</sprtTrgtCn><slctCritCn>- 최중증 독거장애인 : X1점수 300점 이상 와상 또는 사지마비 시비추가 지원자- 저소득 발달장애인 : 기초생활수급자 및 차상위계층 발달장애인- 성년 발달장애인 : X1점수 200점 이상 성년 발달장애인- 독거 발달장애인 : 주민등록상 독거 발달장애인- 중증장애아동 : X1점수 280점 이상인 만6세 이상 ~만19세 미만 장애인</slctCritCn><alwServCn>국고보조 및 시비추가로 제공되는 활동보조 지원 영역에 대한 부족 시간분 지원</alwServCn><aplyMtdCn>동주민센터에 신청 후 익월 부터 사용 가능(국비보조 및 시비추가로 제공되는 활동보조 시간을 모두 소진한 후 사용)</aplyMtdCn><inqNum>3277</inqNum><lastModYmd>20260825</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2620-4689</wlfareInfoReldCn><wlfareInfoReldNm>양천구청 통합돌봄과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 양천구 중증장애인 자립생활지원 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=6516GOWF15GOWF156516&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 양천구 중증장애인 자립생활 지원 조례.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "최중증 독거 및 저소득, 성년 및 아동, 독거 발달장애인의 자립생활 지원 및 삶의 질 향상 도모",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000725&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "최중증 독거장애인, 저소득 발달장애인, 성년 발달장애인, 독거 발달장애인, 중증장애아동",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000725&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "- 최중증 독거장애인 : X1점수 300점 이상 와상 또는 사지마비 시비추가 지원자- 저소득 발달장애인 : 기초생활수급자 및 차상위계층 발달장애인- 성년 발달장애인 : X1점수 200점 이상 성년 발달장애인- 독거 발달장애인 : 주민등록상 독거 발달장애인- 중증장애아동 : X1점수 280점 이상인 만6세 이상 ~만19세 미만 장애인",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000725&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "국고보조 및 시비추가로 제공되는 활동보조 지원 영역에 대한 부족 시간분 지원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000725&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "동주민센터에 신청 후 익월 부터 사용 가능(국비보조 및 시비추가로 제공되는 활동보조 시간을 모두 소진한 후 사용)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000725&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 양천구 주민복지국 통합돌봄과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000725&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000725&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

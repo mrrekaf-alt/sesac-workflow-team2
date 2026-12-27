@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00001146",
+  "source_api": "bokji_central",
+  "source_id": "WLF00001146",
+  "duplicate_group_id": null,
+  "title": "시설 퇴소청소년 자립지원수당 지급",
+  "provider_name": "성평등가족부 청소년자립지원과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "청소년쉼터, 청소년자립지원관 퇴소일*로부터 5년 이내인 자로서 다음 모두에 해당하는 경우 지원합니다.\n* 청소년자립지원관 퇴소일은 사례관리 종료일을 의미함\n** 다만, 청소년자립지원관은 요건 충족 시 사례관리 중에도 신청 및 지급 가능\n만 18세 이후 퇴소한 자('21년 1월 이후 퇴소자에 한함)* 청소년자립지원관의 경우 '24년 1월 이후 요건에 해당하게 된 자에 한함\n퇴소일(또는 사례관리일) 기준, 쉼터 입소기간 또는 청소년자립지원관 사례관리 기간을 합산하여 과거 3년 동안 2년 이상 보호받은자(직전 6개월은 연속하여 보호받았을 것)* 청소년자립지원관과 기간을 합산하는 경우, 쉼터(일시이동형 제외) 보호기간 필요",
+  "selection_criteria": "지원대상의 내용을 참고해주시기 바랍니다.",
+  "condition_codes_json": "{\"lifeArray\": \"청소년, 청년\", \"intrsThemaArray\": \"생활지원, 보호·돌봄\"}",
+  "description": "청소년쉼터 퇴소 및 청소년자립지원관 사례관리 중 또는 사례관리가 종료된 청소년에게 자립지원수당을 지급하여 안정적인 자립기반 마련을 지원합니다.",
+  "support_content": "월 50만원, 최장 5년을 지원합니다.",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 신청자 주민등록상 주소지 관할 시군구에서 ‘서비스 신청’\n담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 조사 및 심사\n담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 보장 결정\n담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001146&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:21.938643+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00001146</servId><servNm>시설 퇴소청소년 자립지원수당 지급</servNm><jurMnofNm>성평등가족부 청소년자립지원과</jurMnofNm><tgtrDtlCn>청소년쉼터, 청소년자립지원관 퇴소일*로부터 5년 이내인 자로서 다음 모두에 해당하는 경우 지원합니다.&#13;* 청소년자립지원관 퇴소일은 사례관리 종료일을 의미함&#13;** 다만, 청소년자립지원관은 요건 충족 시 사례관리 중에도 신청 및 지급 가능 &#13;만 18세 이후 퇴소한 자('21년 1월 이후 퇴소자에 한함)* 청소년자립지원관의 경우 '24년 1월 이후 요건에 해당하게 된 자에 한함&#13;퇴소일(또는 사례관리일) 기준, 쉼터 입소기간 또는 청소년자립지원관 사례관리 기간을 합산하여 과거 3년 동안 2년 이상 보호받은자(직전 6개월은 연속하여 보호받았을 것)* 청소년자립지원관과 기간을 합산하는 경우, 쉼터(일시이동형 제외) 보호기간 필요&#13;</tgtrDtlCn><slctCritCn>지원대상의 내용을 참고해주시기 바랍니다.&#13;</slctCritCn><alwServCn>월 50만원, 최장 5년을 지원합니다.&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1388</rprsCtadr><wlfareInfoOutlCn>청소년쉼터 퇴소 및 청소년자립지원관 사례관리 중 또는 사례관리가 종료된 청소년에게 자립지원수당을 지급하여 안정적인 자립기반 마련을 지원합니다.</wlfareInfoOutlCn><sprtCycNm>월</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><lifeArray>청소년, 청년</lifeArray><intrsThemaArray>생활지원, 보호·돌봄</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 신청자 주민등록상 주소지 관할 시군구에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1388 (휴대전화 : 지역번호+1388)</servSeDetailLink><servSeDetailNm>청소년 상담전화</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>https://www.kyci.or.kr</servSeDetailLink><servSeDetailNm>한국청소년상담복지개발원</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260129UUWBM1312300173459504&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>★최종★ (2권) 2026년 청소년사업 안내(01.19).pdf</servSeDetailNm></basfrmList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20250213UUWBM1401000123309589&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>(2권) 최종-2025년_청소년사업 안내.pdf</servSeDetailNm></basfrmList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20240228UUWBM1315250072664155&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>(2권) 서식모음.hwp</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>청소년복지 지원법</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청소년쉼터 퇴소 및 청소년자립지원관 사례관리 중 또는 사례관리가 종료된 청소년에게 자립지원수당을 지급하여 안정적인 자립기반 마련을 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001146&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "청소년쉼터, 청소년자립지원관 퇴소일*로부터 5년 이내인 자로서 다음 모두에 해당하는 경우 지원합니다.\n* 청소년자립지원관 퇴소일은 사례관리 종료일을 의미함\n** 다만, 청소년자립지원관은 요건 충족 시 사례관리 중에도 신청 및 지급 가능\n만 18세 이후 퇴소한 자('21년 1월 이후 퇴소자에 한함)* 청소년자립지원관의 경우 '24년 1월 이후 요건에 해당하게 된 자에 한함\n퇴소일(또는 사례관리일) 기준, 쉼터 입소기간 또는 청소년자립지원관 사례관리 기간을 합산하여 과거 3년 동안 2년 이상 보호받은자(직전 6개월은 연속하여 보호받았을 것)* 청소년자립지원관과 기간을 합산하는 경우, 쉼터(일시이동형 제외) 보호기간 필요",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001146&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "지원대상의 내용을 참고해주시기 바랍니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001146&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "월 50만원, 최장 5년을 지원합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001146&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 신청자 주민등록상 주소지 관할 시군구에서 ‘서비스 신청’\n담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 조사 및 심사\n담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 보장 결정\n담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001146&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "성평등가족부 청소년자립지원과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001146&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

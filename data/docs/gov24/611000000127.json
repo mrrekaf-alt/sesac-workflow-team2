@@ -1,0 +1,71 @@
+{
+  "id": "gov24_benefit:611000000127",
+  "source_api": "gov24_benefit",
+  "source_id": "611000000127",
+  "duplicate_group_id": null,
+  "title": "서울시 청년 월세 지원",
+  "provider_name": "서울특별시",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "- 소득 기준 : 기준 중위소득 150% 이하 무주택자",
+  "housing_condition": "○ 서울 월세 거주 19세 ~ 39세 이하 청년 1인 가구 (청년인 동거인 및 형제자매 있는 경우 신청 가능)\n- 소득 기준 : 기준 중위소득 150% 이하 무주택자\n- 거주 요건 : 임차 보증금 8천만원 이하, 월세 60만원 이하 건물 월세 거주",
+  "target_condition": "○ 서울 월세 거주 19세 ~ 39세 이하 청년 1인 가구 (청년인 동거인 및 형제자매 있는 경우 신청 가능)\n- 소득 기준 : 기준 중위소득 150% 이하 무주택자\n- 재산 기준 : 일반재산 1억 3천만원 이하, 자동차 2,500만원 미만\n- 거주 요건 : 임차 보증금 8천만원 이하, 월세 60만원 이하 건물 월세 거주",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "청년층의 주거비 부담 완화를 통한 청년 주거 수준 향상으로 사회 진입을 돕고 생애 다음단계(내 집 마련, 결혼, 출산, 양육)로의 성장 지원",
+  "support_content": "○ 사업 내용 : 최대 12개월 간 월 20만원 범위에서 월세 지원\n○ 소요재원 : 시비 100%",
+  "application_period_raw": "2025.6.11.(수) 10:00 ~ 6. 24.(화)18:00",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "서울주거포털 : https://housing.seoul.go.kr 청년월세지원란에 온라인 신청,접수",
+  "required_documents": "확정일자가 날인된 임대차계약서 사본 1부, 월세이체 증빙서류, 가족관계증명서(상세)",
+  "application_url": "https://housing.seoul.go.kr/site/main/content/sh01_060513",
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002457&bnefType=all&svcId=611000000127",
+  "last_updated": "2025-11-27",
+  "collected_at": "2026-12-24T10:37:26.208948+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20210923123456\", \"부서명\": \"주택정책과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002457&bnefType=all&svcId=611000000127\", \"서비스ID\": \"611000000127\", \"서비스명\": \"서울시 청년 월세 지원\", \"서비스목적요약\": \"청년(19세 ~ 39세)  1인 가구 대상 월세 지원\", \"서비스분야\": \"주거·자립\", \"선정기준\": null, \"소관기관명\": \"서울특별시\", \"소관기관유형\": \"광역시도\", \"소관기관코드\": \"6110000\", \"수정일시\": \"20251127191658\", \"신청기한\": \"2025.6.11.(수) 10:00 ~ 6. 24.(화)18:00\", \"신청기한유형\": null, \"신청방법\": \"기타 온라인신청\", \"전화문의\": \"서울주택도시개발공사/1833-2030\", \"접수기관\": null, \"조회수\": 199139, \"지원내용\": \"○ 사업 내용 : 최대 12개월 간 월 20만원 범위에서 월세 지원\\r\\n○ 소요재원 : 시비 100%\", \"지원대상\": \"○  서울 월세 거주 19세 ~ 39세 이하 청년 1인 가구 (청년인 동거인 및 형제자매 있는 경우 신청 가능)\\r\\n    - 소득 기준 : 기준 중위소득 150% 이하 무주택자\\r\\n    - 재산 기준 : 일반재산 1억 3천만원 이하, 자동차 2,500만원 미만\\r\\n    - 거주 요건 : 임차 보증금 8천만원 이하, 월세 60만원 이하 건물 월세 거주\", \"지원유형\": \"현금\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"확정일자가 날인된 임대차계약서 사본 1부, 월세이체 증빙서류, 가족관계증명서(상세)\", \"문의처\": \"서울주택도시개발공사/1833-2030\", \"법령\": \"주거기본법(제15조, 제3항)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"611000000127\", \"서비스명\": \"서울시 청년 월세 지원\", \"서비스목적\": \"청년층의 주거비 부담 완화를 통한 청년 주거 수준 향상으로 사회 진입을 돕고 생애 다음단계(내 집 마련, 결혼, 출산, 양육)로의 성장 지원\", \"선정기준\": null, \"소관기관명\": \"서울특별시\", \"수정일시\": \"2025-11-27\", \"신청기한\": \"2025.6.11.(수) 10:00 ~ 6. 24.(화)18:00\", \"신청기한유형\": null, \"신청방법\": \"서울주거포털 : https://housing.seoul.go.kr 청년월세지원란에 온라인 신청,접수\", \"온라인신청사이트URL\": \"https://housing.seoul.go.kr/site/main/content/sh01_060513\", \"자치법규\": \"서울특별시 청년주거 기본 조례(제7조)\", \"접수기관명\": null, \"지원내용\": \"○ 사업 내용 : 최대 12개월 간 월 20만원 범위에서 월세 지원\\r\\n○ 소요재원 : 시비 100%\", \"지원대상\": \"○  서울 월세 거주 19세 ~ 39세 이하 청년 1인 가구 (청년인 동거인 및 형제자매 있는 경우 신청 가능)\\r\\n    - 소득 기준 : 기준 중위소득 150% 이하 무주택자\\r\\n    - 재산 기준 : 일반재산 1억 3천만원 이하, 자동차 2,500만원 미만\\r\\n    - 거주 요건 : 임차 보증금 8천만원 이하, 월세 60만원 이하 건물 월세 거주\", \"지원유형\": \"현금\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년층의 주거비 부담 완화를 통한 청년 주거 수준 향상으로 사회 진입을 돕고 생애 다음단계(내 집 마련, 결혼, 출산, 양육)로의 성장 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002457&bnefType=all&svcId=611000000127"
+    },
+    {
+      "section": "지원 대상",
+      "text": "○ 서울 월세 거주 19세 ~ 39세 이하 청년 1인 가구 (청년인 동거인 및 형제자매 있는 경우 신청 가능)\n- 소득 기준 : 기준 중위소득 150% 이하 무주택자\n- 재산 기준 : 일반재산 1억 3천만원 이하, 자동차 2,500만원 미만\n- 거주 요건 : 임차 보증금 8천만원 이하, 월세 60만원 이하 건물 월세 거주",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002457&bnefType=all&svcId=611000000127"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 사업 내용 : 최대 12개월 간 월 20만원 범위에서 월세 지원\n○ 소요재원 : 시비 100%",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002457&bnefType=all&svcId=611000000127"
+    },
+    {
+      "section": "신청 기간",
+      "text": "2025.6.11.(수) 10:00 ~ 6. 24.(화)18:00",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002457&bnefType=all&svcId=611000000127"
+    },
+    {
+      "section": "신청 방법",
+      "text": "서울주거포털 : https://housing.seoul.go.kr 청년월세지원란에 온라인 신청,접수",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002457&bnefType=all&svcId=611000000127"
+    },
+    {
+      "section": "제출 서류",
+      "text": "확정일자가 날인된 임대차계약서 사본 1부, 월세이체 증빙서류, 가족관계증명서(상세)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002457&bnefType=all&svcId=611000000127"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002457&bnefType=all&svcId=611000000127"
+    }
+  ],
+  "lookup": []
+}

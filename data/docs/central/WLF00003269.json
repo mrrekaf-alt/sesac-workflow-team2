@@ -1,0 +1,51 @@
+{
+  "id": "bokji_central:WLF00003269",
+  "source_api": "bokji_central",
+  "source_id": "WLF00003269",
+  "duplicate_group_id": null,
+  "title": "기존주택 전세임대주택 지원사업",
+  "provider_name": "국토교통부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"trgterIndvdlArray\": \"다자녀,장애인,저소득,한부모·조손\", \"intrsThemaArray\": \"주거\"}",
+  "description": "도심 내 저소득층이 현 생활권에서 안정적으로 거주할 수 있도록 임대료가 저렴한 임대주택을 지원하여 주거안정을 도모합니다.",
+  "support_content": null,
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003269&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:38:48.484235+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"57979\", \"intrsThemaArray\": \"주거\", \"jurMnofNm\": \"국토교통부\", \"jurOrgNm\": \"주거복지지원과\", \"onapPsbltYn\": \"N\", \"rprsCtadr\": \"1600-1004\", \"servDgst\": \"도심 내 저소득층이 현 생활권에서 안정적으로 거주할 수 있도록 임대료가 저렴한 임대주택을 지원하여 주거안정을 도모합니다.\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003269&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00003269\", \"servNm\": \"기존주택 전세임대주택 지원사업\", \"sprtCycNm\": \"수시\", \"srvPvsnNm\": \"현물지급\", \"svcfrstRegTs\": \"20210903\", \"trgterIndvdlArray\": \"다자녀,장애인,저소득,한부모·조손\"}, \"detail\": {}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "도심 내 저소득층이 현 생활권에서 안정적으로 거주할 수 있도록 임대료가 저렴한 임대주택을 지원하여 주거안정을 도모합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003269&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "국토교통부",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003269&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003269&wlfareInfoReldBztpCd=01",
+      "status": "목록 원문 수집, 상세 API 일일 한도 초과(HTTP 429)"
+    }
+  ]
+}

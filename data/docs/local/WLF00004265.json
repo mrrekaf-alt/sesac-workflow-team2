@@ -1,0 +1,66 @@
+{
+  "id": "bokji_local:WLF00004265",
+  "source_api": "bokji_local",
+  "source_id": "WLF00004265",
+  "duplicate_group_id": null,
+  "title": "저소득주민 위문금 지원",
+  "provider_name": "서울특별시 성북구 복지교육국 복지정책과",
+  "region": "서울특별시",
+  "district": "성북구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "- 기초 생계·의료 수급자 : 10300가구 x 2회(설, 명절)- 차상위 아동·청소년 250가구 x 2회(설, 명절)- 생활시설 22개소 x 2회(설, 명절)",
+  "selection_criteria": "- 기초 생계·의료 수급자 (동주민센터에서 명단 제출)- 차상위 아동·청소년 (동주민센터에서 명단 추천)- 생활시설 (아동10, 여성7, 노숙인5)",
+  "condition_codes_json": null,
+  "description": "수급자 등 저소득구민에게 필요한 명절 위문금을 지원함으로써 생활안정 및 위로를 도모함",
+  "support_content": "- 명절위문금 4만원(기초 생계·의료 수급자 가구, 연 2회)- 교육경비 10만원(차상위 아동·청소년 가구, 연 2회)- 생활시설 명절위문품 10만원~60만원(관내 생활시설, 연 2회)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004265&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260801",
+  "collected_at": "2026-12-24T10:37:21.593883+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00004265</servId><servNm>저소득주민 위문금 지원</servNm><enfcBgngYmd>20141126</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 성북구 복지교육국 복지정책과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>성북구</sggNm><servDgst>수급자 등 저소득구민에게 필요한 명절 위문금을 지원함으로써 생활안정 및 위로를 도모함</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>저소득</trgterIndvdlNmArray><intrsThemaNmArray>주거, 보호·돌봄, 서민금융</intrsThemaNmArray><sprtCycNm>반기</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><sprtTrgtCn>- 기초 생계·의료 수급자 : 10300가구 x 2회(설, 명절)- 차상위 아동·청소년 250가구 x 2회(설, 명절)- 생활시설 22개소 x 2회(설, 명절)</sprtTrgtCn><slctCritCn>- 기초 생계·의료 수급자 (동주민센터에서 명단 제출)- 차상위 아동·청소년 (동주민센터에서 명단 추천)- 생활시설 (아동10, 여성7, 노숙인5)</slctCritCn><alwServCn>- 명절위문금 4만원(기초 생계·의료 수급자 가구, 연 2회)- 교육경비 10만원(차상위 아동·청소년 가구, 연 2회)- 생활시설 명절위문품 10만원~60만원(관내 생활시설, 연 2회)</alwServCn><aplyMtdCn></aplyMtdCn><inqNum>5272</inqNum><lastModYmd>20260801</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2241-2307</wlfareInfoReldCn><wlfareInfoReldNm>성북구청 복지정책과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시성북구저소득주민의생활안정지원에관한조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=2447GOWF15GOWF152447&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 성북구 저소득주민의 생활안정지원에 관한 조례_입법예고문.hwp</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "수급자 등 저소득구민에게 필요한 명절 위문금을 지원함으로써 생활안정 및 위로를 도모함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004265&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "- 기초 생계·의료 수급자 : 10300가구 x 2회(설, 명절)- 차상위 아동·청소년 250가구 x 2회(설, 명절)- 생활시설 22개소 x 2회(설, 명절)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004265&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "- 기초 생계·의료 수급자 (동주민센터에서 명단 제출)- 차상위 아동·청소년 (동주민센터에서 명단 추천)- 생활시설 (아동10, 여성7, 노숙인5)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004265&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "- 명절위문금 4만원(기초 생계·의료 수급자 가구, 연 2회)- 교육경비 10만원(차상위 아동·청소년 가구, 연 2회)- 생활시설 명절위문품 10만원~60만원(관내 생활시설, 연 2회)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004265&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 성북구 복지교육국 복지정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004265&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004265&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

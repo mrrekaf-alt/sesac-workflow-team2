@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00000057",
+  "source_api": "bokji_central",
+  "source_id": "WLF00000057",
+  "duplicate_group_id": null,
+  "title": "공공분양",
+  "provider_name": "국토교통부 주택공급정책과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "- (전용면적 60㎡ 이하) 공공분양 및 분양전환공공임대주택 : 전년도 도시근로자 가구당 월평균소득 100% 이하\n- (생애최초 특별공급) 전년도 도시근로자가구 평균소득 130% 이하\n- (신혼부부 특별공급) 전년도 도시근로자가구 평균소득 130% 이하 (다만, 맞벌이부부는 140%)\n- (노부모부양 특별공급) 전년도 도시근로자가구 평균소득 120% 이하\n- (다자녀 특별공급) 전년도 도시근로자가구 평균소득 120% 이하- (그 외 공급유형) 소득기준 없음",
+  "income_condition": "해당 세대의 소득 및 보유자산(토지, 건물 및 자동차)이 국토교통부장관이 정하는 기준 이하인 자\n공급유형별로 다음의 소득기준을 충족하여야 합니다.\n- (전용면적 60㎡ 이하) 공공분양 및 분양전환공공임대주택 : 전년도 도시근로자 가구당 월평균소득 100% 이하\n- (그 외 주택) 소득기준 없음※ 해당 연도별 적용 금액은 입주자모집공고문을 참고\n- (생애최초 특별공급) 전년도 도시근로자가구 평균소득 130% 이하\n※ 70%를 월평균 소득 100% 이하에 우선 공급\n- (신혼부부 특별공급) 전년도 도시근로자가구 평균소득 130% 이하 (다만, 맞벌이부부는 140%)\n※ 70%를 월평균 소득 100% (맞벌이의 경우 120%) 이하에 우선 공급\n- (노부모부양 특별공급) 전년도 도시근로자가구 평균소득 120% 이하\n- (다자녀 특별공급) 전년도 도시근로자가구 평균소득 120% 이하- (그 외 공급유형) 소득기준 없음",
+  "housing_condition": "입주자모집공고일 현재 해당 주택건설지역(특별시·광역시·특별자치시·특별자치도 또는 시·군의 행정구역을 말함)에 거주하는 무주택세대구성원으로서",
+  "target_condition": "입주자모집공고일 현재 해당 주택건설지역(특별시·광역시·특별자치시·특별자치도 또는 시·군의 행정구역을 말함)에 거주하는 무주택세대구성원으로서\n해당 세대의 소득 및 보유자산(토지, 건물 및 자동차)이 국토교통부장관이 정하는 기준 이하인 자",
+  "selection_criteria": "공급유형별로 다음의 소득기준을 충족하여야 합니다.\n(일반공급)\n- (전용면적 60㎡ 이하) 공공분양 및 분양전환공공임대주택 : 전년도 도시근로자 가구당 월평균소득 100% 이하\n- (그 외 주택) 소득기준 없음※ 해당 연도별 적용 금액은 입주자모집공고문을 참고\n(특별공급)\n- (생애최초 특별공급) 전년도 도시근로자가구 평균소득 130% 이하\n※ 70%를 월평균 소득 100% 이하에 우선 공급\n- (신혼부부 특별공급) 전년도 도시근로자가구 평균소득 130% 이하 (다만, 맞벌이부부는 140%)\n※ 70%를 월평균 소득 100% (맞벌이의 경우 120%) 이하에 우선 공급\n- (노부모부양 특별공급) 전년도 도시근로자가구 평균소득 120% 이하\n- (다자녀 특별공급) 전년도 도시근로자가구 평균소득 120% 이하- (그 외 공급유형) 소득기준 없음\n공급유형별로 다음의 자산기준을 충족하여야 합니다.\n(일반공급) 분양전환공공임대주택 및 전용면적 60㎡ 이하 공공분양에 아래 자산기준을 적용\n- (자산(토지 및 건축물)) 국민건강보험 보험료 산정방법에서 정한 재산등급 25등급에 해당하는 재산금액의 상한과 하한을 산술평균한 금액 이하\n- (자동차) 4,200만원에 전년도 운송장비 소비자물가지수를 곱하여 산정한 금액 이하※ 해당 연도별 적용 금액은 입주자모집공고문을 참고\n(특별공급) 신혼부부, 생애최초, 노부모부양, 다자녀가구 특별공급에 아래 자산기준을 적용\n- 자산(토지 및 건축물) : 국민건강보험 보험료 산정방법에서 정한 재산등급 25등급에 해당하는 재산금액의 상한과 하한을 산술평균한 금액 이하\n- 자동차 : 4,200만원에 전년도 운송장비 소비자물가지수를 곱하여 산정한 금액 이하※ 해당 연도별 적용 금액은 입주자모집공고문을 참고\n(그 외 공급유형) 자산기준 없음",
+  "condition_codes_json": "{\"lifeArray\": \"청년, 중장년, 노년\", \"intrsThemaArray\": \"주거\"}",
+  "description": "저소득층의 주거안정 및 무주택자의 내 집 마련 기회를 제공합니다.",
+  "support_content": "(공공분양) 국토교통부 장관이 정한 소득 및 자산기준을 만족하는 무주택세대구성원에게 1세대 1주택 기준으로 “공공분양주택” 공급\n(분양전환공공임대(5년,10년)) 국토교통부 장관이 정한 소득 및 자산기준을 만족하는 무주택세대구성원에게 1세대 1주택 기준으로 “임대의무기간(5년, 10년) 임대 후 분양전환되는 공공임대주택” 공급",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 ‘서비스 신청’\n담당 시/군/구청 또는 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 조사 및 심사\n담당 시/군/구청 또는 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 보장 결정\n담당 시/군/구청 또는 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000057&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:20.611696+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00000057</servId><servNm>공공분양</servNm><jurMnofNm>국토교통부 주택공급정책과</jurMnofNm><tgtrDtlCn>입주자모집공고일 현재 해당 주택건설지역(특별시·광역시·특별자치시·특별자치도 또는 시·군의 행정구역을 말함)에 거주하는 무주택세대구성원으로서&#13;해당 세대의 소득 및 보유자산(토지, 건물 및 자동차)이 국토교통부장관이 정하는 기준 이하인 자&#13;</tgtrDtlCn><slctCritCn>공급유형별로 다음의 소득기준을 충족하여야 합니다.&#13;(일반공급)&#13;- (전용면적 60㎡ 이하) 공공분양 및 분양전환공공임대주택 : 전년도 도시근로자 가구당 월평균소득 100% 이하&#13;- (그 외 주택) 소득기준 없음※ 해당 연도별 적용 금액은 입주자모집공고문을 참고&#13;(특별공급)&#13;- (생애최초 특별공급) 전년도 도시근로자가구 평균소득 130% 이하&#13;※ 70%를 월평균 소득 100% 이하에 우선 공급&#13;- (신혼부부 특별공급) 전년도 도시근로자가구 평균소득 130% 이하 (다만, 맞벌이부부는 140%)&#13;※ 70%를 월평균 소득 100% (맞벌이의 경우 120%) 이하에 우선 공급&#13;- (노부모부양 특별공급) 전년도 도시근로자가구 평균소득 120% 이하&#13;- (다자녀 특별공급) 전년도 도시근로자가구 평균소득 120% 이하- (그 외 공급유형) 소득기준 없음&#13;공급유형별로 다음의 자산기준을 충족하여야 합니다.&#13;(일반공급) 분양전환공공임대주택 및 전용면적 60㎡ 이하 공공분양에 아래 자산기준을 적용&#13;- (자산(토지 및 건축물)) 국민건강보험 보험료 산정방법에서 정한 재산등급 25등급에 해당하는 재산금액의 상한과 하한을 산술평균한 금액 이하&#13;- (자동차) 4,200만원에 전년도 운송장비 소비자물가지수를 곱하여 산정한 금액 이하※ 해당 연도별 적용 금액은 입주자모집공고문을 참고&#13;(특별공급) 신혼부부, 생애최초, 노부모부양, 다자녀가구 특별공급에 아래 자산기준을 적용&#13;- 자산(토지 및 건축물) : 국민건강보험 보험료 산정방법에서 정한 재산등급 25등급에 해당하는 재산금액의 상한과 하한을 산술평균한 금액 이하&#13;- 자동차 : 4,200만원에 전년도 운송장비 소비자물가지수를 곱하여 산정한 금액 이하※ 해당 연도별 적용 금액은 입주자모집공고문을 참고&#13;(그 외 공급유형) 자산기준 없음&#13;</slctCritCn><alwServCn>(공공분양) 국토교통부 장관이 정한 소득 및 자산기준을 만족하는 무주택세대구성원에게 1세대 1주택 기준으로 &amp;ldquo;공공분양주택&amp;rdquo; 공급&#13;(분양전환공공임대(5년,10년)) 국토교통부 장관이 정한 소득 및 자산기준을 만족하는 무주택세대구성원에게 1세대 1주택 기준으로 &amp;ldquo;임대의무기간(5년, 10년) 임대 후 분양전환되는 공공임대주택&amp;rdquo; 공급&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1600-1004</rprsCtadr><wlfareInfoOutlCn>저소득층의 주거안정 및 무주택자의 내 집 마련 기회를 제공합니다.</wlfareInfoOutlCn><sprtCycNm>수시</sprtCycNm><srvPvsnNm>현물지급</srvPvsnNm><lifeArray>청년, 중장년, 노년</lifeArray><intrsThemaArray>주거</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1600-1004</servSeDetailLink><servSeDetailNm>한국토지주택공사</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1600-3456</servSeDetailLink><servSeDetailNm>SH공사 홈페이지</servSeDetailNm></inqplCtadrList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1588-0466</servSeDetailLink><servSeDetailNm>경기도시공사</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>www.lh.or.kr</servSeDetailLink><servSeDetailNm>한국토지주택공사</servSeDetailNm></inqplHmpgReldList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>www.i-sh.co.kr</servSeDetailLink><servSeDetailNm>SH공사 홈페이지</servSeDetailNm></inqplHmpgReldList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>www.gico.or.kr</servSeDetailLink><servSeDetailNm>경기도시공사</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230228UUWBM1735180023820787&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>공공주택 특별법 시행규칙(국토교통부령)(제01181호)(20221229) (1).pdf</servSeDetailNm></basfrmList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230228UUWBM1736540023821250&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>공공주택 업무처리지침(국토교통부훈령)(제1586호)(20230116).pdf</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>주택법</servSeDetailNm></baslawList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>공공주택 특별법</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "저소득층의 주거안정 및 무주택자의 내 집 마련 기회를 제공합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000057&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "입주자모집공고일 현재 해당 주택건설지역(특별시·광역시·특별자치시·특별자치도 또는 시·군의 행정구역을 말함)에 거주하는 무주택세대구성원으로서\n해당 세대의 소득 및 보유자산(토지, 건물 및 자동차)이 국토교통부장관이 정하는 기준 이하인 자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000057&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "공급유형별로 다음의 소득기준을 충족하여야 합니다.\n(일반공급)\n- (전용면적 60㎡ 이하) 공공분양 및 분양전환공공임대주택 : 전년도 도시근로자 가구당 월평균소득 100% 이하\n- (그 외 주택) 소득기준 없음※ 해당 연도별 적용 금액은 입주자모집공고문을 참고\n(특별공급)\n- (생애최초 특별공급) 전년도 도시근로자가구 평균소득 130% 이하\n※ 70%를 월평균 소득 100% 이하에 우선 공급\n- (신혼부부 특별공급) 전년도 도시근로자가구 평균소득 130% 이하 (다만, 맞벌이부부는 140%)\n※ 70%를 월평균 소득 100% (맞벌이의 경우 120%) 이하에 우선 공급\n- (노부모부양 특별공급) 전년도 도시근로자가구 평균소득 120% 이하\n- (다자녀 특별공급) 전년도 도시근로자가구 평균소득 120% 이하- (그 외 공급유형) 소득기준 없음\n공급유형별로 다음의 자산기준을 충족하여야 합니다.\n(일반공급) 분양전환공공임대주택 및 전용면적 60㎡ 이하 공공분양에 아래 자산기준을 적용\n- (자산(토지 및 건축물)) 국민건강보험 보험료 산정방법에서 정한 재산등급 25등급에 해당하는 재산금액의 상한과 하한을 산술평균한 금액 이하\n- (자동차) 4,200만원에 전년도 운송장비 소비자물가지수를 곱하여 산정한 금액 이하※ 해당 연도별 적용 금액은 입주자모집공고문을 참고\n(특별공급) 신혼부부, 생애최초, 노부모부양, 다자녀가구 특별공급에 아래 자산기준을 적용\n- 자산(토지 및 건축물) : 국민건강보험 보험료 산정방법에서 정한 재산등급 25등급에 해당하는 재산금액의 상한과 하한을 산술평균한 금액 이하\n- 자동차 : 4,200만원에 전년도 운송장비 소비자물가지수를 곱하여 산정한 금액 이하※ 해당 연도별 적용 금액은 입주자모집공고문을 참고\n(그 외 공급유형) 자산기준 없음",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000057&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "(공공분양) 국토교통부 장관이 정한 소득 및 자산기준을 만족하는 무주택세대구성원에게 1세대 1주택 기준으로 “공공분양주택” 공급\n(분양전환공공임대(5년,10년)) 국토교통부 장관이 정한 소득 및 자산기준을 만족하는 무주택세대구성원에게 1세대 1주택 기준으로 “임대의무기간(5년, 10년) 임대 후 분양전환되는 공공임대주택” 공급",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000057&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 ‘서비스 신청’\n담당 시/군/구청 또는 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 조사 및 심사\n담당 시/군/구청 또는 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 보장 결정\n담당 시/군/구청 또는 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 한국토지주택공사, 지방공사(SH공사, 경기도시공사 등)에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000057&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "국토교통부 주택공급정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000057&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

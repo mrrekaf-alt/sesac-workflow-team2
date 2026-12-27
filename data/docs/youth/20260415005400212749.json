@@ -1,0 +1,51 @@
+{
+  "id": "youth_policy:20260415005400212749",
+  "source_api": "youth_policy",
+  "source_id": "20260415005400212749",
+  "duplicate_group_id": null,
+  "title": "중랑청년청 동네친구 커뮤니티(중랑구)",
+  "provider_name": "서울특별시 중랑구",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11260",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "중랑구 거주 또는 활동 청년(19~39세)",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "중랑구 거주 및 활동 청년 소모임 운영을 통한 청년 취미 활동 및 교류 활성화",
+  "support_content": "중랑청년청 동네친구 커뮤니티 모집\nㅇ 모임내용 : 탁구, 플로깅, 페이퍼크레프트, 영화감상 (모임일정 인스타 모집글 참조)\nㅇ 모집시기 : 상시\nㅇ 모집인원 : 미정\nㅇ 신청방법 : '중랑청년청' 인스타그램 게시글 QR스캔 접속하여 신청 폼작성\nㅇ 문의 : 0507-1410-1939(중랑청년청)\n\n",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212749",
+  "last_updated": "2026-04-15 15:31:56",
+  "collected_at": "2026-12-24T10:38:04.571348+09:00",
+  "raw_payload": "{\"plcyNo\": \"20260415005400212749\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"005\", \"bscPlanFcsAsmtNo\": \"017\", \"bscPlanAsmtNo\": \"062\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042013\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"중랑청년청 동네친구 커뮤니티(중랑구)\", \"plcyKywdNm\": \"장기미취업청년\", \"plcyExplnCn\": \"중랑구 거주 및 활동 청년 소모임 운영을 통한 청년 취미 활동 및 교류 활성화\", \"lclsfNm\": \"참여･기반\", \"mclsfNm\": \"청년참여\", \"plcySprtCn\": \"중랑청년청 동네친구 커뮤니티 모집\\nㅇ 모임내용 : 탁구, 플로깅, 페이퍼크레프트, 영화감상 (모임일정 인스타 모집글 참조)\\nㅇ 모집시기 : 상시\\nㅇ 모집인원 : 미정\\nㅇ 신청방법 : '중랑청년청' 인스타그램 게시글 QR스캔 접속하여 신청 폼작성\\nㅇ 문의 : 0507-1410-1939(중랑청년청)\\n\\n\", \"sprvsnInstCd\": \"3060000\", \"sprvsnInstCdNm\": \"서울특별시 중랑구\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057002\", \"bizPrdSeCd\": \"0056002\", \"bizPrdBgngYmd\": \"        \", \"bizPrdEndYmd\": \"        \", \"bizPrdEtcCn\": \"상시 모집\", \"plcyAplyMthdCn\": \"\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://www.instagram.com/p/DXEOOvzkwyH/?img_index=1\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"중랑구 거주 또는 활동 청년(19~39세)\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"550\", \"rgtrInstCd\": \"3060000\", \"rgtrInstCdNm\": \"서울특별시 중랑구\", \"rgtrUpInstCd\": \"6110000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11260\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2026-04-15 13:40:01\", \"lastMdfcnDt\": \"2026-04-15 15:31:56\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "중랑구 거주 및 활동 청년 소모임 운영을 통한 청년 취미 활동 및 교류 활성화",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212749"
+    },
+    {
+      "section": "지원 내용",
+      "text": "중랑청년청 동네친구 커뮤니티 모집\nㅇ 모임내용 : 탁구, 플로깅, 페이퍼크레프트, 영화감상 (모임일정 인스타 모집글 참조)\nㅇ 모집시기 : 상시\nㅇ 모집인원 : 미정\nㅇ 신청방법 : '중랑청년청' 인스타그램 게시글 QR스캔 접속하여 신청 폼작성\nㅇ 문의 : 0507-1410-1939(중랑청년청)\n\n",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212749"
+    },
+    {
+      "section": "추가 자격",
+      "text": "중랑구 거주 또는 활동 청년(19~39세)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212749"
+    }
+  ],
+  "lookup": []
+}

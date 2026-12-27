@@ -1,0 +1,66 @@
+{
+  "id": "gov24_benefit:305000000147",
+  "source_api": "gov24_benefit",
+  "source_id": "305000000147",
+  "duplicate_group_id": null,
+  "title": "1인가구 안심장비 지원사업",
+  "provider_name": "서울특별시 동대문구",
+  "region": "서울특별시",
+  "district": "동대문구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": "◎ 필수조건 : 전·월세 보증금(전세환산가액) 2억 5천만원 이하\n※ 전세환산가액 계산법 : 보증금 +(월세×12/5.5%)",
+  "target_condition": "◎ 지원대상 : 동대문구에 거주하는 1인가구(1인단독 세대주)\n※ 청년·중장년 여성 1인가구, 범죄피해를 경험한 남성 1인가구(증빙자료 필수) 우선지원\n◎ 필수조건 : 전·월세 보증금(전세환산가액) 2억 5천만원 이하\n※ 아파트 거주자, 자가 소유자 제외\n※ 전세환산가액 계산법 : 보증금 +(월세×12/5.5%)",
+  "selection_criteria": null,
+  "condition_codes_json": null,
+  "description": "동대문구 거주 단독세대주 및 범죄피해자 안심홈4종세트 지원 사업",
+  "support_content": "◎ 신청기간 : 별도공지\n◎ 지원물품 : 현관문안전고리, 창문잠금장치, 스마트 초인종, 가정용CCTV 총 4종세트\n◎ 신청방법\n① QR코드로 신청서 제출 ② 전·월세계약서 이메일 제출\n※ 이메일주소 : ddmfc@daum.net\n◎ 지원대상 : 동대문구에 거주하는 1인가구(1인단독 세대주)\n※ 청년·중장년 여성 1인가구, 범죄피해를 경험한 남성 1인가구(증빙자료 필수) 우선지원\n◎ 필수조건 : 전·월세 보증금(전세환산가액) 1억 5천만원 이하\n※ 아파트 거주자, 자가 소유자 제외\n※ 전세환산가액 계산법 : 보증금 +(월세×12)\n◎ 진행절차\n① 서류제출 완료자 대상 선정심의회\n②선정결과 발표\n③임대인 및 건물주 설치동의서 제출\n④선정된 가구 대상 설치 지원\n◎ 문의전화 : 동대문구1인가구지원센터 ☎ 070-7459-3301~3",
+  "application_period_raw": "별도문의",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "◎ 신청방법\n① QR코드로 신청서 제출 또는 https://docs.google.com/forms/d/19orxfvtlP5vwhSjnGyUjN1K1ZKtCVSbl4I0mQVW6oqk/edit\n② 전·월세계약서 이메일 제출\n※ 이메일주소 : ddmfc@daum.net",
+  "required_documents": "◎ 신청방법\n① QR코드로 신청서 제출\n② 전·월세계약서 이메일 제출\n※ 이메일주소 : ddmfc@daum.net",
+  "application_url": null,
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809786&bnefType=all&svcId=305000000147",
+  "last_updated": "2026-11-12",
+  "collected_at": "2026-12-24T10:37:24.633261+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20220713134405\", \"부서명\": \"가족정책과\", \"사용자구분\": \"가구\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809786&bnefType=all&svcId=305000000147\", \"서비스ID\": \"305000000147\", \"서비스명\": \"1인가구 안심장비 지원사업\", \"서비스목적요약\": \"동대문구 거주 단독세대주 및 범죄피해자 안심홈4종세트 지원 사업\", \"서비스분야\": \"행정·안전\", \"선정기준\": null, \"소관기관명\": \"서울특별시 동대문구\", \"소관기관유형\": \"시군구\", \"소관기관코드\": \"3050000\", \"수정일시\": \"20261112111332\", \"신청기한\": \"별도문의\", \"신청기한유형\": null, \"신청방법\": \"정부24온라인신청||방문신청||직접입력\", \"전화문의\": \"보육여성과/02-2127-5080\", \"접수기관\": null, \"조회수\": 4030, \"지원내용\": \"◎ 신청기간 : 별도공지\\r\\n\\r\\n◎ 지원물품 : 현관문안전고리, 창문잠금장치, 스마트 초인종, 가정용CCTV 총 4종세트\\r\\n\\r\\n◎ 신청방법 \\r\\n ① QR코드로 신청서 제출  ② 전·월세계약서 이메일 제출 \\r\\n  ※ 이메일주소 : ddmfc@daum.net\\r\\n\\r\\n◎ 지원대상 : 동대문구에 거주하는 1인가구(1인단독 세대주)\\r\\n  ※ 청년·중장년 여성 1인가구, 범죄피해를 경험한 남성 1인가구(증빙자료 필수) 우선지원\\r\\n\\r\\n◎ 필수조건 : 전·월세 보증금(전세환산가액) 1억 5천만원 이하\\r\\n  ※ 아파트 거주자, 자가 소유자 제외\\r\\n  ※ 전세환산가액 계산법 : 보증금 +(월세×12)\\r\\n\\r\\n◎ 진행절차 \\r\\n  ① 서류제출 완료자 대상 선정심의회\\r\\n  ②선정결과 발표\\r\\n  ③임대인 및 건물주 설치동의서 제출\\r\\n  ④선정된 가구 대상 설치 지원\\r\\n\\r\\n ◎ 문의전화 : 동대문구1인가구지원센터 ☎ 070-7459-3301~3\", \"지원대상\": \"◎ 지원대상 : 동대문구에 거주하는 1인가구(1인단독 세대주)\\r\\n  ※ 청년·중장년 여성 1인가구, 범죄피해를 경험한 남성 1인가구(증빙자료 필수) 우선지원\\r\\n\\r\\n◎ 필수조건 : 전·월세 보증금(전세환산가액) 2억 5천만원 이하\\r\\n  ※ 아파트 거주자, 자가 소유자 제외\\r\\n  ※ 전세환산가액 계산법 : 보증금 +(월세×12/5.5%)\", \"지원유형\": \"현물\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"◎ 신청방법 \\r\\n ① QR코드로 신청서 제출\\r\\n ② 전·월세계약서 이메일 제출 \\r\\n  ※ 이메일주소 : ddmfc@daum.net\", \"문의처\": \"보육여성과/02-2127-5080\", \"법령\": \"성폭력방지 및 피해자보호 등에 관한 법률(제3조)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"305000000147\", \"서비스명\": \"1인가구 안심장비 지원사업\", \"서비스목적\": null, \"선정기준\": null, \"소관기관명\": \"서울특별시 동대문구\", \"수정일시\": \"2026-11-12\", \"신청기한\": \"별도문의\", \"신청기한유형\": null, \"신청방법\": \"◎ 신청방법 \\r\\n ① QR코드로 신청서 제출 또는 https://docs.google.com/forms/d/19orxfvtlP5vwhSjnGyUjN1K1ZKtCVSbl4I0mQVW6oqk/edit \\r\\n ② 전·월세계약서 이메일 제출 \\r\\n  ※ 이메일주소 : ddmfc@daum.net\", \"온라인신청사이트URL\": null, \"자치법규\": null, \"접수기관명\": null, \"지원내용\": \"◎ 신청기간 : 별도공지\\r\\n\\r\\n◎ 지원물품 : 현관문안전고리, 창문잠금장치, 스마트 초인종, 가정용CCTV 총 4종세트\\r\\n\\r\\n◎ 신청방법 \\r\\n ① QR코드로 신청서 제출  ② 전·월세계약서 이메일 제출 \\r\\n  ※ 이메일주소 : ddmfc@daum.net\\r\\n\\r\\n◎ 지원대상 : 동대문구에 거주하는 1인가구(1인단독 세대주)\\r\\n  ※ 청년·중장년 여성 1인가구, 범죄피해를 경험한 남성 1인가구(증빙자료 필수) 우선지원\\r\\n\\r\\n◎ 필수조건 : 전·월세 보증금(전세환산가액) 1억 5천만원 이하\\r\\n  ※ 아파트 거주자, 자가 소유자 제외\\r\\n  ※ 전세환산가액 계산법 : 보증금 +(월세×12)\\r\\n\\r\\n◎ 진행절차 \\r\\n  ① 서류제출 완료자 대상 선정심의회\\r\\n  ②선정결과 발표\\r\\n  ③임대인 및 건물주 설치동의서 제출\\r\\n  ④선정된 가구 대상 설치 지원\\r\\n\\r\\n ◎ 문의전화 : 동대문구1인가구지원센터 ☎ 070-7459-3301~3\", \"지원대상\": \"◎ 지원대상 : 동대문구에 거주하는 1인가구(1인단독 세대주)\\r\\n  ※ 청년·중장년 여성 1인가구, 범죄피해를 경험한 남성 1인가구(증빙자료 필수) 우선지원\\r\\n\\r\\n◎ 필수조건 : 전·월세 보증금(전세환산가액) 2억 5천만원 이하\\r\\n  ※ 아파트 거주자, 자가 소유자 제외\\r\\n  ※ 전세환산가액 계산법 : 보증금 +(월세×12/5.5%)\", \"지원유형\": \"현물\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "지원 대상",
+      "text": "◎ 지원대상 : 동대문구에 거주하는 1인가구(1인단독 세대주)\n※ 청년·중장년 여성 1인가구, 범죄피해를 경험한 남성 1인가구(증빙자료 필수) 우선지원\n◎ 필수조건 : 전·월세 보증금(전세환산가액) 2억 5천만원 이하\n※ 아파트 거주자, 자가 소유자 제외\n※ 전세환산가액 계산법 : 보증금 +(월세×12/5.5%)",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809786&bnefType=all&svcId=305000000147"
+    },
+    {
+      "section": "지원 내용",
+      "text": "◎ 신청기간 : 별도공지\n◎ 지원물품 : 현관문안전고리, 창문잠금장치, 스마트 초인종, 가정용CCTV 총 4종세트\n◎ 신청방법\n① QR코드로 신청서 제출 ② 전·월세계약서 이메일 제출\n※ 이메일주소 : ddmfc@daum.net\n◎ 지원대상 : 동대문구에 거주하는 1인가구(1인단독 세대주)\n※ 청년·중장년 여성 1인가구, 범죄피해를 경험한 남성 1인가구(증빙자료 필수) 우선지원\n◎ 필수조건 : 전·월세 보증금(전세환산가액) 1억 5천만원 이하\n※ 아파트 거주자, 자가 소유자 제외\n※ 전세환산가액 계산법 : 보증금 +(월세×12)\n◎ 진행절차\n① 서류제출 완료자 대상 선정심의회\n②선정결과 발표\n③임대인 및 건물주 설치동의서 제출\n④선정된 가구 대상 설치 지원\n◎ 문의전화 : 동대문구1인가구지원센터 ☎ 070-7459-3301~3",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809786&bnefType=all&svcId=305000000147"
+    },
+    {
+      "section": "신청 기간",
+      "text": "별도문의",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809786&bnefType=all&svcId=305000000147"
+    },
+    {
+      "section": "신청 방법",
+      "text": "◎ 신청방법\n① QR코드로 신청서 제출 또는 https://docs.google.com/forms/d/19orxfvtlP5vwhSjnGyUjN1K1ZKtCVSbl4I0mQVW6oqk/edit\n② 전·월세계약서 이메일 제출\n※ 이메일주소 : ddmfc@daum.net",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809786&bnefType=all&svcId=305000000147"
+    },
+    {
+      "section": "제출 서류",
+      "text": "◎ 신청방법\n① QR코드로 신청서 제출\n② 전·월세계약서 이메일 제출\n※ 이메일주소 : ddmfc@daum.net",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809786&bnefType=all&svcId=305000000147"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 동대문구",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809786&bnefType=all&svcId=305000000147"
+    }
+  ],
+  "lookup": []
+}

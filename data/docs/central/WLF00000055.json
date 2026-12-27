@@ -1,0 +1,66 @@
+{
+  "id": "bokji_central:WLF00000055",
+  "source_api": "bokji_central",
+  "source_id": "WLF00000055",
+  "duplicate_group_id": null,
+  "title": "통합문화이용권",
+  "provider_name": "문화체육관광부 문화정책과",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "- 차상위자활근로자",
+  "income_condition": "- 저소득한부모가족",
+  "housing_condition": null,
+  "target_condition": "6세 이상(2020.12.31. 이전 출생자)의 기초생활수급자 및 차상위계층을 지원합니다.\n기초생활수급자\n- 생계·의료·주거·교육급여 수급자\n- 조건부 수급자- 보장시설 수급자\n차상위계층\n- 차상위자활근로자\n- 장애수당 수급자\n- 장애아동수당 수급자\n- 장애인연금 부가급여 수급자(차상위초과자 제외)\n- 본인부담경감대상자\n- 저소득한부모가족\n- 차상위계층확인서발급자(구 우선돌봄차상위) - 교육급여 수급자(학생) 외 나머지 가구원",
+  "selection_criteria": "지원대상의 내용을 참고해 주시기 바랍니다.",
+  "condition_codes_json": "{\"lifeArray\": \"아동, 청소년, 청년, 중장년, 노년\", \"trgterIndvdlArray\": \"장애인, 저소득, 한부모·조손\", \"intrsThemaArray\": \"문화·여가\"}",
+  "description": "기초생활수급자 및 차상위계층 대상 문화예술·국내 여행·체육 활동 지원을 통해 문화 향유 기회 확대로 문화격차 완화 및 소외계층의 삶의 질 향상을 도모합니다.",
+  "support_content": "문화·예술 향휴, 국내 여행, 체육 활동 시 사용할 수 있는 통합문화이용권(문화누리카드)을 발급하여 개인당 문화누리카드 1매 발급(연 15만원 지원, 청소년기/준고령기 1만 원 추가 지원)합니다.\n※ 청소년기 : 2008년생 ~ 2013년생(13세~18세), 준고령기: 1962년생 ~ 1966년생(60세~64세) ※ 단, 추가 지원금은 해당 연령에 해당되더라도 지역별 예산이 소진되는 경우 지원 불가할 수 있음",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "거주지 읍/면/동 주민센터, 문화누리카드 누리집(mnuri.kr) 및 모바일 앱(본인 인증 후 신청)에서 ‘서비스 신청’\n거주지 읍/면/동 주민센터, 행정복지센터 방문에서 ‘서비스 신청’\n담당 시/군/구청 또는 지방자치단체, 한국문화예술위원회에서 조사 및 심사\n담당 시/군/구청 또는 지방자치단체, 한국문화예술위원회에서 보장 결정\n담당 시/군/구청 또는 지방자치단체, 한국문화예술위원회에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 지방자치단체(행정복지센터, 방문), 한국문화예술위원회(누리집, 온라인)에서 서비스 제공 이후 대상자의 상황 관리",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000055&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:37:20.711242+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><servId>WLF00000055</servId><servNm>통합문화이용권</servNm><jurMnofNm>문화체육관광부 문화정책과</jurMnofNm><tgtrDtlCn>6세 이상(2020.12.31. 이전 출생자)의 기초생활수급자 및 차상위계층을 지원합니다. &#13;기초생활수급자&#13;- 생계·의료·주거·교육급여 수급자&#13; - 조건부 수급자- 보장시설 수급자&#13;차상위계층&#13;- 차상위자활근로자&#13;- 장애수당 수급자&#13;- 장애아동수당 수급자&#13;- 장애인연금 부가급여 수급자(차상위초과자 제외)&#13;- 본인부담경감대상자&#13;- 저소득한부모가족&#13;- 차상위계층확인서발급자(구 우선돌봄차상위) - 교육급여 수급자(학생) 외 나머지 가구원&#13;</tgtrDtlCn><slctCritCn>지원대상의 내용을 참고해 주시기 바랍니다.&#13;</slctCritCn><alwServCn>문화·예술 향휴, 국내 여행, 체육 활동 시 사용할 수 있는 통합문화이용권(문화누리카드)을 발급하여 개인당 문화누리카드 1매 발급(연 15만원 지원, 청소년기/준고령기 1만 원 추가 지원)합니다. &#13; ※ 청소년기 : 2008년생 ~ 2013년생(13세~18세), 준고령기: 1962년생 ~ 1966년생(60세~64세) ※ 단, 추가 지원금은 해당 연령에 해당되더라도 지역별 예산이 소진되는 경우 지원 불가할 수 있음&#13;</alwServCn><crtrYr>2026</crtrYr><rprsCtadr>1544-3412</rprsCtadr><wlfareInfoOutlCn>기초생활수급자 및 차상위계층 대상 문화예술·국내 여행·체육 활동 지원을 통해 문화 향유 기회 확대로 문화격차 완화 및 소외계층의 삶의 질 향상을 도모합니다.</wlfareInfoOutlCn><sprtCycNm>년</sprtCycNm><srvPvsnNm>전자바우처(바우처)</srvPvsnNm><lifeArray>아동, 청소년, 청년, 중장년, 노년</lifeArray><trgterIndvdlArray>장애인, 저소득, 한부모·조손</trgterIndvdlArray><intrsThemaArray>문화·여가</intrsThemaArray><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 문화누리카드 누리집(mnuri.kr) 및 모바일 앱(본인 인증 후 신청)에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>거주지 읍/면/동 주민센터, 행정복지센터 방문에서 ‘서비스 신청’</servSeDetailLink><servSeDetailNm>신청기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 지방자치단체, 한국문화예술위원회에서 조사 및 심사</servSeDetailLink><servSeDetailNm>조사기관연락처목록</servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 지방자치단체, 한국문화예술위원회에서 보장 결정</servSeDetailLink><servSeDetailNm>결정기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 지방자치단체, 한국문화예술위원회에서 대상자에게 서비스 제공</servSeDetailLink><servSeDetailNm>지급기관연락처목록 </servSeDetailNm></applmetList><applmetList><servSeCode>070</servSeCode><servSeDetailLink>담당 시/군/구청 또는 지방자치단체(행정복지센터, 방문), 한국문화예술위원회(누리집, 온라인)에서 서비스 제공 이후 대상자의 상황 관리</servSeDetailLink><servSeDetailNm>사후관리기관목록</servSeDetailNm></applmetList><inqplCtadrList><servSeCode>010</servSeCode><servSeDetailLink>1544-3412</servSeDetailLink><servSeDetailNm>문화누리카드</servSeDetailNm></inqplCtadrList><inqplHmpgReldList><servSeCode>020</servSeCode><servSeDetailLink>www.mnuri.kr</servSeDetailLink><servSeDetailNm>문화누리카드</servSeDetailNm></inqplHmpgReldList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20250224UUWBM1527520125309517&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>2025년 통합문화이용권 사업지침(25.1월) (3).hwp</servSeDetailNm></basfrmList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260326UUWBM1435290182329699&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>[별지 제1호] 문화이용권(신규발급¸ 재발급¸ 재충전)신청서.pdf</servSeDetailNm></basfrmList><basfrmList><servSeCode>040</servSeCode><servSeDetailLink>https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260326UUWBM1434350182328471&amp;atcflSn=1</servSeDetailLink><servSeDetailNm>[별지 제2호] 문화이용권(신규발급¸ 재발급¸ 재충전)신청서 (사회복지시설의 대표자가 신청할 경우).pdf</servSeDetailNm></basfrmList><baslawList><servSeCode>030</servSeCode><servSeDetailNm>문화예술진흥법</servSeDetailNm></baslawList><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "기초생활수급자 및 차상위계층 대상 문화예술·국내 여행·체육 활동 지원을 통해 문화 향유 기회 확대로 문화격차 완화 및 소외계층의 삶의 질 향상을 도모합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000055&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 대상",
+      "text": "6세 이상(2020.12.31. 이전 출생자)의 기초생활수급자 및 차상위계층을 지원합니다.\n기초생활수급자\n- 생계·의료·주거·교육급여 수급자\n- 조건부 수급자- 보장시설 수급자\n차상위계층\n- 차상위자활근로자\n- 장애수당 수급자\n- 장애아동수당 수급자\n- 장애인연금 부가급여 수급자(차상위초과자 제외)\n- 본인부담경감대상자\n- 저소득한부모가족\n- 차상위계층확인서발급자(구 우선돌봄차상위) - 교육급여 수급자(학생) 외 나머지 가구원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000055&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "선정 기준",
+      "text": "지원대상의 내용을 참고해 주시기 바랍니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000055&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "지원 내용",
+      "text": "문화·예술 향휴, 국내 여행, 체육 활동 시 사용할 수 있는 통합문화이용권(문화누리카드)을 발급하여 개인당 문화누리카드 1매 발급(연 15만원 지원, 청소년기/준고령기 1만 원 추가 지원)합니다.\n※ 청소년기 : 2008년생 ~ 2013년생(13세~18세), 준고령기: 1962년생 ~ 1966년생(60세~64세) ※ 단, 추가 지원금은 해당 연령에 해당되더라도 지역별 예산이 소진되는 경우 지원 불가할 수 있음",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000055&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "신청 방법",
+      "text": "거주지 읍/면/동 주민센터, 문화누리카드 누리집(mnuri.kr) 및 모바일 앱(본인 인증 후 신청)에서 ‘서비스 신청’\n거주지 읍/면/동 주민센터, 행정복지센터 방문에서 ‘서비스 신청’\n담당 시/군/구청 또는 지방자치단체, 한국문화예술위원회에서 조사 및 심사\n담당 시/군/구청 또는 지방자치단체, 한국문화예술위원회에서 보장 결정\n담당 시/군/구청 또는 지방자치단체, 한국문화예술위원회에서 대상자에게 서비스 제공\n담당 시/군/구청 또는 지방자치단체(행정복지센터, 방문), 한국문화예술위원회(누리집, 온라인)에서 서비스 제공 이후 대상자의 상황 관리",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000055&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "문화체육관광부 문화정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000055&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": []
+}

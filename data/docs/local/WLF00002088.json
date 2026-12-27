@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00002088",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002088",
+  "duplicate_group_id": null,
+  "title": "보훈예우수당",
+  "provider_name": "서울특별시 은평구 주민복지국 복지정책과",
+  "region": "서울특별시",
+  "district": "은평구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "은평구에 1개월 이상 계속하여 주민등록을 둔 국가보훈대상자※ 타 조례에 따른 보훈 관련 수당 지급 대상자 제외(서울시 보훈수당 지급 대상자)",
+  "selection_criteria": "은평구 1개월 이상 거주한 국가보훈대상자",
+  "condition_codes_json": null,
+  "description": "국가보훈대상자에 대한 예우 및 지원",
+  "support_content": "1인 월 70,000원 수당지급(연12회)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "1) 신청대상 : 보훈처 등록 국가보훈대상자로 은평구 1개월 이상 계속 거주자2) 신청서류 - 보훈예우수당 신청서 1부. - 국가보훈대상자증 또는 확인서 1부. - 통장사본 1부.3)접 수 처 : 주민등록상 관할 주소지 동 주민센터",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002088&wlfareInfoReldBztpCd=02",
+  "last_updated": "20261223",
+  "collected_at": "2026-12-24T10:37:22.174615+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002088</servId><servNm>보훈예우수당</servNm><enfcBgngYmd>20190101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 은평구 주민복지국 복지정책과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>은평구</sggNm><servDgst>국가보훈대상자에 대한 예우 및 지원</servDgst><lifeNmArray>청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>보훈대상자</trgterIndvdlNmArray><intrsThemaNmArray>서민금융</intrsThemaNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>방문</aplyMtdNm><sprtTrgtCn>은평구에 1개월 이상 계속하여 주민등록을 둔 국가보훈대상자※ 타 조례에 따른 보훈 관련 수당 지급 대상자 제외(서울시 보훈수당 지급 대상자)</sprtTrgtCn><slctCritCn>은평구 1개월 이상 거주한 국가보훈대상자</slctCritCn><alwServCn>1인 월 70,000원 수당지급(연12회)</alwServCn><aplyMtdCn>1) 신청대상 : 보훈처 등록 국가보훈대상자로 은평구 1개월 이상 계속 거주자2) 신청서류  - 보훈예우수당 신청서 1부. - 국가보훈대상자증 또는 확인서 1부. - 통장사본 1부.3)접 수 처 : 주민등록상 관할 주소지 동 주민센터 </aplyMtdCn><inqNum>3490</inqNum><lastModYmd>20261223</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-351-7016</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 은평구청 주민복지국 복지정책과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 은평구 국가보훈대상자 예우 및 지원에 관한 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20261222UUWBM1356500221286933&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 은평구 국가보훈대상자 예우 및 지원에 관한 조례.hwpx</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "국가보훈대상자에 대한 예우 및 지원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002088&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "은평구에 1개월 이상 계속하여 주민등록을 둔 국가보훈대상자※ 타 조례에 따른 보훈 관련 수당 지급 대상자 제외(서울시 보훈수당 지급 대상자)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002088&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "은평구 1개월 이상 거주한 국가보훈대상자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002088&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "1인 월 70,000원 수당지급(연12회)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002088&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "1) 신청대상 : 보훈처 등록 국가보훈대상자로 은평구 1개월 이상 계속 거주자2) 신청서류 - 보훈예우수당 신청서 1부. - 국가보훈대상자증 또는 확인서 1부. - 통장사본 1부.3)접 수 처 : 주민등록상 관할 주소지 동 주민센터",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002088&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 은평구 주민복지국 복지정책과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002088&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002088&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

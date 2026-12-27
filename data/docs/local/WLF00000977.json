@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00000977",
+  "source_api": "bokji_local",
+  "source_id": "WLF00000977",
+  "duplicate_group_id": null,
+  "title": "장애인 휠체어 수리 지원",
+  "provider_name": "서울특별시 중구 복지환경국 어르신장애인복지과",
+  "region": "서울특별시",
+  "district": "중구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "1) 지원대상\n- 중구에 주민등록을 두고 실제 거주하는 등록장애인\n2) 선정기준\n예산의 한도내에서 일반,전동 휠체어 및 스쿠터 수리비 차등 지원\n- 중구 거주 등록장애인 전 계층 : 수리비 전액(최대 300,000원)",
+  "selection_criteria": "중구 거주 등록장애인 전 계층 : 수리비 전액(최대 300,000원)",
+  "condition_codes_json": null,
+  "description": "장애인 이동권 보장",
+  "support_content": "1) 지급금액 - 국민기초생활보장법상 수급자 및 차상위 계층 : 수리비 전액(최대 200,00원) - 일반 : 수리비의 50%(최대 100,000원) * 수리비가 지원범위 초과시 초과분은 본인 직접 부담",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "1) 신청방법\n- 동주민센터에서 수시접수(수리를 원하는 장애인이 휠체어 수리지정 업체 사전확인후 동주민센터 방문 신청서 작성)\n2) 지급시기 및 지급방법\n- 지급개시일 : 연중 수시\n- 지급방법 : 휠체어 수리후 수리업체에서 수리비 청구",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000977&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260820",
+  "collected_at": "2026-12-24T10:37:21.795028+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00000977</servId><servNm>장애인 휠체어 수리 지원</servNm><enfcBgngYmd>20130101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 중구 복지환경국 어르신장애인복지과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>중구</sggNm><servDgst>장애인 이동권 보장</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년, 노년</lifeNmArray><trgterIndvdlNmArray>장애인</trgterIndvdlNmArray><sprtCycNm>년</sprtCycNm><srvPvsnNm>기타</srvPvsnNm><aplyMtdNm>방문</aplyMtdNm><sprtTrgtCn>1) 지원대상&#13;  - 중구에 주민등록을 두고 실제 거주하는 등록장애인&#13;  &#13;2) 선정기준&#13;   예산의 한도내에서 일반,전동 휠체어 및 스쿠터 수리비 차등 지원&#13;  - 중구 거주 등록장애인 전 계층 : 수리비 전액(최대 300,000원)&#13;</sprtTrgtCn><slctCritCn>중구 거주 등록장애인 전 계층 : 수리비 전액(최대 300,000원)&#13;</slctCritCn><alwServCn>1) 지급금액  - 국민기초생활보장법상 수급자 및 차상위 계층 : 수리비 전액(최대 200,00원)  - 일반 : 수리비의 50%(최대 100,000원)   * 수리비가 지원범위 초과시 초과분은 본인 직접 부담</alwServCn><aplyMtdCn>1) 신청방법 &#13;   - 동주민센터에서 수시접수(수리를 원하는 장애인이 휠체어 수리지정 업체 사전확인후 동주민센터 방문 신청서 작성)&#13;2) 지급시기 및 지급방법&#13;  - 지급개시일 : 연중 수시&#13;  - 지급방법 : 휠체어 수리후 수리업체에서 수리비 청구&#13;  </aplyMtdCn><inqNum>2568</inqNum><lastModYmd>20260820</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-3396-5373</wlfareInfoReldCn><wlfareInfoReldNm>중구 어르신장애인복지과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>장애인복지법</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=5757GOWF16GOWF165757&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>서울특별시 중구 장애인휠체어 등 수리 지원에 관한 조례(서울특별시 중구조례)(제1479호)(20191108) (1).pdf</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "장애인 이동권 보장",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000977&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "1) 지원대상\n- 중구에 주민등록을 두고 실제 거주하는 등록장애인\n2) 선정기준\n예산의 한도내에서 일반,전동 휠체어 및 스쿠터 수리비 차등 지원\n- 중구 거주 등록장애인 전 계층 : 수리비 전액(최대 300,000원)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000977&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "중구 거주 등록장애인 전 계층 : 수리비 전액(최대 300,000원)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000977&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "1) 지급금액 - 국민기초생활보장법상 수급자 및 차상위 계층 : 수리비 전액(최대 200,00원) - 일반 : 수리비의 50%(최대 100,000원) * 수리비가 지원범위 초과시 초과분은 본인 직접 부담",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000977&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "1) 신청방법\n- 동주민센터에서 수시접수(수리를 원하는 장애인이 휠체어 수리지정 업체 사전확인후 동주민센터 방문 신청서 작성)\n2) 지급시기 및 지급방법\n- 지급개시일 : 연중 수시\n- 지급방법 : 휠체어 수리후 수리업체에서 수리비 청구",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000977&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 중구 복지환경국 어르신장애인복지과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000977&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000977&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

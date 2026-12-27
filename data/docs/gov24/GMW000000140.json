@@ -1,0 +1,76 @@
+{
+  "id": "gov24_benefit:GMW000000140",
+  "source_api": "gov24_benefit",
+  "source_id": "GMW000000140",
+  "duplicate_group_id": null,
+  "title": "정신건강복지센터 운영 지원",
+  "provider_name": "보건복지부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "○ 광역 정신건강복지센터 : 2024년 전국 시도 단위에 17개소 운영\n○ 기초 정신건강복지센터 : 2024년 전국 시군구 단위에 246개소 운영\n○ 정신건강복지센터 이용대상 : 중증 정신질환자를 포함한 해당 지역 주민\n○ 센터 수행사업\n- 중증정신질환자 상담·사례관리\n- 아동·청소년, 청년 등 정신건강증진사업\n- 정신건강 위기대응 등",
+  "selection_criteria": "○ 지역사회 주민이면 누구나 이용 가능",
+  "condition_codes_json": null,
+  "description": "정신질환의 예방, 정신질환자의 조기 발견, 상담, 재활 및 사회복귀 도모 아동 청소년기 정신건강 문제의 예방, 조기 발견 및 상담, 치료를 통하여 건강한 사회 구성원으로의 성장 발달 지원",
+  "support_content": "○ 정신과적 상담, 정신질환자 사례관리, 재활 및 치료지원 등 정신건강 서비스",
+  "application_period_raw": "접수기관 별 상이",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "해당 지역 보건소, 정신건강복지센터에 전화 또는 방문",
+  "required_documents": "해당없음",
+  "application_url": null,
+  "source_url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=69947&bnefType=all&svcId=GMW000000140",
+  "last_updated": "2025-11-28",
+  "collected_at": "2026-12-24T10:37:30.062205+09:00",
+  "raw_payload": "{\"list\": {\"등록일시\": \"20201217142613\", \"부서명\": \"정신건강관리과\", \"사용자구분\": \"개인\", \"상세조회URL\": \"https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=69947&bnefType=all&svcId=GMW000000140\", \"서비스ID\": \"GMW000000140\", \"서비스명\": \"정신건강복지센터 운영 지원\", \"서비스목적요약\": \"정신질환자들을 위한 상담, 사례관리 등의 정신건강 서비스 제공\", \"서비스분야\": \"보건·의료\", \"선정기준\": \"○ 지역사회 주민이면 누구나 이용 가능\", \"소관기관명\": \"보건복지부\", \"소관기관유형\": \"중앙행정기관\", \"소관기관코드\": \"1352000\", \"수정일시\": \"20251128163956\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"방문신청\", \"전화문의\": \"정신건강복지센터/1577-0199\", \"접수기관\": \"정신건강복지센터\", \"조회수\": 5299, \"지원내용\": \"○ 정신과적 상담, 정신질환자 사례관리, 재활 및 치료지원 등 정신건강 서비스\", \"지원대상\": \"○ 광역 정신건강복지센터 : 2024년 전국 시도 단위에 17개소 운영\\r\\n\\r\\n○ 기초 정신건강복지센터 :  2024년 전국 시군구 단위에 246개소 운영\\r\\n\\r\\n○ 정신건강복지센터 이용대상 : 중증 정신질환자를 포함한 해당 지역 주민\\r\\n\\r\\n○ 센터 수행사업\\r\\n  - 중증정신질환자 상담·사례관리\\r\\n  - 아동·청소년, 청년 등 정신건강증진사업\\r\\n  - 정신건강 위기대응 등\", \"지원유형\": \"기타(상담)||상담/법률지원||의료지원\"}, \"detail\": {\"공무원확인구비서류\": \"해당없음\", \"구비서류\": \"해당없음\", \"문의처\": \"정신건강복지센터/1577-0199\", \"법령\": \"정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률(제15조의0, 제0항)||정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 시행규칙(제9조의0, 제0항)\", \"본인확인필요구비서류\": \"해당없음\", \"서비스ID\": \"GMW000000140\", \"서비스명\": \"정신건강복지센터 운영 지원\", \"서비스목적\": \"정신질환의 예방, 정신질환자의 조기 발견, 상담, 재활 및 사회복귀 도모 아동 청소년기 정신건강 문제의 예방, 조기 발견 및 상담, 치료를 통하여 건강한 사회 구성원으로의 성장 발달 지원\", \"선정기준\": \"○ 지역사회 주민이면 누구나 이용 가능\", \"소관기관명\": \"보건복지부\", \"수정일시\": \"2025-11-28\", \"신청기한\": \"접수기관 별 상이\", \"신청기한유형\": null, \"신청방법\": \"해당 지역 보건소, 정신건강복지센터에 전화 또는 방문\", \"온라인신청사이트URL\": null, \"자치법규\": null, \"접수기관명\": \"정신건강복지센터\", \"지원내용\": \"○ 정신과적 상담, 정신질환자 사례관리, 재활 및 치료지원 등 정신건강 서비스\", \"지원대상\": \"○ 광역 정신건강복지센터 : 2024년 전국 시도 단위에 17개소 운영\\r\\n\\r\\n○ 기초 정신건강복지센터 :  2024년 전국 시군구 단위에 246개소 운영\\r\\n\\r\\n○ 정신건강복지센터 이용대상 : 중증 정신질환자를 포함한 해당 지역 주민\\r\\n\\r\\n○ 센터 수행사업\\r\\n  - 중증정신질환자 상담·사례관리\\r\\n  - 아동·청소년, 청년 등 정신건강증진사업\\r\\n  - 정신건강 위기대응 등\", \"지원유형\": \"기타(상담)\", \"행정규칙\": null}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "정신질환의 예방, 정신질환자의 조기 발견, 상담, 재활 및 사회복귀 도모 아동 청소년기 정신건강 문제의 예방, 조기 발견 및 상담, 치료를 통하여 건강한 사회 구성원으로의 성장 발달 지원",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=69947&bnefType=all&svcId=GMW000000140"
+    },
+    {
+      "section": "지원 대상",
+      "text": "○ 광역 정신건강복지센터 : 2024년 전국 시도 단위에 17개소 운영\n○ 기초 정신건강복지센터 : 2024년 전국 시군구 단위에 246개소 운영\n○ 정신건강복지센터 이용대상 : 중증 정신질환자를 포함한 해당 지역 주민\n○ 센터 수행사업\n- 중증정신질환자 상담·사례관리\n- 아동·청소년, 청년 등 정신건강증진사업\n- 정신건강 위기대응 등",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=69947&bnefType=all&svcId=GMW000000140"
+    },
+    {
+      "section": "선정 기준",
+      "text": "○ 지역사회 주민이면 누구나 이용 가능",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=69947&bnefType=all&svcId=GMW000000140"
+    },
+    {
+      "section": "지원 내용",
+      "text": "○ 정신과적 상담, 정신질환자 사례관리, 재활 및 치료지원 등 정신건강 서비스",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=69947&bnefType=all&svcId=GMW000000140"
+    },
+    {
+      "section": "신청 기간",
+      "text": "접수기관 별 상이",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=69947&bnefType=all&svcId=GMW000000140"
+    },
+    {
+      "section": "신청 방법",
+      "text": "해당 지역 보건소, 정신건강복지센터에 전화 또는 방문",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=69947&bnefType=all&svcId=GMW000000140"
+    },
+    {
+      "section": "제출 서류",
+      "text": "해당없음",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=69947&bnefType=all&svcId=GMW000000140"
+    },
+    {
+      "section": "담당 기관",
+      "text": "보건복지부",
+      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=69947&bnefType=all&svcId=GMW000000140"
+    }
+  ],
+  "lookup": []
+}

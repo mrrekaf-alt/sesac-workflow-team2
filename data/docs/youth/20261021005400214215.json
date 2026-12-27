@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20261021005400214215",
+  "source_api": "youth_policy",
+  "source_id": "20261021005400214215",
+  "duplicate_group_id": null,
+  "title": "2026 서울인재직업전문학교장학금",
+  "provider_name": "서울특별시 평생교육국 교육지원정책과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "기초생활수급자 및 차상위계층",
+  "housing_condition": null,
+  "target_condition": "서울 소재 직업전문학교 재학(학점은행제)",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013009\", \"schoolCd\": \"0049009\", \"earnCndSeCd\": \"0043003\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011008\", \"sbizCd\": \"0014003,0014009\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "저소득 가정의 직업전문학교 학생 장학금 지원(등록금)",
+  "support_content": "경제적 어려움으로 학업에 어려움을 겪지 않도록 저소득 가정 직업전문학교생의 등록금 부담을 완화하는 것을 목표로 장학금 지원",
+  "application_period_raw": "20260901 ~ 20260930",
+  "application_start": "2026-09-01",
+  "application_end": "2026-09-30",
+  "application_method": "장학금 신청→선발심사→장학생 선발 및 관리",
+  "required_documents": null,
+  "application_url": "https://www.seoulfuture.or.kr/home/kor/M025378985/board.do?idx=cb00d1a0008a85e71a41b8741facbffe98cfd2820fe4297e6c14574501bc7dda&act=detail",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214215",
+  "last_updated": "2026-10-22 10:43:54",
+  "collected_at": "2026-12-24T10:37:31.318658+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261021005400214215\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"002\", \"bscPlanFcsAsmtNo\": \"005\", \"bscPlanAsmtNo\": \"017\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 서울인재직업전문학교장학금\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"저소득 가정의 직업전문학교 학생 장학금 지원(등록금)\", \"lclsfNm\": \"교육･직업훈련\", \"mclsfNm\": \"미래역량강화\", \"plcySprtCn\": \"경제적 어려움으로 학업에 어려움을 겪지 않도록 저소득 가정 직업전문학교생의 등록금 부담을 완화하는 것을 목표로 장학금 지원\", \"sprvsnInstCd\": \"6114213\", \"sprvsnInstCdNm\": \"서울특별시 평생교육국 교육지원정책과\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"\", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"장학금 신청→선발심사→장학생 선발 및 관리\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://www.seoulfuture.or.kr/home/kor/M025378985/board.do?idx=cb00d1a0008a85e71a41b8741facbffe98cfd2820fe4297e6c14574501bc7dda&act=detail\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"https://www.seoulfuture.or.kr\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"0\", \"sprtTrgtMaxAge\": \"0\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043003\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"기초생활수급자 및 차상위계층\", \"addAplyQlfcCndCn\": \"서울 소재 직업전문학교 재학(학점은행제)\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"25\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011008\", \"jobCd\": \"0013009\", \"schoolCd\": \"0049009\", \"aplyYmd\": \"20260901 ~ 20260930\", \"frstRegDt\": \"2026-10-21 15:20:44\", \"lastMdfcnDt\": \"2026-10-22 10:43:54\", \"sbizCd\": \"0014003,0014009\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "저소득 가정의 직업전문학교 학생 장학금 지원(등록금)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214215"
+    },
+    {
+      "section": "지원 내용",
+      "text": "경제적 어려움으로 학업에 어려움을 겪지 않도록 저소득 가정 직업전문학교생의 등록금 부담을 완화하는 것을 목표로 장학금 지원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214215"
+    },
+    {
+      "section": "추가 자격",
+      "text": "서울 소재 직업전문학교 재학(학점은행제)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214215"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260901 ~ 20260930",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214215"
+    },
+    {
+      "section": "신청 방법",
+      "text": "장학금 신청→선발심사→장학생 선발 및 관리",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261021005400214215"
+    }
+  ],
+  "lookup": []
+}

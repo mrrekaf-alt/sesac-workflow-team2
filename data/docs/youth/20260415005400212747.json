@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20260415005400212747",
+  "source_api": "youth_policy",
+  "source_id": "20260415005400212747",
+  "duplicate_group_id": null,
+  "title": "2026년 중랑구 청년 재테크 교육",
+  "provider_name": "서울특별시 중랑구 기획경제국",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11260",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "중랑구 거주 또는 활동하는 19~39세 청년(중랑구 거주자 우선선발)",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "사회초년생을 위한 재테크 교육을 통해 청년들의 자산 형성 및 투자  등 재무 관리 역량을 강화하고자 함",
+  "support_content": "  □ 사업기간 : 2026. 7.16. ~ 8.20.(목)  19시    * 신청기간 : 26. 6~7월 모집(선착순 마감)\n  □ 대    상 : 중랑구 거주 또는 활동하는 19~39세 청년 240명(회당 40명) \n  □ 장    소 : 중랑청년청 지하프로그램실(중랑구 중랑역로 159)\n  □ 주요내용 : 재무상태 진단·저축 및 투자 전략 수립 등 자산 관리 교육 운영(회차별 참여자 모집)",
+  "application_period_raw": "",
+  "application_start": null,
+  "application_end": null,
+  "application_method": "중랑청년청 인스타그램 모집홍보글 등 참조",
+  "required_documents": null,
+  "application_url": "https://tally.so/r/ODV1AA",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212747",
+  "last_updated": "2026-10-21 09:03:58",
+  "collected_at": "2026-12-24T10:38:04.579347+09:00",
+  "raw_payload": "{\"plcyNo\": \"20260415005400212747\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"011\", \"bscPlanAsmtNo\": \"041\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042002\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026년 중랑구 청년 재테크 교육\", \"plcyKywdNm\": \"맞춤형상담서비스\", \"plcyExplnCn\": \"사회초년생을 위한 재테크 교육을 통해 청년들의 자산 형성 및 투자  등 재무 관리 역량을 강화하고자 함\", \"lclsfNm\": \"금융･복지･문화\", \"mclsfNm\": \"취약계층 및 금융지원\", \"plcySprtCn\": \"  □ 사업기간 : 2026. 7.16. ~ 8.20.(목)  19시    * 신청기간 : 26. 6~7월 모집(선착순 마감)\\n  □ 대    상 : 중랑구 거주 또는 활동하는 19~39세 청년 240명(회당 40명) \\n  □ 장    소 : 중랑청년청 지하프로그램실(중랑구 중랑역로 159)\\n  □ 주요내용 : 재무상태 진단·저축 및 투자 전략 수립 등 자산 관리 교육 운영(회차별 참여자 모집)\", \"sprvsnInstCd\": \"3060210\", \"sprvsnInstCdNm\": \"서울특별시 중랑구 기획경제국\", \"sprvsnInstPicNm\": \"한찬송\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"이지완\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057003\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260716\", \"bizPrdEndYmd\": \"20260820\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"중랑청년청 인스타그램 모집홍보글 등 참조\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://tally.so/r/ODV1AA\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://www.instagram.com/jn_youth_/\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"240\", \"sprtArvlSeqYn\": \"Y\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"중랑구 거주 또는 활동하는 19~39세 청년(중랑구 거주자 우선선발)\", \"ptcpPrpTrgtCn\": \"당일 불참자 등\", \"inqCnt\": \"417\", \"rgtrInstCd\": \"3060000\", \"rgtrInstCdNm\": \"서울특별시 중랑구\", \"rgtrUpInstCd\": \"6110000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11260\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"\", \"frstRegDt\": \"2026-04-15 11:18:06\", \"lastMdfcnDt\": \"2026-10-21 09:03:58\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "사회초년생을 위한 재테크 교육을 통해 청년들의 자산 형성 및 투자  등 재무 관리 역량을 강화하고자 함",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212747"
+    },
+    {
+      "section": "지원 내용",
+      "text": "  □ 사업기간 : 2026. 7.16. ~ 8.20.(목)  19시    * 신청기간 : 26. 6~7월 모집(선착순 마감)\n  □ 대    상 : 중랑구 거주 또는 활동하는 19~39세 청년 240명(회당 40명) \n  □ 장    소 : 중랑청년청 지하프로그램실(중랑구 중랑역로 159)\n  □ 주요내용 : 재무상태 진단·저축 및 투자 전략 수립 등 자산 관리 교육 운영(회차별 참여자 모집)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212747"
+    },
+    {
+      "section": "추가 자격",
+      "text": "중랑구 거주 또는 활동하는 19~39세 청년(중랑구 거주자 우선선발)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212747"
+    },
+    {
+      "section": "참여 제한",
+      "text": "당일 불참자 등",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212747"
+    },
+    {
+      "section": "신청 방법",
+      "text": "중랑청년청 인스타그램 모집홍보글 등 참조",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260415005400212747"
+    }
+  ],
+  "lookup": []
+}

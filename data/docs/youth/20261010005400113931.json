@@ -1,0 +1,61 @@
+{
+  "id": "youth_policy:20261010005400113931",
+  "source_api": "youth_policy",
+  "source_id": "20261010005400113931",
+  "duplicate_group_id": null,
+  "title": "산업단지 일생활 균형 제도 확대(산단 행복일터 프로젝트)",
+  "provider_name": "고용노동부",
+  "region": null,
+  "district": null,
+  "region_code": "11530,11545,12300,12330,41171,41173,41271,41273,47190",
+  "target_age_min": 0,
+  "target_age_max": 0,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013001\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "모성보호, 유연근무 등 일생활 균형제도가 기업 현장에 안착될 수 있도록 산업단지 내 중소기업 대상 교육, 홍보, 상담 등 현장 밀착형 서비스 제공 ",
+  "support_content": "모성보호, 유연근무 등 일생활 균형제도가 기업 현장에 안착될 수 있도록 산업단지 내 중소기업 대상 교육, 홍보, 상담 등 현장 밀착형 서비스 제공\n",
+  "application_period_raw": "20260316 ~ 20261210",
+  "application_start": "2026-03-16",
+  "application_end": "2026-12-10",
+  "application_method": "사업 위탁업체인 (사)한국산업단지경영자연합회에 신청 \n * 서울(구로공단) 070-5176-6261, 경기 031-508-3500, 구미 070-8895-7749, 광주광역시 070-5176-6260",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261010005400113931",
+  "last_updated": "2026-10-14 15:25:01",
+  "collected_at": "2026-12-24T10:38:02.706440+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261010005400113931\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"001\", \"bscPlanFcsAsmtNo\": \"003\", \"bscPlanAsmtNo\": \"011\", \"pvsnInstGroupCd\": \"0054001\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"산업단지 일생활 균형 제도 확대(산단 행복일터 프로젝트)\", \"plcyKywdNm\": \"중소기업,맞춤형상담서비스\", \"plcyExplnCn\": \"모성보호, 유연근무 등 일생활 균형제도가 기업 현장에 안착될 수 있도록 산업단지 내 중소기업 대상 교육, 홍보, 상담 등 현장 밀착형 서비스 제공 \", \"lclsfNm\": \"일자리\", \"mclsfNm\": \"재직자\", \"plcySprtCn\": \"모성보호, 유연근무 등 일생활 균형제도가 기업 현장에 안착될 수 있도록 산업단지 내 중소기업 대상 교육, 홍보, 상담 등 현장 밀착형 서비스 제공\\n\", \"sprvsnInstCd\": \"1492000\", \"sprvsnInstCdNm\": \"고용노동부\", \"sprvsnInstPicNm\": \"오영배\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056002\", \"bizPrdBgngYmd\": \"        \", \"bizPrdEndYmd\": \"        \", \"bizPrdEtcCn\": \"26년도 사업은 26.3.16.~26.12.10.까지 진행하고 매년 진행 예정 \", \"plcyAplyMthdCn\": \"사업 위탁업체인 (사)한국산업단지경영자연합회에 신청 \\n * 서울(구로공단) 070-5176-6261, 경기 031-508-3500, 구미 070-8895-7749, 광주광역시 070-5176-6260\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"해당 사업은 기업에서 위탁기관으로 신청해야하며 기업별 현황을 파악하여 소속 노동자의 일생활 균형 등 제도 맞춤형 서비스 제공  \", \"refUrlAddr1\": \"https://www.worklife.kr\", \"refUrlAddr2\": \"https://www.worklife.kr/website_renew/index/employerSupport/industrial_complex_support.asp\", \"sprtSclCnt\": \"0\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"0\", \"sprtTrgtMaxAge\": \"0\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"174\", \"rgtrInstCd\": \"1492000\", \"rgtrInstCdNm\": \"고용노동부\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"고용노동부\", \"rgtrHghrkInstCd\": \"1492000\", \"rgtrHghrkInstCdNm\": \"고용노동부\", \"zipCd\": \"11530,11545,12300,12330,41171,41173,41271,41273,47190\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013001\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260316 ~ 20261210\", \"frstRegDt\": \"2026-10-10 11:14:21\", \"lastMdfcnDt\": \"2026-10-14 15:25:01\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "모성보호, 유연근무 등 일생활 균형제도가 기업 현장에 안착될 수 있도록 산업단지 내 중소기업 대상 교육, 홍보, 상담 등 현장 밀착형 서비스 제공 ",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261010005400113931"
+    },
+    {
+      "section": "지원 내용",
+      "text": "모성보호, 유연근무 등 일생활 균형제도가 기업 현장에 안착될 수 있도록 산업단지 내 중소기업 대상 교육, 홍보, 상담 등 현장 밀착형 서비스 제공\n",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261010005400113931"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260316 ~ 20261210",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261010005400113931"
+    },
+    {
+      "section": "신청 방법",
+      "text": "사업 위탁업체인 (사)한국산업단지경영자연합회에 신청 \n * 서울(구로공단) 070-5176-6261, 경기 031-508-3500, 구미 070-8895-7749, 광주광역시 070-5176-6260",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261010005400113931"
+    },
+    {
+      "section": "기타 안내",
+      "text": "해당 사업은 기업에서 위탁기관으로 신청해야하며 기업별 현황을 파악하여 소속 노동자의 일생활 균형 등 제도 맞춤형 서비스 제공  ",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261010005400113931"
+    }
+  ],
+  "lookup": []
+}

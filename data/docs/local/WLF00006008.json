@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00006008",
+  "source_api": "bokji_local",
+  "source_id": "WLF00006008",
+  "duplicate_group_id": null,
+  "title": "용산구 청년 국가자격증 및 어학시험 응시료 지원",
+  "provider_name": "서울특별시 용산구 기획조정실 일자리정책담당관",
+  "region": "서울특별시",
+  "district": "용산구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": "○대 상 : ①1개월 이상 용산구 거주 ②미취업 ③19~39세 청년 ※ 세부기준 하단 확인 ○지원내용 : 국가자격증·어학시험 등 응시료「당해연도 1인 최대 10만원 지원」○지원시험 : 당해연도 1월 응시시험부터 (예산범위 내)○지원시험 범위 (합격여부·신청횟수 제한없음) (국가자격증 : 국가기술자격 545종, 국가전문자격 247종, 국가공인민간자격 99종) (어학시험 7개 외국어 18종, 한국사능력검정시험 ※ 경찰청 주관 운전면허시험 제외)○신청기간 : 매월 1일 ~ 10일까지 ○신청방법 : 이메일 접수(ysyouth@yongsan.go.kr)\n19~39세 1개월이상 용산구 거주 미취업 구직 청년",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "○대 상 : ①1개월 이상 용산구 거주 ②미취업 ③19~39세 청년 ※ 세부기준 하단 확인 ○지원내용 : 국가자격증·어학시험 등 응시료「당해연도 1인 최대 10만원 지원」○지원시험 : 당해연도 1월 응시시험부터 (예산범위 내)○지원시험 범위 (합격여부·신청횟수 제한없음) (국가자격증 : 국가기술자격 545종, 국가전문자격 247종, 국가공인민간자격 99종) (어학시험 7개 외국어 18종, 한국사능력검정시험 ※ 경찰청 주관 운전면허시험 제외)○신청기간 : 매월 1일 ~ 10일까지 ○신청방법 : 이메일 접수(ysyouth@yongsan.go.kr)",
+  "selection_criteria": "19~39세 1개월이상 용산구 거주 미취업 구직 청년",
+  "condition_codes_json": null,
+  "description": "자격증 취득을 통해 청년의 취업 경쟁력을 높이고 취업 준비 과정에서의 청년층 경제적 부담을 덜어주기 위함",
+  "support_content": "국가자격증·어학시험 등 응시료「당해연도 1인 최대 10만원 지원」",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "신청방법 : 이메일 접수(ysyouth@yongsan.go.kr)",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006008&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260704",
+  "collected_at": "2026-12-24T10:37:24.464505+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00006008</servId><servNm>용산구 청년 국가자격증 및 어학시험 응시료 지원</servNm><enfcBgngYmd>20240401</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 용산구 기획조정실 일자리정책담당관</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>용산구</sggNm><servDgst>자격증 취득을 통해 청년의 취업 경쟁력을 높이고 취업 준비 과정에서의 청년층 경제적 부담을 덜어주기 위함</servDgst><lifeNmArray>청년</lifeNmArray><intrsThemaNmArray>일자리, 서민금융</intrsThemaNmArray><sprtCycNm>월</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>E-mail</aplyMtdNm><sprtTrgtCn>○대    상 : ①1개월 이상 용산구 거주 ②미취업 ③19~39세 청년                ※ 세부기준 하단 확인 ○지원내용 : 국가자격증·어학시험 등 응시료「당해연도 1인 최대 10만원 지원」○지원시험 : 당해연도 1월 응시시험부터 (예산범위 내)○지원시험 범위 (합격여부·신청횟수 제한없음)     (국가자격증 : 국가기술자격 545종, 국가전문자격 247종, 국가공인민간자격 99종)      (어학시험 7개 외국어 18종, 한국사능력검정시험 ※ 경찰청 주관 운전면허시험 제외)○신청기간 : 매월 1일 ~ 10일까지 ○신청방법 : 이메일 접수(ysyouth@yongsan.go.kr)</sprtTrgtCn><slctCritCn>19~39세 1개월이상 용산구 거주 미취업 구직 청년</slctCritCn><alwServCn>국가자격증·어학시험 등 응시료「당해연도 1인 최대 10만원 지원」</alwServCn><aplyMtdCn>신청방법 : 이메일 접수(ysyouth@yongsan.go.kr)</aplyMtdCn><inqNum>6729</inqNum><lastModYmd>20260704</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-2199-4524</wlfareInfoReldCn><wlfareInfoReldNm>용산구청 일자리정책담당관</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>청년고용촉진특별법 제3조(국가 및 지방자치단체 등의 책무), 청년기본법 제4조(국가와 지방자치단체의 책무), 서울특별시 용산구 청년 기본조례 제16조(청년의 고용확대 등)</wlfareInfoReldNm></baslawList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "자격증 취득을 통해 청년의 취업 경쟁력을 높이고 취업 준비 과정에서의 청년층 경제적 부담을 덜어주기 위함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006008&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "○대 상 : ①1개월 이상 용산구 거주 ②미취업 ③19~39세 청년 ※ 세부기준 하단 확인 ○지원내용 : 국가자격증·어학시험 등 응시료「당해연도 1인 최대 10만원 지원」○지원시험 : 당해연도 1월 응시시험부터 (예산범위 내)○지원시험 범위 (합격여부·신청횟수 제한없음) (국가자격증 : 국가기술자격 545종, 국가전문자격 247종, 국가공인민간자격 99종) (어학시험 7개 외국어 18종, 한국사능력검정시험 ※ 경찰청 주관 운전면허시험 제외)○신청기간 : 매월 1일 ~ 10일까지 ○신청방법 : 이메일 접수(ysyouth@yongsan.go.kr)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006008&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "19~39세 1개월이상 용산구 거주 미취업 구직 청년",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006008&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "국가자격증·어학시험 등 응시료「당해연도 1인 최대 10만원 지원」",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006008&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "신청방법 : 이메일 접수(ysyouth@yongsan.go.kr)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006008&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 용산구 기획조정실 일자리정책담당관",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006008&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006008&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

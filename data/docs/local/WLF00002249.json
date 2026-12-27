@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00002249",
+  "source_api": "bokji_local",
+  "source_id": "WLF00002249",
+  "duplicate_group_id": null,
+  "title": "장애인가정 출산지원금 지급",
+  "provider_name": "서울특별시 중구 복지환경국 어르신장애인복지과",
+  "region": "서울특별시",
+  "district": "중구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "- 지원대상 : 신생아 출생일을 기준으로 6개월 전부터 신청일 현재까지 계속하여 관내에 주민등록을 두고 거주하는 장애인가정",
+  "selection_criteria": "출산여성장애인, 배우자가 출산한 남성장애인, 신청일 기준 중구관내에 6개월 이상 주소를 둔 자",
+  "condition_codes_json": null,
+  "description": "장애인가구에 출산비용을 지원함으로써 경제적 부담을 경감하고 출산 친화적 문화조성을 통한 삶의 질 개선에 기여하는 것을 목적으로 함.",
+  "support_content": "부, 모 경증장애인: 100만원부. 모 중증장애인: 150만원",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "- 신청자격 : 출산한 장애인가정의 부 또는 모- 신청장소 : 관할 동 주민센터- 제출서류 : 장애인가정 출산지원금 신청서, 통장사본, 개인정보 제공 및 활용 동의서 (출산 및 장애인 여부 확인 서류는 신청시 동 주민센터에서 확인)- 신청기한 : 신생아 출생일로부터 1년 이내",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002249&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260820",
+  "collected_at": "2026-12-24T10:37:22.575629+09:00",
+  "raw_payload": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><wantedDtl><resultCode>0</resultCode><resultMessage>SUCCESS</resultMessage><servId>WLF00002249</servId><servNm>장애인가정 출산지원금 지급</servNm><enfcBgngYmd>20130101</enfcBgngYmd><enfcEndYmd>99991231</enfcEndYmd><bizChrDeptNm>서울특별시 중구 복지환경국 어르신장애인복지과</bizChrDeptNm><ctpvNm>서울특별시</ctpvNm><sggNm>중구</sggNm><servDgst>장애인가구에 출산비용을 지원함으로써 경제적 부담을 경감하고 출산 친화적 문화조성을 통한 삶의 질 개선에 기여하는 것을 목적으로 함.</servDgst><lifeNmArray>영유아, 아동, 청소년, 청년, 중장년, 노년, 임신 · 출산</lifeNmArray><trgterIndvdlNmArray>장애인</trgterIndvdlNmArray><intrsThemaNmArray>임신·출산, 서민금융</intrsThemaNmArray><sprtCycNm>1회성</sprtCycNm><srvPvsnNm>현금지급</srvPvsnNm><aplyMtdNm>방문, 인터넷</aplyMtdNm><sprtTrgtCn>- 지원대상 : 신생아 출생일을 기준으로 6개월 전부터 신청일 현재까지 계속하여 관내에 주민등록을 두고 거주하는 장애인가정</sprtTrgtCn><slctCritCn>출산여성장애인, 배우자가 출산한 남성장애인, 신청일 기준 중구관내에 6개월 이상 주소를 둔 자</slctCritCn><alwServCn>부, 모 경증장애인: 100만원부. 모 중증장애인: 150만원  </alwServCn><aplyMtdCn>- 신청자격 : 출산한 장애인가정의 부 또는 모- 신청장소 : 관할 동 주민센터- 제출서류 : 장애인가정 출산지원금 신청서, 통장사본, 개인정보 제공 및 활용 동의서                 (출산 및 장애인 여부 확인 서류는 신청시 동 주민센터에서 확인)- 신청기한 : 신생아 출생일로부터 1년 이내</aplyMtdCn><inqNum>3250</inqNum><lastModYmd>20260820</lastModYmd><inqplCtadrList><wlfareInfoDtlCd>010</wlfareInfoDtlCd><wlfareInfoReldCn>02-3396-5373</wlfareInfoReldCn><wlfareInfoReldNm>중구 어르신장애인복지과</wlfareInfoReldNm></inqplCtadrList><baslawList><wlfareInfoDtlCd>030</wlfareInfoDtlCd><wlfareInfoReldNm>서울특별시 중구 장애인가정 출산지원금 지급 조례</wlfareInfoReldNm></baslawList><basfrmList><wlfareInfoDtlCd>040</wlfareInfoDtlCd><wlfareInfoReldCn>https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=5759GOWF16GOWF165759&amp;atcflSn=1</wlfareInfoReldCn><wlfareInfoReldNm>장애인가정 출산비용 지원 백데이터.pdf</wlfareInfoReldNm></basfrmList></wantedDtl>",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "장애인가구에 출산비용을 지원함으로써 경제적 부담을 경감하고 출산 친화적 문화조성을 통한 삶의 질 개선에 기여하는 것을 목적으로 함.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002249&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "- 지원대상 : 신생아 출생일을 기준으로 6개월 전부터 신청일 현재까지 계속하여 관내에 주민등록을 두고 거주하는 장애인가정",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002249&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "출산여성장애인, 배우자가 출산한 남성장애인, 신청일 기준 중구관내에 6개월 이상 주소를 둔 자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002249&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "부, 모 경증장애인: 100만원부. 모 중증장애인: 150만원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002249&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "- 신청자격 : 출산한 장애인가정의 부 또는 모- 신청장소 : 관할 동 주민센터- 제출서류 : 장애인가정 출산지원금 신청서, 통장사본, 개인정보 제공 및 활용 동의서 (출산 및 장애인 여부 확인 서류는 신청시 동 주민센터에서 확인)- 신청기한 : 신생아 출생일로부터 1년 이내",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002249&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 중구 복지환경국 어르신장애인복지과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002249&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00002249&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "youth_policy:20250316005400210631",
+  "source_api": "youth_policy",
+  "source_id": "20250316005400210631",
+  "duplicate_group_id": null,
+  "title": "청년 부동산 중개보수 및 이사비 지원사업",
+  "provider_name": "청년사업담당관",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": "중위소득 150% 이하, 거래금액 2억원 이하 무주택 임차가구",
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043003\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "주거비 부담이 높은 서울 청년의 주거 안전망 강화 추진",
+  "support_content": "최대 40만원 실비 지원(중개보수, 이사비) ※ 생애 1회\n",
+  "application_period_raw": "20250812 ~ 20250825",
+  "application_start": "2025-08-12",
+  "application_end": "2025-08-25",
+  "application_method": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
+  "required_documents": "주민등록등본, 가족관계증명서, 임대차계약서 사본, 지출 증빙 서류, 통장사본 등",
+  "application_url": "https://youth.seoul.go.kr",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210631",
+  "last_updated": "2026-06-11 14:58:37",
+  "collected_at": "2026-12-24T10:38:06.523854+09:00",
+  "raw_payload": "{\"plcyNo\": \"20250316005400210631\", \"bscPlanCycl\": \"1\", \"bscPlanPlcyWayNo\": \"002\", \"bscPlanFcsAsmtNo\": \"006\", \"bscPlanAsmtNo\": \"013\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042006\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"청년 부동산 중개보수 및 이사비 지원사업\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"주거비 부담이 높은 서울 청년의 주거 안전망 강화 추진\", \"lclsfNm\": \"주거\", \"mclsfNm\": \"전월세 및 주거급여 지원\", \"plcySprtCn\": \"최대 40만원 실비 지원(중개보수, 이사비) ※ 생애 1회\\n\", \"sprvsnInstCd\": \"6114551\", \"sprvsnInstCdNm\": \"청년사업담당관\", \"sprvsnInstPicNm\": \"박채은\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20250101\", \"bizPrdEndYmd\": \"20251231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"청년몽땅정보통(youth.seoul.go.kr) 온라인 신청\", \"srngMthdCn\": \"청년몽땅정보통 마이페이지 및 공지사항 안내, 문자 발송\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr\", \"sbmsnDcmntCn\": \"주민등록등본, 가족관계증명서, 임대차계약서 사본, 지출 증빙 서류, 통장사본 등\", \"etcMttrCn\": \"□ 사업내용\\n ㅇ (사업 근거)\\n   - 청년기본법 제20조(청년의 주거지원)\\n   - 서울특별시 청년 기본 조례 제13조(청년의 주거안정 등)\\n   - 서울특별시 청년주거 기본 조례 제7조(청년주거사업)\\n\\n ㅇ (추진 경과)\\n   - ’21.5. ~ 6.    市 청년시민회의 주거분과 정책 제안 및 숙의\\n   - ’22.5.24.      보건복지부 사회보장위원회 제도 신설 협의 완료\\n   - ’22.7.8.        ’22년 청년 이사비 지원사업 추진계획\\n   - ’23.4.14.       ’23년 청년 부동산 중개보수 및 이사비 지원 추진계획\\n   - ’24.1.29.       ’24년 청년 부동산 중개보수 및 이사비 지원 추진계획\\n   - '25.1.14.       '25년 청년 부동산 중개보수 및 이사비 지원 추진 계획\\n\\n ㅇ (사업 기간)\\n   - `22년~\\n\\n ㅇ (사업 대상) \\n   - (지원 대상) 서울로 전입 또는 서울 내에서 이사한 19~39세 청년가구\\n   - (지원 기준) 중위소득 150% 이하, 거래금액 2억원 이하 무주택 임차가구\\n\\n ㅇ (신청기간) \\n   - (상반기) 2025년 4월 1일 ~ 2025년 4월 14일\\n   - (하반기) 2025년 8월 12일 ~ 2025년 8월 25일(예정)\\n\\n ㅇ (사업비)\\n   - 3,410백만원\", \"refUrlAddr1\": \"\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"10000\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043003\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"중위소득 150% 이하, 거래금액 2억원 이하 무주택 임차가구\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"1929\", \"rgtrInstCd\": \"6110000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"0000000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20250812 ~ 20250825\", \"frstRegDt\": \"2025-03-16 15:49:11\", \"lastMdfcnDt\": \"2026-06-11 14:58:37\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "주거비 부담이 높은 서울 청년의 주거 안전망 강화 추진",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210631"
+    },
+    {
+      "section": "지원 내용",
+      "text": "최대 40만원 실비 지원(중개보수, 이사비) ※ 생애 1회\n",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210631"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20250812 ~ 20250825",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210631"
+    },
+    {
+      "section": "신청 방법",
+      "text": "청년몽땅정보통(youth.seoul.go.kr) 온라인 신청",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210631"
+    },
+    {
+      "section": "제출 서류",
+      "text": "주민등록등본, 가족관계증명서, 임대차계약서 사본, 지출 증빙 서류, 통장사본 등",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210631"
+    },
+    {
+      "section": "기타 안내",
+      "text": "□ 사업내용\n ㅇ (사업 근거)\n   - 청년기본법 제20조(청년의 주거지원)\n   - 서울특별시 청년 기본 조례 제13조(청년의 주거안정 등)\n   - 서울특별시 청년주거 기본 조례 제7조(청년주거사업)\n\n ㅇ (추진 경과)\n   - ’21.5. ~ 6.    市 청년시민회의 주거분과 정책 제안 및 숙의\n   - ’22.5.24.      보건복지부 사회보장위원회 제도 신설 협의 완료\n   - ’22.7.8.        ’22년 청년 이사비 지원사업 추진계획\n   - ’23.4.14.       ’23년 청년 부동산 중개보수 및 이사비 지원 추진계획\n   - ’24.1.29.       ’24년 청년 부동산 중개보수 및 이사비 지원 추진계획\n   - '25.1.14.       '25년 청년 부동산 중개보수 및 이사비 지원 추진 계획\n\n ㅇ (사업 기간)\n   - `22년~\n\n ㅇ (사업 대상) \n   - (지원 대상) 서울로 전입 또는 서울 내에서 이사한 19~39세 청년가구\n   - (지원 기준) 중위소득 150% 이하, 거래금액 2억원 이하 무주택 임차가구\n\n ㅇ (신청기간) \n   - (상반기) 2025년 4월 1일 ~ 2025년 4월 14일\n   - (하반기) 2025년 8월 12일 ~ 2025년 8월 25일(예정)\n\n ㅇ (사업비)\n   - 3,410백만원",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20250316005400210631"
+    }
+  ],
+  "lookup": []
+}

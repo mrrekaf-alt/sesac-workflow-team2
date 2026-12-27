@@ -1,0 +1,106 @@
+{
+  "id": "youth_policy:20261023005400214280",
+  "source_api": "youth_policy",
+  "source_id": "20261023005400214280",
+  "duplicate_group_id": null,
+  "title": "2026 청년예술청 운영",
+  "provider_name": "서울특별시 문화본부 문화예술과",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740",
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "39세 이하 청년예술인 중심",
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014009\", \"sprtTrgtAgeLmtYn\": \"Y\"}",
+  "description": "청년예술인 창업지원 프로그램 운영, 청년예술인 커뮤니티 사업 운영, 공간 및 대관 운영",
+  "support_content": "청년예술인의 예술생태계 안착 지원 및 창작·교육·교류 활성화를 위한 ‘청년예술인 종합지원 플랫폼’ 운영",
+  "application_period_raw": "20260101 ~ 20261231",
+  "application_start": "2026-01-01",
+  "application_end": "2026-12-31",
+  "application_method": "사업계획 수립→참여자 공모→사업 실행",
+  "required_documents": null,
+  "application_url": "https://youth.seoul.go.kr/content.do?key=2310200024",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214280",
+  "last_updated": "2026-10-23 14:03:44",
+  "collected_at": "2026-12-24T10:37:21.603756+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261023005400214280\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"004\", \"bscPlanFcsAsmtNo\": \"014\", \"bscPlanAsmtNo\": \"051\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042005\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"2026 청년예술청 운영\", \"plcyKywdNm\": \"보조금\", \"plcyExplnCn\": \"청년예술인 창업지원 프로그램 운영, 청년예술인 커뮤니티 사업 운영, 공간 및 대관 운영\", \"lclsfNm\": \"금융･복지･문화\", \"mclsfNm\": \"문화활동 및 생활지원\", \"plcySprtCn\": \"청년예술인의 예술생태계 안착 지원 및 창작·교육·교류 활성화를 위한 ‘청년예술인 종합지원 플랫폼’ 운영\", \"sprvsnInstCd\": \"6113758\", \"sprvsnInstCdNm\": \"서울특별시 문화본부 문화예술과\", \"sprvsnInstPicNm\": \"\", \"operInstCd\": \"\", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"Y\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20260101\", \"bizPrdEndYmd\": \"20261231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"사업계획 수립→참여자 공모→사업 실행\", \"srngMthdCn\": \"\", \"aplyUrlAddr\": \"https://youth.seoul.go.kr/content.do?key=2310200024\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://youth.seoul.go.kr\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"279\", \"sprtArvlSeqYn\": \"\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"39\", \"sprtTrgtAgeLmtYn\": \"Y\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"39세 이하 청년예술인 중심\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"172\", \"rgtrInstCd\": \"1100000\", \"rgtrInstCdNm\": \"서울특별시\", \"rgtrUpInstCd\": \"\", \"rgtrUpInstCdNm\": \"\", \"rgtrHghrkInstCd\": \"\", \"rgtrHghrkInstCdNm\": \"\", \"zipCd\": \"11110,11140,11170,11200,11215,11230,11260,11290,11305,11320,11350,11380,11410,11440,11470,11500,11530,11545,11560,11590,11620,11650,11680,11710,11740\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20260101 ~ 20261231\", \"frstRegDt\": \"2026-10-23 09:21:13\", \"lastMdfcnDt\": \"2026-10-23 14:03:44\", \"sbizCd\": \"0014009\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "청년예술인 창업지원 프로그램 운영, 청년예술인 커뮤니티 사업 운영, 공간 및 대관 운영",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214280"
+    },
+    {
+      "section": "지원 내용",
+      "text": "청년예술인의 예술생태계 안착 지원 및 창작·교육·교류 활성화를 위한 ‘청년예술인 종합지원 플랫폼’ 운영",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214280"
+    },
+    {
+      "section": "추가 자격",
+      "text": "39세 이하 청년예술인 중심",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214280"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20260101 ~ 20261231",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214280"
+    },
+    {
+      "section": "신청 방법",
+      "text": "사업계획 수립→참여자 공모→사업 실행",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261023005400214280"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://youth.seoul.go.kr",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%98%88%EC%88%A0%EC%B2%AD&pageIndex=1",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/content.do?key=2310200024",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%98%88%EC%88%A0%EC%B2%AD&pageIndex=2",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc=pstTtl&sw=%EC%B2%AD%EB%85%84%EC%98%88%EC%88%A0%EC%B2%AD&pageIndex=3",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/list.do?key=2303300002&sc_bbsCtgrySn=2304110001",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607130006",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2607220008",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2609040002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2610220002",
+      "status": "근거 미확인"
+    },
+    {
+      "url": "https://youth.seoul.go.kr/bbs/view.do?key=2303300002&pstSn=2612010003",
+      "status": "근거 미확인"
+    }
+  ]
+}

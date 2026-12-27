@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00004197",
+  "source_api": "bokji_local",
+  "source_id": "WLF00004197",
+  "duplicate_group_id": null,
+  "title": "서대문구 자립준비청년 자립지원(사회첫걸음)수당",
+  "provider_name": "서울특별시 서대문구 교육문화체육국 아동청소년과",
+  "region": "서울특별시",
+  "district": "서대문구",
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "보호종료 5년 이내 아동(자립준비청년 자립수당 대상자) 중 전입일 기준 서대문구 거주 6개월 이상인 자",
+  "selection_criteria": "- 아동복지시설 및 가정위탁 보호종료 아동 중 다음 사항을 모두 충족하는 경우 · 만18세 이후 만기 또는 연장 보호된 자(단, 2018년 8월 이후 보호종료자에 한함) · 보호종료일 기준으로 과거 2년 이상 연속하여 보호를 받은 자 · 신청일 기준 6개월 이상 서대문구에 주민등록을 두고 거주하는 자",
+  "condition_codes_json": null,
+  "description": "서대문구 자립준비청년 자립지원(사회첫걸음)수당을 추가 지원함으로써 보다 안정적인 자립을 도모",
+  "support_content": "서대문구 자립준비청년 자립지원(사회첫걸음)수당· 월 300,000원, 최대 60개월 지급(자립준비청년 자립수당 지급기간 준용)",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "· 방문 신청(해당 사업 담당자에게 전화로 안내 받은 후 방문 신청)",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004197&wlfareInfoReldBztpCd=02",
+  "last_updated": "20260717",
+  "collected_at": "2026-12-23T10:16:56.221445+09:00",
+  "raw_payload": "{\"list\": {\"aplyMtdNm\": \"방문\", \"bizChrDeptNm\": \"서울특별시 서대문구 교육문화체육국 아동청소년과\", \"ctpvNm\": \"서울특별시\", \"inqNum\": \"4473\", \"intrsThemaNmArray\": \"보호·돌봄, 서민금융\", \"lastModYmd\": \"20260717\", \"lifeNmArray\": \"아동, 청소년, 청년\", \"servDgst\": \"서대문구 자립준비청년 자립지원(사회첫걸음)수당을 추가 지원함으로써 보다 안정적인 자립을 도모\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004197&wlfareInfoReldBztpCd=02\", \"servId\": \"WLF00004197\", \"servNm\": \"서대문구 자립준비청년 자립지원(사회첫걸음)수당\", \"sggNm\": \"서대문구\", \"sprtCycNm\": \"월\", \"srvPvsnNm\": \"현금지급\"}, \"detail\": {\"resultCode\": \"0\", \"resultMessage\": \"SUCCESS\", \"servId\": \"WLF00004197\", \"servNm\": \"서대문구 자립준비청년 자립지원(사회첫걸음)수당\", \"enfcBgngYmd\": \"20200401\", \"enfcEndYmd\": \"99991231\", \"bizChrDeptNm\": \"서울특별시 서대문구 교육문화체육국 아동청소년과\", \"ctpvNm\": \"서울특별시\", \"sggNm\": \"서대문구\", \"servDgst\": \"서대문구 자립준비청년 자립지원(사회첫걸음)수당을 추가 지원함으로써 보다 안정적인 자립을 도모\", \"lifeNmArray\": \"아동, 청소년, 청년\", \"intrsThemaNmArray\": \"보호·돌봄, 서민금융\", \"sprtCycNm\": \"월\", \"srvPvsnNm\": \"현금지급\", \"aplyMtdNm\": \"방문\", \"sprtTrgtCn\": \"보호종료 5년 이내 아동(자립준비청년 자립수당 대상자) 중 전입일 기준 서대문구 거주 6개월 이상인 자\", \"slctCritCn\": \"- 아동복지시설 및 가정위탁 보호종료 아동 중 다음 사항을 모두 충족하는 경우 · 만18세 이후 만기 또는 연장 보호된 자(단, 2018년 8월 이후 보호종료자에 한함) · 보호종료일 기준으로 과거 2년 이상 연속하여 보호를 받은 자 · 신청일 기준 6개월 이상 서대문구에 주민등록을 두고 거주하는 자\", \"alwServCn\": \"서대문구 자립준비청년 자립지원(사회첫걸음)수당· 월 300,000원, 최대 60개월 지급(자립준비청년 자립수당 지급기간 준용)\", \"aplyMtdCn\": \"· 방문 신청(해당 사업 담당자에게 전화로 안내 받은 후 방문 신청)\", \"inqNum\": \"4473\", \"lastModYmd\": \"20260717\", \"inqplCtadrList\": [{\"wlfareInfoDtlCd\": \"010\", \"wlfareInfoReldCn\": \"02-330-8680\", \"wlfareInfoReldNm\": \"서대문구 아동청소년과 아동자립지원팀\"}], \"baslawList\": [{\"wlfareInfoDtlCd\": \"030\", \"wlfareInfoReldNm\": \"서울특별시 서대문구 자립준비청년 등 지원에 관한 조례\"}], \"basfrmList\": [{\"wlfareInfoDtlCd\": \"040\", \"wlfareInfoReldCn\": \"https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=20260716UUWBM0930090201407061&atcflSn=1\", \"wlfareInfoReldNm\": \"서울특별시 서대문구 자립준비청년 등 지원에 관한 조례.hwp\"}]}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "서대문구 자립준비청년 자립지원(사회첫걸음)수당을 추가 지원함으로써 보다 안정적인 자립을 도모",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004197&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "보호종료 5년 이내 아동(자립준비청년 자립수당 대상자) 중 전입일 기준 서대문구 거주 6개월 이상인 자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004197&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "- 아동복지시설 및 가정위탁 보호종료 아동 중 다음 사항을 모두 충족하는 경우 · 만18세 이후 만기 또는 연장 보호된 자(단, 2018년 8월 이후 보호종료자에 한함) · 보호종료일 기준으로 과거 2년 이상 연속하여 보호를 받은 자 · 신청일 기준 6개월 이상 서대문구에 주민등록을 두고 거주하는 자",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004197&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "서대문구 자립준비청년 자립지원(사회첫걸음)수당· 월 300,000원, 최대 60개월 지급(자립준비청년 자립수당 지급기간 준용)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004197&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "· 방문 신청(해당 사업 담당자에게 전화로 안내 받은 후 방문 신청)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004197&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 서대문구 교육문화체육국 아동청소년과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004197&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004197&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

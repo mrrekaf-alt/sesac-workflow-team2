@@ -1,0 +1,71 @@
+{
+  "id": "bokji_local:WLF00004791",
+  "source_api": "bokji_local",
+  "source_id": "WLF00004791",
+  "duplicate_group_id": null,
+  "title": "청년인턴 지원사업",
+  "provider_name": "서울특별시 서초구 밝은미래국 아동청년과",
+  "region": "서울특별시",
+  "district": "서초구",
+  "region_code": null,
+  "target_age_min": 19,
+  "target_age_max": 39,
+  "employment_condition": "19~39세 구직희망 청년\n19~39세 미취업 청년(서초구 거주 우대)",
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": "19~39세 구직희망 청년",
+  "selection_criteria": "19~39세 미취업 청년(서초구 거주 우대)",
+  "condition_codes_json": null,
+  "description": "AI교육과정, 공연기획, e스포츠산업교육과정 등을 운영하여 우수 수료생들을 취업연계하여 청년 일자리 창출에 기여하고자 함",
+  "support_content": "AI 관련 기업에 인턴연계(3개월~6개월)하여 인건비 지원",
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": "서초AI칼리지, 공연기획전문가 양성과정 , e스포츠산업 교육 등 우수 수료생 중 희망자를 교육관련 기업에 인턴연계",
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004791&wlfareInfoReldBztpCd=02",
+  "last_updated": "20261125",
+  "collected_at": "2026-12-23T10:16:56.208668+09:00",
+  "raw_payload": "{\"list\": {\"aplyMtdNm\": \"우편, 인터넷\", \"bizChrDeptNm\": \"서울특별시 서초구 밝은미래국 아동청년과\", \"ctpvNm\": \"서울특별시\", \"inqNum\": \"2967\", \"intrsThemaNmArray\": \"일자리, 서민금융\", \"lastModYmd\": \"20261125\", \"lifeNmArray\": \"청년\", \"servDgst\": \"AI교육과정, 공연기획, e스포츠산업교육과정 등을 운영하여 우수 수료생들을 취업연계하여 청년 일자리 창출에 기여하고자 함\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004791&wlfareInfoReldBztpCd=02\", \"servId\": \"WLF00004791\", \"servNm\": \"청년인턴 지원사업\", \"sggNm\": \"서초구\", \"sprtCycNm\": \"기타(월)\", \"srvPvsnNm\": \"현금지급\"}, \"detail\": {\"resultCode\": \"0\", \"resultMessage\": \"SUCCESS\", \"servId\": \"WLF00004791\", \"servNm\": \"청년인턴 지원사업\", \"enfcBgngYmd\": \"20210501\", \"enfcEndYmd\": \"99991231\", \"bizChrDeptNm\": \"서울특별시 서초구 밝은미래국 아동청년과\", \"ctpvNm\": \"서울특별시\", \"sggNm\": \"서초구\", \"servDgst\": \"AI교육과정, 공연기획, e스포츠산업교육과정 등을 운영하여 우수 수료생들을 취업연계하여 청년 일자리 창출에 기여하고자 함\", \"lifeNmArray\": \"청년\", \"intrsThemaNmArray\": \"일자리, 서민금융\", \"sprtCycNm\": \"기타(월)\", \"srvPvsnNm\": \"현금지급\", \"aplyMtdNm\": \"우편, 인터넷\", \"sprtTrgtCn\": \"19~39세 구직희망 청년\", \"slctCritCn\": \"19~39세 미취업 청년(서초구 거주 우대)\", \"alwServCn\": \"AI 관련 기업에 인턴연계(3개월~6개월)하여 인건비 지원\", \"aplyMtdCn\": \"서초AI칼리지, 공연기획전문가 양성과정 , e스포츠산업 교육 등 우수 수료생 중 희망자를 교육관련 기업에 인턴연계\", \"inqNum\": \"2967\", \"lastModYmd\": \"20261125\", \"inqplCtadrList\": [{\"wlfareInfoDtlCd\": \"010\", \"wlfareInfoReldCn\": \"02-2155-6688\", \"wlfareInfoReldNm\": \"서초구 아동청년과\"}], \"baslawList\": [{\"wlfareInfoDtlCd\": \"030\", \"wlfareInfoReldNm\": \"서울특별시 서초구 청년일자리 창출 촉진에 관한 조례 제3조, 제6조\"}], \"basfrmList\": [{\"wlfareInfoDtlCd\": \"040\", \"wlfareInfoReldCn\": \"https://www.bokjiro.go.kr/ssis-tbu/CmmFileUtil/siteQnaInfoDownload.do?atcflId=2094GOWF16GOWF162094&atcflSn=1\", \"wlfareInfoReldNm\": \"서초구 청년일자리 창출 촉진에 관한 조례.hwp\"}]}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "AI교육과정, 공연기획, e스포츠산업교육과정 등을 운영하여 우수 수료생들을 취업연계하여 청년 일자리 창출에 기여하고자 함",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004791&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 대상",
+      "text": "19~39세 구직희망 청년",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004791&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "선정 기준",
+      "text": "19~39세 미취업 청년(서초구 거주 우대)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004791&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지원 내용",
+      "text": "AI 관련 기업에 인턴연계(3개월~6개월)하여 인건비 지원",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004791&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "신청 방법",
+      "text": "서초AI칼리지, 공연기획전문가 양성과정 , e스포츠산업 교육 등 우수 수료생 중 희망자를 교육관련 기업에 인턴연계",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004791&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "담당 기관",
+      "text": "서울특별시 서초구 밝은미래국 아동청년과",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004791&wlfareInfoReldBztpCd=02"
+    },
+    {
+      "section": "지역",
+      "text": "서울특별시",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004791&wlfareInfoReldBztpCd=02"
+    }
+  ],
+  "lookup": []
+}

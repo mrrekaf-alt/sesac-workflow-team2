@@ -1,0 +1,51 @@
+{
+  "id": "bokji_central:WLF00006286",
+  "source_api": "bokji_central",
+  "source_id": "WLF00006286",
+  "duplicate_group_id": null,
+  "title": "고졸 후학습자 장학사업(희망사다리Ⅱ유형)",
+  "provider_name": "교육부",
+  "region": null,
+  "district": null,
+  "region_code": null,
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"lifeArray\": \"청년\", \"intrsThemaArray\": \"교육\"}",
+  "description": "고졸 졸업 후 대학 진학 일변도로 인한 과잉 학력 및 청년 일자리의 구조적 문제 해소를 위한 선취업 후학습 활성화를 도모합니다.",
+  "support_content": null,
+  "application_period_raw": null,
+  "application_start": null,
+  "application_end": null,
+  "application_method": null,
+  "required_documents": null,
+  "application_url": null,
+  "source_url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006286&wlfareInfoReldBztpCd=01",
+  "last_updated": null,
+  "collected_at": "2026-12-24T10:38:48.437685+09:00",
+  "raw_payload": "{\"list\": {\"inqNum\": \"4378\", \"intrsThemaArray\": \"교육\", \"jurMnofNm\": \"교육부\", \"jurOrgNm\": \"청년장학지원과\", \"lifeArray\": \"청년\", \"onapPsbltYn\": \"N\", \"rprsCtadr\": \"1599-2000\", \"servDgst\": \"고졸 졸업 후 대학 진학 일변도로 인한 과잉 학력 및 청년 일자리의 구조적 문제 해소를 위한 선취업 후학습 활성화를 도모합니다.\", \"servDtlLink\": \"https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006286&wlfareInfoReldBztpCd=01\", \"servId\": \"WLF00006286\", \"servNm\": \"고졸 후학습자 장학사업(희망사다리Ⅱ유형)\", \"sprtCycNm\": \"반기\", \"srvPvsnNm\": \"기타\", \"svcfrstRegTs\": \"20260601\"}, \"detail\": {}}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "고졸 졸업 후 대학 진학 일변도로 인한 과잉 학력 및 청년 일자리의 구조적 문제 해소를 위한 선취업 후학습 활성화를 도모합니다.",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006286&wlfareInfoReldBztpCd=01"
+    },
+    {
+      "section": "담당 기관",
+      "text": "교육부",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006286&wlfareInfoReldBztpCd=01"
+    }
+  ],
+  "lookup": [
+    {
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006286&wlfareInfoReldBztpCd=01",
+      "status": "목록 원문 수집, 상세 API 일일 한도 초과(HTTP 429)"
+    }
+  ]
+}

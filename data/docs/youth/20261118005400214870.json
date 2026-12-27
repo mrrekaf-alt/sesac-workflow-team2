@@ -1,0 +1,56 @@
+{
+  "id": "youth_policy:20261118005400214870",
+  "source_api": "youth_policy",
+  "source_id": "20261118005400214870",
+  "duplicate_group_id": null,
+  "title": "제11기 은평 청년네트워크 위원 모집",
+  "provider_name": "서울특별시 은평구 돌봄복지국",
+  "region": "서울특별시",
+  "district": null,
+  "region_code": "11380",
+  "target_age_min": null,
+  "target_age_max": null,
+  "employment_condition": null,
+  "income_condition": null,
+  "housing_condition": null,
+  "target_condition": null,
+  "selection_criteria": null,
+  "condition_codes_json": "{\"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"earnCndSeCd\": \"0043001\", \"mrgSttsCd\": \"0055003\", \"plcyMajorCd\": \"0011009\", \"sbizCd\": \"0014010\", \"sprtTrgtAgeLmtYn\": \"N\"}",
+  "description": "은평구에서 청년의 다양한 의견을 수렴하고 주도적으로 지역사회 문제 해결 및 정책 발굴에 참여할 수 있도록 <제11기 은평 청년네트워크 위원>을 모집합니다. \n관심있는 청년들의 많은 지원 부탁드립니다.",
+  "support_content": "▣ 제11기 은평 청년네트워크 위원 모집 안내 ▣\n\n  가. 모집기간 : 2026. 11. 18.(수) ~ 12. 15.(화)\n  나. 모집대상 : 19세 이상 ~ 39세 이하 청년으로 아래 각 호에 해당하는 자\n                     (2027.1.1. 기준, 1987.1.2.이후 출생자~2008.1.1.이전 출생자)\n       1. 은평구에 주민등록(거주)을 한 청년\n       2. 은평구 소재 직장에 재직 또는 학교에 재학(휴학) 중인 청년\n       3. 은평구를 기반으로 활동하는 청년(단체 소속 등)\n  다. 활동기간 : 1년 (2027.1. ~ 2027.12.) \n  라. 신청방법 : QR스캔 또는 링크 접속 후, 온라인 신청서 작성 \n  마. 문     의 : 은평구청 청장년희망과 청년정책팀 (☎ 02-351-6873)",
+  "application_period_raw": "20261118 ~ 20261215",
+  "application_start": "2026-11-18",
+  "application_end": "2026-12-15",
+  "application_method": "QR 스캔 또는 링크 접속 후, 온라인 신청서 작성 및 제출",
+  "required_documents": null,
+  "application_url": "https://moaform.com/q/VS9reK",
+  "source_url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261118005400214870",
+  "last_updated": "2026-11-19 17:58:24",
+  "collected_at": "2026-12-24T10:37:21.489301+09:00",
+  "raw_payload": "{\"plcyNo\": \"20261118005400214870\", \"bscPlanCycl\": \"2\", \"bscPlanPlcyWayNo\": \"005\", \"bscPlanFcsAsmtNo\": \"015\", \"bscPlanAsmtNo\": \"058\", \"pvsnInstGroupCd\": \"0054002\", \"plcyPvsnMthdCd\": \"0042013\", \"plcyAprvSttsCd\": \"0044002\", \"plcyNm\": \"제11기 은평 청년네트워크 위원 모집\", \"plcyKywdNm\": \"교육지원\", \"plcyExplnCn\": \"은평구에서 청년의 다양한 의견을 수렴하고 주도적으로 지역사회 문제 해결 및 정책 발굴에 참여할 수 있도록 <제11기 은평 청년네트워크 위원>을 모집합니다. \\n관심있는 청년들의 많은 지원 부탁드립니다.\", \"lclsfNm\": \"참여･기반\", \"mclsfNm\": \"청년참여\", \"plcySprtCn\": \"▣ 제11기 은평 청년네트워크 위원 모집 안내 ▣\\n\\n  가. 모집기간 : 2026. 11. 18.(수) ~ 12. 15.(화)\\n  나. 모집대상 : 19세 이상 ~ 39세 이하 청년으로 아래 각 호에 해당하는 자\\n                     (2027.1.1. 기준, 1987.1.2.이후 출생자~2008.1.1.이전 출생자)\\n       1. 은평구에 주민등록(거주)을 한 청년\\n       2. 은평구 소재 직장에 재직 또는 학교에 재학(휴학) 중인 청년\\n       3. 은평구를 기반으로 활동하는 청년(단체 소속 등)\\n  다. 활동기간 : 1년 (2027.1. ~ 2027.12.) \\n  라. 신청방법 : QR스캔 또는 링크 접속 후, 온라인 신청서 작성 \\n  마. 문     의 : 은평구청 청장년희망과 청년정책팀 (☎ 02-351-6873)\", \"sprvsnInstCd\": \"3110276\", \"sprvsnInstCdNm\": \"서울특별시 은평구 돌봄복지국\", \"sprvsnInstPicNm\": \"김현정\", \"operInstCd\": \"       \", \"operInstCdNm\": \"\", \"operInstPicNm\": \"\", \"sprtSclLmtYn\": \"N\", \"aplyPrdSeCd\": \"0057001\", \"bizPrdSeCd\": \"0056001\", \"bizPrdBgngYmd\": \"20270101\", \"bizPrdEndYmd\": \"20271231\", \"bizPrdEtcCn\": \"\", \"plcyAplyMthdCn\": \"QR 스캔 또는 링크 접속 후, 온라인 신청서 작성 및 제출\", \"srngMthdCn\": \"12월 중 개별 통보\", \"aplyUrlAddr\": \"https://moaform.com/q/VS9reK\", \"sbmsnDcmntCn\": \"\", \"etcMttrCn\": \"\", \"refUrlAddr1\": \"https://moaform.com/q/VS9reK\", \"refUrlAddr2\": \"\", \"sprtSclCnt\": \"40\", \"sprtArvlSeqYn\": \"N\", \"sprtTrgtMinAge\": \"19\", \"sprtTrgtMaxAge\": \"38\", \"sprtTrgtAgeLmtYn\": \"N\", \"mrgSttsCd\": \"0055003\", \"earnCndSeCd\": \"0043001\", \"earnMinAmt\": \"0\", \"earnMaxAmt\": \"0\", \"earnEtcCn\": \"\", \"addAplyQlfcCndCn\": \"\", \"ptcpPrpTrgtCn\": \"\", \"inqCnt\": \"215\", \"rgtrInstCd\": \"3110000\", \"rgtrInstCdNm\": \"서울특별시 은평구\", \"rgtrUpInstCd\": \"6110000\", \"rgtrUpInstCdNm\": \"서울특별시\", \"rgtrHghrkInstCd\": \"6110000\", \"rgtrHghrkInstCdNm\": \"서울특별시\", \"zipCd\": \"11380\", \"plcyMajorCd\": \"0011009\", \"jobCd\": \"0013010\", \"schoolCd\": \"0049010\", \"aplyYmd\": \"20261118 ~ 20261215\", \"frstRegDt\": \"2026-11-18 15:38:28\", \"lastMdfcnDt\": \"2026-11-19 17:58:24\", \"sbizCd\": \"0014010\"}",
+  "deadline_at": null,
+  "evidence": [],
+  "paragraphs": [
+    {
+      "section": "사업 설명",
+      "text": "은평구에서 청년의 다양한 의견을 수렴하고 주도적으로 지역사회 문제 해결 및 정책 발굴에 참여할 수 있도록 <제11기 은평 청년네트워크 위원>을 모집합니다. \n관심있는 청년들의 많은 지원 부탁드립니다.",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261118005400214870"
+    },
+    {
+      "section": "지원 내용",
+      "text": "▣ 제11기 은평 청년네트워크 위원 모집 안내 ▣\n\n  가. 모집기간 : 2026. 11. 18.(수) ~ 12. 15.(화)\n  나. 모집대상 : 19세 이상 ~ 39세 이하 청년으로 아래 각 호에 해당하는 자\n                     (2027.1.1. 기준, 1987.1.2.이후 출생자~2008.1.1.이전 출생자)\n       1. 은평구에 주민등록(거주)을 한 청년\n       2. 은평구 소재 직장에 재직 또는 학교에 재학(휴학) 중인 청년\n       3. 은평구를 기반으로 활동하는 청년(단체 소속 등)\n  다. 활동기간 : 1년 (2027.1. ~ 2027.12.) \n  라. 신청방법 : QR스캔 또는 링크 접속 후, 온라인 신청서 작성 \n  마. 문     의 : 은평구청 청장년희망과 청년정책팀 (☎ 02-351-6873)",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261118005400214870"
+    },
+    {
+      "section": "신청 기간",
+      "text": "20261118 ~ 20261215",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261118005400214870"
+    },
+    {
+      "section": "신청 방법",
+      "text": "QR 스캔 또는 링크 접속 후, 온라인 신청서 작성 및 제출",
+      "url": "https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20261118005400214870"
+    }
+  ],
+  "lookup": []
+}
