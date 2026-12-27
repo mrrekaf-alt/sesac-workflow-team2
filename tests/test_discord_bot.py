@@ -7,7 +7,10 @@ from unittest.mock import AsyncMock, Mock, PropertyMock, patch
 import discord
 from pydantic import ValidationError
 
-from bot import ActivityLauncher, bot_instance, SESSION_TTL, ChannelLauncher, DemoBackend, YouthBot, get_answer, render
+from bot import (
+    ActivityLauncher, bot_instance, SESSION_TTL, ChannelLauncher, DemoBackend,
+    YouthBot, get_answer, render, render_recommendation,
+)
 from schema import BotRequest, BotResponse, Policy, UserProfile
 
 
@@ -115,10 +118,11 @@ class DirectTests(unittest.IsolatedAsyncioTestCase):
             self.assertNotIn("https://", result["content"])
             send = event.user.create_dm.return_value.send
             send.assert_awaited_once()
-            self.assertIs(send.await_args.kwargs["embed"], result["embed"])
-            self.assertIn(policy, result["embed"].fields[0].value)
-            self.assertEqual(len(result["embed"].fields), 2)
-            self.assertIn("질문", result["embed"].fields[-1].name)
+            self.assertIs(send.await_args.kwargs["embeds"], result["embeds"])
+            self.assertEqual(len(result["embeds"]), 3)
+            self.assertIn(policy, result["embeds"][1].fields[0].value)
+            self.assertEqual(len(result["embeds"][1].fields), 1)
+            self.assertIn("질문", result["embeds"][2].title)
             menu = next(c for c in result["view"].children if isinstance(c, discord.ui.Select))
             self.assertIsNot(menu, send.await_args.kwargs["view"].menu)
             pick = self.launcher_event(user)
@@ -150,8 +154,9 @@ class DirectTests(unittest.IsolatedAsyncioTestCase):
         self.assertFalse(self.bot.allows_dm(24))
         result = submitted.followup.send.return_value.edit.await_args.kwargs
         self.assertIn("DM을 보낼 수 없어요", result["content"])
-        self.assertEqual(len(result["embed"].fields), 4)
-        self.assertIn("질문", result["embed"].fields[-1].name)
+        self.assertEqual(len(result["embeds"]), 3)
+        self.assertEqual(len(result["embeds"][1].fields), 3)
+        self.assertIn("질문", result["embeds"][2].title)
         self.assertTrue(any(isinstance(c, discord.ui.Select) for c in result["view"].children))
         question = self.launcher_event(24)
         await result["view"].question.callback(question)
@@ -280,9 +285,12 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
         )
         event.edit_original_response.assert_not_awaited()
         result = event.followup.send.return_value.edit.await_args.kwargs
-        self.assertEqual(len(result["embed"].fields), 4)
-        self.assertIn("질문", result["embed"].fields[-1].name)
-        self.assertIn("시연용", result["embed"].title)
+        self.assertEqual(len(result["embeds"]), 3)
+        self.assertEqual([card.title for card in result["embeds"]], [
+            "[시연용] 1. 나에게 맞는 지원정책", "2. 추천 정책 3가지", "3. 이어서 궁금한 질문을 선택해 주세요",
+        ])
+        self.assertEqual(len(result["embeds"][1].fields), 3)
+        self.assertTrue(all(f"{number}번." in result["embeds"][2].description for number in range(1, 4)))
         menu = result["view"].menu
         pick = interaction()
         menu._refresh_state(pick, {"values": ["1"]})
@@ -505,3 +513,7 @@ class BotTests(unittest.IsolatedAsyncioTestCase):
         self.assertLessEqual(len(card), 6000)
         self.assertTrue(all(len(item.value) <= 1024 for item in card.fields))
         self.assertNotIn("시연용", card.title)
+        cards = render_recommendation(result, demo=False)
+        self.assertEqual(len(cards), 3)
+        self.assertLessEqual(sum(len(item) for item in cards), 6000)
+        self.assertTrue(all(len(item.value) <= 1024 for item in cards[1].fields))
