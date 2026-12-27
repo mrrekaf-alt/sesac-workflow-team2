@@ -1,0 +1,31 @@
+{
+  "title": "청년 맞춤 지원정보 Discord 봇",
+  "team": "SeSAC 미니 프로젝트 2 · 2팀",
+  "source": "청년 맞춤 지원정보 Discord 봇.pptx",
+  "slides": [
+    {
+      "src": "slides/01.png",
+      "title": "청년 맞춤 지원정보 Discord 봇"
+    },
+    {
+      "src": "slides/02.png",
+      "title": "내 조건에 맞는 청년 정책은 무엇일까?"
+    },
+    {
+      "src": "slides/03.png",
+      "title": "공공 자료를 저장하고 답변의 근거를 찾는 과정"
+    },
+    {
+      "src": "slides/04.png",
+      "title": "봇이 답한 질문과 문서 밖 질문"
+    },
+    {
+      "src": "slides/05.png",
+      "title": "세 팀원이 나눠 맡은 개발 업무"
+    },
+    {
+      "src": "slides/06.png",
+      "title": "Discord에서 확인할 네 가지 시연 항목"
+    }
+  ]
+}
